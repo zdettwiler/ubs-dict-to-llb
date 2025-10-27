@@ -1,0 +1,199 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2289"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002295000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002100032",
+            "04002605900030",
+            "04002700100036",
+            "04101301200032",
+            "04101405500030",
+            "04202101600026",
+            "04500803600012",
+            "04700600900028",
+            "06000301800032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire mourir",
+                "exécuter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-21 09:04:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "déposséder une personne de sa vie, impliquant que cela est le résultat d'une condamnation par procédures juridiques ou quasiment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς παιδευόμενοι καὶ μὴ θανατούμενοι",
+              "ILLLemma": "θανατόω",
+              "ILLEntryCode": "20.65",
+              "ILLReferences": [
+                "04700600900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘although punished, we are not killed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002295001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500700400012",
+            "04500801300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arrêter complètement",
+                "mettre entièrement fin à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Il est possible qu’en traduisant cette expression entre {S:04500801300030}, on souhaite conserver la figure de style et donc traduire \"si, par l’Esprit, vous mettez à mort les œuvres du corps\".",
+              "LastEdited": "2019-08-14 12:26:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:θανατόω<SDBG:θανατόω:000000>}[a] \"mettre à mort\" {D:20.65}) mettre complètement fin à une opération, impliquant que des mesures extrêmes ont été prises pour s'assurer d'un tel arrêt{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ πνεύματι τὰς πράξεις τοῦ σώματος θανατοῦτε",
+              "ILLLemma": "θανατόω",
+              "ILLEntryCode": "68.48",
+              "ILLReferences": [
+                "04500801300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if by the Spirit you completely cease to do what the body wants’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002295001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002295001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἡμιθανής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θανάσιμον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θανατηφόρος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θάνατος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θανατόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

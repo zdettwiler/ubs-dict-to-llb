@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1060"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001070000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔγημα"
+          ],
+          "Form": "aor.1sg.",
+          "Lemma": "γαμέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γήμω"
+          ],
+          "Form": "subj.",
+          "Lemma": "γαμέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γήμας"
+          ],
+          "Form": "ptc.",
+          "Lemma": "γαμέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034010",
+              "Domain": "Marriage, Divorce",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000503200044",
+            "04001900900030",
+            "04001901000036",
+            "04002202500020",
+            "04002203000012",
+            "04002403800030",
+            "04100601700048",
+            "04101001100022",
+            "04101001200016",
+            "04101202500014",
+            "04201402000010",
+            "04201601800016",
+            "04201601800032",
+            "04201702700006",
+            "04202003400022",
+            "04202003500030",
+            "04600700900010",
+            "04600700900018",
+            "04600701000006",
+            "04600702800008",
+            "04600702800018",
+            "04600703300006",
+            "04600703400052",
+            "04600703600044",
+            "04600703900038",
+            "05400400300004",
+            "05400501100020",
+            "05400501400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "épouser",
+                "mariage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 08:11:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'engager dans une relation de mariage, applicable aussi bien à un homme qu'à une femme{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βούλομαι οὖν νεωτέρας γαμεῖν",
+              "ILLLemma": "γαμέω",
+              "ILLEntryCode": "34.66",
+              "ILLReferences": [
+                "05400501400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so I would rather that the younger widows get married’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001070001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001070001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγαμος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "γαμίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "γαμίσκω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "γάμος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιγαμβρεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γαμέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Le sens de γάμος[a] diffère de celui de γαμέω et γαμίζω[a] ({D:34.66}) en ce qu'il désigne l'état d'être marié et non pas simplement l'acte d'entrer dans une relation de mariage."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

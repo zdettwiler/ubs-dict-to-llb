@@ -1,0 +1,181 @@
+{
+  "AlphaPos": "א",
+  "StrongCodes": [
+    "H0820"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000757000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02305901000040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": [
+            "מות"
+          ],
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "173",
+              "Domain": "Strength",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "076",
+              "Domain": "Health and Sickness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": [
+                "כַּמֵּתִים"
+              ],
+              "CONLinks": null,
+              "CONReferences": [
+                "02305901000040"
+              ],
+              "CONValencies": null,
+              "CONID": "000757001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "בָּאַשְׁמַנִּים"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            },
+            {
+              "CONAntonyms": [
+                "מות"
+              ],
+              "CONLinks": null,
+              "CONReferences": [
+                "02305901000040"
+              ],
+              "CONValencies": null,
+              "CONID": "000757001001002",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": null,
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "099",
+                  "Domain": "Life and Death",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "CON"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bien portant",
+                "fort",
+                "robuste",
+                "vigoureux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-26 07:48:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "littéralement: personne grasse; d'où: = personne pleine de santé et d'énergie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000757001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001059",
+              "Domain": "Fort",
+              "DomainSource": "Graisse",
+              "DomainSourceCode": "002001001027"
+            },
+            {
+              "DomainCode": "001001002003",
+              "Domain": "Personnes",
+              "DomainSource": "Fort",
+              "DomainSourceCode": "002001001059"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000757001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "שׁמן"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "אַשְׁמַן",
+  "Notes": [],
+  "AlternateLemmas": [
+    "אַשְׁמַנִּים"
+  ],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "5",
+  "ContributorNote": "",
+  "Contributors": []
+}

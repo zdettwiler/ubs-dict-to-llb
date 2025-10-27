@@ -1,0 +1,109 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4959"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004863000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025012",
+              "Domain": "Laugh, Cry, Groan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500802200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gemir ensemble, soupirer ensemble"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04500802200014} συστενάζω est utilisé au sens figuré. Il peut être difficile de parler de 'toute la création gémit ensemble', car l'expression 'toute la création' semblerait être une unité totale. Il peut donc être nécessaire de traduire 'toute la création gémit ensemble' par 'toutes les parties de la création gémissent ensemble' ou 'tout ce qui a été créé gémit en même temps.'",
+              "LastEdited": "2022-01-28 13:58:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "gemir ou soupirer ensemble avec quelqu'un d'autre "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἴδαμεν γὰρ ὅτι πᾶσα ἡ κτίσις συστενάζει ... ἄχρι τοῦ νῦν",
+              "ILLLemma": "συστενάζω",
+              "ILLEntryCode": "25.145",
+              "ILLReferences": [
+                "04500802200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we know that ... up to the present ... all of creation groans together’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004863001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.145",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004863001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στενάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συστενάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

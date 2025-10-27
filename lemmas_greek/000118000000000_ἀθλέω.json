@@ -1,0 +1,107 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0118"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000118000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05500200500008",
+            "05500200500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "concourir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-10 15:04:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "participer à une compétition sportive, en mettant l'accent sur la compétition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν δὲ καὶ ἀθλῇ τις, οὐ στεφανοῦται ἐὰν μὴ νομίμως ἀθλήσῃ",
+              "ILLLemma": "ἀθλέω",
+              "ILLEntryCode": "50.2",
+              "ILLReferences": [
+                "05500200500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one who competes in an athletic game cannot win the prize unless he competes according to the rules’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000118001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "050",
+              "Domain": "Contests and Play",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "50.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000118001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄθλησις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συναθλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀθλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

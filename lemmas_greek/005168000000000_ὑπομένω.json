@@ -1,0 +1,368 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5278"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005168000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπέμεινα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ὑπομένω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπομείνας"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ὑπομένω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπομεμενηκώς"
+          ],
+          "Form": "pf.ptc.",
+          "Lemma": "ὑπομένω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039003",
+              "Domain": "Resistance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900101200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "résister, tenir son terrain, ne pas bouger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ὑπομένω<SDBG:ὑπομένω:000000>} dans {S:05900101200008}, voir {D:68.17}.",
+              "LastEdited": "2022-02-07 08:06:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "résister en tenant son terrain "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν",
+              "ILLLemma": "ὑπομένω",
+              "ILLEntryCode": "39.20",
+              "ILLReferences": [
+                "05900101200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘happy is the man who holds his ground when he is tempted’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005168001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085003",
+              "Domain": "Remain, Stay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200204300018",
+            "04401701400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rester derrière, rester plus longtemps que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-11 12:13:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "rester plus longtemps dans un endroit qu'on ne le prévoit"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑπέμεινεν Ἰησοῦς ὁ παῖς ἐν Ἰερουσαλήμ",
+              "ILLLemma": "ὑπομένω",
+              "ILLEntryCode": "85.57",
+              "ILLReferences": [
+                "04200204300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the boy Jesus stayed behind in Jerusalem’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὑπέμεινάν τε ὅ τε Σιλᾶς καὶ ὁ Τιμόθεος ἐκεῖ",
+              "ILLLemma": "ὑπομένω",
+              "ILLEntryCode": "85.57",
+              "ILLReferences": [
+                "04401701400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘both Silas and Timothy stayed on there’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005168001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900101200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "continuer, demeurer, endurer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ὑπομένω<SDBG:ὑπομένω:000000>} dans {S:05900101200008}, voir {D:39.20}.",
+              "LastEdited": "2022-02-07 08:07:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer dans une activité ou état malgré la résistance et l'opposition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν",
+              "ILLLemma": "ὑπομένω",
+              "ILLEntryCode": "68.17",
+              "ILLReferences": [
+                "05900101200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘happy is the man who experiences temptation and still continues (to trust)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005168001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025015",
+              "Domain": "Patience, Endurance, Perseverance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002200024",
+            "04002401300006",
+            "04101301300024",
+            "04501201200012",
+            "04601300700016",
+            "05500201000008",
+            "05500201200004",
+            "05801003200022",
+            "05801200200032",
+            "05801200300010",
+            "05801200700006",
+            "05900101200008",
+            "05900501100008",
+            "06000202000016",
+            "06000202000028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "endurer, tenir le coup, démontrer endurance, supporter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-11 12:18:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὑπομονή<SDBG:ὑπομονή:000000>} \"endurance\", {D:25.174}) continuer  de tenir le coup malgré la difficulté et la souffrance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ τοῦτο πάντα ὑπομένω διὰ τοὺς ἐκλεκτούς",
+              "ILLLemma": "ὑπομένω",
+              "ILLEntryCode": "25.175",
+              "ILLReferences": [
+                "05500201000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so I endured everything for the sake of God's chosen people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005168001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.175",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005168001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μένω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπομένω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

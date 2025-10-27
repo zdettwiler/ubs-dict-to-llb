@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0483"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000483000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀντεῖπον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀντιλέγω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033052",
+              "Domain": "Oppose, Contradict",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200203400052",
+            "04202002700014",
+            "04202101500026",
+            "04301901200052",
+            "04400401400024",
+            "04401304500020",
+            "04402801900002",
+            "04402802200038",
+            "04501002100034",
+            "05600100900040",
+            "05600200900020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'opposer",
+                "exprimer une opposition"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-19 08:20:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "exprimer une opposition à une chose ou contre quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περὶ μὲν γὰρ τῆς αἱρέσεως ταύτης γνωστὸν ἡμῖν ἐστιν ὅτι πανταχοῦ ἀντιλέγεται",
+              "ILLLemma": "ἀντιλέγω",
+              "ILLEntryCode": "33.455",
+              "ILLReferences": [
+                "04402802200038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for we do know that everywhere people speak against this party’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000483001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.455",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000483001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντιλέγω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀντεῖπον"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

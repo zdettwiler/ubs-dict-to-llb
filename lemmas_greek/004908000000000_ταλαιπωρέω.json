@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5003"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004908000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025012",
+              "Domain": "Laugh, Cry, Groan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900400900002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être triste",
+                "se lamenter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-06-03 07:29:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "être attristé et se plaindre supposé sur la base de circonstances misérables "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ταλαιπωρήσατε καὶ πενθήσατε καὶ κλαύσατε",
+              "ILLLemma": "ταλαιπωρέω",
+              "ILLEntryCode": "25.136",
+              "ILLReferences": [
+                "05900400900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘be sorrowful, grieve, and weep’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004908001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.136",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "enduring hardship"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "忍受苦難"
+                }
+              ],
+              "Word": "τάλας"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "harden, burden"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "使剛硬，負擔"
+                }
+              ],
+              "Word": "πωρόω"
+            }
+          ],
+          "Lemma": "ταλαιπωρέω"
+        }
+      ],
+      "BaseFormID": "004908001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ταλαιπωρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

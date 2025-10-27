@@ -1,0 +1,214 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0181"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000179000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἀκαταστασία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039007",
+              "Domain": "Rebellion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202100900012",
+            "04701202000052",
+            "05900301600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se rebeller contre",
+                "se révolter",
+                "entrer en insurrection",
+                "rébellion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que ἀκαταστασία dans {S:04202100900012} dénote simplement des conditions non réglées, mais il est beaucoup plus probable qu'il porte le sens d'\"insurrections\" et de \"révoltes\". ",
+              "LastEdited": "2020-12-10 17:50:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "se soulever en défiant ouvertement l'autorité, avec l'intention supposée de la renverser ou d'agir en complète opposition avec ses exigences{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν δὲ ἀκούσητε πολέμους καὶ ἀκαταστασίας, μὴ πτοηθῆτε",
+              "ILLLemma": "ἀκαταστασία",
+              "ILLEntryCode": "39.34",
+              "ILLReferences": [
+                "04202100900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not be afraid when you hear of wars and revolts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000179001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039007",
+              "Domain": "Rebellion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202100900012",
+            "04601403300008",
+            "04700600500012",
+            "05900301600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "émeute",
+                "être assailli"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-26 12:32:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "violente opposition envers quelqu'un ou quelque chose, impliquant un mouvement de foule{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν πληγαῖς, ἐν φυλακαῖς, ἐν ἀκαταστασίαις",
+              "ILLLemma": "ἀκαταστασία",
+              "ILLEntryCode": "39.36",
+              "ILLReferences": [
+                "04700600500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we had been beaten, jailed, and mobbed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000179001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἵστημι"
+            }
+          ],
+          "Lemma": "ἀκαταστασία"
+        }
+      ],
+      "BaseFormID": "000179001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκαταστασία",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

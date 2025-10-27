@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2505"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002511000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002701000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tout comme",
+                "selon que",
+                "de même que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:09:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque une similarité entre des événements et des états, avec l'idée possible d'être en accord avec autre chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὰ συνέταξέν μοι κύριος",
+              "ILLLemma": "καθά",
+              "ILLEntryCode": "64.14",
+              "ILLReferences": [
+                "04002701000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘just as the Lord had ordered me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002511001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "064",
+              "Domain": "Comparaison",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "64.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κατά"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἅ"
+            }
+          ],
+          "Lemma": "καθά"
+        }
+      ],
+      "BaseFormID": "002511001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καθά",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

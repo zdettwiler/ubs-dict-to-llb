@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3447"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003351000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006013",
+              "Domain": "Images and Idols",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400704100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire un veau-idole, façonner un idole en forme de veau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Afin de ne pas sembler contredire le passage correspondant de l'AT ({S:00203200400000-00203200600000}), on peut souhaiter traduire cette phrase dans {S:04400704100004} par \"ils firent une idole en forme de taureau\".",
+              "LastEdited": "2021-09-07 14:53:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire un idole sous la forme d'un veau "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐμοσχοποίησαν ἐν ταῖς ἡμέραις ἐκείναις",
+              "ILLLemma": "μοσχοποιέω",
+              "ILLEntryCode": "6.101",
+              "ILLReferences": [
+                "04400704100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in those days they made an idol in the form of a calf’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003351001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "μόσχος"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιέω"
+            }
+          ],
+          "Lemma": "μοσχοποιέω"
+        }
+      ],
+      "BaseFormID": "003351001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μοσχοποιέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

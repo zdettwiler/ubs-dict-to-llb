@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0330"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000332000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέθαλον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναθάλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000401000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être à nouveau en position de",
+                "être comme on était auparavant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-04 12:54:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἀναθάλλω \"refleurir\", qui ne figure pas dans le NT) être dans un état identique à un état antérieur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἤδη ποτὲ ἀνεθάλετε τὸ ὑπὲρ ἐμοῦ φρονεῖν",
+              "ILLLemma": "ἀναθάλλω",
+              "ILLEntryCode": "13.23",
+              "ILLReferences": [
+                "05000401000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that after so long a time you again were in a position to show your concern for me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000332001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000332001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "bloom, flourish"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "開花，茁壯成長"
+            }
+          ],
+          "Word": "θάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναθάλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

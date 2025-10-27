@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2837"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002852000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002801300024",
+            "04202204500022",
+            "04301101200016",
+            "04401200600028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dormir, s'endormir, sommeil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, le sommeil est exprimé par une expression idiomatique, telle que \"son âme s'était égarée\" ou \"ses yeux avaient disparu\". Bien qu'une expression telle que \"son âme s'était égarée\" puisse sembler dans certaines langues avoir des implications théologiques trompeuses, elle ne signifie en réalité que \"dormir\".<br>",
+              "LastEdited": "2022-03-08 07:40:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "état de sommeil "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔκλεψαν αὐτὸν ἡμῶν κοιμωμένων",
+              "ILLLemma": "κοιμάομαι",
+              "ILLEntryCode": "23.66",
+              "ILLReferences": [
+                "04002801300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they stole his body while we were asleep’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002852001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002705200018",
+            "04301101100024",
+            "04400706000036",
+            "04401303600022",
+            "04600703900024",
+            "04601103000020",
+            "04601500600032",
+            "04601501800008",
+            "04601502000018",
+            "04601505100014",
+            "05200401300018",
+            "05200401400028",
+            "05200401500046",
+            "06100300400030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être mort, avoir mouru"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains traducteurs ont tenté de préserver la figure de style de {L:καθεύδω<SDBG:καθεύδω:000001>}[b] et κοιμάομαι[b] en traduisant par ' dormir ' plutôt que par ' être décédé ' ou ' être mort '. Une telle pratique a toutefois donné lieu à des malentendus dans un certain nombre de cas et a parfois conduit à la doctrine du soi-disant \" sommeil de l'âme \".",
+              "LastEdited": "2022-03-08 07:42:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "une extension figurative de la signification de {L:κοιμάομαι<SDBG:κοιμάομαι:000000>}[a] \"dormir\", {D:23.66}) dormir, comme une expression euphemistique concernant l'état de nort"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμεῖς οἱ ζῶντες ... οὐ μὴ φθάσωμεν τοὺς κοιμηθέντας",
+              "ILLLemma": "κοιμάομαι",
+              "ILLEntryCode": "23.104",
+              "ILLReferences": [
+                "05200401500046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we who are alive ... will not go ahead of those who have died’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002852001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002852001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κεῖμαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κοιμάομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

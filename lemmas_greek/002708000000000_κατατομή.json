@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2699"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002708000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "κατατομή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019002",
+              "Domain": "Pierce, Cut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000300200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mutilation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que κατατομή dans {S:05000300200020} signifie \" ceux qui pratiquent la mutilation \" (comme une hyperbole pour la circoncision) de la même manière que περιτομή dans certains contextes signifie \" ceux qui circoncisent \".",
+              "LastEdited": "2021-08-18 06:09:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "mutiler par une grave coupure (apparaissant en {S:05000300200020} comme une référence exagérée à {L:περιτομή<SDBG:περιτομή:000000>} \"circoncision\", {D:53.51})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βλέπετε τὴν κατατομήν",
+              "ILLLemma": "κατατομή",
+              "ILLEntryCode": "19.22",
+              "ILLReferences": [
+                "05000300200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘beware of the mutilation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002708001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002708001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τομός"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατατομή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

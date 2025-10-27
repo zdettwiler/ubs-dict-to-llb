@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1966a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001913000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιοῦσα"
+          ],
+          "Form": "pres.ptc.fem.",
+          "Lemma": "ἔπειμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "τῇ ἐπιούσῃ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067010",
+              "Domain": "Units of Time with Reference to Other Units or Points of Time: Yesterday, Today, Next Day",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400702600006",
+            "04401601100020",
+            "04402001500008",
+            "04402101800006",
+            "04402301100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le lendemain",
+                "le jour suivant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme la plupart des termes dont les significations apparaissent dans ce domaine sont des verbes, il peut sembler étrange de voir dans ces significations de simples aspects d'une action, plutôt que des événements ou des actions indépendants. En effet, la plupart des gens sont habitués à penser qu'un verbe principal dans une phrase française désigne une action, et pas simplement un aspect d'une action qui se produit dans le complément verbal. Cependant, dans de nombreuses langues, les différents aspects inclus dans ce domaine sont en fait des adverbes clitiques ou des affixes verbaux. Ils ne désignent pas des événements, mais caractérisent ces événements en fonction de divers aspects.",
+              "LastEdited": "2021-08-02 12:38:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "un jour suivant immédiatement un jour précédent{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῇ δὲ ἐπιούσῃ εἰσῄει ὁ Παῦλος σὺν ἡμῖν πρὸς Ἰάκωβον",
+              "ILLLemma": "ἔπειμι",
+              "ILLEntryCode": "67.208",
+              "ILLReferences": [
+                "04402101800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the next day Paul went with us to (see) James’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001913001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.208",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001913001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "come, go"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "來，去"
+            }
+          ],
+          "Word": "εἶμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἔπειμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1222"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001237000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "091002",
+              "Domain": "Markers of Emphasis",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800201600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "certainement",
+                "en effet",
+                "ensuite"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-28 14:02:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque une insistance un peu plus grande (par comparaison avec {L:μέν<SDBG:μέν:000001>}[b], {L:γέ<SDBG:γέ:000000>}, et {L:δή<SDBG:δή:000000>}, {D:91.6})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ δήπου ἀγγέλων ἐπιλαμβάνεται",
+              "ILLLemma": "δήπου",
+              "ILLEntryCode": "91.7",
+              "ILLReferences": [
+                "05800201600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for it is surely not angels that he helps’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001237001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "091",
+              "Domain": "Marqueurs de discours",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "91.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "part."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δή"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πού"
+            }
+          ],
+          "Lemma": "δήπου"
+        }
+      ],
+      "BaseFormID": "001237001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δήπου",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

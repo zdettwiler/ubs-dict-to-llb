@@ -1,0 +1,211 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3525"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003429000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200500600022",
+            "05200500800010",
+            "06000101300016",
+            "06000400700018",
+            "06000500800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être sobre",
+                "être bien composé à l'esprit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:νήφω<SDBG:νήφω:000000>} dans {S:05200500600022} comme signifiant «maîtrise de soi», caractéristique du comportement moral (voir {D:88.86}).",
+              "LastEdited": "2021-09-16 14:15:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "(extension figurative du sens de {νήφω} 'être sobre, ne pas être en état d'ébriété', ne se produisant probablement pas dans le NT; voir {D:88.86}) maîtriser ses processus de pensée et ne pas risquer ainsi pensée irrationnelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλὰ γρηγορῶμεν καὶ νήφωμεν",
+              "ILLLemma": "νήφω",
+              "ILLEntryCode": "30.25",
+              "ILLReferences": [
+                "05200500600022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but we should be awake and sober-minded’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003429001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088011",
+              "Domain": "Self-Control, Lack of Self-Control",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200500600022",
+            "05200500800010",
+            "05500400500006",
+            "06000400700018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être auto-contrôlé",
+                "être retenu",
+                "être modéré dans son comportement",
+                "être sobre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:05200500800010} {L:νήφω<SDBG:νήφω:000000>} signifie absence d'ivresse, mais la plupart des spécialistes interprètent l'utilisation de {L:νήφω<SDBG:νήφω:000000>} dans le NT comme s'appliquant à une gamme plus large de sobriété ou de retenue, à savoir la maîtrise et la modération qui évitent l'excès de passion, la témérité ou la confusion. Pour une autre interprétation de {L:νήφω<SDBG:νήφω:000000>} dans {S:05200500800010}, ainsi que dans {S:05200500600022}, voir {D:30.25}.",
+              "LastEdited": "2021-09-16 14:21:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(extension figurative du sens de νήφω \"être sobre\", dans le sens de «ne pas être en état d'ébriété», ne se produisant probablement pas dans le NT), se comporter avec retenue et modération, ne permettant ainsi pas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ μεθυσκόμενοι νυκτὸς μεθύουσιν· ἡμεῖς δὲ ἡμέρας ὄντες νήφωμεν",
+              "ILLLemma": "νήφω",
+              "ILLEntryCode": "88.86",
+              "ILLReferences": [
+                "05200500700000",
+                "05200500800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those who are drunk get drunk in the night; we belong to the day and we should be sober’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σὺ δὲ νῆφε ἐν πᾶσιν",
+              "ILLLemma": "νήφω",
+              "ILLEntryCode": "88.86",
+              "ILLReferences": [
+                "05500400500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you must keep control of yourself in all circumstances’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003429001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.86",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003429001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνανήφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκνήφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "νηφάλιος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "νήφω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

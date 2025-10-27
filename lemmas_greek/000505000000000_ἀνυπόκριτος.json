@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0505"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000505000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀνυπόκριτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04501200900006",
+            "04700600600028",
+            "05400100500032",
+            "05500100500012",
+            "05900301700038",
+            "06000102200024{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "authentique",
+                "sincère"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 08:43:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être authentique et sincère, d'où l'absence de faux-semblant ou de façade"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς φιλαδελφίαν ἀνυπόκριτον",
+              "ILLLemma": "ἀνυπόκριτος",
+              "ILLEntryCode": "73.8",
+              "ILLReferences": [
+                "06000102200024{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to the point of genuine love for fellow believers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000505001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "073",
+              "Domain": "Genuine, Phony",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "73.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000505001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνυπόκριτος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "{S:06000102200024} Il est possible d'interpréter ἀνυπόκριτος dans {S:06000102200024}  comme étant simplement l'état négatif de l'hypocrisie et donc sémantiquement neutre, mais il semble y avoir un élément positif important et c'est pourquoi ἀνυπόκριτος est classé ici sous Authentique, plutôt que dans le domaine 88 Qualités morales et éthiques et comportements associés, Sous-domaine C' Hypocrisie, Prétention."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,206 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1971"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001987000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025002",
+              "Domain": "Désirer fortement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500101100002",
+            "04700500200026",
+            "05000100800014",
+            "05000202600004",
+            "05200300600050",
+            "05500100400002",
+            "05900400500020",
+            "06000200200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aspirer à",
+                "désirer profondément"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-16 13:04:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "aspirer à quelque chose, avec l'idée de reconnaître un manque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πρὸς φθόνον ἐπιποθεῖ τὸ πνεῦμα ὃ κατῴκισεν ἐν ἡμῖν",
+              "ILLLemma": "ἐπιποθέω",
+              "ILLEntryCode": "25.18",
+              "ILLReferences": [
+                "05900400500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the spirit which he has placed in us longs jealously’ or ‘the spirit that he placed in us is filled with jealous desire’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001987001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025003",
+              "Domain": "Love, Affection, Compassion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700901400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir une grande affection pour",
+                "avoir un amour insatiable pour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase nominale avec le terme français 'affection' peut et doit être formulée dans un certain nombre de langues par des phrases verbales ou des propositions. Dans {S:04700901400012}, on peut traduire \"ils vous aiment beaucoup et prieront pour vous\".",
+              "LastEdited": "2021-05-28 17:02:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "éprouver une affection insatiable pour quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτῶν δεήσει ὑπὲρ ὑμῶν ἐπιποθούντων ὑμᾶς",
+              "ILLLemma": "ἐπιποθέω",
+              "ILLEntryCode": "25.47",
+              "ILLReferences": [
+                "04700901400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will pray for you with great affection’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001987001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001987001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "desire, yearn for"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "盼望，渴望"
+            }
+          ],
+          "Word": "ποθέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιπόθησις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιπόθητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιποθία"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιποθέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

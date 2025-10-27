@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1334"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001350000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100501600004",
+            "04100900900026",
+            "04200803900014",
+            "04200901000010",
+            "04400803300026",
+            "04400902700020",
+            "04401201700014",
+            "05801103200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "informer",
+                "raconter",
+                "exposer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-17 08:58:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "fournir des informations détaillées de façon méthodique{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὑπόστρεφε εἰς τὸν οἶκόν σου καὶ διηγοῦ ὅσα σοι ἐποίησεν ὁ θεός",
+              "ILLLemma": "διηγέομαι",
+              "ILLEntryCode": "33.201",
+              "ILLReferences": [
+                "04200803900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘go back to your home and tell them all that God has done for you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001350001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.201",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001350001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διηγέομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que ἐξηγέομαι[a], διηγέομαι, et ἐκδιηγέομαι diffèrent quelque peu dans l'accentuation ou la connotation, mais il est impossible de le déterminer à partir de l'usage du NT."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

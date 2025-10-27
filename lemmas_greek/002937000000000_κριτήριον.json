@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2922"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002937000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "κριτήριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056001",
+              "Domain": "Court of Justice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900200600032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cour",
+                "cour de justice"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les langues qui ne disposent pas de termes techniques pour désigner un tribunal, il est généralement possible d'utiliser des expressions telles que \"être traduit devant un juge\" ou \"être jugé par des juges\".",
+              "LastEdited": "2021-08-23 09:03:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "cour de justice pour établir la culpabilité ou l'innocence{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐχ οἱ πλούσιοι καταδυναστεύουσιν ὑμῶν καὶ αὐτοὶ ἕλκουσιν ὑμᾶς εἰς κριτήρια;",
+              "ILLLemma": "κριτήριον",
+              "ILLEntryCode": "56.1",
+              "ILLReferences": [
+                "05900200600032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘is it not the rich who oppress you and drag you into court?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002937001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056002",
+              "Domain": "Lawsuit, Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600600200038",
+            "04600600400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "procès",
+                "affaire",
+                "poursuite judiciaire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans la plupart des langues, il existe des termes techniques pour désigner les procès ou les affaires devant les tribunaux, mais lorsqu'ils n'existent pas, on peut toujours utiliser une expression descriptive, comme par exemple \"accuser quelqu'un devant un juge\", \"plaider contre quelqu'un au tribunal\" ou \"dire au tribunal que quelqu'un a fait du tort à une personne\".",
+              "LastEdited": "2022-03-08 17:20:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "procédure judiciaire prise par un tribunal à l'encontre de quelqu'un{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ἐν ὑμῖν κρίνεται ὁ κόσμος, ἀνάξιοί ἐστε κριτηρίων ἐλαχίστων;",
+              "ILLLemma": "κριτήριον",
+              "ILLEntryCode": "56.2",
+              "ILLReferences": [
+                "04600600200038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if you are to judge the world, are you not capable of small cases?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002937001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002937001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κριτήριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

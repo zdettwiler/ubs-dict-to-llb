@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0070"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000070000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἀγρυπνία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700600500020",
+            "04701102700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "insomnie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les deux occurrences de ἀγρυπνία dans le NT ({S:04700600500020 04701102700010}), le manque de sommeil était manifestement le résultat de circonstances extérieures qui empêchaient un sommeil normal. Il est donc peut-être possible de traduire ἀγρυπνία par \"il n'était pas possible de dormir\" ou \"il n'y avait pas moyen de dormir\".",
+              "LastEdited": "2022-03-12 17:22:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait de rester éveillé parce qu'incapable de trouver le sommeil, soit par anxiété soit à cause de circonstances externes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν κόποις, ἐν ἀγρυπνίαις, ἐν νηστείαις",
+              "ILLLemma": "ἀγρυπνία",
+              "ILLEntryCode": "23.73",
+              "ILLReferences": [
+                "04700600500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘from overwork, from sleeplessness, from lack of food’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000070001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀγρεύω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ὕπνος"
+            }
+          ],
+          "Lemma": "ἀγρυπνία"
+        }
+      ],
+      "BaseFormID": "000070001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγρυπνία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

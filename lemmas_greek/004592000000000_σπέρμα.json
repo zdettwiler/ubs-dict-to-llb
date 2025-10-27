@@ -1,0 +1,385 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4690"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004592000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "σπέρμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003004",
+              "Domain": "Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001302400028",
+            "04001302700024",
+            "04001303200014",
+            "04001303700018",
+            "04001303800020",
+            "04100403100028",
+            "04601503800024"
+          ],
+          "LEXLinks": [
+            "flora:3.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "graine",
+                "semence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un certain nombre de langues font une distinction entre deux types de graines très différents : (1) celles produites par les graminées (c'est-à-dire les céréales) et (2) celles produites par d'autres types de plantes, par exemple les haricots, les courges, les pommes, etc. Dans tous les passages employant les termes grecs de ce sous-domaine ({L:κόκος<SDBG:κόκκος>}, σπέρμα, {L:σπόρος<SDBG:σπόρος>}), il est préférable d'utiliser une expression quelconque faisant référence aux \" grains \".",
+              "LastEdited": "2022-01-24 13:08:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "le noyau d'un fruit, habituellement une graine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καλὸν σπέρμα ἔσπειρας ἐν τῷ σῷ ἀγρῷ",
+              "ILLLemma": "σπέρμα",
+              "ILLEntryCode": "3.35",
+              "ILLReferences": [
+                "04001302700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you sowed good seed in your field’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004592001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002202500030",
+            "04101201900052",
+            "04101202000026",
+            "04101202100020",
+            "04101202200012",
+            "04200105500022",
+            "04300704200016",
+            "04300803300008",
+            "04300803700006",
+            "04400302500048",
+            "04400700500040",
+            "04400700600018",
+            "04401302300012",
+            "04500100300016",
+            "04500401300022",
+            "04500401600032",
+            "04500401800040",
+            "04500900700008",
+            "04500900700026",
+            "04500900800038",
+            "04500902900022",
+            "04501100100036",
+            "04701102200014",
+            "04800301600018",
+            "04800301600030",
+            "04800301600050",
+            "04800301900026",
+            "04800302900016",
+            "05500200800016",
+            "05800201600014",
+            "05801101100018",
+            "05801101800018",
+            "06601201700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "postérité",
+                "descendants",
+                "enfants"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir la discussion dans {D:10.28}.",
+              "LastEdited": "2022-01-24 13:08:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:σπέρμα<SDBG:σπέρμα:000000>}[a] \"semence\", {D:3.35}) postérité, en mettant l'accent sur l'ancêtre en tant que fondateur de la lignée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν τῷ σπέρματί σου [ἐν]ευλογηθήσονται πᾶσαι αἱ πατριαὶ τῆς γῆς",
+              "ILLLemma": "σπέρμα",
+              "ILLEntryCode": "10.29",
+              "ILLReferences": [
+                "04400302500048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘through your posterity I will bless all people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004592001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058001",
+              "Domain": "Nature, Character",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06200300900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de nature",
+                "quelque chose de la nature de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Si, dans certaines langues, il n'est pas possible de parler littéralement de la \"nature de Dieu\", il est néanmoins possible de rendre la deuxième phrase de {S:06200300900022} par \"parce que quelque chose de semblable à Dieu est en lui\" ou \"parce qu'il a en lui quelque chose de semblable à Dieu\".",
+              "LastEdited": "2022-01-24 13:09:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "d'une nature dérivée et transmise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πᾶς ὁ γεγεννημένος ἐκ τοῦ θεοῦ ἁμαρτίαν οὐ ποιεῖ, ὅτι σπέρμα αὐτοῦ ἐν αὐτῷ μένει",
+              "ILLLemma": "σπέρμα",
+              "ILLEntryCode": "58.13",
+              "ILLReferences": [
+                "06200300900022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘everyone who is born of God does not commit sin, because God's nature is in him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004592001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀνίστημι σπέρμα",
+            "ἐξανίστημι σπέρμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002202400040",
+            "04202002800050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "engendrer",
+                "procréer",
+                "devenir le père de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans des contextes tels que {S:04002202400038}, {S:04101201900050}, et {S:04202002800048}, il peut être important d'ajouter une note concernant les responsabilités relatives au lévirat, c'est-à-dire l'obligation pour un frère cadet d'engendrer des enfants par la femme d'un frère aîné décédé et la comptabilisation d'une telle progéniture comme étant la descendante du frère aîné décédé.",
+              "LastEdited": "2022-01-24 13:10:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : faire pousser des graines) le rôle de l'homme dans la procréation d'enfants"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναστήσει σπέρμα τῷ ἀδελφῷ αὐτοῦ",
+              "ILLLemma": "σπέρμα",
+              "ILLEntryCode": "23.59",
+              "ILLReferences": [
+                "04002202400040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will have to beget children for his brother’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξαναστήσῃ σπέρμα τῷ ἀδελφῷ αὐτοῦ",
+              "ILLLemma": "σπέρμα",
+              "ILLEntryCode": "23.59",
+              "ILLReferences": [
+                "04202002800050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will have to beget children for his brother’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004592001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004592001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σπείρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σπέρμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

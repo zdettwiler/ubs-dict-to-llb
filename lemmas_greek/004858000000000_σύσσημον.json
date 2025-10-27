@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4953"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004858000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σύσσημον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033056",
+              "Domain": "Non-Verbal Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101404400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "signal",
+                "signe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Si une langue ne possède pas de terme spécifique pour 'signal' ou 'signe', on peut indiquer les implications de σύσσημον en traduisant la première partie de {S:04101404400012} comme suit : \"celui qui l'a trahi leur a dit comment il indiquerait qui était Jésus ; il a dit : celui que j'embrasse est l'homme.\"",
+              "LastEdited": "2022-01-28 13:49:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "signe dont le sens ou la signification particulière a été convenu par avance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δεδώκει δὲ ὁ παραδιδοὺς αὐτὸν σύσσημον αὐτοῖς",
+              "ILLLemma": "σύσσημον",
+              "ILLEntryCode": "33.476",
+              "ILLReferences": [
+                "04101404400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who betrayed him had given them a signal’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004858001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.476",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004858001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σημαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σύσσημον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

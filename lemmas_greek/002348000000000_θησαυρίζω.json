@@ -1,0 +1,199 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2343"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002348000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065001",
+              "Domain": "Précieux, sans valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000601900004",
+            "04000602000002",
+            "04201202100006",
+            "04601600200018",
+            "04701201400052",
+            "06100300700022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garder en réserve",
+                "mettre à l'abri",
+                "thésauriser",
+                "amasser",
+                "accumuler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-27 07:56:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:θησαυρός<SDBG:θησαυρός:000002>}[c] \"trésor\", {D:65.10}) mettre en sécurité ce qui est d'une grande importance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θησαυρίζετε δὲ ὑμῖν θησαυροὺς ἐν οὐρανῷ",
+              "ILLLemma": "θησαυρίζω",
+              "ILLEntryCode": "65.11",
+              "ILLReferences": [
+                "04000602000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘treasure up for yourselves riches in heaven’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002348001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500200500018",
+            "05900500300046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre encore plus grand",
+                "faire arriver avec plus d'intensité ou d'ampleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-27 07:57:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:θησαυρίζω<SDBG:θησαυρίζω:000000>}[a] \"thésauriser\" {D:65.11}) faire que "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θησαυρίζεις σεαυτῷ ὀργὴν ἐν ἡμέρᾳ ὀργῆς",
+              "ILLLemma": "θησαυρίζω",
+              "ILLEntryCode": "13.135",
+              "ILLReferences": [
+                "04500200500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you are making your punishment even greater on the day of judgment’ or ‘you are accumulating even more judgment for yourself for the day of judgment’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002348001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.135",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002348001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θήσω [τίθημι]"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀποθησαυρίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θησαυρίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θησαυρός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θησαυρίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

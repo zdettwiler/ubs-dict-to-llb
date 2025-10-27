@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1258"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001273000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "διάλεκτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033001",
+              "Domain": "Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400101900030",
+            "04400200600034",
+            "04400200800016",
+            "04402104000044",
+            "04402200200012",
+            "04402601400030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "langue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible, mais peut-être pas probable, que διάλεκτος dans {S:04400200600034} soit compris non seulement comme une langue en tant que telle, mais comme une forme particulière d'une telle langue, et aurait donc un sens de \"manière de parler\" ou même d'\"accent\" (voir {D:33.102}).",
+              "LastEdited": "2021-04-22 15:50:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "code verbal, aussi bien oral qu'écrit, comme moyen de communication de base "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἤκουον εἷς ἕκαστος τῇ ἰδίᾳ διαλέκτῳ λαλούντων αὐτῶν",
+              "ILLLemma": "διάλεκτος",
+              "ILLEntryCode": "33.1",
+              "ILLReferences": [
+                "04400200600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘each one heard them talking in his own language’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001273001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001273001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διάλεκτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

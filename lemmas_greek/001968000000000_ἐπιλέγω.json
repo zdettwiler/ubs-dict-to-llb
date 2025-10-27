@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1951"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001968000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033009",
+              "Domain": "Name",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300500200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appeler",
+                "nommer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 13:03:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "parler d'une personne ou d'un objet au moyen d'un nom propre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κολυμβήθρα ἡ ἐπιλεγομένη Ἑβραϊστὶ Βηθζαθὰ",
+              "ILLLemma": "ἐπιλέγω",
+              "ILLEntryCode": "33.129",
+              "ILLReferences": [
+                "04300500200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a pool called Bethzatha in the Hebrew language’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001968001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401504000006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir",
+                "sélectionner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 13:04:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "choisir pour un but particulier"
+            }
+          ],
+          "LEXForms": [
+            "ἐπιλέγομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Παῦλος δὲ ἐπιλεξάμενος Σιλᾶν ἐξῆλθεν",
+              "ILLLemma": "ἐπιλέγω",
+              "ILLEntryCode": "30.88",
+              "ILLReferences": [
+                "04401504000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Paul chose Silas and left’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001968001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.88",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001968001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιλέγω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐπιλέγομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

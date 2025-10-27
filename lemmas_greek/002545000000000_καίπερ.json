@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2539"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002545000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089011",
+              "Domain": "Concession",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000300400002",
+            "05800500800002",
+            "05800700500048",
+            "05801201700032",
+            "06100101200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bien que",
+                "quoique",
+                "même si"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, la concession est marquée non pas par une particule attachée à la phrase dite concessive, mais par le marquage d'un contraste inattendu dans la phrase connexe. Par exemple, l'expression dans {S:05800500800002} peut être rendue dans certaines langues par \"il était le fils de Dieu, mais il a néanmoins appris à être obéissant\", et l'expression dans {S:06100101200016} peut être rendue par \"vous connaissez déjà ces choses, mais néanmoins je vous les rappellerai toujours\".",
+              "LastEdited": "2021-08-13 08:03:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de concession"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καίπερ ὢν υἱός, ἔμαθεν ... τὴν ὑπακοήν",
+              "ILLLemma": "καίπερ",
+              "ILLEntryCode": "89.71",
+              "ILLReferences": [
+                "05800500800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even though he was (God's) Son, he learned ... to be obedient’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μελλήσω ἀεὶ ὑμᾶς ὑπομιμνῄσκειν περὶ τούτων καίπερ εἰδότας",
+              "ILLLemma": "καίπερ",
+              "ILLEntryCode": "89.71",
+              "ILLReferences": [
+                "06100101200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will always remind you of these matters, even though you already know them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002545001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.71",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002545001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καίπερ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0349"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000350000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100102300026",
+            "04100604900028",
+            "04200403300024",
+            "04200802800010",
+            "04202301800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "crier",
+                "hurler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-05 08:29:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "hurler ou crier, avec la possible implication du caractère désagréable du bruit{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδοξαν ὅτι φάντασμά ἐστιν, καὶ ἀνέκραξαν",
+              "ILLLemma": "ἀνακράζω",
+              "ILLEntryCode": "33.83",
+              "ILLReferences": [
+                "04100604900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they thought that it was a ghost and screamed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000350001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000350001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κράζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνακράζω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que ἀνακράζω suggère un cri un peu plus fort et perçant que κράζω. Dans {S:04402402100014}, ἐκέκραξα peut être compris comme un aoriste réduit de κράζω. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

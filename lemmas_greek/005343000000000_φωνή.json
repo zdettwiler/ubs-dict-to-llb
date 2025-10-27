@@ -1,0 +1,473 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5456"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005343000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "φωνή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014009",
+              "Domain": "Sound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200104400012",
+            "04300300800016",
+            "04400200600008",
+            "04601400700008",
+            "04601400800012",
+            "04800402000020",
+            "05801201900010",
+            "06600101500032",
+            "06600400500016",
+            "06600800500048",
+            "06600900900018",
+            "06600900900028",
+            "06601000700012",
+            "06601101900052",
+            "06601400200016",
+            "06601400200026",
+            "06601601800010",
+            "06601802200004",
+            "06601802200056",
+            "06601900600018",
+            "06601900600028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "son"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans de nombreuses langues, une distinction importante est faite entre les sons verbaux, c'est-à-dire les sons de la parole, et les sons non verbaux. Dans certaines langues, les sons musicaux nécessitent également un type de terminologie très particulier, souvent avec des distinctions en fonction de l'instrument utilisé.",
+              "LastEdited": "2022-02-10 22:18:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte de son, y compris la parole humaine, mais normalement un genre de son identifiable à l'opposé du bruit confus"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γὰρ ὡς ἐγένετο ἡ φωνὴ τοῦ ἀσπασμοῦ σου εἰς τὰ ὦτά μου",
+              "ILLLemma": "φωνή",
+              "ILLEntryCode": "14.74",
+              "ILLReferences": [
+                "04200104400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for as soon as I heard the sound of your greeting’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005343001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300300022",
+            "04000301700006",
+            "04001201900024",
+            "04001700500022",
+            "04100100300002",
+            "04100101100004",
+            "04100900700016",
+            "04200300400018",
+            "04200302200028",
+            "04200903500004",
+            "04200903600012",
+            "04201102700020",
+            "04300102300006",
+            "04300302900042",
+            "04300502500032",
+            "04300502800032",
+            "04300503700022",
+            "04301000300018",
+            "04301000400034",
+            "04301000500032",
+            "04301001600036",
+            "04301002700012",
+            "04301104300008",
+            "04301202800016",
+            "04301203000018",
+            "04301803700084",
+            "04400402400012",
+            "04400703100026",
+            "04400705700006",
+            "04400706000012",
+            "04400900400014",
+            "04400900700024",
+            "04401001300006",
+            "04401001500004",
+            "04401100700008",
+            "04401100900006",
+            "04401201400008",
+            "04401202200012",
+            "04401302700028",
+            "04401401000006",
+            "04401602800008",
+            "04402200700016",
+            "04402200900024",
+            "04402201400042",
+            "04402601400018",
+            "04402602400018",
+            "05200401600016",
+            "05800300700022",
+            "05800301500014",
+            "05800400700034",
+            "05801201900010",
+            "05801202600006",
+            "06100101700018",
+            "06100101800008",
+            "06600101200010",
+            "06600101500026",
+            "06600302000024",
+            "06600400100026",
+            "06600501100010",
+            "06600600600008",
+            "06600600700018",
+            "06600901300016",
+            "06601000400022",
+            "06601000800006",
+            "06601400200006",
+            "06601400200036",
+            "06601401300006",
+            "06601800400008",
+            "06601802300022",
+            "06601900500004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "voix"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on ne peut pas parler d'une voix sans identifier qui parle, et puisque le contexte indique clairement qu'il s'agit de Dieu, on ne peut que dire \"la voix de Dieu est venue du nuage\" ou \"Dieu a parlé du nuage\".",
+              "LastEdited": "2022-02-10 22:19:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "la voix humaine comme instrument de communication"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φωνὴ ἐγένετο ἐκ τῆς νεφέλης λέγουσα",
+              "ILLLemma": "φωνή",
+              "ILLEntryCode": "33.103",
+              "ILLReferences": [
+                "04200903500004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a voice said from the cloud’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005343001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.103",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201800002",
+            "04002704600018",
+            "04002705000012",
+            "04100102600020",
+            "04100500700006",
+            "04101503400016",
+            "04101503700010",
+            "04200403300026",
+            "04200802800018",
+            "04201701300008",
+            "04201701500020",
+            "04201903700044",
+            "04202302300008",
+            "04202302300024",
+            "04202304600006",
+            "04400201400020",
+            "04400800700016",
+            "04401401100020",
+            "04401903400012",
+            "04402202200022",
+            "04402402100010",
+            "05200401600016",
+            "06600101000024",
+            "06600500200014",
+            "06600501200004",
+            "06600600100042",
+            "06600601000006",
+            "06600700200030",
+            "06600701000006",
+            "06600801300022",
+            "06600801300048",
+            "06601000300006",
+            "06601000300034",
+            "06601101200006",
+            "06601101500016",
+            "06601201000006",
+            "06601400700006",
+            "06601400900018",
+            "06601401500020",
+            "06601401800032",
+            "06601600100008",
+            "06601601700026",
+            "06601800200010",
+            "06601900100010",
+            "06601900600008",
+            "06601901700024",
+            "06602100300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cri",
+                "hurlement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-15 14:41:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "le son d'un cri ou d'un hurlement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Φωνὴ ἐν Ῥαμὰ ἠκούσθη",
+              "ILLLemma": "φωνή",
+              "ILLEntryCode": "33.80",
+              "ILLReferences": [
+                "04000201800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a cry was heard in Ramah’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005343001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.80",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033001",
+              "Domain": "Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601401000010",
+            "04601401100016",
+            "06100201600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "langue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre φωνή dans {S:06100201600020} comme étant la 'voix' (voir {D:33.103}).",
+              "LastEdited": "2022-02-10 22:20:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "code verbal, aussi bien oral qu'écrit, comme moyen de communication de base "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοσαῦτα εἰ τύχοι γένη φωνῶν εἰσιν ἐν κόσμῳ",
+              "ILLLemma": "φωνή",
+              "ILLEntryCode": "33.1",
+              "ILLReferences": [
+                "04601401000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there are so many different languages in the world’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὑποζύγιον ἄφωνον ἐν ἀνθρώπου φωνῇ φθεγξάμενον",
+              "ILLLemma": "φωνή",
+              "ILLEntryCode": "33.1",
+              "ILLReferences": [
+                "06100201600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a donkey, incapable of speech, spoke in a human language’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005343001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005343001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φωνέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φωνή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

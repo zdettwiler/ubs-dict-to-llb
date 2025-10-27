@@ -1,0 +1,484 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5021"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004927000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "τεταχέναι"
+          ],
+          "Form": "pf.inf.",
+          "Lemma": "τάσσω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "τέταγμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "τάσσω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "τέτακται"
+          ],
+          "Form": "3sg.",
+          "Lemma": "τάσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037005",
+              "Domain": "Assign to a Role or Function",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401304800032",
+            "04401500200030",
+            "04402201000044",
+            "04501300100038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nommer à, désigner, assigner à, donner une tâche à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que τάσσω dans {S:04401304800032} ait parfois été interprété comme signifiant \" choisir \", il semble qu'il s'agisse de bien plus qu'une simple question de sélection, puisqu'une relation est spécifiquement assignée.",
+              "LastEdited": "2022-02-02 11:06:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "assigner à quelqu'un une tâche particulière, fonction ou rôle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπίστευσαν ὅσοι ἦσαν τεταγμένοι εἰς ζωὴν αἰώνιον",
+              "ILLLemma": "τάσσω",
+              "ILLEntryCode": "37.96",
+              "ILLReferences": [
+                "04401304800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those who had been designated for eternal life became believers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004927001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.96",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200700800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "provoquer être, être placé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-28 13:09:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer un état chez une personne impliquant un ordre ou arrangement "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ γὰρ ἐγὼ ἄνθρωπός εἰμι ὑπὸ ἐξουσίαν τασσόμενος",
+              "ILLLemma": "τάσσω",
+              "ILLEntryCode": "13.13",
+              "ILLReferences": [
+                "04200700800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I am a person who is under authority’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004927001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002801600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordonner, instruire, dire, commander"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-18 15:00:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner des instructions précises à propos de ce qui doit être fait{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς τὸ ὄρος οὗ ἐτάξατο αὐτοῖς ὁ Ἰησοῦς",
+              "ILLLemma": "τάσσω",
+              "ILLEntryCode": "33.325",
+              "ILLReferences": [
+                "04002801600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to the mountain where Jesus had told them to go’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004927001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.325",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033034",
+              "Domain": "Recommend, Propose",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402802300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "proposer, suggérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre τάσσω dans {S:04402802300002} comme signifiant \" arranger \", mais dans {S:04402802300002} il semblerait que τάσσω implique non seulement de proposer une date mais d'obtenir un accord.",
+              "LastEdited": "2022-02-02 11:06:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "proposer quelque chose à quelqu'un "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ταξάμενοι δὲ αὐτῷ ἡμέραν ἦλθον πρὸς αὐτὸν",
+              "ILLLemma": "τάσσω",
+              "ILLEntryCode": "33.346",
+              "ILLReferences": [
+                "04402802300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they had set a date (literally ‘day’) with him, they came to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004927001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.346",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068006",
+              "Domain": "Do Intensely or Extensively",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601601500038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire avec dévotion, se donner à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-28 13:12:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire quelque chose avec dévouement, avec la possible implication d'activité systématique regulière. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς διακονίαν τοῖς ἁγίοις ἔταξαν ἑαυτούς",
+              "ILLLemma": "τάσσω",
+              "ILLEntryCode": "68.69",
+              "ILLReferences": [
+                "04601601500038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they gave themselves to helping God's people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004927001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004927001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνατάσσομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀντιτάσσομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνυπότακτος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀποτάσσομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀτακτέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄτακτος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀτάκτως"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαταγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διάταγμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διατάσσω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιδιατάσσομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιταγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιτάσσω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προστάσσω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συντάσσω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τάγμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τακτός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τάξις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑποταγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑποτάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τάσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

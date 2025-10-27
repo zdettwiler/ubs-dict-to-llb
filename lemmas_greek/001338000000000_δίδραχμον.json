@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1323"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001338000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δίδραχμον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057014",
+              "Domain": "Tax, Tribute",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001702400018",
+            "04001702400042"
+          ],
+          "LEXLinks": [
+            "realia:11.6.2.7"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pièce de deux drachmes",
+                "taxe du temple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La pièce de deux drachmes dont il est question dans {S:04001702400042} équivalait approximativement à deux deniers. Le sens de δίδραχμον est traité ici dans le domaine 57 plutôt que dans le domaine 6 (où la valeur des autres pièces de monnaie est discutée) puisque le thème central du sens de δίδραχμον est l'impôt du Temple requis plutôt que la valeur ou la forme de la pièce de monnaie elle-même.",
+              "LastEdited": "2021-04-23 09:05:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "la taxe exigée de chaque homme Juif à partir de 20 ans et au-delà "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ διδάσκαλος ὑμῶν οὐ τελεῖ [τὰ] δίδραχμα;",
+              "ILLLemma": "δίδραχμον",
+              "ILLEntryCode": "57.181",
+              "ILLReferences": [
+                "04001702400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘does not your teacher pay the Temple tax?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001338001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.181",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δύο"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δραχμή"
+            }
+          ],
+          "Lemma": "δίδραχμον"
+        }
+      ],
+      "BaseFormID": "001338001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δράσσομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δίδραχμον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

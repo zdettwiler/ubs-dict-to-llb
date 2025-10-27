@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3494"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003400000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "νεανίας",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009002",
+              "Domain": "Males",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400705800034",
+            "04402000900008",
+            "04402301700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jeune homme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La personne désignée comme un {L:νεανίας<SDBG:νεανίας:000000>} dans {S:04402000900008} est appelée un {L:παῖς<SDBG:παῖς:000000>} \"garçon\" (voir {D:9.41}) dans {S:04402001200008}. Cela ne doit pas être compris comme une identité de sens, car la personne concernée pouvait avoir l'âge d'un jeune homme ou d'un garçon. En d'autres termes, la référence d'âge de {L:νεανίας<SDBG:νεανίας:000000>} et de {L:παῖς<SDBG:παῖς:000000>} se recoupe en grec. Dans un certain nombre de langues, cependant, il existe une distinction beaucoup plus spécifique et nette dans la gradation des âges.",
+              "LastEdited": "2021-09-15 15:40:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "un jeune homme qui a dépassé l'âge de la pouberté, mais normallement qui n'est pas encore prêt pour le mariage. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθεζόμενος δέ τις νεανίας ὀνόματι Εὔτυχος ἐπὶ τῆς θυρίδος",
+              "ILLLemma": "νεανίας",
+              "ILLEntryCode": "9.32",
+              "ILLReferences": [
+                "04402000900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a young man named Eutychus was sitting in the window’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003400001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003400001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νέος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νεανίας",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

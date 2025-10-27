@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2312"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002318000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "θεοδίδακτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033017",
+              "Domain": "Enseigner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200400900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enseigné de Dieu",
+                "formé par Dieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'expression passive θεοδίδακτοί ἐστε dans {S:05200400900026} doit être rendue par une forme active, comme par exemple : \" car Dieu lui-même vous a enseigné comment vous devez vous aimer les uns les autres.\"",
+              "LastEdited": "2021-08-12 09:24:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "qui est enseigné par Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτοὶ γὰρ ὑμεῖς θεοδίδακτοί ἐστε εἰς τὸ ἀγαπᾶν ἀλλήλους",
+              "ILLLemma": "θεοδίδακτος",
+              "ILLEntryCode": "33.228",
+              "ILLReferences": [
+                "05200400900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for you yourselves have been taught by God how you should love one another’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002318001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.228",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "θεός"
+            },
+            {
+              "WordSenses": [],
+              "Word": "διδάσκω"
+            }
+          ],
+          "Lemma": "θεοδίδακτος"
+        }
+      ],
+      "BaseFormID": "002318001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θεοδίδακτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

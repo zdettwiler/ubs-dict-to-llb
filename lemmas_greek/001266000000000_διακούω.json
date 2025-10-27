@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1251"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001266000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056004",
+              "Domain": "Judicial Hearing, Inquiry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402303500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "entendre une affaire",
+                "donner le droit d'être entendu",
+                "entendre une affaire au tribunal"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, la manière la plus satisfaisante de parler d'une \"audience de tribunal\" est de décrire la relation entre les principaux participants. C'est ce que l'on fait parfois en traduisant \"pour qu'un juge écoute un accusateur et un défenseur\".",
+              "LastEdited": "2021-04-22 15:22:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner une audience judiciaire sur un sujet juridique{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Διακούσομαί σου, ἔφη, ὅταν καὶ οἱ κατήγοροί σου παραγένωνται",
+              "ILLLemma": "διακούω",
+              "ILLEntryCode": "56.13",
+              "ILLReferences": [
+                "04402303500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will hear your case, he said, when your accusers arrive’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001266001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001266001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀκούω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διακούω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "ἀκούω[g] et διακούω diffèrent apparemment quelque peu en termes de sens de ἀνακρίνω[b] ({D:56.12}) en ce que les deux premiers semblent avoir une connotation plus neutre et ne semblent pas impliquer une condamnation ultérieure."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

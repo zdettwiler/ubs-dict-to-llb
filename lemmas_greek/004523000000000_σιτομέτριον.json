@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4620"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004523000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σιτομέτριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201204200052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une quantité raisonable de rations alimentaires."
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible d'interpréter σιτομέτριον dans {S:04201204200052} comme \" la quantité appropriée de nourriture \" ou \" la nourriture qui leur était due \" ou \" la nourriture qui devait être donnée (aux serviteurs). Comme σιτομέτριον est un terme sémantiquement complexe composé de deux éléments bien distincts, il est généralement nécessaire d'employer une phrase en guise d'équivalent adéquat.",
+              "LastEdited": "2022-01-19 11:17:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "une portion appropriée ou ration de nourriture (un type de nourriture authorisé) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ διδόναι ἐν καιρῷ [τὸ] σιτομέτριον;",
+              "ILLLemma": "σιτομέτριον",
+              "ILLEntryCode": "5.3",
+              "ILLReferences": [
+                "04201204200052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to give them the due amount of food at the right time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004523001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "σῖτος"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μετρέω"
+            }
+          ],
+          "Lemma": "σιτομέτριον"
+        }
+      ],
+      "BaseFormID": "004523001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σιτομέτριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

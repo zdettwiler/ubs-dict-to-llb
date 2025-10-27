@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0364"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000365000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἀνάμνησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029002",
+              "Domain": "Recalling from Memory",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202201900048",
+            "04601102400038",
+            "04601102500056",
+            "05801000300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en souvenir de",
+                "en rappel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-07 08:39:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀναμιμνῄσκω<SDBG:ἀναμιμνῄσκω:000000>} \"faire se rappeler\", {D:29.10}) les moyens pour faire que quelqu'un se rappelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλ᾽ ἐν αὐταῖς ἀνάμνησις ἁμαρτιῶν κατ᾽ ἐνιαυτόν",
+              "ILLLemma": "ἀνάμνησις",
+              "ILLEntryCode": "29.11",
+              "ILLReferences": [
+                "05801000300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but in those (sacrifices) there is a yearly reminder of sins’ or ‘... that people have sinned’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000365001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000365001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μιμνῄσκομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνάμνησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

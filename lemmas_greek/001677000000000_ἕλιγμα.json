@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001677000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "ἕλιγμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079027",
+              "Domain": "Rolled Up",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301903900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "paquet",
+                "fagot",
+                "rouleau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve que comme variante de lecture : φέρων ἕλιγμα σμύρνης καὶ ἀλόης 'apportant un fagot de myrrhe et d'aloès' {S:04301903900026}. (appareil).",
+              "LastEdited": "2021-05-04 08:48:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἑλίσσω<SDBG:ἑλίσσω:000000>} \"enrouler\", {D:79.120}) ce qui a été enroulé en forme de paquet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φέρων ἕλίγμα σμύρνης καὶ ἀλόης",
+              "ILLLemma": "ἕλιγμα",
+              "ILLEntryCode": "79.121",
+              "ILLReferences": [
+                "04301903900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘bringing a bundle of myrrh and aloes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001677001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.121",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001677001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἑλίσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἕλιγμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

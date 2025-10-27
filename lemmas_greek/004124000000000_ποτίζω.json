@@ -1,0 +1,183 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4222"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004124000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001004200008",
+            "04002503500018",
+            "04002503700034",
+            "04002504200022",
+            "04002704800032",
+            "04100904100008",
+            "04101503600020",
+            "04201301500052",
+            "04501202000022",
+            "04600300200006",
+            "04601201300048",
+            "06601400800042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner à boire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est impossible d'éviter une référence à ce qui est bu. On peut donc traduire {S:04002503500018} par \"J'avais soif et tu m'as donné de l'eau à boire\".",
+              "LastEdited": "2022-01-04 10:03:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire boire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδίψησα καὶ ἐποτίσατέ με",
+              "ILLLemma": "ποτίζω",
+              "ILLEntryCode": "23.35",
+              "ILLReferences": [
+                "04002503500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I was thirsty and you gave me something to drink’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004124001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04600300600008",
+            "04600300700018",
+            "04600300800012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arroser",
+                "irriguer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on ne parle pas d'\"arroser une plante\", mais on peut \"arroser le sol\" ou \"faire boire le sol\" ou \"rendre le sol boueux\".",
+              "LastEdited": "2022-01-04 10:04:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "fournir de l'eau aux plantes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ ἐφύτευσα, Ἀπολλῶς ἐπότισεν, ἀλλ᾽ ὁ θεὸς ηὔξανεν",
+              "ILLLemma": "ποτίζω",
+              "ILLEntryCode": "43.9",
+              "ILLReferences": [
+                "04600300600008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I did the planting, Apollos watered, but God made it grow’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004124001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004124001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ποτίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

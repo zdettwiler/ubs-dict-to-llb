@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4801"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004705000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνέζευξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "συζεύγνυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034010",
+              "Domain": "Marriage, Divorce",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001900600024",
+            "04101000900010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire se marier, s'unir par le marriage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-01-16 14:53:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "unir deux personnes dans une relation de marriage "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃ οὖν ὁ θεὸς συνέζευξεν ἄνθρωπος μὴ χωριζέτω",
+              "ILLLemma": "συζεύγνυμι",
+              "ILLEntryCode": "34.73",
+              "ILLReferences": [
+                "04001900600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore what God has joined together in marriage, man should not separate’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004705001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004705001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "join together, yoke"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "配合，軛"
+            }
+          ],
+          "Word": "ζεύγνυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ζυγός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συζεύγνυμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

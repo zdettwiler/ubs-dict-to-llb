@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4122"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004026000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088019",
+              "Domain": "Exploit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700201100006",
+            "04700700200016",
+            "04701201700018",
+            "04701201800016",
+            "05200400600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tirer profit de",
+                "exploiter",
+                "exploitation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 13:13:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "tirer profit de quelqu'un, généralement en étant motivé par l'avidité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ μὴ ὑπερβαίνειν καὶ πλεονεκτεῖν ἐν τῷ πράγματι τὸν ἀδελφὸν αὐτοῦ",
+              "ILLLemma": "πλεονεκτέω",
+              "ILLEntryCode": "88.144",
+              "ILLReferences": [
+                "05200400600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in this matter, then, no one should do wrong to his brother or take advantage of him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004026001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.144",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "πλεονάζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἔχω"
+            }
+          ],
+          "Lemma": "πλεονεκτέω"
+        }
+      ],
+      "BaseFormID": "004026001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλεονεκτέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

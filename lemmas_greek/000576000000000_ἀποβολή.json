@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0580"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000576000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἀποβολή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034003",
+              "Domain": "Belong To, Be Included in the Membership of, Be Excluded From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501101500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre à l'écart",
+                "suppression"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant cette expression dans {S:04501101500008}, il peut être nécessaire d'indiquer plus spécifiquement les participants et les relations implicites, en disant par exemple : \"car si leur rejet signifiait que les gens en général étaient réconciliés avec Dieu\".",
+              "LastEdited": "2021-06-28 09:41:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "le retrait d'une chose d'une association donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ γὰρ ἡ ἀποβολὴ αὐτῶν καταλλαγὴ κόσμου",
+              "ILLLemma": "ἀποβολή",
+              "ILLEntryCode": "34.38",
+              "ILLReferences": [
+                "04501101500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for if their rejection meant reconciliation for the world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000576001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402702200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "perte",
+                "destruction"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-07 13:43:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait de cesser d'exister"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποβολὴ γὰρ ψυχῆς οὐδεμία ἔσται ἐξ ὑμῶν πλὴν τοῦ πλοίου",
+              "ILLLemma": "ἀποβολή",
+              "ILLEntryCode": "13.103",
+              "ILLReferences": [
+                "04402702200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for there will be no loss of life among you, only the loss of the ship’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000576001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.103",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000576001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποβολή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

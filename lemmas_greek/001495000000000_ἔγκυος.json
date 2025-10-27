@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1471"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001495000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἔγκυος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200200500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être enceinte",
+                "en grossesse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette expression contraste avec le sens de {L:συλλαμβάνω<SDBG:συλλαμβάνω:000001>}[b] {D:23.49} en ce qu'elle semble se concentrer davantage sur l'état de grossesse que sur l'événement de la conception.",
+              "LastEdited": "2021-04-26 12:34:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir une grossesse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σὺν Μαριὰμ τῇ ἐμνηστευμένῃ αὐτῷ, οὔσῃ ἐγκύῳ",
+              "ILLLemma": "ἔγκυος",
+              "ILLEntryCode": "23.50",
+              "ILLReferences": [
+                "04200200500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘with Mary, who was promised in marriage to him, and who was pregnant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001495001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001495001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "hold, contain"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "盛，容納"
+            }
+          ],
+          "Word": "κύω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κῦμα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔγκυος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

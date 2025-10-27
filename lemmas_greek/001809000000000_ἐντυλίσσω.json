@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1794"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001809000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079026",
+              "Domain": "Wrapped",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002705900014",
+            "04202305300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "envelopper",
+                "panser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-05 08:57:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "entourer une chose en enroulant quelque chose autour ou sur elle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθελὼν ἐνετύλιξεν αὐτὸ σινδόνι",
+              "ILLLemma": "ἐντυλίσσω",
+              "ILLEntryCode": "79.118",
+              "ILLReferences": [
+                "04202305300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having taken down (the body), he wrapped it in a sheet’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001809001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.118",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079027",
+              "Domain": "Rolled Up",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302000700034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enrouler",
+                "être roulé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-06 07:59:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose prenne la forme d'un rouleau{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τὸ σουδάριον, ὃ ἦν ἐπὶ τῆς κεφαλῆς αὐτοῦ, οὐ μετὰ τῶν ὀθονίων κείμενον ἀλλὰ χωρὶς ἐντετυλιγμένον εἰς ἕνα τόπον",
+              "ILLLemma": "ἐντυλίσσω",
+              "ILLEntryCode": "79.120",
+              "ILLReferences": [
+                "04302000700034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the cloth which had been about his head was not lying with the linen cloths but was rolled up and lying in a separate place’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001809001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.120",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001809001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "roll up"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "捲起"
+            }
+          ],
+          "Word": "τυλίσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐντυλίσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

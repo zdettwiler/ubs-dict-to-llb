@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4994"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004898000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033017",
+              "Domain": "Enseigner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05600200400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enseigner, instruire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-26 15:35:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "instruire quelqu'un à se comporter de manière sage et convenable "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα σωφρονίζωσιν τὰς νέας",
+              "ILLLemma": "σωφρονίζω",
+              "ILLEntryCode": "33.229",
+              "ILLReferences": [
+                "05600200400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order to teach the young women to ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004898001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.229",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "σῴζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φρονέω"
+            }
+          ],
+          "Lemma": "σωφρονίζω"
+        }
+      ],
+      "BaseFormID": "004898001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σωφρονίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

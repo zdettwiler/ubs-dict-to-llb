@@ -1,0 +1,383 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0032"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000033000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄγγελος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101000020",
+            "04100100200022",
+            "04200702400008",
+            "04200702700018",
+            "04200905200006",
+            "05900202500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "messager"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:47:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀγγέλλω<SDBG:ἀγγέλλω:000000>} \"dire, informer\", {D:33.189}) une personne qui fait une annonce{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀπελθόντων δὲ τῶν ἀγγέλων Ἰωάννου ἤρξατο λέγειν",
+              "ILLLemma": "ἄγγελος",
+              "ILLEntryCode": "33.195",
+              "ILLReferences": [
+                "04200702400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after John's messengers had left, (Jesus) began to speak’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000033001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.195",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "012001",
+              "Domain": "Êtres surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102000012",
+            "04000102400026",
+            "04000201300010",
+            "04000201900012",
+            "04000400600032",
+            "04000401100016",
+            "04001303900038",
+            "04001304100014",
+            "04001304900020",
+            "04001602700032",
+            "04001801000026",
+            "04002203000022",
+            "04002403100008",
+            "04002403600024",
+            "04002503100030",
+            "04002504100046",
+            "04002605300034",
+            "04002800200012",
+            "04002800500008",
+            "04100101300038",
+            "04100803800070",
+            "04101202500026",
+            "04101302700010",
+            "04101303200026",
+            "04200101100008",
+            "04200101300012",
+            "04200101800012",
+            "04200101900008",
+            "04200102600018",
+            "04200103000008",
+            "04200103400012",
+            "04200103500008",
+            "04200103800038",
+            "04200200900004",
+            "04200201000010",
+            "04200201300012",
+            "04200201500022",
+            "04200202100038",
+            "04200401000010",
+            "04200902600056",
+            "04201200800046",
+            "04201200900022",
+            "04201501000016",
+            "04201602200022",
+            "04202204300008",
+            "04202402300022",
+            "04300105100028",
+            "04301202900026",
+            "04302001200008",
+            "04400501900002",
+            "04400601500034",
+            "04400703000026",
+            "04400703500046",
+            "04400703800026",
+            "04400705300014",
+            "04400802600002",
+            "04401000300022",
+            "04401000700010",
+            "04401002200044",
+            "04401101300014",
+            "04401200700006",
+            "04401200800008",
+            "04401200900028",
+            "04401201000062",
+            "04401201100032",
+            "04401201500032",
+            "04401202300010",
+            "04402300800018",
+            "04402300900058",
+            "04402702300030",
+            "04500803800018",
+            "04600400900036",
+            "04600600300008",
+            "04601101000026",
+            "04601300100018",
+            "04701101400020",
+            "04701200700030",
+            "04800100800012",
+            "04800301900036",
+            "04800401400030",
+            "05100201800020",
+            "05300100700034",
+            "05400301600034",
+            "05400502100022",
+            "05800100400010",
+            "05800100500012",
+            "05800100600030",
+            "05800100700010",
+            "05800100700020",
+            "05800101300010",
+            "05800200200010",
+            "05800200500006",
+            "05800200700012",
+            "05800200900012",
+            "05800201600008",
+            "05801202200026",
+            "05801300200022",
+            "06000101200054",
+            "06000302200024",
+            "06100200400010",
+            "06100201100004",
+            "06500100600002",
+            "06600100100046",
+            "06600102000042",
+            "06600200100004",
+            "06600200800006",
+            "06600201200006",
+            "06600201800006",
+            "06600300100006",
+            "06600300500064",
+            "06600300700006",
+            "06600301400006",
+            "06600500200006",
+            "06600501100012",
+            "06600700100010",
+            "06600700200008",
+            "06600700200038",
+            "06600701100008",
+            "06600800200010",
+            "06600800300006",
+            "06600800400028",
+            "06600800500008",
+            "06600800600008",
+            "06600800800008",
+            "06600801000008",
+            "06600801200008",
+            "06600801300058",
+            "06600900100008",
+            "06600901100012",
+            "06600901300008",
+            "06600901400008",
+            "06600901400024",
+            "06600901500010",
+            "06601000100008",
+            "06601000500006",
+            "06601000700018",
+            "06601000800050",
+            "06601000900010",
+            "06601001000018",
+            "06601101500008",
+            "06601200700022",
+            "06601200700048",
+            "06601200900056",
+            "06601400600008",
+            "06601400800006",
+            "06601400900006",
+            "06601401000054",
+            "06601401500006",
+            "06601401700006",
+            "06601401800006",
+            "06601401900008",
+            "06601500100022",
+            "06601500600010",
+            "06601500700020",
+            "06601500800060",
+            "06601600100022",
+            "06601600500008",
+            "06601700100014",
+            "06601700700010",
+            "06601800100010",
+            "06601802100008",
+            "06601901700008",
+            "06602000100006",
+            "06602100900014",
+            "06602101200026",
+            "06602101700028",
+            "06602200600042",
+            "06602200800038",
+            "06602201600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ange"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans de nombreuses langues, le terme \"anges\" est emprunté à une autre langue dominante, mais dans d'autres cas, une expression quelque peu descriptive peut être employée. Les expressions les plus courantes pour les \"anges de Dieu\" sont \"messagers\" et \"messagers du ciel\". Parfois, ces anges sont appelés \"messagers spirituels\" et même \"messagers volants\". Dans certains cas, ils ont été appelés \"les saints serviteurs de Dieu\", mais une expression telle que \"serviteurs de Dieu\" ou même \"messagers de Dieu\" a tendance à recouvrir la signification des expressions utilisées pour caractériser le rôle et la fonction des prophètes qui ont été envoyés comme messagers de Dieu. Dans certaines langues, on oppose le terme \"anges\" à celui de \"prophètes\" en appelant les anges \"messagers du ciel\" et les prophètes \"messagers de Dieu\". Les \"anges du diable\" sont souvent appelés \"les serviteurs du diable\".",
+              "LastEdited": "2020-10-09 14:28:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "un être surnaturel qui vient visiter ou sert de messager à une entité surnaturelle supérieure"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄγγελος κυρίου κατ᾽ ὄναρ ἐφάνη αὐτῷ",
+              "ILLLemma": "ἄγγελος",
+              "ILLEntryCode": "12.28",
+              "ILLReferences": [
+                "04000102000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an angel of the Lord appeared to him in a dream’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τῷ διαβόλῳ καὶ τοῖς ἀγγέλοις αὐτοῦ",
+              "ILLLemma": "ἄγγελος",
+              "ILLEntryCode": "12.28",
+              "ILLReferences": [
+                "04002504100046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the Devil and his angels’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000033001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "012",
+              "Domain": "Êtres et pouvoirs surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "12.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000033001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγγέλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄγγελος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

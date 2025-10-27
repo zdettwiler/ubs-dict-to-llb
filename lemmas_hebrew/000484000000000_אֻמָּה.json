@@ -1,0 +1,184 @@
+{
+  "AlphaPos": "א",
+  "StrongCodes": [
+    "H0523",
+    "A0524"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000484000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00102501600034",
+            "01500401000006",
+            "01904401500018",
+            "01905701000016",
+            "01910800400018",
+            "01911700100018",
+            "01914900700018",
+            "02700300400018",
+            "02700300700052",
+            "02700302900016",
+            "02700303100012",
+            "02700501900018",
+            "02700602600018",
+            "02700701400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Group",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "062",
+              "Domain": "Family",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tribu",
+                "clan",
+                "peuplade"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 09:12:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "= une grande communauté de personnes unies par des ancêtres communs"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000484001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001001002003004",
+              "Domain": "Groupes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "גֹּוי"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "רֹאשׁ אֻמֹּות"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00402501500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Authority",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "074",
+              "Domain": "Group",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "062",
+              "Domain": "Family",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chef de tribu",
+                "chef de clan"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 09:12:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "littéralement, \"tête de tribus\": = meneur d'une grande communauté de personnes unies par des ancêtres communs"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000484001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001001002003005",
+              "Domain": "Dirigeants",
+              "DomainSource": "Groupes",
+              "DomainSourceCode": "001001002003004"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000484001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": true,
+  "Lemma": "אֻמָּה",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

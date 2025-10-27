@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1450"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001473000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἔγγυος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05800702200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garant",
+                "accréditeur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-29 07:28:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui garantie la réalité d'une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κρείττονος διαθήκης γέγονεν ἔγγυος Ἰησοῦς",
+              "ILLLemma": "ἔγγυος",
+              "ILLEntryCode": "70.8",
+              "ILLReferences": [
+                "05800702200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus has become the guarantor of the better covenant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001473001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "070",
+              "Domain": "Réel, irréel",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "70.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἐν"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "security, bail"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "抵押品，保釋金"
+                }
+              ],
+              "Word": "γύη"
+            }
+          ],
+          "Lemma": "ἔγγυος"
+        }
+      ],
+      "BaseFormID": "001473001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔγγυος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

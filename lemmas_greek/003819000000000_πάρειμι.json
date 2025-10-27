@@ -1,0 +1,378 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3918"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003819000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρεῖναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "πάρειμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρών",
+            "παροῦσα",
+            "παρόν"
+          ],
+          "Form": "ptc.",
+          "Lemma": "πάρειμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρῆσαν"
+          ],
+          "Form": "impf.3pl.",
+          "Lemma": "πάρειμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085001",
+              "Domain": "Be in a Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002605000018",
+            "04201300100002",
+            "04300700600022",
+            "04301102800030",
+            "04401002100036",
+            "04401003300036",
+            "04402401900022",
+            "04600500300014",
+            "04600500300028",
+            "04701000200010",
+            "04701001100030",
+            "04701100900004",
+            "04701300200010",
+            "04701301000014",
+            "04800401800024",
+            "04800402000006",
+            "05801201100014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être présent, être ici, être là, être à porté de main, être proche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-19 13:41:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "être présent dans un lieu et temps particulier{N:001}\n\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Παρῆσαν δέ τινες ἐν αὐτῷ τῷ καιρῷ",
+              "ILLLemma": "πάρειμι",
+              "ILLEntryCode": "85.23",
+              "ILLReferences": [
+                "04201300100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at that time, some persons were present’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003819001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015006",
+              "Domain": "Come, Come To, Arrive",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401202000018",
+            "04401700600044",
+            "05100100600004",
+            "06601700800096"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venir, arriver, venir pour être présent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-19 13:44:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "venir pour être présent dans un lieu particulier "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁμοθυμαδὸν δὲ παρῆσαν πρὸς αὐτὸν",
+              "ILLLemma": "πάρειμι",
+              "ILLEntryCode": "15.86",
+              "ILLReferences": [
+                "04401202000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so in a group they came to him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὗτοι καὶ ἐνθάδε πάρεισιν",
+              "ILLLemma": "πάρειμι",
+              "ILLEntryCode": "15.86",
+              "ILLReferences": [
+                "04401700600044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘these men have come here’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003819001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.86",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὰ παρόντα "
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057001",
+              "Domain": "Have, Possess, Property, Owner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801300500012",
+            "06100100900008",
+            "06100101200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qu'on a, possessions"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-19 13:45:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:πάρειμι<SDBG:πάρειμι:000000>}[a], \"être présent\", {D:85.23}) ce qu'on a dans les mains prêt à utiliser"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀρκούμενοι τοῖς παροῦσιν",
+              "ILLLemma": "πάρειμι",
+              "ILLEntryCode": "57.17",
+              "ILLReferences": [
+                "05801300500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘be content with what you have’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003819001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801201100014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le présent, ce qui existe en tout temps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-19 14:12:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "un temps spécifique correspondant à un autre certain temps "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶσα δὲ παιδεία πρὸς μὲν τὸ παρὸν οὐ δοκεῖ χαρᾶς εἶναι ἀλλὰ λύπης",
+              "ILLLemma": "πάρειμι",
+              "ILLEntryCode": "67.37",
+              "ILLReferences": [
+                "05801201100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all punishment seems at the time not a matter of joy but of sadness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003819001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003819001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "εἰμί"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πάρειμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

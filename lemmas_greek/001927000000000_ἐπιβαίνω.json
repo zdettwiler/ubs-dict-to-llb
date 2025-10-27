@@ -1,0 +1,236 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1910"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001927000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπέβην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐπιβαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιβάς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἐπιβαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιβέβηκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἐπιβαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015006",
+              "Domain": "Come, Come To, Arrive",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402001800030",
+            "04402500100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aller jusqu'à",
+                "marcher sur",
+                "arriver"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-12 08:59:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer vers ou sur, généralement avec l'idée d'être arrivé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὑμεῖς ἐπίστασθε, ἀπὸ πρώτης ἡμέρας ἀφ᾽ ἧς ἐπέβην εἰς τὴν Ἀσίαν",
+              "ILLLemma": "ἐπιβαίνω",
+              "ILLEntryCode": "15.83",
+              "ILLReferences": [
+                "04402001800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you know that since the first day that I came to Asia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001927001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015009",
+              "Domain": "Come/Go Onto",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002100500026",
+            "04402100200014",
+            "04402100400034",
+            "04402700200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "embarquer",
+                "aller sur",
+                "monter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un grand nombre de langues, il est nécessaire d'utiliser des termes bien distincts pour parler de l'embarquement sur un navire par opposition à la montée sur un âne. Un mauvais choix dans un tel contexte peut sérieusement induire en erreur.",
+              "LastEdited": "2021-05-28 07:07:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "monter sur un certain objet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιβεβηκὼς ἐπὶ ὄνον",
+              "ILLLemma": "ἐπιβαίνω",
+              "ILLEntryCode": "15.97",
+              "ILLReferences": [
+                "04002100500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is mounted on a donkey’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐπιβάντες ἀνήχθημεν",
+              "ILLLemma": "ἐπιβαίνω",
+              "ILLEntryCode": "15.97",
+              "ILLReferences": [
+                "04402100200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so we went aboard and sailed away’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001927001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.97",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001927001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιβαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

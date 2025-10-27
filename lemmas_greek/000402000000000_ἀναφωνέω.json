@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0400"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000402000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200104200004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'écrier",
+                "crier",
+                "pousser un cri",
+                "parler fort"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-11 09:01:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "parler avec un volume conséquent ou bruyamment{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνεφώνησεν κραυγῇ μεγάλῃ",
+              "ILLLemma": "ἀναφωνέω",
+              "ILLEntryCode": "33.77",
+              "ILLReferences": [
+                "04200104200004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he spoke in a loud voice’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000402001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.77",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000402001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φωνέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναφωνέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que ἀναφωνέω implique un volume sonore un peu plus important que φωνέω[b] et que ἐπιφωνέω se concentre davantage sur le contenu ou sur la ou les personnes auxquelles un message est destiné, mais ces distinctions ne peuvent être facilement déterminées sur la base des contextes disponibles."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

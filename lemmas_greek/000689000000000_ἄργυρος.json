@@ -1,0 +1,219 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0696"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000689000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄργυρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "002007",
+              "Domain": "Metals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702900022",
+            "04600301200018",
+            "05900500300012",
+            "06601801200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "argent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans le cas de \" l'or \" ({D:2.49}), il n'y a généralement aucune difficulté à obtenir un terme satisfaisant pour \" l'argent \" dans la plupart des langues. Dans {S:06000101800010}, cependant, il y a un problème à parler de l'argent et de l'or qui 'périssent', ou même comme quelque chose qui peut être 'détruit', puisqu'en réalité on ne détruit pas de tels éléments, et l'argent et l'or ne 'périssent' pas vraiment. En revanche, l'argent et l'or peuvent s'oxyder et perdre leur valeur, surtout s'ils sont impurs (voir {D:2.60}). Par conséquent, il semble bien préférable de mettre l'accent sur le manque de valeur en traduisant {S:06000101800010}. Une traduction appropriée pourrait alors être \" pas avec des choses qui peuvent perdre leur valeur comme l'argent et l'or \". ",
+              "LastEdited": "2021-03-26 08:46:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'argent en tant que métal ; tout de suite après l'or le plus précieux métal du monde antique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δέ τις ἐποικοδομεῖ ἐπὶ τὸν θεμέλιον χρυσόν, ἄργυρον",
+              "ILLLemma": "ἄργυρος",
+              "ILLEntryCode": "2.51",
+              "ILLReferences": [
+                "04600301200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone builds on the foundation with gold, silver’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000689001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002",
+              "Domain": "Substances naturelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "2.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006011",
+              "Domain": "Money and Monetary Units",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001000900010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "argent",
+                "pièce d'argent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-01 10:28:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "argent sous la forme de pièces frappées utilisées comme monnaie{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μὴ κτήσησθε χρυσὸν μηδὲ ἄργυρον μηδὲ χαλκὸν εἰς τὰς ζώνας ὑμῶν",
+              "ILLLemma": "ἄργυρος",
+              "ILLEntryCode": "6.73",
+              "ILLReferences": [
+                "04001000900010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not carry any gold, silver, or copper money in your belts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000689001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000689001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀργύριον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀργυροκόπος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀργυροῦς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀφιλάργυρος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "φιλαργυρία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "φιλάργυρος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄργυρος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "À l'exception de l'occurrence de ἀργύριον au pluriel ({S:04002601500030}), il serait possible de comprendre toutes ces références aux pièces de cuivre (bronze), d'argent et d'or comme des correspondances métonymiques directes et prévisibles des termes respectifs pour les substances (voir {D:2.54}, 51, 49). Cependant, étant donné que certaines langues font une distinction claire entre les métaux en tant que substances et les métaux lorsqu'ils sont transformés en pièces de monnaie, la présente classification semble être plus utile."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

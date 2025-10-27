@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1399"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001420000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "δούλη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087005",
+              "Domain": "Slave, Free",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200103800012",
+            "04200104800014",
+            "04400201800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fille esclave",
+                "femme esclave"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:38:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "esclave de sexe féminin{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπέβλεψεν ἐπὶ τὴν ταπείνωσιν τῆς δούλης αὐτοῦ",
+              "ILLLemma": "δούλη",
+              "ILLEntryCode": "87.83",
+              "ILLReferences": [
+                "04200104800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he had regard for the humble state of his slave girl’ or ‘possibly he had regard for the humble state of his slave woman’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001420001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001420001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δουλόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δούλη",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "παιδίσκη fait probablement référence à quelqu'un de plus jeune que ce ne serait le cas pour δούλη."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

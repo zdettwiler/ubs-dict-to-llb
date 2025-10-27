@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0121"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000122000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀθῷος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088038",
+              "Domain": "Péché, actes répréhensibles, culpabilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002700400010",
+            "04002702400042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "non-coupable",
+                "innocent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 08:27:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas être coupable d'un méfait"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἥμαρτον παραδοὺς αἷμα ἀθῷον",
+              "ILLLemma": "ἀθῷος",
+              "ILLEntryCode": "88.316",
+              "ILLReferences": [
+                "04002700400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have sinned by betraying an innocent man to death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000122001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.316",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000122001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "punishment"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "懲罰"
+            }
+          ],
+          "Word": "θωή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τίθημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀθῷος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3852"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003754000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "παραγγελία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400502800006",
+            "04401602400004",
+            "05200400200008",
+            "05400100500010",
+            "05400101800006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordre",
+                "instruction",
+                "injonction"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:36:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:παραγγέλλω<SDBG:παραγγέλλω:000000>} \"ordonner, commander\", {D:33.327}) déclaration de ce qui doit être fait"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἴδατε γὰρ τίνας παραγγελίας ἐδώκαμεν ὑμῖν",
+              "ILLLemma": "παραγγελία",
+              "ILLEntryCode": "33.328",
+              "ILLReferences": [
+                "05200400200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for you know the orders we gave you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003754001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.328",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003754001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγγέλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παραγγελία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

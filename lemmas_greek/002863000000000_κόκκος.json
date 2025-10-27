@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2848"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002863000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "κόκκος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003004",
+              "Domain": "Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001303100024",
+            "04001702000034",
+            "04100403100004",
+            "04201301900006",
+            "04201700600018",
+            "04301202400016",
+            "04601503700024"
+          ],
+          "LEXLinks": [
+            "flora:3.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "graine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un certain nombre de langues font la distinction entre deux types de graines très différents : (1) celles produites par les graminées (c'est-à-dire les céréales) et (2) celles produites par d'autres types de plantes, comme par exemple les haricots, les courges, les pommes, etc. Dans tous les passages employant les termes grecs de ce sous-domaine (κόκκος, {L:σπέρμα<SDBG:σπέρμα:000000>}[a], {L:σπόρος<SDBG:σπόρος:000000>}), il est préférable d'utiliser une formule faisant référence aux \" grains \".",
+              "LastEdited": "2022-03-08 08:23:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "le noyau d'un fruit, habituellement une graine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σπείρεις ... γυμνὸν κόκκον εἰ τύχοι σίτου",
+              "ILLLemma": "κόκκος",
+              "ILLEntryCode": "3.35",
+              "ILLReferences": [
+                "04601503700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you sow ... the bare seed, like that of wheat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002863001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002863001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κόκκινος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κόκκος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

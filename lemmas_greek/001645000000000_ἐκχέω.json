@@ -1,0 +1,872 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1632"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001645000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκχεῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐκχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξέχεα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐκχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκχέαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐκχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκκέχυμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "ἐκχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξεχύθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐκχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκχυθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ἐκχέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "047001",
+              "Domain": "Movement of Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400201700020",
+            "04400201800032",
+            "04500301500010",
+            "06601600100028",
+            "06601600200012",
+            "06601600300008",
+            "06601600400008",
+            "06601600600012",
+            "06601600800008",
+            "06601601000008",
+            "06601601200008",
+            "06601601700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "répandre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-02 12:42:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire verser"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὑπάγετε καὶ ἐκχέετε τὰς ἑπτὰ φιάλας τοῦ θυμοῦ τοῦ θεοῦ εἰς τὴν γῆν",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "47.4",
+              "ILLReferences": [
+                "06601600100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘go and pour out the seven vials of the wrath of God upon the earth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "047",
+              "Domain": "Activities Involving Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "47.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015014",
+              "Domain": "Disperse, Scatter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300201500040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "disperser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-02 12:44:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "disperser une matière ou un amas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τῶν κολλυβιστῶν ἐξέχεεν τὸ κέρμα",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "15.138",
+              "ILLReferences": [
+                "04300201500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he scattered the money of the moneychangers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.138",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059006",
+              "Domain": "Abundance, Excess, Sparing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400203300036{N:001}",
+            "04401004500042",
+            "05600300600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner en abondance",
+                "accorder généreusement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 12:58:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de of {L:ἐκχέω<SDBG:ἐκχέω:000000>}[a] \"répandre\", {D:47.4}) faire que ça soit en abondance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξέχεεν τοῦτο ὃ ὑμεῖς [καὶ] βλέπετε καὶ ἀκούετε",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "59.50",
+              "ILLReferences": [
+                "04400203300036{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he has bestowed on us in abundance what you see and hear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090014",
+              "Domain": "To Cause To Experience",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500500500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire pleinement ressentir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 12:58:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de of {L:ἐκχέω<SDBG:ἐκχέω:000000>}[a] \"répandre\", {D:47.4}) faire que quelqu'un éprouve quelque chose d'une manière peine et entière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἡ ἀγάπη τοῦ θεοῦ ἐκκέχυται ἐν ταῖς καρδίαις ἡμῶν",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "90.89",
+              "ILLReferences": [
+                "04500500500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because our hearts have been made to fully experience the love of God’ (literally ‘because the love of God has been poured out into our hearts’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000901700036",
+            "04002303500016",
+            "04002602800024",
+            "04101402400024",
+            "04200503700044",
+            "04201105000018",
+            "04202202000044",
+            "04400101800032",
+            "04402202000006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déverser",
+                "répandre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-02 12:55:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "répandre à partir d'un récipient{N:002}"
+            }
+          ],
+          "LEXForms": [
+            "ἐκχέομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ὁ οἶνος ἐκχεῖται καὶ οἱ ἀσκοὶ ἀπόλλυνται",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "14.18",
+              "ILLReferences": [
+                "04000901700036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the wine pours out and the wineskins are ruined’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ ἐξεχύθη πάντα τὰ σπλάγχνα αὐτοῦ",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "14.18",
+              "ILLReferences": [
+                "04400101800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and all his entrails poured out’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068006",
+              "Domain": "Do Intensely or Extensively",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se dévouer à",
+                "se plonger dans",
+                "s'investir complètement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-02 14:41:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "se dévouer corps et âme à une activité ou à une position donnée"
+            }
+          ],
+          "LEXForms": [
+            "ἐκχέομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "68.75",
+              "ILLReferences": [
+                "06500101100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they gave themselves over completely to the error of Balaam for the sake of money’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.75",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pleinement expérimenter",
+                "être pleinement impliqué"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-21 07:15:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἐκχέω<SDBG:ἐκχέω:000004>}[e] \"déverser\", {D:14.18}) être impliqué dans l'expérimentation d'une chose d'une façon ample"
+            }
+          ],
+          "LEXForms": [
+            "ἐκχέομαι[c]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "90.82",
+              "ILLReferences": [
+                "06500101100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they became fully involved in Balaam's error for pay’ or ‘they have plunged into Balaam's error for the sake of money’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.82",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041001",
+              "Domain": "Behavior, Conduct",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se livrer à",
+                "se dévouer à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-21 07:18:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἐκχέομαι \"se répandre\", qui ne figure pas dans le NT) se livrer totalement à un certain type de conduite"
+            }
+          ],
+          "LEXForms": [
+            "ἐκχέομαι[d]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τῇ πλάνῃ τοῦ Βαλαὰμ μισθοῦ ἐξεχύθησαν",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "41.13",
+              "ILLReferences": [
+                "06500101100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they gave themselves completely to the kind of deception that Balaam practiced for the sake of money’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "αἷμα ἐκχέω",
+            "αἷμα ἐκχύννω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002303500016",
+            "04500301500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "assassiner",
+                "tuer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase πᾶν αἷμα δίκαιον ἐκχυννόμενον dans {S:04002303500016} peut être traduite littéralement par \" tout le sang innocent qui est versé \".",
+              "LastEdited": "2021-05-04 08:27:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : verser le sang) causer la mort de quelqu'un en recourant à la violence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπως ἔλθῃ ἐφ᾽ ὑμᾶς πᾶν αἷμα δίκαιον ἐκχυννόμενον",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "20.84",
+              "ILLReferences": [
+                "04002303500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as a result responsibility for the death of every innocent person will fall upon you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὀξεῖς οἱ πόδες αὐτῶν ἐκχέαι αἷμα",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "20.84",
+              "ILLReferences": [
+                "04500301500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they are quick to murder’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.84",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐκχύννεται τὸ αἷμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002602800024",
+            "04101402400024",
+            "04201105000018",
+            "04202202000044",
+            "04402202000006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mourir en sacrifice",
+                "mort sacrificielle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les relations entre les différents éléments de cette phrase de {S:04002602800024} doivent parfois être précisées, par exemple : \"Par ma mort, je suis comme un sacrifice pour plusieurs, afin que leurs péchés soient pardonnés\". Voir aussi {D:23.107}.",
+              "LastEdited": "2021-05-04 08:28:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : le sang se répand) mourir, impliquant une raison sacrificielle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ αἷμά μου ... τὸ περὶ πολλῶν ἐκχυννόμενον εἰς ἄφεσιν ἁμαρτιῶν",
+              "ILLLemma": "ἐκχέω",
+              "ILLEntryCode": "23.112",
+              "ILLReferences": [
+                "04002602800024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my death ... as a sacrifice for many unto the forgiveness of sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001645001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.112",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001645001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "pour"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "倒"
+            }
+          ],
+          "Word": "χέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκχέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [
+    "ἐκχέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

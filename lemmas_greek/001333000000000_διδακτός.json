@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1318"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001333000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "διδακτός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033017",
+              "Domain": "Enseigner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300604500018",
+            "04600201300012",
+            "04600201300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enseigné",
+                "instruit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression ἐν διδακτοῖς ἀνθρωπίνης σοφίας λόγοις dans {S:04600201300024} est sémantiquement complexe. On peut l'interpréter comme signifiant \"au moyen de mots utilisés pour enseigner la sagesse humaine\" ou \"au moyen de mots concernant la sagesse humaine telle qu'elle est enseignée\". Bien que grammaticalement διδακτοῖς \"enseigné\" aille avec λόγοις \"paroles\", il y a un lien sémantique très étroit entre διδακτοῖς et ἀνθρωπίνης σοφίας \"sagesse humaine.\" ",
+              "LastEdited": "2021-04-23 09:02:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:διδάσκω<SDBG:διδάσκω:000000>} \"enseigner\", {D:33.224}) relatif à ce qui est enseigné"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαλοῦμεν οὐκ ἐν διδακτοῖς ἀνθρωπίνης σοφίας λόγοις",
+              "ILLLemma": "διδακτός",
+              "ILLEntryCode": "33.227",
+              "ILLReferences": [
+                "04600201300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we do not speak in words taught by human wisdom’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001333001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.227",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001333001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "διδάσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διδακτός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

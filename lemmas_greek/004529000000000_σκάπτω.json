@@ -1,0 +1,205 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4626"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004529000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019006",
+              "Domain": "Dig",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200604800014",
+            "04201600300036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "creuser, excaver"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de σκάπτω dans {S:04201600300036}, voir {D:43.3}.",
+              "LastEdited": "2022-01-20 11:04:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire un trou dans le sol et retirer de la terre avec un outil tranchant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσκαψεν καὶ ἐβάθυνεν καὶ ἔθηκεν θεμέλιον ἐπὶ τὴν πέτραν",
+              "ILLLemma": "σκάπτω",
+              "ILLEntryCode": "19.55",
+              "ILLReferences": [
+                "04200604800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he dug and went down deep and laid the foundation on the rock’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σκάπτειν οὐκ ἰσχύω",
+              "ILLLemma": "σκάπτω",
+              "ILLEntryCode": "19.55",
+              "ILLReferences": [
+                "04201600300036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am not strong enough to dig (ditches)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004529001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201300800030",
+            "04201600300036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lavrer le sol, creuser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:σκάπτω<SDBG:σκάπτω:000000>} dans {S:04201600300036}, voir {D:19.55}.",
+              "LastEdited": "2022-01-20 11:05:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "creuser dans le sol, en particulier dans le cadre du retournement de la terre à des fins agricoles ou de jardinage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σκάψω περὶ αὐτὴν καὶ βάλω κόπρια",
+              "ILLLemma": "σκάπτω",
+              "ILLEntryCode": "43.3",
+              "ILLReferences": [
+                "04201300800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will dig around it and apply fertilizer’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σκάπτειν οὐκ ἰσχύω",
+              "ILLLemma": "σκάπτω",
+              "ILLEntryCode": "43.3",
+              "ILLReferences": [
+                "04201600300036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am not strong enough to dig’ or ‘... to work the soil’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004529001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004529001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατασκάπτω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκάφη"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σκάπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

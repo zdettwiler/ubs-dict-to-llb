@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0556"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000554000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπήλασα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀπελαύνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401801600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chasser",
+                "obliger à quitter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction strictement littérale de {S:04401801600004} par \"il les a chassés du tribunal\" pourrait impliquer que Gallio les a personnellement et physiquement forcés à sortir du tribunal ; il a probablement simplement fait en sorte qu'ils soient chassés du tribunal par les fonctionnaires. Par conséquent, il peut être nécessaire dans certaines langues d'indiquer cette relation de cause à effet par \"il leur ordonna de quitter le tribunal\" ou \"il ordonna aux fonctionnaires de les forcer à quitter le tribunal\".",
+              "LastEdited": "2021-06-23 14:02:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire s'éloigner d'un endroit sous la menace ou par la force"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπήλασεν αὐτοὺς ἀπὸ τοῦ βήματος",
+              "ILLLemma": "ἀπελαύνω",
+              "ILLEntryCode": "15.56",
+              "ILLReferences": [
+                "04401801600004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he drove them out of court’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000554001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.56",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000554001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐλαύνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπελαύνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

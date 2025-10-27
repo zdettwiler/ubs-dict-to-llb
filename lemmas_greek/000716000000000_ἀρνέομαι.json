@@ -1,0 +1,515 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0720"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000716000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033022",
+              "Domain": "Admit, Confess, Deny",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001003300008",
+            "04001003300018",
+            "04002607000006",
+            "04002607200006",
+            "04101406800006",
+            "04101407000008",
+            "04200804500018",
+            "04202205700006",
+            "04300102000010",
+            "04301303800038",
+            "04301802500038",
+            "04301802700006",
+            "04400301300054",
+            "04400301400014",
+            "04400401600046",
+            "05500201200012",
+            "06200202200016",
+            "06200202200040",
+            "06200202300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant ἀρνέομαι[a] et ἀπαρνέομαι[a], on peut souvent utiliser une expression équivalente telle que 'dire qu'on ne sait pas' ou 'dire qu'on n'a rien à voir avec'. |En niant un événement, comme dans {S:04200804500018}, il peut être possible de traduire 'mais ils ont tous dit qu'ils n'en savaient rien'. Il est également possible de nier avoir fait quelque chose, et donc on peut traduire la réponse dans {S:04200804500018} par 'mais ils ont tous dit qu'ils ne l'avaient pas fait' ou '... qu'ils ne l'avaient pas touché'.",
+              "LastEdited": "2021-03-26 09:16:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "dire qu'on n'est pas au courant ou qu'en aucune façon on est lié à une personne ou un événement{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅστις δ᾽ ἂν ἀρνήσηταί με ἔμπροσθεν τῶν ἀνθρώπων",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "33.277",
+              "ILLReferences": [
+                "04001003300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever shall deny me before people’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἶπεν ὁ Ἰησοῦς, Τίς ὁ ἁψάμενός μου; ἀρνουμένων δὲ πάντων",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "33.277",
+              "ILLReferences": [
+                "04200804500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus asked, “Who touched me?” But they all denied it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000716001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.277",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034005",
+              "Domain": "Establish or Confirm a Relation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201200900006",
+            "05400500800026",
+            "05500201200012",
+            "05500201200016",
+            "05500300500016",
+            "05600101600014",
+            "06100200100046",
+            "06200202200040",
+            "06200202300006",
+            "06500100400060",
+            "06600201300032",
+            "06600300800054"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "renier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on peut traduire le mot \"deny\" (nier) par \"manifester qu'on ne sait pas\". En conséquence, on peut traduire la première partie de {S:04201200900006} par \"celui qui montre aux gens qu'il ne me connaît pas\" ou \"celui qui refuse d'admettre qu'il me connaît\". Le déni n'implique pas nécessairement une formulation verbale, bien que dans certaines langues ce soit la pratique la plus courante. Voir aussi {D:33.277}.",
+              "LastEdited": "2021-03-26 09:17:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "démentir tout rapport d'association avec quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ ἀρνησάμενός με ἐνώπιον τῶν ἀνθρώπων",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "34.48",
+              "ILLReferences": [
+                "04201200900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever denies me before people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000716001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031003",
+              "Domain": "Agree, Consent",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801102400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "refuser d'accepter",
+                "ne pas consentir à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-04 07:35:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser d'accepter ou de consentir à quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πίστει Μωϋσῆς μέγας γενόμενος ἠρνήσατο λέγεσθαι υἱὸς θυγατρὸς Φαραώ",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "31.25",
+              "ILLReferences": [
+                "05801102400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was faith that made Moses, when he was grown, refuse to be called the son of Pharaoh' daughter’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000716001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030002",
+              "Domain": "Réfléchir, avec le but implicite de répondre de façon appropriée",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200902300022",
+            "05600201200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ignorer",
+                "ne pas prêter attention",
+                "dire non à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il y a un certain nombre de problèmes pour rendre de manière appropriée ἀρνέομαι[d] et ἀπαρνέομαι[b] comme dans {S:04200902300022} et {S:04100803400034}.|Dans un certain nombre de langues, il est tout simplement insensé de traduire 'de se dire non à soi-même', et il n'est pas non plus possible dans de nombreux cas d'utiliser une expression telle que 'se priver', car elle implique presque toujours de renoncer à quelque chose. Parfois, le sens peut être exprimé de manière figurative ou idiomatique, par exemple, \"refuser de prêter attention à ce que disent ses propres désirs\" ou \"refuser de penser à ce que l'on veut juste pour soi\". Dans certains cas, d'autres types d'expressions idiomatiques peuvent être employés, comme \"se retrouver au bout du rouleau\" ou même \"dire à son cœur : \"Tais-toi\".",
+              "LastEdited": "2021-06-28 12:18:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de prêter attention ou de manifester de l'intérêt{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀρνησάσθω ἑαυτὸν καὶ ἀράτω τὸν σταυρὸν αὐτοῦ καθ᾽ ἡμέραν",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "30.52",
+              "ILLReferences": [
+                "04200902300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he must say “No” to himself and take up his cross every day’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000716001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036004",
+              "Domain": "Follow, Be a Disciple",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400703500010",
+            "05600101600014",
+            "06200202200040",
+            "06200202300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "refuser de suivre",
+                "refuser d'obéir",
+                "rejeter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-04 07:35:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de suivre quelqu'un en tant que chef"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τοῦτον τὸν Μωϋσῆν, ὃν ἠρνήσαντο",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "36.43",
+              "ILLReferences": [
+                "04400703500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this Moses whom they refused to follow’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000716001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088029",
+              "Domain": "Hypocrisy, Pretense",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500201300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être faux avec soi-même",
+                "ne pas être fidèle à soi-même"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible, dans certaines langues, de traduire \" il ne peut pas se mentir à lui-même \" dans {S:05500201300012} par \" il ne peut pas être différent de ce qu'il est réellement \" ou \" il ne peut pas être autrement que bon \".",
+              "LastEdited": "2021-06-28 12:18:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas se comporter de façon fidèle à sa véritable nature, en ce sens que certains aspects légitimes de notre personnalité sont déniés"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκεῖνος πιστὸς μένει, ἀρνήσασθαι γὰρ ἑαυτὸν οὐ δύναται",
+              "ILLLemma": "ἀρνέομαι",
+              "ILLEntryCode": "88.231",
+              "ILLReferences": [
+                "05500201300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he remains faithful, for he cannot be false to himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000716001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.231",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000716001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπαρνέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρνέομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

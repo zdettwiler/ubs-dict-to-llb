@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1084"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001095000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "γεννητός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101100014",
+            "04200702800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui est né",
+                "personne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, un rendu littéral de γεννητοῖς γυναικῶν \"né de femmes\" pourrait être trompeur, car il pourrait suggérer qu'il existe des personnes qui ne sont pas nées de femmes. C'est pour cette raison que γεννητοῖς γυναικῶν peut être rendu dans certains cas par \"de toutes les personnes qui ont vécu\". Cependant, cette référence à la prééminence de Jean le Baptiste est difficile, et ses implications vont bien au-delà de la question de l'équivalence traductionnelle.",
+              "LastEdited": "2021-04-16 07:01:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:γεννάω<SDBG:γεννάω:000001>}[b] \"donner naissance\", {D:23.5}) relatif au fait d'être né"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἐγήγερται ἐν γεννητοῖς γυναικῶν μείζων Ἰωάννου τοῦ βαπτιστοῦ",
+              "ILLLemma": "γεννητός",
+              "ILLEntryCode": "23.47",
+              "ILLReferences": [
+                "04001101100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘among those born of women, no one is greater than John the Baptist’ or ‘among those who have lived, no one is greater than John the Baptist’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001095001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001095001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γεννάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γεννητός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1156"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001169000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δάνειον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057017",
+              "Domain": "Lend, Loan, Interest, Borrow, Bank",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001802700024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prêt",
+                "dette"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-02 07:15:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de δανείζω \"prêter de l'argent\", {D:57.209}) ce qui a été prêté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ δάνειον ἀφῆκεν αὐτῷ",
+              "ILLLemma": "δάνειον",
+              "ILLEntryCode": "57.210",
+              "ILLReferences": [
+                "04001802700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he cancelled his debt’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001169001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.210",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001169001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δανίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δάνειον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

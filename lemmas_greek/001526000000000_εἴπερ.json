@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1512"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001526000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089010",
+              "Domain": "Condition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500303000002",
+            "04500800900020",
+            "04500801700024",
+            "04600800500006",
+            "04601501500038",
+            "05300100600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "si en effet",
+                "si après tout"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-28 13:42:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de condition appuyé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴπερ ἄρα νεκροὶ οὐκ ἐγείρονται",
+              "ILLLemma": "εἴπερ",
+              "ILLEntryCode": "89.66",
+              "ILLReferences": [
+                "04601501500038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if after all the dead really do not arise’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001526001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "εἴ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "-πέρ"
+            }
+          ],
+          "Lemma": "εἴπερ"
+        }
+      ],
+      "BaseFormID": "001526001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἴπερ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

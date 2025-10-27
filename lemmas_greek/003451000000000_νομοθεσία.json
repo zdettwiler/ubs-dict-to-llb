@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3548"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003451000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "νομοθεσία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033033",
+              "Domain": "Law, Regulation, Ordinance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500900400030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "promulguer une loi, établir une loi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que pour certaines langues il soit normal de parler de \"donner une loi\", une telle expression peut être totalement trompeuse, car dans certaines langues, «donner une loi» peut signifier \"annuler une loi\" dans le sens de rendre aux gens une règle ou règlement. Une expression plus fréquente pour \"donner une loi\" peut être \"commander une loi\" ou \"ordonner une loi\". |Dans {S:04500900400030}, νομοθεσία fait spécifiquement référence au don de la loi juive.",
+              "LastEdited": "2021-09-27 18:07:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner ou établir une loi"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὧν ... αἱ διαθῆκαι καὶ ἡ νομοθεσία",
+              "ILLLemma": "νομοθεσία",
+              "ILLEntryCode": "33.339",
+              "ILLReferences": [
+                "04500900400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to whom belong ... the covenants and the giving of the Law’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003451001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.339",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τίθημι"
+            }
+          ],
+          "Lemma": "νομοθεσία"
+        }
+      ],
+      "BaseFormID": "003451001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νομοθεσία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

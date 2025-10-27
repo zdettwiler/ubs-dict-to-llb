@@ -1,0 +1,112 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5307"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005198000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "ὑφαντός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04301902300060"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tissé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est préférable de traduire la dernière partie de {S:04301902300060} par \"il n'y avait qu'un seul morceau de tissu\" ou \"il n'a pas été fabriqué en cousant des morceaux de tissu ensemble\".",
+              "LastEdited": "2022-02-07 13:18:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὑφαίνω<SDBG:ὑφαίνω:000000>} \"tisser\", {D:48.3}) relatif à ce qui est tissé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἦν δὲ ὁ χιτὼν ἄραφος, ἐκ τῶν ἄνωθεν ὑφαντὸς δι᾽ ὅλου",
+              "ILLLemma": "ὑφαντός",
+              "ILLEntryCode": "48.4",
+              "ILLReferences": [
+                "04301902300060"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the robe was seamless, woven as one piece throughout’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005198001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "048",
+              "Domain": "Activities Involving Cloth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "48.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005198001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὑφαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑφαντός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

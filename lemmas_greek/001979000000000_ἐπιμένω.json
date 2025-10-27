@@ -1,0 +1,212 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1961"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001979000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπέμεινα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐπιμένω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιμεῖναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐπιμένω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085003",
+              "Domain": "Remain, Stay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401004800026",
+            "04402100400010",
+            "04402101000002",
+            "04402801200010",
+            "04402801400014",
+            "04601600700026",
+            "04601600800002",
+            "04800101800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "demeurer",
+                "rester"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 13:43:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "se maintenir à la même place pendant une période de temps{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιμενῶ δὲ ἐν Ἐφέσῳ",
+              "ILLLemma": "ἐπιμένω",
+              "ILLEntryCode": "85.55",
+              "ILLReferences": [
+                "04601600800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but I will stay (here) in Ephesus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001979001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300800700006",
+            "04401201600008",
+            "04500600100008",
+            "04501102200036",
+            "04501102300010",
+            "05000102400006",
+            "05100102300006",
+            "05400401600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "persister",
+                "demeurer",
+                "maintenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre ἐπιμένω dans {S:04300800700006} comme continuant dans un lieu (voir {L:ἐπιμένω<SDBG:ἐπιμένω:000000>}[a], {D:85.55}), et on peut donc traduire \" comme ils se tenaient là \".",
+              "LastEdited": "2021-05-28 16:47:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "persister dans une occupation ou une situation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς δὲ ἐπέμενον ἐρωτῶντες αὐτόν, ἀνέκυψεν καὶ εἶπεν αὐτοῖς",
+              "ILLLemma": "ἐπιμένω",
+              "ILLEntryCode": "68.11",
+              "ILLReferences": [
+                "04300800700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they kept on questioning him, he straightened up and spoke to them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001979001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001979001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μένω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιμένω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

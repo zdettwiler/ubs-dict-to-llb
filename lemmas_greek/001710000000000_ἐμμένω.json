@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1696"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001710000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνέμεινα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐμμένω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085003",
+              "Domain": "Remain, Stay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402803000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "demeurer",
+                "rester"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-06-27 12:41:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "rester à la même place pendant une certaine durée{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐνέμεινεν δὲ διετίαν ὅλην ἐν ἰδίῳ μισθώματι",
+              "ILLLemma": "ἐμμένω",
+              "ILLEntryCode": "85.55",
+              "ILLReferences": [
+                "04402803000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for two full years he stayed in a place he rented for himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001710001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401402200014",
+            "04800301000034",
+            "05800800900050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "persister",
+                "demeurer",
+                "maintenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05800800900050}, l'implication de \"continuer dans une alliance\" est d'adhérer aux clauses ou stipulations d'une alliance. En conséquence, on peut rendre {S:05800800900050} par \"parce qu'ils ne sont pas restés fidèles à mon alliance\". Dans {S:04401402200014} (παρακαλοῦντες ἐμμένειν τῇ πίστει \"les encourager à rester fidèles à la foi\"), il est également possible de traduire l'expression 'rester fidèle à la foi' par \"continuer à croire\".",
+              "LastEdited": "2021-05-10 15:51:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "persister dans une occupation ou une situation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι αὐτοὶ οὐκ ἐνέμειναν ἐν τῇ διαθήκῃ μου",
+              "ILLLemma": "ἐμμένω",
+              "ILLEntryCode": "68.11",
+              "ILLReferences": [
+                "05800800900050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because they did not continue in my covenant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001710001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001710001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μένω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμμένω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

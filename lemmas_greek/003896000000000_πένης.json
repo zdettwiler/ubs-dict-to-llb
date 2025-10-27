@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3993"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003896000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ητος"
+          ],
+          "Form": "",
+          "Lemma": "πένης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057006",
+              "Domain": "Être pauvre, être dans le besoin, pauvreté",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700900900012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pauvre",
+                "dans le besoin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-07 07:18:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "personne qui est pauvre et vit modestement, mais probablement pas aussi démunie que la personne qu'on appelle {L:πτωχός<SDBG:πτωχός:000000>}[a] ({D:57.53})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδωκεν τοῖς πένησιν",
+              "ILLLemma": "πένης",
+              "ILLEntryCode": "57.50",
+              "ILLReferences": [
+                "04700900900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he gave to the poor’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003896001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003896001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "work for one's living, labor"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "為謀生而工作，勞苦"
+            }
+          ],
+          "Word": "πένομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πόνος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πένης",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

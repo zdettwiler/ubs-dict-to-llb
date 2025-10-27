@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0849"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000845000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ος"
+          ],
+          "Form": "",
+          "Lemma": "αὐτόχειρ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402701900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "la propre main"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Mais dans l'interprétation d4{S:04402701900008}, il peut être quelque peu superflu ou même trompeur de parler de jeter les agrès du navire \"de leurs propres mains\". L'accent n'est pas tant mis sur les mains que sur l'activité des personnes à bord du navire. Par conséquent, il est préférable de traduire {S:04402701900008} par \"ils jetèrent eux-mêmes le matériel du navire par-dessus bord\". De toute évidence, plus que les mains ont été employées dans cette activité.",
+              "LastEdited": "2021-03-29 13:43:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "de la main même d'une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτόχειρες τὴν σκευὴν τοῦ πλοίου ἔρριψαν",
+              "ILLLemma": "αὐτόχειρ",
+              "ILLEntryCode": "8.31",
+              "ILLReferences": [
+                "04402701900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they threw the ships tackle overboard with their own hands’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000845001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "αὐτός"
+            },
+            {
+              "WordSenses": [],
+              "Word": "χείρ"
+            }
+          ],
+          "Lemma": "αὐτόχειρ"
+        }
+      ],
+      "BaseFormID": "000845001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὐτόχειρ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,204 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0804"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000801000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ές"
+          ],
+          "Form": "",
+          "Lemma": "ἀσφαλής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021003",
+              "Domain": "Safe, Free from Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000300100036",
+            "05800601900014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sûr",
+                "sûrement",
+                "en sécurité",
+                "solidement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-10 07:15:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un état de sécurité et de sûreté, et donc exempt de danger"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ αὐτὰ γράφειν ὑμῖν ἐμοὶ μὲν οὐκ ὀκνηρόν, ὑμῖν δὲ ἀσφαλές",
+              "ILLLemma": "ἀσφαλής",
+              "ILLEntryCode": "21.10",
+              "ILLReferences": [
+                "05000300100036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to write these things to you is not burdensome to me, but it is a matter of safety for you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000801001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402103400030",
+            "04402203000014",
+            "04402502600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "digne d'être cru",
+                "sûrement vrai",
+                "totalement crédible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-10 07:21:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être sûr et donc totalement crédible"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ δυναμένου δὲ αὐτοῦ γνῶναι τὸ ἀσφαλὲς διὰ τὸν θόρυβον",
+              "ILLLemma": "ἀσφαλής",
+              "ILLEntryCode": "31.42",
+              "ILLReferences": [
+                "04402103400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because of the confusion he was not able to find out what was certain’ or ‘... what had really happened’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000801001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἀσφαλίζω"
+            }
+          ],
+          "Lemma": "ἀσφαλής"
+        }
+      ],
+      "BaseFormID": "000801001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀσφαλής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

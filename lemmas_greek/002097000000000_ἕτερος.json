@@ -1,0 +1,419 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2087"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002097000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "ἕτερος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058006",
+              "Domain": "Different Kind or Class",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001100300016",
+            "04101601200020",
+            "04200902900024",
+            "04401702100020",
+            "04500702300006",
+            "04601504000016",
+            "04601504000028",
+            "04701100400028",
+            "04701100400042",
+            "04800100600028",
+            "05800701100046",
+            "05800701300014",
+            "05800701500026",
+            "05900202500030",
+            "06500100700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "différent",
+                "autrement",
+                "autre que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-25 08:07:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est différent en genre ou catégorie par rapport à toutes les autres entités{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ἑτέρᾳ μορφῇ",
+              "ILLLemma": "ἕτερος",
+              "ILLEntryCode": "58.36",
+              "ILLReferences": [
+                "04101601200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in a different form’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀλλ᾽ ἑτέρα μὲν ἡ τῶν ἐπουρανίων δόξα, ἑτέρα δὲ ἡ τῶν ἐπιγείων",
+              "ILLLemma": "ἕτερος",
+              "ILLEntryCode": "58.36",
+              "ILLReferences": [
+                "04601504000016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the beauty of the heavenly is different from the beauty of the earthly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002097001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058006",
+              "Domain": "Different Kind or Class",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602400026",
+            "04000602400040",
+            "04000802100002",
+            "04001002300024",
+            "04001101600034",
+            "04001204500016",
+            "04001503000028",
+            "04001601400024",
+            "04002103000008",
+            "04200301800010",
+            "04200404300018",
+            "04200500700014",
+            "04200600600008",
+            "04200704100026",
+            "04200800300020",
+            "04200800600004",
+            "04200800700004",
+            "04200800800004",
+            "04200905600008",
+            "04200905900008",
+            "04200906100008",
+            "04201000100014",
+            "04201101600002",
+            "04201102600010",
+            "04201401900004",
+            "04201402000004",
+            "04201403100010",
+            "04201600700004",
+            "04201601300028",
+            "04201601300042",
+            "04201601800018",
+            "04201703400032",
+            "04201703500024",
+            "04201801000026",
+            "04201902000006",
+            "04202001100006",
+            "04202205800008",
+            "04202206500004",
+            "04202303200008",
+            "04202304000008",
+            "04301903700006",
+            "04400102000046",
+            "04400200400018",
+            "04400201300002",
+            "04400204000002",
+            "04400401200026",
+            "04400701800010",
+            "04400803400040",
+            "04401201700058",
+            "04401303500008",
+            "04401503500026",
+            "04401700700026",
+            "04401703400036",
+            "04402001500020",
+            "04402300600026",
+            "04402700100032",
+            "04402700300006",
+            "04500200100028",
+            "04500202100008",
+            "04500700300022",
+            "04500700300058",
+            "04500700400036",
+            "04500803900016",
+            "04501300800026",
+            "04501300900028",
+            "04600300400018",
+            "04600400600058",
+            "04600600100016",
+            "04601002400016",
+            "04601002900020",
+            "04601200900002",
+            "04601201000024",
+            "04601401700016",
+            "04601402100022",
+            "04700800800016",
+            "04800101900002",
+            "04800600400038",
+            "04900300500004",
+            "05000200400018",
+            "05400101000018",
+            "05500200200034",
+            "05800500600008",
+            "05800701100046",
+            "05800701300014",
+            "05800701500026",
+            "05801103600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "autre",
+                "un autre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-25 08:12:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est différent de certains autres items implicites ou définis par le contexte{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἕτερος δὲ τῶν μαθητῶν",
+              "ILLLemma": "ἕτερος",
+              "ILLEntryCode": "58.37",
+              "ILLReferences": [
+                "04000802100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘another of the disciples’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν τῷ ἑτέρῳ πλοίῳ",
+              "ILLLemma": "ἕτερος",
+              "ILLEntryCode": "58.37",
+              "ILLReferences": [
+                "04200500700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the other boat’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ πάλιν ἑτέρα γραφὴ λέγει",
+              "ILLLemma": "ἕτερος",
+              "ILLEntryCode": "58.37",
+              "ILLReferences": [
+                "04301903700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and again another (passage of) Scripture says ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002097001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τῇ ἑτέρᾳ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067010",
+              "Domain": "Units of Time with Reference to Other Units or Points of Time: Yesterday, Today, Next Day",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402001500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le lendemain",
+                "le jour suivant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-22 08:24:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "un jour suivant immédiatement un jour précédent{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῇ δὲ ἑτέρᾳ παρεβάλομεν εἰς Σάμον, τῇ δὲ ἐχομένῃ ἤλθομεν εἰς Μίλητον",
+              "ILLLemma": "ἕτερος",
+              "ILLEntryCode": "67.208",
+              "ILLReferences": [
+                "04402001500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the following day we came to Samos and the next day we reached Miletus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002097001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.208",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002097001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἑτερόγλωσσος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἑτεροδιδασκαλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἑτεροζυγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἑτέρως"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πότερον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἕτερος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

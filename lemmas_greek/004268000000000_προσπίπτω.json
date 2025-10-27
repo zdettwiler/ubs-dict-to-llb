@@ -1,0 +1,203 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4363"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004268000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προσέπεσον"
+          ],
+          "Form": "aor.",
+          "Lemma": "προσπίπτω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προσπεσοῦσα"
+          ],
+          "Form": "fem.ptc.",
+          "Lemma": "προσπίπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017005",
+              "Domain": "Prostrate as an Act of Reverence or Supplication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100301100018",
+            "04100503300026",
+            "04100702500030",
+            "04200500800010",
+            "04200802800012",
+            "04200804700022",
+            "04401602900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se prosterner devant",
+                "tomber aux pieds de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction strictement littérale de προσπίπτω[a] ou πίπτω[c], à savoir \" tomber devant \", peut être tout à fait trompeuse dans la mesure où elle peut suggérer un accident causé par un trébuchement ou un faux pas. Il peut donc être nécessaire, dans un certain nombre de langues, de traduire par ' se prosterner à terre' ou ' se prosterner au sol '.",
+              "LastEdited": "2022-01-14 10:28:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "se prosterner devant quelqu'un, suggérant une supplication{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσέπεσεν πρὸς τοὺς πόδας αὐτοῦ",
+              "ILLLemma": "προσπίπτω",
+              "ILLEntryCode": "17.22",
+              "ILLReferences": [
+                "04100702500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she prostrated herself at his feet’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004268001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019001",
+              "Domain": "Hit, Strike",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000702500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "frapper contre",
+                "se jetter contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-07 14:20:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "frapper contre quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔπνευσαν οἱ ἄνεμοι καὶ προσέπεσαν τῇ οἰκίᾳ ἐκείνῃ",
+              "ILLLemma": "προσπίπτω",
+              "ILLEntryCode": "19.11",
+              "ILLReferences": [
+                "04000702500028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the winds blew and struck against that house’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004268001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004268001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "προσπίπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

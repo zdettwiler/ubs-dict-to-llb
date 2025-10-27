@@ -1,0 +1,1411 @@
+{
+  "AlphaPos": "א",
+  "StrongCodes": [
+    "H0410",
+    "H0411",
+    "A0412",
+    "H0415",
+    "H0416"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000382000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00201501100010",
+            "00203401400010",
+            "00500302400036",
+            "00503201200014",
+            "00503202100010",
+            "01904402100018",
+            "01908101000008",
+            "01908101000020",
+            "01908200100016",
+            "01908900700028",
+            "02303100300012",
+            "02304301000046",
+            "02304401000006",
+            "02304401500038",
+            "02304401700008",
+            "02304401700040",
+            "02304502000038",
+            "02304600600032",
+            "02602800200032",
+            "02602800200058",
+            "02602800900028",
+            "02701103600026",
+            "02701103600034",
+            "03900201100042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": [
+            "אָדָם",
+            "אִישׁ"
+          ],
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Divine",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "01908900700028"
+              ],
+              "CONValencies": null,
+              "CONID": "000382001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "בְּנֵי אֵלִים"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            },
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "01908200100016"
+              ],
+              "CONValencies": null,
+              "CONID": "000382001001002",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "עֲדַת־אֵל"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être divin",
+                "être céleste",
+                "dieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-12-15 11:57:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "= terme générique désignant un être surnaturel, vénéré par des individus ou par des pays tout entier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000382001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001001001",
+              "Domain": "Dvinités",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00103101300006",
+            "00103500100036",
+            "00103500300024",
+            "00104600300010",
+            "00104902500004",
+            "00201500200022",
+            "00202000500022",
+            "00203400600020",
+            "00203401400022",
+            "00401201300016",
+            "00401602200014",
+            "00402300800010",
+            "00402301900006",
+            "00402302200002",
+            "00402302300044",
+            "00402400400008",
+            "00402400800002",
+            "00402401600008",
+            "00402402300022",
+            "00500402400014",
+            "00500403100004",
+            "00500500900022",
+            "00500601500004",
+            "00500700900020",
+            "00500702100020",
+            "00501001700026",
+            "00503200400018",
+            "00503201800012",
+            "00503302600008",
+            "00600301000016",
+            "00602202200002",
+            "00602202200008",
+            "00602401900034",
+            "00900200300022",
+            "01002203100004",
+            "01002203200006",
+            "01002203300004",
+            "01002204800004",
+            "01002300500012",
+            "01600100500018",
+            "01600903100026",
+            "01600903200010",
+            "01800500800010",
+            "01800800300004",
+            "01800800500010",
+            "01800801300010",
+            "01800802000004",
+            "01800900200020",
+            "01801200600018",
+            "01801300300018",
+            "01801300700006",
+            "01801300800014",
+            "01801500400020",
+            "01801501100010",
+            "01801501300008",
+            "01801502500008",
+            "01801601100004",
+            "01801802100020",
+            "01801902200008",
+            "01802001500016",
+            "01802002900022",
+            "01802101400010",
+            "01802102200006",
+            "01802200200006",
+            "01802201300010",
+            "01802201700010",
+            "01802301600004",
+            "01802500400012",
+            "01802700200004",
+            "01802700900008",
+            "01802701100010",
+            "01802701300012",
+            "01803101400012",
+            "01803102300010",
+            "01803102800018",
+            "01803201300010",
+            "01803300400004",
+            "01803300600014",
+            "01803301400010",
+            "01803302900010",
+            "01803400500012",
+            "01803401000018",
+            "01803401200006",
+            "01803402300020",
+            "01803403100006",
+            "01803403700026",
+            "01803500200018",
+            "01803501300010",
+            "01803600500004",
+            "01803602200004",
+            "01803602600004",
+            "01803700500004",
+            "01803701000006",
+            "01803701400016",
+            "01803804100022",
+            "01804000900012",
+            "01804001900008",
+            "01900500500006",
+            "01900701200010",
+            "01901001100010",
+            "01901001200006",
+            "01901600100010",
+            "01901700600010",
+            "01901800300014",
+            "01901803100004",
+            "01901803300004",
+            "01901804800004",
+            "01901900200010",
+            "01902200200002",
+            "01902200200004",
+            "01902201100016",
+            "01902900300012",
+            "01903100600016",
+            "01903600700008{N:001}",
+            "01904200300012",
+            "01904200900028",
+            "01904201000006",
+            "01904300400014",
+            "01905000100008",
+            "01905200300016",
+            "01905200700004",
+            "01905502000004",
+            "01905700300014",
+            "01906300200004",
+            "01906802000016",
+            "01906802100004",
+            "01906802100008",
+            "01906802500010",
+            "01906803600010",
+            "01907301100010",
+            "01907301700010",
+            "01907400800018",
+            "01907701000008",
+            "01907701400014",
+            "01907701500006",
+            "01907800700020",
+            "01907800800036",
+            "01907801800006",
+            "01907801900016",
+            "01907803400018",
+            "01907804100010",
+            "01908001100014{N:002}",
+            "01908300200020",
+            "01908400300028",
+            "01908500900010",
+            "01908601500008",
+            "01908900800002",
+            "01908902700010",
+            "01909000200032",
+            "01909400100002",
+            "01909400100008",
+            "01909500300004",
+            "01909900800010",
+            "01910202500004",
+            "01910402100022",
+            "01910601400018",
+            "01910602100004",
+            "01910701100008",
+            "01911802700002",
+            "01911802800002",
+            "01913602600006",
+            "01913901700012",
+            "01913902300004",
+            "01914000700008",
+            "01914600500006",
+            "01914900600004",
+            "01915000100008",
+            "02300501600020",
+            "02300800800038",
+            "02300801000024",
+            "02300900500038",
+            "02301002100012",
+            "02301200200004",
+            "02301401300026{N:003}",
+            "02304001800010",
+            "02304200500008",
+            "02304301200036",
+            "02304501400062",
+            "02304501500006",
+            "02304502100050",
+            "02304502200020",
+            "02304600900014",
+            "02403201800028",
+            "02405105600026",
+            "02500304100012",
+            "02700900400026",
+            "02701103600032",
+            "02800200100058",
+            "02801100900022",
+            "02801200100030",
+            "03200400200054",
+            "03300701800004",
+            "03400100200002",
+            "03900100900012",
+            "03900201000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": [
+            "אִישׁ",
+            "בֶּן־אָדָם",
+            "גָּבֶר"
+          ],
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Divine",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Dieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-12-15 11:59:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "ayant un sens particulier : = le Dieu très-haut, créateur du ciel et de la terre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000382001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001001001",
+              "Domain": "Dvinités",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "אֲדֹנַָי",
+            "אֶלֹהִים",
+            "אֱלֹוהַּ",
+            "יהוה",
+            "שַׁדַּי"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל עֹולָם"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00102103300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "El-Roï, le Dieu qui me voit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-09-04 14:26:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "= titre biblique pour le Dieu suprême, créateur du ciel et de la terre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001017",
+              "Domain": "Titres",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל עֶלְיֹון"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00101401800026",
+            "00101401900016",
+            "00101402000006",
+            "00101402200022",
+            "01907803500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "El-Elyon, Dieu Très-Haut"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "",
+              "Comments": "",
+              "LastEdited": "2019-01-01 00:00:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "= titre biblique pour [b]"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001017",
+              "Domain": "Titres",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל רָאִי"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00101601300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "El-Roï, le Dieu qui me voit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "",
+              "Comments": "",
+              "LastEdited": "2019-01-01 00:00:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "= titre biblique pour [b]"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001017",
+              "Domain": "Titres",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל שַׁדַּי"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00101700100038",
+            "00102800300004",
+            "00103501100012",
+            "00104301400004",
+            "00104800300012",
+            "00200600300022",
+            "02601000500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "El-Shaddaï",
+                "Dieu Puissant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-12-15 12:00:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "= titre biblique pour le Dieu suprême, créateur du ciel et de la terre ; sens précis incertain, traditionnellement rendu par Dieu Tout-Puissant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001017",
+              "Domain": "Titres",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל אֱלֹהֵי יִשְׂרָאֵל"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00103302000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "El-bethel",
+                "Dieu de Bethel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-07-28 08:41:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "= nom de l'autel, ► érigé par {Jacob}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001003",
+              "Domain": "Noms de constructions",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל בֵּית־אֵל"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00103500700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "El-bethel",
+                "Dieu de Béthel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-09-29 06:48:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "= nom de l'autel, ► érigé par {Jacob}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001003",
+              "Domain": "Noms de constructions",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01903600700008{N:001}",
+            "01908001100014{N:002}",
+            "02301401300026{N:003}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "161",
+              "Domain": "Size",
+              "DomainSource": "Divine",
+              "DomainSourceCode": "055"
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "imposant",
+                "énorme",
+                "grand (en taille)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-12-15 12:02:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "= état de ce qui est impressionnant de par sa taille, qui doit être en relation avec Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001033",
+              "Domain": "Large/vaste",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "אֵל יָד"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00103102900006",
+            "00502803200040",
+            "01600500500058",
+            "02000302700018",
+            "03300200100034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Ability",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "173",
+              "Domain": "Strength",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pouvoir",
+                "possibilité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-12-15 12:03:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "littéralement : pouvoir de la main ; d'où : = la capacité d'accomplir une activité particulière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000382001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001001",
+              "Domain": "Capacité",
+              "DomainSource": "Dvinités",
+              "DomainSourceCode": "001001001"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": [
+        {
+          "WordSenses": [],
+          "Word": "אֲבִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אַדְבְּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אוּרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אִיתִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְדָּד"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְדָּעָה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְזָבָד"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְחָנָן"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיאָב"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיאָתָה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִידָד"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְיָדָע"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֵלִיָּה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיהוּא"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְיַחְבָּא"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיחֹרֶף"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִימֶלֶךְ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְיָסָף"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיעֶזֶר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיעָם"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיעֵנַי"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיפַז"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיפַל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיפְלֵהוּ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיפֶלֶט"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיצוּר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיצָפָן"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיקָא"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְיָקִים"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִישֶׁבַע"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִישׁוּעַ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְיָשִׁיב"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִישָׁמָע"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִישָׁע"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִישָׁפָט"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלִיָּתָה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְנָעַם"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְנָתָן"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְעָד"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְעָדָה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְעָזָר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְעָלֵה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְעָשָׂה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְפַּעַל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֶלְקָנָה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֲרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֲשַׂרְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אַשְׂרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "בְּצַלְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "בַּרַכְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "גְּאוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "גַּבְרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "גַּדִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "גַּמְלִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "דָּנִיֵּאל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "דְּעוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "זַבְדִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "חִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "חַמּוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "חַנִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "חֲנַמְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "טָֽבְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְדִיעֲאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְזִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יַחְדִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יַחֲזִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְחֶזְקֵאל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְחִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יַחְלְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יַחְצְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְמוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְעוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יַעֲזִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְעִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְקוּתִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְרַחְמְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יְשִׂימִאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יִשְׂרָאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יִשְׁמָעֵאל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "יַתְנִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "לְמוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מַגְדִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מְהֵיטַבְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מַהֲלַלְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מְחוּיָאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מִיכָאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מִישָׁאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מַלְכִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מְשֵׁיזַבְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "נְמוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "נְתַנְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עַבְדְּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עֲדִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עַדְרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עֻזִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עֲזַרְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עַזְרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עַמִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עִמָּנוּ אֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עֲשָׂהאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עֲשִׂיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "עָתְנִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "פַּגְעִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "פְּדַהְאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "פּוּטִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "פַּלְטִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "פְּנוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "פְּתוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "צוּרִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "קַדְמִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "קְמוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "רְעוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "רְפָאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "שְׁאַלְתִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "שְׁבוּאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "שְׁלֻמִיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "שַׁלְתִּיאֵל"
+        },
+        {
+          "WordSenses": [],
+          "Word": "שְׁמוּאֵל"
+        }
+      ],
+      "Constructs": null,
+      "BaseFormID": "000382001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "אֱלֹוהַּ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "אֱלֹהִים"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00101900800054",
+            "00101902500014",
+            "00102600300046",
+            "00102600400036",
+            "00301802700014",
+            "00500404200056",
+            "00500702200018",
+            "00501901100052",
+            "01302000800002",
+            "01500501500008{N:004}",
+            "01500501500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ceux-ci",
+                "ces"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-12-15 12:04:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "= marqueur permettant d’identifier un ensemble de plusieurs choses, avec ce que les auditeurs ont déjà à l'esprit"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000382002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004003",
+              "Domain": "Identifiants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "אֵלֶּה"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "dem.pron"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000382002000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": true,
+  "Lemma": "אֵל",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "5",
+  "ContributorNote": "",
+  "Contributors": []
+}

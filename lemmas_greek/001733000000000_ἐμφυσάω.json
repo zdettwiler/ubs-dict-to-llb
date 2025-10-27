@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1720"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001733000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023010",
+              "Domain": "Breathe, Breath",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302002200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "souffler sur",
+                "insuffler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le fait de souffler sur quelqu'un peut avoir des implications symboliques très importantes. Dans certains cas, cela peut être lié à une bénédiction, comme dans {S:04302002200008}, mais dans certaines langues, l'acte de souffler sur une personne suggère presque inévitablement une influence néfaste, souvent liée à l'utilisation de la magie noire. Il peut donc être important de choisir un terme moins spécifique afin d'éviter un sens symbolique qui déformerait considérablement la signification de ce seul passage du NT dans lequel ἐμφυσάω apparaît.",
+              "LastEdited": "2021-05-10 16:34:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "souffler sur quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐνεφύσησεν καὶ λέγει αὐτοῖς, Λάβετε πνεῦμα ἅγιον",
+              "ILLLemma": "ἐμφυσάω",
+              "ILLEntryCode": "23.185",
+              "ILLReferences": [
+                "04302002200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then he breathed on them and said, Receive the Holy Spirit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001733001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.185",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001733001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "blow, puff"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "吹，噴出"
+            }
+          ],
+          "Word": "φυσάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμφυσάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

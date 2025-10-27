@@ -1,0 +1,363 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0851"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000848000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀφελῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀφαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀφεῖλον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀφαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀφελεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀφαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀφέλομαι"
+          ],
+          "Form": "aor.midd.subj.",
+          "Lemma": "ἀφαιρέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085002",
+              "Domain": "Put, Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002605100040",
+            "04101404700030",
+            "04202205000024",
+            "06602201900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rejeter",
+                "enlever du chemin",
+                "retirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le contexte de {S:04202205000024}, il serait beaucoup plus approprié de traduire \"et il lui coupa l'oreille droite\".",
+              "LastEdited": "2021-03-29 13:49:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre de côté ou enlever quelque chose de son emplacement normal{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀφεῖλεν τὸ οὖς αὐτοῦ τὸ δεξιόν",
+              "ILLLemma": "ἀφαιρέω",
+              "ILLEntryCode": "85.44",
+              "ILLReferences": [
+                "04202205000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he removed his right ear’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐάν τις ἀφέλῃ ἀπὸ τῶν λόγων τοῦ βιβλίου τῆς προφητείας ταύτης",
+              "ILLLemma": "ἀφαιρέω",
+              "ILLEntryCode": "85.44",
+              "ILLReferences": [
+                "06602201900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone takes away from the words of this book of prophecy’ or ‘if anyone removes any words from this book of prophecy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000848001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200102500020",
+            "04201004200026",
+            "04201600300026",
+            "06602201900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enlever (de)",
+                "empêcher de faire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-15 10:35:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire cesser, laissant entendre qu'il n'est plus permis à quelqu'un de profiter ou prendre part à une situation ou une activité donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μαριὰμ γὰρ τὴν ἀγαθὴν μερίδα ἐξελέξατο ἥτις οὐκ ἀφαιρεθήσεται αὐτῆς",
+              "ILLLemma": "ἀφαιρέω",
+              "ILLEntryCode": "68.47",
+              "ILLReferences": [
+                "04201004200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Mary has chosen the right thing and it will not be taken away from her’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ κύριός μου ἀφαιρεῖται τὴν οἰκονομίαν ἀπ᾽ ἐμοῦ",
+              "ILLLemma": "ἀφαιρέω",
+              "ILLEntryCode": "68.47",
+              "ILLReferences": [
+                "04201600300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my master will take away from me my job as overseer’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀφελεῖ ὁ θεὸς τὸ μέρος αὐτοῦ ἀπὸ τοῦ ξύλου τῆς ζωῆς καὶ ἐκ τῆς πόλεως τῆς ἁγίας",
+              "ILLLemma": "ἀφαιρέω",
+              "ILLEntryCode": "68.47",
+              "ILLReferences": [
+                "06602201900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘God will take away his share in the tree of life and in the holy city’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000848001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501102700018",
+            "05801000400014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en finir avec",
+                "enlever",
+                "éliminer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-15 10:37:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la cessation d'une situation{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν ἀφέλωμαι τὰς ἁμαρτίας αὐτῶν",
+              "ILLLemma": "ἀφαιρέω",
+              "ILLEntryCode": "13.38",
+              "ILLReferences": [
+                "04501102700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when I take away their sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000848001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000848001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "take up"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "拿起"
+            }
+          ],
+          "Word": "αἱρέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀφαιρέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il serait également possible de classer les significations de ἀποτίθημι[a] et ἀφαιρέω[a] dans le domaine 15 Mouvement linéaire, mais dans un certain nombre de contextes, l'accent ne semble pas être mis principalement sur le mouvement mais sur le retrait d'un endroit particulier. En d'autres termes, l'accent est mis sur l'absence d'un objet à un endroit plutôt que sur le mouvement impliqué dans le retrait."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Il y a sans aucun doute des différences de sens significatives dans cette série en {D:13.38}, mais il n'est pas possible de déterminer les différences distinctives sur la base des contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

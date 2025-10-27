@@ -1,0 +1,136 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0332"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000334000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033055",
+              "Domain": "Bless, Curse",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101407100008",
+            "04402301200016",
+            "04402301400020",
+            "04402302100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jurer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04101407100008}, ἀναθεματίζω  est à bien des égards similaire à {L:ὄμνυμι<SDBG:ὄμνυμι:000000>} ({D:33.463}), mais ἀναθεματίζω désigne spécifiquement une malédiction qui a été invoquée par Pierre si ce qu'il disait n'était pas vrai.",
+              "LastEdited": "2021-03-05 16:54:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "en appeler à la sanction divine si ce qui est dit n'est pas vrai ou si quelqu'un ne mène pas à bien ce qui a été promis{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ ἤρξατο ἀναθεματίζειν καὶ ὀμνύναι",
+              "ILLLemma": "ἀναθεματίζω",
+              "ILLEntryCode": "33.472",
+              "ILLReferences": [
+                "04101407100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then he began to curse and to swear’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἀναθέματι ἀνεθεματίσαμεν ἑαυτοὺς μηδενὸς γεύσασθαι ἕως οὗ ἀποκτείνωμεν τὸν Παῦλον",
+              "ILLLemma": "ἀναθεματίζω",
+              "ILLEntryCode": "33.472",
+              "ILLReferences": [
+                "04402301400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we have cursed ourselves with a curse to taste nothing until we have killed Paul’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000334001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.472",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000334001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίθημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναθεματίζω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que la signification de καταθεματίζω soit un peu plus forte que celle de ἀναθεματίζω, mais cela ne peut être démontré à partir des contextes existants. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

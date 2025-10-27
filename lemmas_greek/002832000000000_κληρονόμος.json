@@ -1,0 +1,221 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2818"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002832000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "κληρονόμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500401300028",
+            "04500401400012",
+            "05600300700012{N:001}",
+            "05800601700018",
+            "05900200500034{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui reçoit",
+                "celui qui entre en possession de",
+                "bénéficiaire",
+                "héritier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:38:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:κληρονομέω<SDBG:κληρονομέω:000000>}[a] \"entrer en possession\", {D:57.131}) celui qui reçoit quelque chose en don"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κληρονόμους τῆς βασιλείας",
+              "ILLLemma": "κληρονόμος",
+              "ILLEntryCode": "57.133",
+              "ILLReferences": [
+                "05900200500034{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those who will receive the kingdom’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002832001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.133",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002103800026",
+            "04101200700024",
+            "04202001400026",
+            "04500801700010",
+            "04500801700012",
+            "04800302900024",
+            "04800400100014",
+            "04800400700022",
+            "05800100200024",
+            "05801100700054"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "héritier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:39:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:κληρονομέω<SDBG:κληρονομέω:000001>}[b] \"hériter\", {D:57.138}) la personne qui hérite des biens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὗτός ἐστιν ὁ κληρονόμος",
+              "ILLLemma": "κληρονόμος",
+              "ILLEntryCode": "57.139",
+              "ILLReferences": [
+                "04101200700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is the heir to the property’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002832001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.139",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κληρόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            }
+          ],
+          "Lemma": "κληρονόμος"
+        }
+      ],
+      "BaseFormID": "002832001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κληρονόμος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

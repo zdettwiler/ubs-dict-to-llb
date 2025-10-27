@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0475"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000475000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500202500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'opposer",
+                "être hostile envers",
+                "faire preuve d'hostilité",
+                "être contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-18 10:18:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'opposer à quelqu'un, ne constituant pas uniquement une disposition psychologique mais aussi le comportement qui va avec{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "ἀντιδιατίθεμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν πραΰτητι παιδεύοντα τοὺς ἀντιδιατιθεμένους",
+              "ILLLemma": "ἀντιδιατίθημι",
+              "ILLEntryCode": "39.1",
+              "ILLReferences": [
+                "05500202500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘with gentleness correcting those who oppose him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000475001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000475001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίθημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντιδιατίθημι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il existe probablement certaines distinctions importantes de signification dans les différents verbes énumérés au point {D:39.1}, mais sur la base de l'usage du NT, il n'est pas possible de déterminer précisément quelles peuvent être ces distinctions. "
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀντιδιατίθεμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

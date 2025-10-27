@@ -1,0 +1,468 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5343"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005233000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔφυγον"
+          ],
+          "Form": "aor.",
+          "Lemma": "φεύγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "φυγεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "φεύγω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201300044",
+            "04000803300008",
+            "04001002300018",
+            "04002401600012",
+            "04002605600034",
+            "04100501400010",
+            "04101301400040",
+            "04101405000008",
+            "04101405200014",
+            "04101600800006",
+            "04200803400014",
+            "04202102100012",
+            "04301000500014",
+            "04301001200044",
+            "04400702900002",
+            "04402703000010",
+            "04601001400008",
+            "05900400700020",
+            "06600900600040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fuir, échaper, fuite"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-16 16:18:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "bouger rapidement d'un point ou territoire afin d'éviter un danger ou une difficulté présumée. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τότε οἱ ἐν τῇ Ἰουδαίᾳ φευγέτωσαν εἰς τὰ ὄρη",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "15.61",
+              "ILLReferences": [
+                "04002401600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then those who are in Judea must run away to the hills’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005233001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021004",
+              "Domain": "Become Safe, Free from Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300700040",
+            "04002303300010",
+            "04200300700028",
+            "05801103400008",
+            "06601200600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "échapper",
+                "éviter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-21 08:38:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "se mettre à l'abri du danger en l'évitant ou en s'enfuyant{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πῶς φύγητε ἀπὸ τῆς κρίσεως τῆς γεέννης;",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "21.14",
+              "ILLReferences": [
+                "04002303300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how can you escape being condemned to Gehenna?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔφυγον στόματα μαχαίρης",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "21.14",
+              "ILLReferences": [
+                "05801103400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they escaped being killed’ (literally ‘they escaped the mouths of the sword’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005233001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601602000008",
+            "06602001100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rapidement cesser de, vite disparaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de φεύγω dans {S:06601602000008}, voir {D:24.6}.",
+              "LastEdited": "2022-02-09 12:50:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "rapidement cesser d'exister "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ πᾶσα νῆσος ἔφυγεν",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "13.95",
+              "ILLReferences": [
+                "06601602000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and every island quickly disappeared’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005233001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600601800002",
+            "05400601100014",
+            "05500202200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "éviter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-16 16:23:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens au figuré élargi de {L:φεύγω<SDBG:φεύγω:000000>}[a] \"fuir\", {D:15.61}) éviter de faire quelque chose, dans le but évident d'essayer d'éviter un danger"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φεύγετε τὴν πορνείαν",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "13.161",
+              "ILLReferences": [
+                "04600601800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘avoid immoral sexual behavior’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὰς δὲ νεωτερικὰς ἐπιθυμίας φεῦγε",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "13.161",
+              "ILLReferences": [
+                "05500202200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘avoid the evil desires of youth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005233001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.161",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601602000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "disparaître, devenir invisible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de φεύγω dans {S:06601602000008}, voir {D:13.95}.",
+              "LastEdited": "2022-02-09 12:51:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens figuré au élargi de {L:φεύγω<SDBG:φεύγω:000000>}[a] \"fuir\", {D:15.61}) rapidement disparaïtre de vue."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ πᾶσα νῆσος ἔφυγεν",
+              "ILLLemma": "φεύγω",
+              "ILLEntryCode": "24.6",
+              "ILLReferences": [
+                "06601602000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and every island suddenly disappeared’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005233001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005233001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀποφεύγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαφεύγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκφεύγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καταφεύγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "φυγή"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φεύγω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

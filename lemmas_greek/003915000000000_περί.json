@@ -1,0 +1,856 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4012"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003915000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "083004",
+              "Domain": "Around, About, Outside",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300400030",
+            "04000801800012",
+            "04001800600038",
+            "04100100600022",
+            "04100300800026",
+            "04100303200006",
+            "04100303400008",
+            "04100401000018",
+            "04100901400018",
+            "04100904200042",
+            "04201300800032",
+            "04201700200014",
+            "04202204900008",
+            "04402200600036",
+            "04402800700008",
+            "06500100700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "autour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-09 13:16:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "une position ou une serie de positions autour d'un territoire, mais sans nécessairement impliquer un encerclement complet. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ζώνην δερματίνην περὶ τὴν ὀσφὺν αὐτοῦ",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "83.18",
+              "ILLReferences": [
+                "04000300400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a leather belt around his waist’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Σόδομα καὶ Γόμορρα καὶ αἱ περὶ αὐτὰς πόλεις",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "83.18",
+              "ILLReferences": [
+                "06500100700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Sodom and Gomorrah and the towns around them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "083",
+              "Domain": "Positions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "83.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090006",
+              "Domain": "Content",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200800020",
+            "04001100700020",
+            "04001101000006",
+            "04001500700008",
+            "04002002400012",
+            "04002104500026",
+            "04002201600056",
+            "04002204200010",
+            "04002602400018",
+            "04100103000022",
+            "04100401900026",
+            "04100501600022",
+            "04100700600016",
+            "04100702500010",
+            "04100803000014",
+            "04101001000016",
+            "04101004100014",
+            "04101201400028",
+            "04101402100020",
+            "04200100100012",
+            "04200100400006",
+            "04200201700008",
+            "04200201700020",
+            "04200201800012",
+            "04200203300026",
+            "04200203800022",
+            "04200700300006",
+            "04200701800014",
+            "04200702400022",
+            "04200702700006",
+            "04202300800040",
+            "04202401400012",
+            "04300100700014",
+            "04300100800018",
+            "04300101500006",
+            "04300102200028",
+            "04300104700022",
+            "04300202100008",
+            "04300202500018",
+            "04300503100008",
+            "04300503200010",
+            "04300503200032",
+            "04300503600052",
+            "04300503700016",
+            "04300503900034",
+            "04300504600016",
+            "04300604100010",
+            "04300606100018",
+            "04300700700026",
+            "04300701200006",
+            "04300701300010",
+            "04300701700018",
+            "04300703200014",
+            "04300703900008",
+            "04300801300014",
+            "04300801400018",
+            "04300801800010",
+            "04300801800018",
+            "04300901700018",
+            "04300901800012",
+            "04300902100042",
+            "04301001300016",
+            "04301002500046",
+            "04301101300010",
+            "04301101300026",
+            "04301101900030",
+            "04301204100022",
+            "04301301800004",
+            "04301302200014",
+            "04301302400020",
+            "04301502600046",
+            "04301601900022",
+            "04301602500032",
+            "04301801900014",
+            "04301801900024",
+            "04301802300016",
+            "04301803400024",
+            "04302102400014",
+            "04400100100012",
+            "04400100300042",
+            "04400101600032",
+            "04400202900018",
+            "04400203100006",
+            "04400801200014",
+            "04400803400020",
+            "04400803400032",
+            "04400803400038",
+            "04400901300016",
+            "04401001900010",
+            "04401102200028",
+            "04401302900012",
+            "04401500600018",
+            "04401703200026",
+            "04401801500010",
+            "04401802500034",
+            "04401904000024",
+            "04402201000038",
+            "04402400800012",
+            "04402401300010",
+            "04402600200002",
+            "04402600700028",
+            "04402602600006",
+            "04500100300002",
+            "04501401200010",
+            "04600800400002",
+            "04601600100002",
+            "04900602200022",
+            "05000102700036",
+            "05000201900030",
+            "05000202000016",
+            "05100400800022",
+            "05100401000024",
+            "05200100200010",
+            "05200300900016",
+            "05200502500008",
+            "05300101100012",
+            "05500100300032",
+            "05600200800024",
+            "05800200500018",
+            "05800400400008",
+            "05800400800016",
+            "05800501100002",
+            "05800701400026",
+            "05800900500018",
+            "05801000700018",
+            "05801100700008",
+            "05801102200008",
+            "05801102200024",
+            "05801103200022",
+            "06000101000002",
+            "06000101000018",
+            "06200202600008",
+            "06200202700054",
+            "06200500900044",
+            "06200501000062",
+            "06200501600054"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "à propos de, sur, de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-09 13:19:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "(avec le génitif) un marqueur de contenu général, qu'il s'agisse d'un discours ou d'une activité mentale{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐθὺς λέγουσιν αὐτῷ περὶ αὐτῆς",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "90.24",
+              "ILLReferences": [
+                "04100103000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘immediately they spoke to him about her’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "γνώσεται περὶ τῆς διδαχῆς",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "90.24",
+              "ILLReferences": [
+                "04300701700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will know concerning the teaching’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002000300006",
+            "04002000500014",
+            "04002000600002",
+            "04002000900008",
+            "04002704600002",
+            "04100604800028",
+            "04401000300012",
+            "04401000900032",
+            "04402200600018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vers, sur, à peu près"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-09 13:23:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marquer de point temporel qui est approximativement simultané à un autre point temporel "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περὶ μεσημβρίαν ἐξαίφνης ἐκ τοῦ οὐρανοῦ περιαστράψαι φῶς ἱκανὸν περὶ ἐμέ",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "67.35",
+              "ILLReferences": [
+                "04402200600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘about midday a bright light suddenly flashed from the sky around me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200301900018",
+            "04200301900034",
+            "04201903700048",
+            "04202400400014",
+            "04300802600006",
+            "04301003300010",
+            "04301003300024",
+            "04600100400012",
+            "05200300900016",
+            "06200202600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pour, à cause de, parce que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On peut également interpréter περί dans {S:04201903700048} comme étant principalement une question de spécification (voir {D:89.6}). Comme dans un certain nombre d'instances de ce domaine, les marqueurs peuvent avoir plus d'une fonction sémantique.",
+              "LastEdited": "2021-12-10 15:03:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur de cause ou raison en tant qu'un élément implicite de discours"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αἰνεῖν τὸν θεὸν φωνῇ μεγάλῃ περὶ πασῶν ὧν εἶδον δυνάμεων",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "89.36",
+              "ILLReferences": [
+                "04201903700048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to praise God with loud voices because of all the miracles they saw’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090009",
+              "Domain": "Benefaction",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301200600012",
+            "04301602600038",
+            "04301700900004",
+            "04301700900012",
+            "04301700900022",
+            "04400801500008",
+            "04402600100018",
+            "04500800300046",
+            "05200502500008",
+            "05300300100010",
+            "05700101000006",
+            "05800500300012",
+            "05801002600026",
+            "05801104000006",
+            "05801301800004",
+            "06000301800010",
+            "06200200200010",
+            "06200401000046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pour, en faveur de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction strictement littérale de cette expression dans {S:06000301800010} pourrait être extrêmement trompeuse dans certaines langues, car elle impliquerait que la souffrance du Christ a, d'une manière ou d'une autre, profité ou augmenté les péchés. C'est pourquoi il est nécessaire, dans un certain nombre de langues, de traduire par \"parce que le Christ a souffert une fois pour toutes à cause des hommes qui avaient péché\". Notez une utilisation similaire de {L:ὑπέρ<SDBG:ὑπέρ:000000>} dans {S:04800100400008}. (voir {D:90.36}).",
+              "LastEdited": "2021-12-10 15:04:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "(avec le génitif) un marqueur d'événements qui sont indirectement impliqués dans une activité bénéfique. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι καὶ Χριστὸς ἅπαξ περὶ ἁμαρτιῶν ἔπαθεν",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "90.39",
+              "ILLReferences": [
+                "06000301800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because Christ once for all suffered on behalf of sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089020",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101600800048",
+            "04401301300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avec, dans la companie de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Notez que οἱ περὶ Παῦλον  ne veut pas dire \"ceux qui étaient avec Paul\", mais plutôt Paul et ceux qui était avec lui. ",
+              "LastEdited": "2021-12-10 15:05:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur d'association, impliquant "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ περὶ Παῦλον ἦλθον εἰς Πέργην τῆς Παμφυλίας",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "89.110",
+              "ILLReferences": [
+                "04401301300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Paul and those with him went to Perga of Pamphylia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.110",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089004",
+              "Domain": "Specification",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602800004",
+            "04001203600026",
+            "04001601100012",
+            "04001701300012",
+            "04001801900028",
+            "04001901700016",
+            "04002203100002",
+            "04002403600002",
+            "04100104400032",
+            "04100502700004",
+            "04101202600002",
+            "04101303200002",
+            "04200202700052",
+            "04200301500024",
+            "04200401000016",
+            "04200401400040",
+            "04200403700008",
+            "04200501400030",
+            "04200501500012",
+            "04200701700020",
+            "04200900900022",
+            "04200901100024",
+            "04200904500040",
+            "04201004000010",
+            "04201004100024",
+            "04201105300030",
+            "04201202600014",
+            "04201300100020",
+            "04201600200018",
+            "04202100500008",
+            "04202203700040",
+            "04202401900020",
+            "04202402700034",
+            "04202404400064",
+            "04300302500020",
+            "04300700700026",
+            "04300804600012",
+            "04301004100038",
+            "04301204100022",
+            "04301502200030",
+            "04301600800014",
+            "04301600800020",
+            "04301600800026",
+            "04301600900002",
+            "04301601000002",
+            "04301601100002",
+            "04301902400020",
+            "04400502400032",
+            "04400705200026",
+            "04401500200064",
+            "04401900800028",
+            "04401902300020",
+            "04401902500010",
+            "04401904000012",
+            "04401904000036",
+            "04402102100006",
+            "04402102400040",
+            "04402102500002",
+            "04402201800036",
+            "04402300600052",
+            "04402301100030",
+            "04402301500040",
+            "04402302000046",
+            "04402302900008",
+            "04402401000044",
+            "04402402100004",
+            "04402402100024",
+            "04402402200018",
+            "04402402400042",
+            "04402402500008",
+            "04402500900036",
+            "04402501500002",
+            "04402501600050",
+            "04402501800002",
+            "04402501900008",
+            "04402501900024",
+            "04402502000010",
+            "04402502000032",
+            "04402502400030",
+            "04402502600002",
+            "04402600200002",
+            "04402600700028",
+            "04402801500012",
+            "04402802100018",
+            "04402802100048",
+            "04402802200016",
+            "04402802300044",
+            "04402803100018",
+            "04500100800020",
+            "04501401200010",
+            "04501501400016",
+            "04501502100014",
+            "04600100400012",
+            "04600101100008",
+            "04600700100002",
+            "04600702500002",
+            "04600703700030",
+            "04600800100002",
+            "04601200100002",
+            "04601600100002",
+            "04601601200002",
+            "04700900100002",
+            "04701000800014",
+            "05000202300020",
+            "05200100200010",
+            "05200300900016",
+            "05200500100002",
+            "05200502500008",
+            "05300100300012",
+            "05300101100012",
+            "05300300100010",
+            "05500100300032",
+            "05500201800004",
+            "05500300800040",
+            "05600200700002",
+            "05600300800010",
+            "05700101000006",
+            "05800200500018",
+            "05800400800016",
+            "05800500300028",
+            "05800501100002",
+            "05800600900006",
+            "05800701400026",
+            "05801000600006",
+            "05801000800020",
+            "05801001800014",
+            "05801100700008",
+            "05801102000006",
+            "05801301100014",
+            "06200100100038",
+            "06400100200004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en relation à, en ce qui concerne, concernant, à propos de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-09 13:24:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marquer d'une relation, usuellement impliquant contenu ou sujet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναβαίνειν ... εἰς Ἰερουσαλὴμ περὶ τοῦ ζητήματος τούτου",
+              "ILLLemma": "περί",
+              "ILLEntryCode": "89.6",
+              "ILLReferences": [
+                "04401500200064"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘go up ... to Jerusalem in relation to this question’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003915001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "prep. (with gen. or acc.)"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003915001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πέριξ"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "περί",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

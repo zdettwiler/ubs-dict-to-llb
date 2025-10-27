@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0767"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000763000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄσημος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087004",
+              "Domain": "Low Status or Rank [including persons of low status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402103900028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bas",
+                "négligeable",
+                "inférieur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, cependant, il serait important d'éviter la double négation dans {S:04402103900028} (malgré l'efficacité des litotes en grec) en traduisant \" un citoyen d'une ville importante \".",
+              "LastEdited": "2021-03-26 10:07:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être obscur ou négligeable, impliquant probablement un manque de filiation noble"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ταρσεὺς τῆς Κιλικίας, οὐκ ἀσήμου πόλεως πολίτης",
+              "ILLLemma": "ἄσημος",
+              "ILLEntryCode": "87.59",
+              "ILLReferences": [
+                "04402103900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a person of Tarsus in Cilicia, a citizen of a not insignificant city’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000763001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "σημαίνω"
+            }
+          ],
+          "Lemma": "ἄσημος"
+        }
+      ],
+      "BaseFormID": "000763001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄσημος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

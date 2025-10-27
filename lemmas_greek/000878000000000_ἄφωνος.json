@@ -1,0 +1,202 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0880"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000878000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄφωνος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400803200044",
+            "04601200200020",
+            "06100201600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "muet",
+                "silencieux",
+                "incapable de parler",
+                "incapable de s'exprimer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 09:26:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pouvoir parler ou s'exprimer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑποζύγιον ἄφωνον",
+              "ILLLemma": "ἄφωνος",
+              "ILLEntryCode": "33.106",
+              "ILLReferences": [
+                "06100201600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a mute beast of burden’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000878001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601401000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dénué de sens",
+                "insensé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Plutôt que d'utiliser une expression doublement négative pour rendre cette phrase dans {S:04601401000022}, il peut être préférable, dans de nombreuses langues, d'utiliser une expression positive, par exemple, \"pourtant tout peut être compris\" ou \"pourtant tout a un sens\".",
+              "LastEdited": "2021-03-29 14:57:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas avoir de sens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ οὐδὲν ἄφωνον",
+              "ILLLemma": "ἄφωνος",
+              "ILLEntryCode": "33.135",
+              "ILLReferences": [
+                "04601401000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘yet not one is without meaning’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000878001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.135",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φωνέω"
+            }
+          ],
+          "Lemma": "ἄφωνος"
+        }
+      ],
+      "BaseFormID": "000878001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄφωνος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

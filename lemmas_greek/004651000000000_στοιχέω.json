@@ -1,0 +1,185 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4748"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004651000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041001",
+              "Domain": "Behavior, Conduct",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402102400050",
+            "04800502500012",
+            "04800601600012",
+            "05000301600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vivre, se comporter en accord avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être utile de reformuler les liens exprimés par la référence à \"l'Esprit\", et on peut donc traduire cette phrase dans {S:04800502500012} par \"puisque l'Esprit nous a donné la vie, nous devons aussi le laisser contrôler nos vies\".",
+              "LastEdited": "2022-01-25 12:13:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre en conformité avec un standard présumé ou un ensemble de coutumes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ζῶμεν πνεύματι, πνεύματι καὶ στοιχῶμεν",
+              "ILLLemma": "στοιχέω",
+              "ILLEntryCode": "41.12",
+              "ILLReferences": [
+                "04800502500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if we live because of the Spirit, we should conduct ourselves in accordance with the Spirit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004651001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "στοιχέω τοῖς ἴχνεσιν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041004",
+              "Domain": "Imitate Behavior",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500401200024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "imiter, faire comme un autre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-20 10:02:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: suivre les traces) se comporter de la même manière qu'un autre "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλὰ καὶ τοῖς στοιχοῦσιν τοῖς ἴχνεσιν τῆς ... πίστεως",
+              "ILLLemma": "στοιχέω",
+              "ILLEntryCode": "41.47",
+              "ILLReferences": [
+                "04500401200024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but also because they live the same life of ... faith’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004651001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004651001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στοιχεῖα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συστοιχέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στοιχέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

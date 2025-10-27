@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003456000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "νόσημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300500300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "malade",
+                "maladie",
+                "maladie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve que comme variante de lecture : ὑγιὴς ἐγίνετο οἵῳ δήποτ οὖν κατείχετο νοσήματι 'a été guéri de la maladie qu'il avait' {S:04300500300018}. (appareil).",
+              "LastEdited": "2021-09-27 18:16:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'état d'être malade"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑγιὴς ἐγίνετο οἵῳ δήποτ᾽ οὖν κατείχετο νοσήματι",
+              "ILLLemma": "νόσημα",
+              "ILLEntryCode": "23.155",
+              "ILLReferences": [
+                "04300500400000"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘was healed from whatever disease he had’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "003456001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.155",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003456001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νοσέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νόσημα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

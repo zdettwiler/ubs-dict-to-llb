@@ -1,0 +1,161 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0312"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000314000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναγγελῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀναγγέλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνήγγειλα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναγγέλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναγγεῖλαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀναγγέλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνηγγέλην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἀναγγέλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300402500030",
+            "04300501500010",
+            "04301601300054",
+            "04301601400020",
+            "04301601500034",
+            "04401402700014",
+            "04401500400030",
+            "04401901800016",
+            "04402002000016",
+            "04402002700012",
+            "04501502100012",
+            "04700700700034",
+            "06000101200024",
+            "06200100500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "annoncer",
+                "raconter",
+                "dire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-01 15:48:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "fournir une information, d'une façon probablement très détaillée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνήγγειλάν τε ὅσα ὁ θεὸς ἐποίησεν μετ᾽ αὐτῶν",
+              "ILLLemma": "ἀναγγέλλω",
+              "ILLEntryCode": "33.197",
+              "ILLReferences": [
+                "04401500400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and they told all that God had done with them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000314001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.197",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000314001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγγέλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναγγέλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

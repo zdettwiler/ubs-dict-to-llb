@@ -1,0 +1,650 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0746"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000742000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἀρχή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068001",
+              "Domain": "Commencer, Démarrer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002400800008",
+            "04100100100002",
+            "04101300800032",
+            "04300201100006",
+            "04300802500024",
+            "05100101800024",
+            "05800301400016",
+            "05800600100010",
+            "06200202400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "débuter",
+                "commencer",
+                "commencement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il serait également possible de traiter ἀρχή dans {S:04100100100002} comme indiquant une séquence (Domaine 61), de sorte que le contenu du verset 1 pourrait être considéré comme une sorte de titre pour la section suivante. Il semble bien meilleur, cependant, de considérer ἀρχή dans {S:04100100100002} comme étant étroitement lié à ce qui suit immédiatement au verset 2, de sorte que l'on peut traduire 'la bonne nouvelle de Jésus-Christ le Fils de Dieu a commencé comme le prophète Ésaïe l'avait écrit...'. ",
+              "LastEdited": "2021-03-26 09:44:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "initier une action, un processus ou une existence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀρχὴ τοῦ εὐαγγελίου Ἰησοῦ Χριστοῦ",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "68.1",
+              "ILLReferences": [
+                "04100100100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the beginning of the good news about Jesus Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067003",
+              "Domain": "A Point of Time with Reference to Duration of Time: Beginning, End",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001900400022",
+            "04001900800032",
+            "04002402100020",
+            "04101000600006",
+            "04101301900024",
+            "04300100100004",
+            "04300100200008",
+            "04300606400024",
+            "04300804400040",
+            "04301502700014",
+            "04301600400042",
+            "04401101500038",
+            "04402600400022",
+            "05000401500016",
+            "05800101000008",
+            "05800200300016",
+            "05800301400016",
+            "05800700300010",
+            "06100300400040",
+            "06200100100008",
+            "06200200700026",
+            "06200201300016",
+            "06200201400030",
+            "06200202400030",
+            "06200300800022",
+            "06200301100018",
+            "06300100500032",
+            "06300100600038",
+            "06602100600026",
+            "06602201300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commencement",
+                "commencer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-29 10:10:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "un moment au début d'une durée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐν ἀρχῇ ἦν ὁ λόγος",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "67.65",
+              "ILLReferences": [
+                "04300100100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the beginning was the Word’ or ‘before the world was created, the Word (already) existed’ or ‘at a time in the past when there was nothing ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600301400040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cause première",
+                "origine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre ἀρχή dans {S:06600301400040} comme signifiant \" chef \" (voir {D:37.56}).",
+              "LastEdited": "2021-03-26 09:45:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui ou ce qui constitue une cause initiale"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ ἀρχὴ τῆς κτίσεως τοῦ θεοῦ",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "89.16",
+              "ILLReferences": [
+                "06600301400040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the origin of what God has created’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500100600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "domaine de compétence",
+                "limite d'autorité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-04 14:23:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "le domaine de compétence ou d'autorité propre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀγγέλους τε τοὺς μὴ τηρήσαντας τὴν ἑαυτῶν ἀρχὴν",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "37.55",
+              "ILLReferences": [
+                "06500100600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the angels who did not stay within the sphere of their rule’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201201100020",
+            "04202002000034",
+            "04500803800022",
+            "04601502400030",
+            "04900102100006",
+            "05600300100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dirigeant",
+                "gouverneur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-27 14:39:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἄρχω<SDBG:ἄρχω:000000>} \"diriger\", {D:37.54}) celui qui dirige ou gouverne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν δὲ εἰσφέρωσιν ὑμᾶς ἐπὶ ... τὰς ἀρχὰς ... μὴ μεριμνήσητε",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "37.56",
+              "ILLReferences": [
+                "04201201100020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they bring you (to be tried) before ... the rulers ... do not be worried’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.56",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "012002",
+              "Domain": "Supernatural Powers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500803800022",
+            "04900102100006",
+            "04900301000010",
+            "04900601200028",
+            "05100101600048",
+            "05100201000022",
+            "05100201500006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puissance",
+                "autorité",
+                "seigneurie",
+                "chef",
+                "force mauvaise"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains chercheurs ont cru qu'il était possible de reconstituer, au moins en partie, la hiérarchie représentée par ces diverses forces et puissances surnaturelles, en se fondant sur le système néoplatonicien de neuf puissances de ce genre, disposées en trois ordres de trois chacune. La terminologie et l'usage du NT ne se prêtent cependant pas à une telle classification, et il est difficile, voire impossible, de déterminer quelles sont les différences significatives entre ces forces et pouvoirs surnaturels.| Dans le cas d'{S:04900102100006}, certains spécialistes appliquent les termes en question à la fois à la sphère surnaturelle et à la sphère humaine, soulignant ainsi la totalité de la domination du Christ.|Dans la plupart des cas, les traducteurs se sont efforcés de rendre les différents termes de manière quelque peu différente, par exemple, ἐξουσία comme 'autorité' ; δύναμις comme 'pouvoir' ; κυριότης comme 'chef' ; et des phrases telles que τὰ πνευματικὰ τῆς πονηρίας ἐν τοῖς ἐπουρανίοις comme 'forces spirituelles méchantes dans le monde céleste'. Dans un certain nombre de langues, cependant, il n'y a tout simplement pas assez de termes pour désigner les divers types de pouvoirs, d'autorités et de forces qui pourraient être employés pour parler de ces puissances impersonnelles surnaturelles. En conséquence, certains traducteurs ont simplement utilisé une expression telle que \"toutes sortes de pouvoirs surnaturels\". Lorsqu'il est possible de faire certaines distinctions lexicales entre les termes et les phrases, il faut bien sûr le faire, mais dans un certain nombre de contextes, cela peut être impossible, et par conséquent, une explication dans une note annexe peut être nécessaire pour que le lecteur comprenne de manière satisfaisante l'intention des passages en question.| Dans certains cas, une certaine mesure de sens peut être obtenue par des expressions quelque peu paraphrastiques. Par exemple, Éphésiens 2:2 est rendu dans certaines langues par \"en ce temps-là, vous viviez de la manière dont l'esprit qui gouverne ce monde vous dictait de vivre. C'est ainsi que celui qui domine le pouvoir dans l'espace vous a ordonné de vivre. C'est ce même esprit qui commande maintenant aux gens qui désobéissent à Dieu\".",
+              "LastEdited": "2021-03-26 09:49:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(désignation pour des forces et des puissances surnaturelles) une puissance surnaturelle qui joue un rôle particulier dans la conduite de la destinée et les activités des êtres humains"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔστιν ἡμῖν ἡ πάλη ... πρὸς τὰς ἀρχάς, πρὸς τὰς ἐξουσίας, πρὸς τοὺς κοσμοκράτορας τοῦ σκότους τούτου, πρὸς τὰ πνευματικὰ τῆς πονηρίας ἐν τοῖς ἐπουρανίοις",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "12.44",
+              "ILLReferences": [
+                "04900601200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we are fighting against the rulers, authorities, the cosmic powers of this dark age, against the wicked spiritual forces in the heavenly world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "012",
+              "Domain": "Êtres et pouvoirs surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "12.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058003",
+              "Domain": "Basic Principles or Features Defining the Nature of Something",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100200012",
+            "05800501200038",
+            "05800600100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aspect élémentaire",
+                "vérité première"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comparez également l'occurrence de ἀρχή[g] dans {S:05800501200038}, où elle sert à renforcer le sens de στοιχεῖα (voir {D:58.19}).",
+              "LastEdited": "2021-03-26 09:50:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "les aspects élémentaires et préliminaires qui définissent la nature d'une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀφέντες τὸν τῆς ἀρχῆς τοῦ Χριστοῦ λόγον",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "58.20",
+              "ILLReferences": [
+                "05800600100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘leaving the message concerning the elementary aspects of Christ’ or ‘... the simple truths about Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079023",
+              "Domain": "Shapes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401001100028",
+            "04401100500038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-05 06:57:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "le coin d'une chose qui a deux dimensions, comme une morceau de tissu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀθόνην μεγάλην τέσσαρσιν ἀρχαῖς καθιέμενον",
+              "ILLLemma": "ἀρχή",
+              "ILLEntryCode": "79.106",
+              "ILLReferences": [
+                "04401001100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a large sheet being lowered by its four corners’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000742001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000742001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄρχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρχή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

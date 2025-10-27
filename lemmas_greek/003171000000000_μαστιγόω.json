@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3146"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003171000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019001",
+              "Domain": "Hit, Strike",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001001700032",
+            "04002001900020",
+            "04002303400042",
+            "04101003400016",
+            "04201803300004",
+            "04301900100018",
+            "05801200600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fouetter",
+                "frapper à coup de fouet",
+                "donner le fouet",
+                "flageller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-31 10:48:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "frapper durement avec un fouet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔλαβεν ὁ Πιλᾶτος τὸν Ἰησοῦν καὶ ἐμαστίγωσεν",
+              "ILLLemma": "μαστιγόω",
+              "ILLEntryCode": "19.9",
+              "ILLReferences": [
+                "04301900100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Pilate took Jesus and had him whipped’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003171001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "038001",
+              "Domain": "Punish",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801200600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "châtier",
+                "corriger sévèrement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-22 13:48:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "châtier avec sévérité, impliquant des coups de fouet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται",
+              "ILLLemma": "μαστιγόω",
+              "ILLEntryCode": "38.11",
+              "ILLReferences": [
+                "05801200600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he punishes every son whom he receives’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003171001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "038",
+              "Domain": "Punish, Reward",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "38.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003171001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μαστίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μάστιξ"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μαστιγόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

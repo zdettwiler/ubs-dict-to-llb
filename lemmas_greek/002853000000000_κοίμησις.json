@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2838"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002853000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "κοίμησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301101300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dormir, s'endormir, sommeil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, le sommeil est exprimé par une expression idiomatique, telle que \"son âme s'était égarée\" ou \"ses yeux avaient disparu\". Bien qu'une expression telle que \" son âme s'était égarée \" puisse sembler dans certaines langues avoir des implications théologiques trompeuses, elle ne signifie en fait que \" dormir \".|Dans {S:04301101300030}, κοίμησις est combiné à {L:ὕπνος<SDBG:ὕπνος:000000>}, apparemment pour souligner le fait que le sommeil était un sommeil ordinaire ou naturel.",
+              "LastEdited": "2022-03-08 07:43:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "état de sommeil "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδοξαν ὅτι περὶ τῆς κοιμήσεως τοῦ ὕπνου λέγει",
+              "ILLLemma": "κοίμησις",
+              "ILLEntryCode": "23.66",
+              "ILLReferences": [
+                "04301101300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they thought he meant natural sleep’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002853001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002853001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κεῖμαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κοίμησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

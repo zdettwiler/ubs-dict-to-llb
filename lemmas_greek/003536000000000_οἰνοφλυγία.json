@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3632"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003536000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "οἰνοφλυγία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088037",
+              "Domain": "L'ivresse",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06000400300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ivresse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-19 13:26:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "ivresse, impliquant la consommation d'une grande quantité de vin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πεπορευμένους ἐν ἀσελγείαις, ἐπιθυμίαις, οἰνοφλυγίαις",
+              "ILLLemma": "οἰνοφλυγία",
+              "ILLEntryCode": "88.284",
+              "ILLReferences": [
+                "06000400300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your lives were spent in licentiousness, lust, drunkenness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003536001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.284",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οἶνος"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "overflow"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "滿溢"
+                }
+              ],
+              "Word": "φλύω"
+            }
+          ],
+          "Lemma": "οἰνοφλυγία"
+        }
+      ],
+      "BaseFormID": "003536001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οἰνοφλυγία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

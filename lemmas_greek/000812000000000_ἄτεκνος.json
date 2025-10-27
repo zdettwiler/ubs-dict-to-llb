@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0815"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000812000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄτεκνος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202002800028",
+            "04202002900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans enfant",
+                "ne pas avoir d'enfants"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-11 09:40:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas avoir de progéniture"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐάν τινος ἀδελφὸς ἀποθάνῃ ἔχων γυναῖκα, καὶ οὗτος ἄτεκνος ᾖ",
+              "ILLLemma": "ἄτεκνος",
+              "ILLEntryCode": "10.41",
+              "ILLReferences": [
+                "04202002800028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if a man' brother dies having a wife but no children’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000812001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τίκτω"
+            }
+          ],
+          "Lemma": "ἄτεκνος"
+        }
+      ],
+      "BaseFormID": "000812001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄτεκνος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4308"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004207000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προϊδών"
+          ],
+          "Form": "aor.ptc.",
+          "Lemma": "προοράω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400202500012",
+            "04402102900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "voir au préalable, avoir vu préalablement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, un adverbe tel que \"précédemment\" doit être remplacé par une expression, telle que \"avant que cela n'arrive\", si bien que l'on pourrait traduire l'expression de {S:04402102900006} par \"car ils avaient vu Trophime l'Ephésien avant même que cela n'arrive\".",
+              "LastEdited": "2022-01-12 08:42:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir vu quelque chose ou quelqu'un préviament à un événement en question "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἦσαν γὰρ προεωρακότες Τρόφιμον τὸν Ἐφέσιον",
+              "ILLLemma": "προοράω",
+              "ILLEntryCode": "24.5",
+              "ILLReferences": [
+                "04402102900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for they had previously seen Trophimus the Ephesian’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004207001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400203100002{N:001}",
+            "04800300800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "savoir à l'avance, savoir de première main, avoir dejà la connaissance de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-13 15:01:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "connaître préalablement quelque chose en réference à un moment dans le temps, par exemple, savoir sur un événement avant qu'il arrive\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προϊδὼν ἐλάλησεν περὶ τῆς ἀναστάσεως τοῦ Χριστοῦ",
+              "ILLLemma": "προοράω",
+              "ILLEntryCode": "28.6",
+              "ILLReferences": [
+                "04400203100002{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘knowing ahead of time, he spoke about the resurrection of the Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004207001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004207001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁράω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "προοράω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

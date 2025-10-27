@@ -1,0 +1,915 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4137"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004040000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059004",
+              "Domain": "Plein, Vide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001304800006",
+            "04002303200006",
+            "04200204000014",
+            "04200300500006",
+            "04300302900060",
+            "04301200300052",
+            "04400200200026",
+            "04400202800010",
+            "04400502800028",
+            "04500102900002",
+            "04501501300012",
+            "04501501400032",
+            "04700700400022",
+            "04900301900022",
+            "04900401000026",
+            "04900501800020",
+            "05000101100002",
+            "05100100900034",
+            "05500100400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "remplir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:48:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:πλήρης<SDBG:πλήρης:000000>}[a] \"plein\", {D:59.35}) faire qu'une chose soit remplie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἣν ὅτε ἐπληρώθη",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "59.37",
+              "ILLReferences": [
+                "04001304800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when (the net) was full’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἦχος ... ἐπλήρωσεν ὅλον τὸν οἶκον",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "59.37",
+              "ILLReferences": [
+                "04400200200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a sound ... filled the whole house’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059003",
+              "Domain": "All, Any, Each, Every [Totality]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100101500008",
+            "04301501100032",
+            "04301602400036",
+            "04301701300036",
+            "04500800400012",
+            "04501300800030",
+            "04701000600018",
+            "04900102300026",
+            "05000200200002",
+            "05100201000010",
+            "06200100400020",
+            "06600601100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre complet",
+                "compléter l'effectif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 08:27:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose soit pleine ou complète"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα τὸ δικαίωμα τοῦ νόμου πληρωθῇ ἐν ἡμῖν",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "59.33",
+              "ILLReferences": [
+                "04500800400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that the requirements of the Law may be completely met by us’ or ‘so that we may do all that the Law requires’ or ‘... everything the Law requires’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἕως πληρωθῶσιν καὶ οἱ σύνδουλοι αὐτῶν καὶ οἱ ἀδελφοὶ αὐτῶν",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "59.33",
+              "ILLReferences": [
+                "06600601100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘until the number of their fellow servants and fellow believers would be complete’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068003",
+              "Domain": "Complete, Finish, Succeed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200700100004",
+            "04401202500016",
+            "04401302500006",
+            "04401402600032",
+            "04401902100006",
+            "05300101100034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "finir",
+                "achever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-11 07:36:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "terminer une activité après avoir fait tout ce que cela impliqué"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Βαρναβᾶς δὲ καὶ Σαῦλος ὑπέστρεψαν εἰς Ἰερουσαλὴμ πληρώσαντες τὴν διακονίαν",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "68.26",
+              "ILLReferences": [
+                "04401202500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Barnabas and Saul finished their mission and returned to Jerusalem’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035003",
+              "Domain": "Provide For, Support",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000401800012",
+            "05000401900010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pourvoir complétement aux besoins",
+                "fournir pleinement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression \"être entièrement pourvu\" peut être traduite par \"avoir tout ce dont on a besoin\".",
+              "LastEdited": "2021-12-24 11:20:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "pourvoir en fournissant une quantité qui complète totalement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πεπλήρωμαι δεξάμενος παρὰ Ἐπαφροδίτου τὰ παρ᾽ ὑμῶν",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "35.33",
+              "ILLReferences": [
+                "05000401800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have been fully provided for, now that Epaphroditus has brought me your gifts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501501900038",
+            "05100102500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "proclamer",
+                "dire complètement",
+                "proclamer totalement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 14:51:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "relater complètement la teneur d'un message"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πεπληρωκέναι τὸ εὐαγγέλιον τοῦ Χριστοῦ",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "33.199",
+              "ILLReferences": [
+                "04501501900038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have told fully the good news about Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.199",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000501700030",
+            "04800501400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner le véritable sens à",
+                "apporter la vraie signification de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En parlant de \"sens véritable\", il peut être utile dans certaines langues d'utiliser une expression signifiant \"intention réelle\" ou \"but réel\"",
+              "LastEdited": "2021-12-24 11:20:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner le sens véritable ou complet d'une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἦλθον καταλῦσαι ἀλλὰ πληρῶσαι",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "33.144",
+              "ILLReferences": [
+                "04000501700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I did not come to destroy but to give true meaning to’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται, ἐν τῷ· Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "33.144",
+              "ILLReferences": [
+                "04800501400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the whole Law has its true meaning in one expression, Love your neighbor as yourself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.144",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102200012",
+            "04000201500018",
+            "04000201700004",
+            "04000202300018",
+            "04000301500030",
+            "04000401400004",
+            "04000801700004",
+            "04001201700004",
+            "04001303500004",
+            "04002100400010",
+            "04002605400006",
+            "04002605600012",
+            "04002700900004",
+            "04101404900032",
+            "04200102000044",
+            "04200402100016",
+            "04200903100022",
+            "04202201600022",
+            "04202404400038",
+            "04300700800036",
+            "04301203800014",
+            "04301301800028",
+            "04301502500006",
+            "04301701200062",
+            "04301800900004",
+            "04301803200012",
+            "04301902400034",
+            "04301903600014",
+            "04400101600008",
+            "04400301800030",
+            "04401302700046",
+            "05100401700026",
+            "05300101100034",
+            "05900202300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire se réaliser",
+                "faire advenir",
+                "réaliser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 14:45:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que ça se produise, impliquant le fait de réaliser un objectif donné{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τοῦτο δὲ ὅλον γέγονεν ἵνα πληρωθῇ τὸ ῥηθὲν ὑπὸ κυρίου διὰ τοῦ προφήτου",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "13.106",
+              "ILLReferences": [
+                "04000102200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all this happened in order to fulfill what was spoken by the Lord through the prophet’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "πληρόω τὴν καρδίαν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301600600016",
+            "04400500300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire réfléchir",
+                "mettre à cœur",
+                "faire se décider"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-11 07:37:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : jeter dans le cœur) faire qu'une personne pense d'une certaine manière, souvent comme moyen pour inciter à une conduite particulière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ λύπη πεπλήρωκεν ὑμῶν τὴν καρδίαν",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "30.29",
+              "ILLReferences": [
+                "04301600600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘grief has caused you to think as you do’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διὰ τί ἐπλήρωσεν ὁ Σατανᾶς τὴν καρδίαν σου, ψεύσασθαί σε τὸ πνεῦμα τὸ ἅγιον",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "30.29",
+              "ILLReferences": [
+                "04400500300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why did Satan cause you to think as you did so as to lie to the Holy Spirit?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067003",
+              "Domain": "A Point of Time with Reference to Duration of Time: Beginning, End",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102400038",
+            "04400702300006",
+            "04400703000004",
+            "04400902300006",
+            "04402402700006",
+            "06600300200032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "achever",
+                "prendre fin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être difficile de dire qu'une période de temps est \"terminée\". Dans {S:04200102300008}, on peut souvent traduire par \"lorsqu'il a terminé sa période de service\" ou même \"lorsqu'il a terminé son travail\". Dans le cas de {S:04400703000004}, l'expression \"après que quarante ans se soient terminés\" peut être rendue dans certaines langues par \"après que quarante ans se soient écoulés\" ou \"lorsque quarante ans se sont écoulés\".",
+              "LastEdited": "2021-12-24 11:22:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "arriver au terme d'un laps de temps, impliquant l'achèvement d'une raison ou d'un plan présumé{N:002}"
+            }
+          ],
+          "LEXForms": [
+            "πληρόομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Καὶ πληρωθέντων ἐτῶν τεσσεράκοντα",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "67.70",
+              "ILLReferences": [
+                "04400703000004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after forty years were completed’ or ‘... came to an end’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078004",
+              "Domain": "Completely, Enough [Completive Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401305200008",
+            "06300101200052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être complètement",
+                "être entièrement",
+                "être rempli de",
+                "être totalement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-07 13:31:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre un engagement dans une situation ou un état à son plein degré"
+            }
+          ],
+          "LEXForms": [
+            "πληρόομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵ τε μαθηταὶ ἐπληροῦντο χαρᾶς",
+              "ILLLemma": "πληρόω",
+              "ILLEntryCode": "78.46",
+              "ILLReferences": [
+                "04401305200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the disciples were completely joyful’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004040001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004040001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀναπληρόω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνταναπληρόω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀποπληρόω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκπληρόω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκπλήρωσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλήν"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλήρης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πληροφορέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πληροφορία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλήρωμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσαναπληρόω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συμπληρόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πληρόω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "πληρόομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

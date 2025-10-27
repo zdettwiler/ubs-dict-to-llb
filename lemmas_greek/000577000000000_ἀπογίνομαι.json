@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0581"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000577000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπογενόμενος"
+          ],
+          "Form": "aor.ptc.",
+          "Lemma": "ἀπογίνομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06000202400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cesser",
+                "arrêter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans la traduction de cette phrase dans {S:06000202400034} on veuille préserver la forme figurative et traduire par \" mourir au péché \". Pour une autre interprétation de {L:ἀπογίνομαι<SDBG:ἀπογίνομαι:000000>} dans {S:06000202400034}, voir {D:74.27}.",
+              "LastEdited": "2021-06-28 09:42:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἀποθνῄσκω \"mourir\", qui ne figure pas dans le NT) cesser, avec un changement complet et abrupt"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ταῖς ἁμαρτίαις ἀπογενόμενοι",
+              "ILLLemma": "ἀπογίνομαι",
+              "ILLEntryCode": "68.40",
+              "ILLReferences": [
+                "06000202400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having stopped sinning’ or ‘ceased sinning’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000577001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "06000202400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être mort à",
+                "ne pas réagir à",
+                "ne rien à voir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est extrêmement difficile de parler de \"mourir au péché\". Dans certains cas, on peut préserver le sens figuré par une expression telle que \"être comme mort en ce qui concerne le désir de pécher\" ou \"être comme un cadavre en ce qui concerne les tentations de pécher.\"|Pour une autre interprétation de ἀπογίνομαι dans {S:06000202400034}, voir {D:68.40}.",
+              "LastEdited": "2021-06-28 09:43:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἀπογίνομαι \"mourir\", qui ne figure pas dans le NT) être incapable de répondre ou de réagir à aucun élan ou désir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα ταῖς ἁμαρτίαις ἀπογενόμενοι τῇ δικαιοσύνῃ ζήσωμεν",
+              "ILLLemma": "ἀπογίνομαι",
+              "ILLEntryCode": "74.27",
+              "ILLReferences": [
+                "06000202400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that having died to sin we may live to righteousness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000577001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000577001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπογίνομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,358 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4655"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004559000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "σκότος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014007",
+              "Domain": "Darkness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002704500010",
+            "04101503300010",
+            "04200107900008",
+            "04201103500018",
+            "04202205300052",
+            "04202304400016",
+            "04400202000010",
+            "04401301100048",
+            "04600400500036",
+            "04700400600014",
+            "05200500400014",
+            "05200500500028",
+            "06200100600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "obscurité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est impossible de parler de \"ténèbres\" comme d'un agent au sens de {S:04202304400016} l'obscurité a couvert tout le pays. Par conséquent, il faut dire 'dans tout le pays il faisait noir' ou 'il faisait noir sur tout le pays'. Dans certaines langues, l'obscurité peut être caractérisée comme étant une qualité de la nuit, comme par exemple \"c'était comme la nuit\".",
+              "LastEdited": "2022-01-20 13:45:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "des conditions qui proviennent d'une absence partielle ou complète de lumière (voir {D:14.36})\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σκότος ἐγένετο ἐφ᾽ ὅλην τὴν γῆν ἕως ὥρας ἐνάτης",
+              "ILLLemma": "σκότος",
+              "ILLEntryCode": "14.53",
+              "ILLReferences": [
+                "04202304400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘darkness covered the whole country until three o'clock’ (literally ‘... the ninth hour’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004559001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088015",
+              "Domain": "Bad, Evil, Harmful, Damaging",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000401600012",
+            "04000602300042",
+            "04000602300048",
+            "04300301900038",
+            "04402601800014",
+            "04500201900020",
+            "04501301200026",
+            "04600400500036",
+            "04700601400032",
+            "04900500800008",
+            "04900501100018",
+            "04900601200044",
+            "05100101300016",
+            "05200500400014",
+            "06000200900036",
+            "06100201700028",
+            "06200100600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "monde du mal",
+                "royaume du mal",
+                "ténèbres"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:05100101300016} σκότος[b] soit une référence au diable ou à Satan au sens figuré, puisque ἐκ τῆς ἐξουσίας τοῦ σκότους est en relation parallèle avec τὴν βασιλείαν τοῦ υἱοῦ τῆς ἀγάπης αὐτοῦ.",
+              "LastEdited": "2022-01-20 13:46:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:σκότος<SDBG:σκότος:000000>}[a] \"obscurité\", {D:14.53}) le royaume du péché et du mal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἐρρύσατο ἡμᾶς ἐκ τῆς ἐξουσίας τοῦ σκότους",
+              "ILLLemma": "σκότος",
+              "ILLEntryCode": "88.125",
+              "ILLReferences": [
+                "05100101300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he rescued us from the power of darkness’ or ‘... the power of sin’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004559001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.125",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ὁ ζόφος τοῦ σκότους"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001003",
+              "Domain": "Regions Below the Surface of the Earth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101300028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sombres enfers",
+                "ténèbles noires"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-19 09:56:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : l'obscurité des ténèbres) la nature sombre, lugubre de l'enfer comme lieu de châtiment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται",
+              "ILLLemma": "σκότος",
+              "ILLEntryCode": "1.24",
+              "ILLReferences": [
+                "06500101300028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘wandering stars for whom the darkness of hell has been reserved forever’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004559001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὸ σκότος τὸ ἐξώτερον"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001003",
+              "Domain": "Regions Below the Surface of the Earth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801200018",
+            "04002201300032",
+            "04002503000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nuit extérieure",
+                "obscurité du dehors"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, cette expression de {S:04000801200018} doit être rendue par \"ils seront jetés dehors, là où il fait sombre\".",
+              "LastEdited": "2022-01-20 13:46:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : les ténèbres extérieures) endroit ou région à la fois obscure et retirée (vraisemblablement loin de la demeure des justes) servant de demeure aux esprits mauvais et démons"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκβληθήσονται εἰς τὸ σκότος τὸ ἐξώτερον",
+              "ILLLemma": "σκότος",
+              "ILLEntryCode": "1.23",
+              "ILLReferences": [
+                "04000801200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will be thrown into outer darkness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004559001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004559001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκοτίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σκότος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,593 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1831"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001845000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἑξελεύσομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐξέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐξέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξελήλυθα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἐξέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200600032",
+            "04000502600012",
+            "04000802800038",
+            "04000803200014",
+            "04000803400012",
+            "04000902600004",
+            "04000903100006",
+            "04000903200006",
+            "04001001100038",
+            "04001001400024",
+            "04001100700026",
+            "04001100800006",
+            "04001100900006",
+            "04001201400002",
+            "04001204300012",
+            "04001204400018",
+            "04001300100010",
+            "04001300300018",
+            "04001304900016",
+            "04001401400004",
+            "04001501800020",
+            "04001501900010",
+            "04001502100004",
+            "04001502200018",
+            "04001701800014",
+            "04001802800002",
+            "04002000100022",
+            "04002000300004",
+            "04002000500012",
+            "04002000600010",
+            "04002101700008",
+            "04002201000004",
+            "04002400100004",
+            "04002402600022",
+            "04002402700010",
+            "04002500100028",
+            "04002500600018",
+            "04002603000006",
+            "04002605500026",
+            "04002607100002",
+            "04002607500034",
+            "04002703200002",
+            "04002705300004",
+            "04100102500018",
+            "04100102600024",
+            "04100102800004",
+            "04100102900012",
+            "04100103500012",
+            "04100103800034",
+            "04100104500006",
+            "04100201200016",
+            "04100201300004",
+            "04100300600004",
+            "04100302100012",
+            "04100400300006",
+            "04100500200004",
+            "04100500800008",
+            "04100501300010",
+            "04100503000024",
+            "04100600100004",
+            "04100601000026",
+            "04100601200004",
+            "04100602400004",
+            "04100603400004",
+            "04100605400004",
+            "04100702900018",
+            "04100703000034",
+            "04100703100006",
+            "04100801100004",
+            "04100802700004",
+            "04100902500046",
+            "04100902600012",
+            "04100902900020",
+            "04100903000004",
+            "04101101100032",
+            "04101101200008",
+            "04101401600004",
+            "04101402600006",
+            "04101404800020",
+            "04101406800026",
+            "04101600800004",
+            "04101602000006",
+            "04200102200002",
+            "04200200100014",
+            "04200401400030",
+            "04200403500018",
+            "04200403500040",
+            "04200403600050",
+            "04200404100002",
+            "04200404200008",
+            "04200500800020",
+            "04200502700008",
+            "04200601200014",
+            "04200601900024",
+            "04200701700004",
+            "04200702400028",
+            "04200702500006",
+            "04200702600006",
+            "04200800200040",
+            "04200800500002",
+            "04200802700002",
+            "04200802900014",
+            "04200803300002",
+            "04200803500002",
+            "04200803500040",
+            "04200803800016",
+            "04200804600024",
+            "04200900400022",
+            "04200900500014",
+            "04200900600002",
+            "04201001000022",
+            "04201101400026",
+            "04201102400010",
+            "04201102400052",
+            "04201105300004",
+            "04201205900010",
+            "04201303100020",
+            "04201401800032",
+            "04201402100036",
+            "04201402300016",
+            "04201502800022",
+            "04201702900008",
+            "04202103700024",
+            "04202203900004",
+            "04202205200038",
+            "04202206200004",
+            "04300104300008",
+            "04300403000002",
+            "04300404300012",
+            "04300800900008",
+            "04300804200038",
+            "04300805900024",
+            "04301000900028",
+            "04301003900014",
+            "04301103100042",
+            "04301104400002",
+            "04301201300014",
+            "04301300300030",
+            "04301303000012",
+            "04301303100006",
+            "04301602700036",
+            "04301602800002",
+            "04301603000040",
+            "04301700800036",
+            "04301800100008",
+            "04301800400018",
+            "04301801600018",
+            "04301802900002",
+            "04301803800024",
+            "04301900400004",
+            "04301900500002",
+            "04301901700012",
+            "04301903400022",
+            "04302000300002",
+            "04302100300028",
+            "04302102300002",
+            "04400700300010",
+            "04400700400004",
+            "04400700700030",
+            "04400800700020",
+            "04401002300018",
+            "04401102500002",
+            "04401200900004",
+            "04401201000046",
+            "04401201700052",
+            "04401402000028",
+            "04401502400014",
+            "04401504000010",
+            "04401600300014",
+            "04401601000016",
+            "04401601300012",
+            "04401601800042",
+            "04401601800050",
+            "04401603600038",
+            "04401604000002",
+            "04401604000032",
+            "04401703300008",
+            "04401802300010",
+            "04402000100030",
+            "04402001100032",
+            "04402100500016",
+            "04402100800008",
+            "04402201800016",
+            "04402800300034",
+            "04501001800022",
+            "04600501000042",
+            "04601403600016",
+            "04700201300036",
+            "04700601700004",
+            "04700801700020",
+            "05000401500024",
+            "05200100800058",
+            "05800301600018",
+            "05800700500050",
+            "05801100800010",
+            "05801100800028",
+            "05801301300004",
+            "05900301000010",
+            "06200201900006",
+            "06200400100036",
+            "06300100700008",
+            "06400100700010",
+            "06600301200032",
+            "06600600200038",
+            "06600600400004",
+            "06600900300010",
+            "06601401500008",
+            "06601401700008",
+            "06601401800008",
+            "06601402000018",
+            "06601500600004",
+            "06601601700024",
+            "06601800400018",
+            "06601900500012",
+            "06601902100028",
+            "06602000800004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aller hors de",
+                "quitter",
+                "sortir de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-07 08:58:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer hors d'une surface ou d'un volume clos ou bien défini"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶσα ἡ πόλις ἐξῆλθεν εἰς ὑπάντησιν τῷ Ἰησοῦ",
+              "ILLLemma": "ἐξέρχομαι",
+              "ILLEntryCode": "15.40",
+              "ILLReferences": [
+                "04000803400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the people of the city went out to meet Jesus’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξῆλθεν ἀπ᾽ αὐτοῦ τὸ δαιμόνιον",
+              "ILLLemma": "ἐξέρχομαι",
+              "ILLEntryCode": "15.40",
+              "ILLReferences": [
+                "04001701800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the demon came out of him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξῆλθεν ἡ ἀκοὴ αὐτοῦ εὐθὺς πανταχοῦ",
+              "ILLLemma": "ἐξέρχομαι",
+              "ILLEntryCode": "15.40",
+              "ILLReferences": [
+                "04100102800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then, word about him went out everywhere’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001845001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401601900014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cesser d'exister",
+                "disparaître",
+                "passer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:28:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "passer au-delà de ce qui est existant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδόντες δὲ οἱ κύριοι αὐτῆς ὅτι ἐξῆλθεν ἡ ἐλπὶς τῆς ἐργασίας αὐτῶν",
+              "ILLLemma": "ἐξέρχομαι",
+              "ILLEntryCode": "13.93",
+              "ILLReferences": [
+                "04401601900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when her owners realized that their chance of making money no longer existed’ or ‘... was gone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001845001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐξέρχομαι ἐκ τῆς ὀσφύος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800700500050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être issu de",
+                "être procréé par"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est plus satisfaisant de parler du rôle de l'homme dans la procréation en termes d'\"être le père de\" plutôt que d'employer un terme qui peut avoir des connotations indésirables de relations sexuelles.",
+              "LastEdited": "2021-05-27 13:50:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(idiomatique, littéralement: sortir des reins, des organes génitaux) être né par l'effet du rôle masculin dans la procréation d'une descendance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καίπερ ἐξεληλυθότας ἐκ τῆς ὀσφύος Ἀβραάμ",
+              "ILLLemma": "ἐξέρχομαι",
+              "ILLEntryCode": "23.60",
+              "ILLReferences": [
+                "05800700500050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even though Abraham had been their father’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001845001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰσέρχομαι καὶ ἐξέρχομαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041001",
+              "Domain": "Behavior, Conduct",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400102100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vivre avec",
+                "vivre parmi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le centre sémantique de ces expressions, surtout dans {S:04400102100022} et {S:04400902800010}, semble être la manière dont une personne se conduit par rapport aux autres, mais il est possible d'impliquer une certaine quantité de mouvement. Par exemple, dans {S:04400102100022}, il est possible de traduire \"durant tout le temps que le Seigneur Jésus a voyagé avec nous\", et dans {S:04400902800010}, on pourrait traduire \"Paul est resté avec eux et a circulé dans Jérusalem\".",
+              "LastEdited": "2021-05-27 13:51:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : entrer et sortir) avoir une vie ou une conduite qui est en relation avec un certain groupe ou communauté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν παντὶ χρόνῳ ᾧ εἰσῆλθεν καὶ ἐξῆλθεν ἐφ᾽ ἡμᾶς ὁ κύριος Ἰησοῦς",
+              "ILLLemma": "ἐξέρχομαι",
+              "ILLEntryCode": "41.24",
+              "ILLReferences": [
+                "04400102100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘during the whole time that the Lord Jesus lived among us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001845001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001845001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξέρχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

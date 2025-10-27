@@ -1,0 +1,2237 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2192"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002205000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἶχον"
+          ],
+          "Form": "impf.",
+          "Lemma": "ἔχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἕξω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἔχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔσχον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἔχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "σχῶ"
+          ],
+          "Form": "subj.",
+          "Lemma": "ἔχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔσχηκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἔχω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057001",
+              "Domain": "Have, Possess, Property, Owner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504600018",
+            "04000600100042",
+            "04000802000018",
+            "04000802000044",
+            "04000903600032",
+            "04001201100022",
+            "04001300500018",
+            "04001300500036",
+            "04001300600018",
+            "04001301200006",
+            "04001301200022",
+            "04001301200028",
+            "04001302100004",
+            "04001304400052",
+            "04001304600020",
+            "04001401700012",
+            "04001503000012",
+            "04001503200042",
+            "04001503400016",
+            "04001600800028",
+            "04001800800068",
+            "04001800900050",
+            "04001802500004",
+            "04001802500040",
+            "04001902100038",
+            "04001902200022",
+            "04002102800012",
+            "04002103800036",
+            "04002202400018",
+            "04002202500028",
+            "04002502500024",
+            "04002502800020",
+            "04002502900006",
+            "04002502900022",
+            "04002502900028",
+            "04002600700008",
+            "04002706500010",
+            "04100400500018",
+            "04100400500036",
+            "04100400600022",
+            "04100401700006",
+            "04100402500006",
+            "04100402500018",
+            "04100402500024",
+            "04100603800014",
+            "04100800100022",
+            "04100800200026",
+            "04100800500010",
+            "04100800700004",
+            "04100801400022",
+            "04100801600016",
+            "04100801700020",
+            "04100801800004",
+            "04100801800014",
+            "04100904300044",
+            "04100904500044",
+            "04100904700046",
+            "04100905000028",
+            "04101002100032",
+            "04101002100046",
+            "04101002200022",
+            "04101002300028",
+            "04101101300012",
+            "04101200600006",
+            "04101202300026",
+            "04101204400032",
+            "04101400300032",
+            "04101400800004",
+            "04200301100012",
+            "04200301100024",
+            "04200301100030",
+            "04200704200004",
+            "04200800600026",
+            "04200800800036",
+            "04200801300036",
+            "04200801800016",
+            "04200801800030",
+            "04200801800038",
+            "04200900300044",
+            "04200905800018",
+            "04200905800044",
+            "04201100500016",
+            "04201100600022",
+            "04201201700020",
+            "04201201900014",
+            "04201300600014",
+            "04201402800030",
+            "04201403500026",
+            "04201500400010",
+            "04201500800010",
+            "04201501100010",
+            "04201600100024",
+            "04201602800002",
+            "04201602900008",
+            "04201700700012",
+            "04201802200026",
+            "04201802200038",
+            "04201802400028",
+            "04201902000024",
+            "04201902400032",
+            "04201902500010",
+            "04201902600012",
+            "04201902600024",
+            "04201902600030",
+            "04202002800020",
+            "04202003300028",
+            "04202100400044",
+            "04202203600014",
+            "04202203600032",
+            "04202403900046",
+            "04202403900054",
+            "04202404100024",
+            "04300200300026",
+            "04300401100016",
+            "04300401100032",
+            "04300403200014",
+            "04300500200032",
+            "04300600900010",
+            "04300606800024",
+            "04300804100036",
+            "04301001600008",
+            "04301200600036",
+            "04301302900014",
+            "04301403000032",
+            "04301601500006",
+            "04301801000008",
+            "04302100500020",
+            "04400300600024",
+            "04400901400006",
+            "04401400900024",
+            "04402301700032",
+            "04402301800048",
+            "04402301900032",
+            "04402502600018",
+            "04402502600050",
+            "04501200400016",
+            "04600201600026",
+            "04600400700014",
+            "04600702900028",
+            "04600702900036",
+            "04600800100018",
+            "04600801000014",
+            "04600900400006",
+            "04600900500006",
+            "04600900600014",
+            "04601101600022",
+            "04601102200010",
+            "04601102200042",
+            "04601203000008",
+            "04700400700002",
+            "04700500100030",
+            "04700601000026",
+            "04700700100006",
+            "04700801100038",
+            "04700801200016",
+            "04700801200026",
+            "04700900800032",
+            "04800402200014",
+            "04900500500032",
+            "05500201900016",
+            "05500300500002",
+            "05600100600018",
+            "05801202800010",
+            "05900400200008",
+            "06000201600014",
+            "06200202000008",
+            "06200301700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir",
+                "posséder",
+                "détenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-23 08:17:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir ou posséder des choses ou des possessions (au sens technique d'avoir la maîtrise sur l'utilisation de telles choses){N:001}{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἔχομεν ὧδε εἰ μὴ πέντε ἄρτους",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "57.1",
+              "ILLReferences": [
+                "04001401700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we have nothing here except five loaves of bread’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τίς γυνὴ δραχμὰς ἔχουσα δέκα",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "57.1",
+              "ILLReferences": [
+                "04201500800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a woman who had ten drachmas’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018001",
+              "Domain": "Grasp, Hold",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500101300004",
+            "05800600900018",
+            "06600600500050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "retenir",
+                "tenir à la main",
+                "saisir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 08:08:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "tenir une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ καθήμενος ἐπ᾽ αὐτὸν ἔχων ζυγὸν ἐν τῇ χειρὶ αὐτοῦ",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "18.6",
+              "ILLReferences": [
+                "06600600500050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘its rider held a pair of scales in his hand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031001",
+              "Domain": "Have an Opinion, Hold a View",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001400500024",
+            "04002102600026",
+            "04002104600024",
+            "04101103200020",
+            "04201401800042",
+            "04201401900028",
+            "04201700600012",
+            "04300802600004",
+            "04402401900032",
+            "04501402200014",
+            "04600702500016",
+            "05000202900026",
+            "05000301700022",
+            "05100301300020",
+            "05700101700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir un point de vue",
+                "avoir une opinion",
+                "estimer",
+                "tenir pour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 08:32:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "maintenir une position ou avoir une opinion en ce qui concerne quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ὡς προφήτην αὐτὸν εἶχον",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "31.1",
+              "ILLReferences": [
+                "04001400500024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because they considered him to be a prophet’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔχε με παρῃτημένον",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "31.1",
+              "ILLReferences": [
+                "04201401900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘consider me excused’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000300400010{N:003}",
+            "04002201200018",
+            "04601101000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "porter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 08:33:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "porter des vêtements"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ Ἰωάννης εἶχεν τὸ ἔνδυμα αὐτοῦ ἀπὸ τριχῶν καμήλου",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "49.13",
+              "ILLReferences": [
+                "04000300400010{N:003}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘John wore clothes made of camels hair’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "049",
+              "Domain": "Activities Involving Clothing and Adorning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "49.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201200400036",
+            "04201401400012",
+            "04300800600014",
+            "04301901000026",
+            "04301901000036",
+            "04301901100010",
+            "04400401400022",
+            "04402801900026",
+            "04500500200012",
+            "04501200400032",
+            "04601300200006",
+            "04700501200028",
+            "04900201800008",
+            "04900402800030",
+            "06100101500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pouvoir",
+                "être capable de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 08:44:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "être capable de faire quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κοπιάτω ἐργαζόμενος ταῖς [ἰδίαις] χερσὶν τὸ ἀγαθόν, ἵνα ἔχῃ μεταδιδόναι τῷ χρείαν ἔχοντι",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "74.12",
+              "ILLReferences": [
+                "04900402800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let him start working to earn an honest living for himself in order to be able to help the one in need’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σπουδάσω δὲ καὶ ἑκάστοτε ἔχειν ὑμᾶς μετὰ τὴν ἐμὴν ἔξοδον τὴν τούτων μνήμην ποιεῖσθαι",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "74.12",
+              "ILLReferences": [
+                "06100101500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and I will make every effort to see that after my departure you will always be able to remember these things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000502300032",
+            "04001201000010",
+            "04001901600024",
+            "04100201900044",
+            "04100300100024",
+            "04100300300018",
+            "04100301000022",
+            "04100302600030",
+            "04100302900022",
+            "04100603400030",
+            "04100801700032",
+            "04101102500016",
+            "04101600800014",
+            "04200403300014",
+            "04200404000014",
+            "04200600800026",
+            "04200802700026",
+            "04201103600018",
+            "04201301100010",
+            "04201401800028",
+            "04201700900004",
+            "04300301500014",
+            "04300301600046",
+            "04300303600012",
+            "04300404400026",
+            "04300502400032",
+            "04300502600010",
+            "04300502600030",
+            "04300503600006",
+            "04300503800012",
+            "04300503900022",
+            "04300504000018",
+            "04300504200020",
+            "04300604000038",
+            "04300604700014",
+            "04300605300050",
+            "04300605400022",
+            "04300702000010",
+            "04300801200048",
+            "04300804800034",
+            "04300804900012",
+            "04300805200020",
+            "04300805700020",
+            "04300902100038",
+            "04300902300018",
+            "04300904100020",
+            "04301001000034",
+            "04301001000040",
+            "04301101700020",
+            "04301203500036",
+            "04301203600008",
+            "04301204800020",
+            "04301301000016",
+            "04301302900034",
+            "04301402100004",
+            "04301501300010",
+            "04301502200018",
+            "04301502200028",
+            "04301502400028",
+            "04301602100012",
+            "04301602200014",
+            "04301603000018",
+            "04301603300016",
+            "04301603300026",
+            "04301700500024",
+            "04301701300026",
+            "04301901100048",
+            "04302003100038",
+            "04400204500032",
+            "04400204700010",
+            "04400403500030",
+            "04400800700008",
+            "04400903100026",
+            "04401100300014",
+            "04401903800020",
+            "04402102300024",
+            "04402302900030",
+            "04402401500004",
+            "04402401600016",
+            "04402402300012",
+            "04402501900016",
+            "04402800900022",
+            "04500101300042",
+            "04500202000010",
+            "04500400200014",
+            "04500500100012",
+            "04500500200012",
+            "04500800900044",
+            "04500802300022",
+            "04501000200014",
+            "04501200600002",
+            "04501300300046",
+            "04501500400042",
+            "04501501700002",
+            "04501502300010",
+            "04501502300024",
+            "04600401500010",
+            "04600600100010",
+            "04600600400012",
+            "04600600700020",
+            "04600601900032",
+            "04600700700024",
+            "04600702800036",
+            "04600703700020",
+            "04600704000032",
+            "04600901700014",
+            "04601202300036",
+            "04601503100020",
+            "04601503400020",
+            "04700100900018",
+            "04700101500026",
+            "04700200300018",
+            "04700200400044",
+            "04700201300004",
+            "04700300400008",
+            "04700301200002",
+            "04700400100006",
+            "04700401300002",
+            "04700700500016",
+            "04701000600008",
+            "04701001500022",
+            "04800200400026",
+            "04800600400028",
+            "04800601000010",
+            "04900100700006",
+            "04900201200042",
+            "04900301200006",
+            "04900502700018",
+            "05000102300016",
+            "05000103000008",
+            "05000200200024",
+            "05000202000006",
+            "05000202700046",
+            "05000300400006",
+            "05000300900012",
+            "05100100400024",
+            "05100101400006",
+            "05100200100014",
+            "05700100700008",
+            "05700100800012",
+            "05900200100012",
+            "06000201200014",
+            "06000400800016",
+            "06200200100028",
+            "06200200700022",
+            "06200202300018",
+            "06200202700030",
+            "06200301500030",
+            "06200401600018",
+            "06200501200004",
+            "06200501200010",
+            "06200501300016",
+            "06200501500024",
+            "06300100500028",
+            "06300100900028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ressentir",
+                "avoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 09:58:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre un état ou une situation, impliquant généralement une durée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα αὐτοῦ ἅψωνται ὅσοι εἶχον μάστιγας",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "90.65",
+              "ILLReferences": [
+                "04100301000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that as many as had diseases might touch him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ταῦτα λελάληκα ὑμῖν ἵνα ἐν ἐμοὶ εἰρήνην ἔχητε",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "90.65",
+              "ILLReferences": [
+                "04301603300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have told you these things so that you might experience peace in me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801600034",
+            "04100500300008",
+            "04202002400010",
+            "04300405200020",
+            "04300500500020",
+            "04300500600024",
+            "04400101200030",
+            "04400700100016",
+            "04401201500022",
+            "04401503600050",
+            "04401701100042",
+            "04402101300048",
+            "04402400900018",
+            "04402402500040",
+            "04701201400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être",
+                "porter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 12:02:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "être dans un état ou une situation particulière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάντας τοὺς κακῶς ἔχοντας ἐθεράπευσεν",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "13.2",
+              "ILLReferences": [
+                "04000801600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he healed all who were sick’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Εἶπεν δὲ ὁ ἀρχιερεύς, Εἰ ταῦτα οὕτως ἔχει;",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "13.2",
+              "ILLReferences": [
+                "04400700100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the high priest asked him, Is this really so?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090012",
+              "Domain": "Agent dans un rôle causal marqué par des verbes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001302700040",
+            "04401801800052",
+            "04500602100008",
+            "04500602200022",
+            "04601402600018",
+            "04601402600022",
+            "04601402600026",
+            "04601402600030",
+            "04601402600034",
+            "05100202300010",
+            "05100401300010",
+            "05800600900018",
+            "05900100400012",
+            "05900201700014",
+            "06200401800038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire",
+                "apporter",
+                "produire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-26 14:43:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de relation causale, ayant sinon pratiquement aucun contenu sémantique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὕτως καὶ ἡ πίστις, ἐὰν μὴ ἔχῃ ἔργα",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "90.51",
+              "ILLReferences": [
+                "05900201700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and so faith, if it does not produce action’ or ‘... cause someone to do something’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090006",
+              "Domain": "Content",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402302500006",
+            "04402703900026",
+            "04601201200020",
+            "05800900400004",
+            "05800900400032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir",
+                "contenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 12:11:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de désignation de contenu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γράψας ἐπιστολὴν ἔχουσαν τὸν τύπον τοῦτον",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "90.27",
+              "ILLReferences": [
+                "04402302500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘writing a letter containing this content’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἔχω ἐν ἐπιγνώσει"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031004",
+              "Domain": "Reconnaissance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500102800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ἐπίγνωσις<SDBG:ἐπίγνωσις:000000>} dans {S:04500102800014}, voir {D:28.2}.",
+              "LastEdited": "2021-08-04 08:17:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir en reconnaissance) reconnaître qu'une chose est bien ce qu'elle est"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ καθὼς οὐκ ἐδοκίμασαν τὸν θεὸν ἔχειν ἐν ἐπιγνώσει",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "31.28",
+              "ILLReferences": [
+                "04500102800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because they did not think it worthwhile to acknowledge God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἔχω κοινός"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400204400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "partager",
+                "mettre en commun"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La mutualité du partage peut être exprimée dans certaines langues par \"chaque personne partage avec toutes les autres\" ou \"chaque personne donne aux autres et reçoit des autres\".",
+              "LastEdited": "2021-08-04 08:17:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir en commun) partager équitablement entre chacun"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶχον ἅπαντα κοινὰ",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "57.99",
+              "ILLReferences": [
+                "04400204400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they shared all their belongings with one another’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001011000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.99",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἔχω μέρος ἐν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06602000600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "participer avec: prendre part à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 12:22:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir part à) expérimenter avec d'autres "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "90.83",
+              "ILLReferences": [
+                "06602000600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one who experiences along with others the first resurrection’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001012000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἔχω οὖς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101500004",
+            "04001300900004",
+            "04001304300030",
+            "04100400900008",
+            "04100402300006",
+            "06600200700004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être capable d'entendre",
+                "pouvoir entendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant l'idiome ἔχω οὖς dans {S:06600200700004}, il faut entendre que les personnes concernées doivent être capables d'entendre et de prêter attention.",
+              "LastEdited": "2021-08-04 08:18:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir l'oreille) avoir la possibilité d'entendre, impliquant une écoute attendue ou obligatoire (impliquant en plus une activité mentale qui lui est liée)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἔχων οὖς ἀκουσάτω τί τὸ πνεῦμα λέγει ταῖς ἐκκλησίαις",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "24.59",
+              "ILLReferences": [
+                "06600200700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if you can hear, listen to what the Spirit is saying to the churches’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001013000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἔχω πνεῦμα πύθωνα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033024",
+              "Domain": "Foretell, Tell Fortunes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401601600020{N:004}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être un voyant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-17 14:06:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir un esprit de python, construction en apposition en grec) se faire payer pour dire aux gens ce qui va leur arriver dans l'avenir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παιδίσκην τινὰ ἔχουσαν πνεῦμα πύθωνα ὑπαντῆσαι ἡμῖν",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "33.285",
+              "ILLReferences": [
+                "04401601600020{N:004}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we were met by a slave girl who was a fortuneteller’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001014000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.285",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐσχάτως ἔχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100502300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être très malade",
+                "être mourant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 10:07:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : être à une extrémité) être très malade, impliquant une mort imminente"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τὸ θυγάτριόν μου ἐσχάτως ἔχει",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "23.151",
+              "ILLReferences": [
+                "04100502300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my little daughter is very sick’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001015000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.151",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "κακῶς ἔχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000402400032",
+            "04000801600034",
+            "04000901200028",
+            "04001403500042",
+            "04100103200028",
+            "04100103400010",
+            "04100201700034",
+            "04100605500026",
+            "04200503100034",
+            "04200700200012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être malade",
+                "être souffrant (équivalent d'une certaine façon à la locution française aller mal, en parlant de la santé)."
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "οὐ χρείαν ἔχουσιν οἱ ἰσχύοντες ἰατροῦ ἀλλ οἱ κακῶς ἔχοντες gens qui vont bien n'ont pas besoin de médecin ; mais (seulement) ceux qui vont mal |sMAT.9:12|s*",
+              "LastEdited": "2018-07-17 14:36:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir mal ou mal s'en sortir) être en mauvais état, être malade"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐ χρείαν ἔχουσιν οἱ ἰσχύοντες ἰατροῦ ἀλλ᾽ οἱ κακῶς ἔχοντες",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "23.148",
+              "ILLReferences": [
+                "04000901200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘people who are well do not need a doctor, but (only) those who are sick’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001016000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.148",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "καλῶς ἔχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023008",
+              "Domain": "Health, Vigor, Strength",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101601800042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être bien",
+                "être en bonne santé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, la santé est exprimée uniquement en termes de force, car \"être bien\" signifie \"être fort\". Dans d'autres langues, cependant, être bien ou être en bonne santé est une négation de la maladie ou du malaise, de sorte que dans {S:04101601800042} on peut traduire \"ils imposeront leurs mains à ceux qui sont malades et ces personnes ne seront pas malades\".",
+              "LastEdited": "2021-08-04 08:20:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir du bien) être en bonne santé, aller bien (à distinguer de la maladie)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπὶ ἀρρώστους χεῖρας ἐπιθήσουσιν καὶ καλῶς ἕξουσιν",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "23.129",
+              "ILLReferences": [
+                "04101601800042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will place their hands on the sick and they will be well’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001017000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "κοίτην ἔχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500901000020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enceinte",
+                "concevoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette expression contraste avec le sens de {L:συλλαμβάνω<SDBG:συλλαμβάνω:000001>}[b], {D:23.49}, en ce qu'elle semble se concentrer davantage sur l'état de grossesse que sur l'événement de la conception.",
+              "LastEdited": "2021-08-04 08:20:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir lit, bien qu'associé à ἔχω, très tôt κοίτη avait acquis le sens métonymique de relations sexuelles) avoir une grossesse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ῥεβέκκα ἐξ ἑνὸς κοίτην ἔχουσα",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "23.50",
+              "ILLReferences": [
+                "04500901000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Rebecca was pregnant by one man’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001018000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "083005",
+              "Domain": "At, Beside, Near, Far",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100103800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoisinant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-19 07:41:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "(forme participe de {L:ἔχω<SDBG:ἔχω:000000>}[a] avoir, {D:57.1}) une position contiguë à une autre"
+            }
+          ],
+          "LEXForms": [
+            "ἐχόμενος"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς τὰς ἐχομένας κωμοπόλεις",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "83.29",
+              "ILLReferences": [
+                "04100103800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to the neighboring villages’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001019000",
+          "LEXDomains": [
+            {
+              "DomainCode": "083",
+              "Domain": "Positions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "83.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐν γαστρὶ ἔχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000101800046",
+            "04000102300012",
+            "04101301700012",
+            "04202102300010",
+            "05200500300034",
+            "06601200200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être enceinte",
+                "en grossesse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette expression contraste avec le sens de {L:συλλαμβάνω<SDBG:συλλαμβάνω:000001>}[b], {D:23.49}, en ce qu'elle semble s'attacher davantage à l'état de grossesse qu'à l'événement de la conception.|Il est impossible de déterminer si dans {S:04000102300012}. (ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν 'elle sera enceinte et enfantera un fils'), l'accent est mis sur l'état de grossesse ou sur le fait de la conception (voir {D:23.49}).",
+              "LastEdited": "2021-06-28 12:44:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avoir dans le ventre) avoir une grossesse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν γαστρὶ ἕξει καὶ τέξεται υἱόν",
+              "ILLLemma": "γαστήρ",
+              "ILLEntryCode": "23.50",
+              "ILLReferences": [
+                "04000102300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she will be pregnant and bear a son’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001020000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τῇ ἐχομένῃ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067010",
+              "Domain": "Units of Time with Reference to Other Units or Points of Time: Yesterday, Today, Next Day",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201303300018",
+            "04402001500032",
+            "04402102600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le jour suivant",
+                "le lendemain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-19 07:49:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "jour suivant immédiatement une journée écoulée{N:005}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δεῖ με σήμερον καὶ αὔριον καὶ τῇ ἐχομένῃ πορεύεσθαι",
+              "ILLLemma": "ἔχω",
+              "ILLEntryCode": "67.208",
+              "ILLReferences": [
+                "04201303300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I must be on my way today, tomorrow, and the next day’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002205001021000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.208",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002205001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνεκτός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνεξίκακος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνέχομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνοχή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀσχημονέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀσχημοσύνη"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀσχήμων"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐνέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔνοχος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἑξῆς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἕξις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξοχή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐνουχίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐνοῦχος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐσχημόνως"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐσχημοσύνη"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐσχήμων"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθεξῆς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κακουχέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατάσχεσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετασχηματίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετοχή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μέτοχος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "νουνεχῶς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παρέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περιέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περιοχή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλεονεκτέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλεονέκτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλεονεξία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προέχομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προκατέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσανέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ῥαβδοῦχος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συγκακουχέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συμμέτοχος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνευωχέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνοχή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συσχηματίζομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σχεδόν"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπερέχω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπεροχή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπέχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔχω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 3,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 4,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 5,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [
+    "ἐχόμενος"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

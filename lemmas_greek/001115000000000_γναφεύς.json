@@ -1,0 +1,113 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1102"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001115000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-έως"
+          ],
+          "Form": "",
+          "Lemma": "γναφεύς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100900300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "blanchisseur",
+                "teinturier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04100900300020}, la référence est évidemment au processus de blanchiment, mais γναφεύς était également engagé dans le nettoyage du tissu ainsi que dans le cardage, un processus par lequel le duvet du tissu était quelque peu relevé et rendu doux en étant peigné avec des poils.",
+              "LastEdited": "2021-04-21 09:11:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui carde, nettoie et/ou blanchit les étoffes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ ἱμάτια αὐτοῦ ἐγένετο στίλβοντα λευκὰ λίαν, οἷα γναφεὺς ἐπὶ τῆς γῆς οὐ δύναται οὕτως λευκᾶναι",
+              "ILLLemma": "γναφεύς",
+              "ILLEntryCode": "48.7",
+              "ILLReferences": [
+                "04100900300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his clothes became very shining white, so white as no bleacher on earth could make them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001115001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "048",
+              "Domain": "Activities Involving Cloth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "48.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001115001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγναφος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γναφεύς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

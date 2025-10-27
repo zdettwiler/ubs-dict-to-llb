@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0329"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000331000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068001",
+              "Domain": "Commencer, Démarrer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500100600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réactiver",
+                "faire redevenir actif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire ἀναζωπυρέω en {S:05500100600012} par \"pour faire naître une nouvelle vie\". Quelques traducteurs ont utilisé une expression telle que \"pour garder vivant le don\", pour éviter principalement de donner l'impression que Timothée s'était, dans une certaine mesure, écarté de son dévouement antérieur à l'évangile. ",
+              "LastEdited": "2021-03-05 16:51:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἀναζωπυρέω \"raviver un feu\", qui ne figure pas dans le NT) faire qu'une chose recommence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναζωπυρεῖν τὸ χάρισμα τοῦ θεοῦ",
+              "ILLLemma": "ἀναζωπυρέω",
+              "ILLEntryCode": "68.8",
+              "ILLReferences": [
+                "05500100600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to rekindle the gift of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000331001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ζάω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πυρόομαι"
+            }
+          ],
+          "Lemma": "ἀναζωπυρέω"
+        }
+      ],
+      "BaseFormID": "000331001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναζωπυρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

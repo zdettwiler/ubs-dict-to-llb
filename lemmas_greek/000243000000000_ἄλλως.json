@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0247"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000243000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058006",
+              "Domain": "Different Kind or Class",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400502500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "différent",
+                "autrement",
+                "autre que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-25 08:07:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est différent en genre ou catégorie par rapport à toutes les autres entités{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τὰ ἄλλως ἔχοντα κρυβῆναι οὐ δύνανται",
+              "ILLLemma": "ἄλλως",
+              "ILLEntryCode": "58.36",
+              "ILLReferences": [
+                "05400502500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those that are different cannot remain hidden’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000243001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000243001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀλλάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄλλως",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Certaines personnes ont supposé que la distinction entre ἄλλος et ἕτερος est simplement une différence entre ce qui est un autre dans une série et ce qui est significativement différent en nature, mais une telle distinction ne peut pas être confirmée à partir des contextes existants, bien qu'il puisse y avoir ce type de distinction implicite dans {S:04800100600000}, {S:04800100700000} dans lequel un autre type d'évangile est rejeté sur la base qu'il n'y a pas d'autre évangile. Notez, cependant, que ἄλλος, tout comme ἕτερος, signifient tout deux autre, bien que ce ne soit pas le même (voir {D:58.37})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

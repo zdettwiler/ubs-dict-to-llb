@@ -1,0 +1,207 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0945"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000941000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600700008{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "utiliser beaucoup de mots",
+                "parler longtemps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une autre interprétation de βατταλογέω dans {S:04000600700008}, voir βατταλογέω[b] {D:33.89}.",
+              "LastEdited": "2021-04-02 07:40:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "parler beaucoup ou de façon détaillée, pouvant impliquer en plus l'idée de paroles vides de sens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Προσευχόμενοι δὲ μὴ βατταλογήσητε ὥσπερ οἱ ἐθνικοί",
+              "ILLLemma": "βατταλογέω",
+              "ILLEntryCode": "33.88",
+              "ILLReferences": [
+                "04000600700008{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when you pray, do not use many words like the heathen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000941001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.88",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "babiller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de βατταλογέω dans {S:04000600700008}, voir {L:βατταλογέω<SDBG:βατταλογέω:000000>}[a] {D:33.88}.|Dans certaines langues, l'équivalent de \" babiller \" est \" parler comme un bébé \" ou \" émettre des sons qui n'ont aucun sens \".",
+              "LastEdited": "2021-04-02 07:43:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "prononcer des sons vides de sens ou parler de façon indistincte ou incohérente"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Προσευχόμενοι δὲ μὴ βατταλογήσητε ὥσπερ οἱ ἐθνικοί",
+              "ILLLemma": "βατταλογέω",
+              "ILLEntryCode": "33.89",
+              "ILLReferences": [
+                "04000600700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when you pray, do not babble like the heathen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000941001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "stammerer [formed from the sound]"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "口吃的人［由聲音形成］"
+                }
+              ],
+              "Word": "βάττος"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "βατταλογέω"
+        }
+      ],
+      "BaseFormID": "000941001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "βατταλογέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04000600700008"
+      ],
+      "Content": "βατταλογέω au sens de 'babiller' ou 'émettre des sons insensés' est traité en {D:33.89}. La justification de βατταλογέω au sens de 'parler beaucoup' se trouve probablement dans le contexte de {S:04000600700008}, où le terme πολυλογία ({D:33.87}) apparaît comme une explication du sens de βατταλογέω. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

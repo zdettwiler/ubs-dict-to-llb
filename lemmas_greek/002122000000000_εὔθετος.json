@@ -1,0 +1,194 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2111"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002122000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "εὔθετος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04200906200036",
+            "05800600700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "adapté",
+                "apte",
+                "utilisable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-25 07:27:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "qui est adapté ou approprié, avec l'implication probable d'utilisable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐδεὶς ἐπιβαλὼν τὴν χεῖρα ἐπ᾽ ἄροτρον καὶ βλέπων εἰς τὰ ὀπίσω εὔθετός ἐστιν τῇ βασιλείᾳ τοῦ θεοῦ",
+              "ILLLemma": "εὔθετος",
+              "ILLEntryCode": "66.3",
+              "ILLReferences": [
+                "04200906200036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one who puts his hand to the plow and looks back is fit for the kingdom of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002122001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "066",
+              "Domain": "Approprié, inapproprié",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "66.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065004",
+              "Domain": "Utile, inutile",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201403500014",
+            "05800600700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "utile",
+                "de valeur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-25 07:28:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "qui est capable d'être placé en vue d'un but utile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὔτε εἰς γῆν οὔτε εἰς κοπρίαν εὔθετόν ἐστιν",
+              "ILLLemma": "εὔθετος",
+              "ILLEntryCode": "65.32",
+              "ILLReferences": [
+                "04201403500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is of no use to the soil, not even to the dung heap’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002122001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "εὖ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τίθημι"
+            }
+          ],
+          "Lemma": "εὔθετος"
+        }
+      ],
+      "BaseFormID": "002122001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὔθετος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

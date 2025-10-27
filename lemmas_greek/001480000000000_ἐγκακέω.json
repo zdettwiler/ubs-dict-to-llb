@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1573a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001480000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025024",
+              "Domain": "Discouragement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201800100026",
+            "04700400100020",
+            "04700401600006",
+            "04800600900012",
+            "04900301300008",
+            "05300301300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se décourager",
+                "perdre courage",
+                "renoncer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Au lieu d'une expression négative telle que \"ne pas abandonner\", il peut être préférable dans certaines langues d'utiliser un équivalent positif, par exemple \"continuer\" ou \"poursuivre\". ",
+              "LastEdited": "2021-04-23 16:07:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "perdre sa motivation pour atteindre un certain but légitime"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὸ αἰτοῦμαι μὴ ἐγκακεῖν ἐν ταῖς θλίψεσίν μου ὑπὲρ ὑμῶν",
+              "ILLLemma": "ἐγκακέω",
+              "ILLEntryCode": "25.288",
+              "ILLReferences": [
+                "04900301300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as I suffer difficulties on your behalf, I ask you not to give up’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μὴ ἐγκακήσητε καλοποιοῦντες",
+              "ILLLemma": "ἐγκακέω",
+              "ILLEntryCode": "25.288",
+              "ILLReferences": [
+                "05300301300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘don't be discouraged in doing good’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001480001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.288",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001480001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κακόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐγκακέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

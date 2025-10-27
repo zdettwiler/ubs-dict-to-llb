@@ -1,0 +1,156 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0230"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000225000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04001403300018",
+            "04002607300020",
+            "04002705400040",
+            "04101407000028",
+            "04101503900028",
+            "04200902700008",
+            "04201204400002",
+            "04202100300006",
+            "04300104700028",
+            "04300404200040",
+            "04300601400024",
+            "04300702600020",
+            "04300704000024",
+            "04300803100036",
+            "04301700800028",
+            "04401201100020",
+            "05200201300050",
+            "06200200500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réel",
+                "réellement",
+                "vrai",
+                "vraiment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 08:35:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est réel et non pas imaginaire{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀληθῶς θεοῦ υἱὸς εἶ",
+              "ILLLemma": "ἀληθῶς",
+              "ILLEntryCode": "70.3",
+              "ILLReferences": [
+                "04001403300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you are truly the Son of God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἴδε ἀληθῶς Ἰσραηλίτης ἐν ᾧ δόλος οὐκ ἔστιν",
+              "ILLLemma": "ἀληθῶς",
+              "ILLEntryCode": "70.3",
+              "ILLReferences": [
+                "04300104700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘here is a real Israelite in whom there is nothing false’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000225001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "070",
+              "Domain": "Réel, irréel",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "70.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λήθω"
+            }
+          ],
+          "Lemma": "ἀληθῶς"
+        }
+      ],
+      "BaseFormID": "000225001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀληθῶς",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il semblerait que les significations des éléments des sous-domaines {D:70.1}-{D:70.4} (ὅλως[b], ὄντως, ἀληθής[b], ἀληθινός[a], ἀληθῶς, et les idiomes avec ἀλήθεια) reflètent certaines différences subtiles, mais il n'est pas du tout facile de déterminer précisément en quoi elles diffèrent. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

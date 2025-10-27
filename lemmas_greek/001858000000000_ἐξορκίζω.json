@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1844"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001858000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002606300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre sous serment",
+                "faire jurer",
+                "adjurer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est extrêmement difficile de traduire ὁρκίζω, ἐνορκίζω, et ἐξορκίζω de manière littérale, bien que dans certains contextes on puisse dire \"je vous mets sous serment\", mais dans un certain nombre de passages, la personne qui parle implore et n'est pas nécessairement en position de commander ou d'insister. Par conséquent, dans un passage tel que {S:04100500700032}, on peut rendre le sens idiomatique par \"pour l'amour de Dieu, je vous le demande, ne me punissez pas\". Dans {S:05200502700002} on peut traduire \"au nom du Seigneur, je te demande de lire cette lettre à tous les frères chrétiens\", et dans {S:04002606300020} on peut traduire \"au nom du Dieu vivant, je te demande de nous dire qui tu es\".|Dans la plupart des langues, on peut traduire ὁρκίζω, ἐνορκίζω et ἐξορκίζω en ajoutant simplement un composant causatif aux termes signifiant \"jurer\" ou \"faire un serment\". En d'autres termes, ὁρκίζω, ἐνορκίζω et ἐξορκίζω peuvent être rendus par \"faire dire à une personne sous serment\".",
+              "LastEdited": "2021-05-27 14:19:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "exiger qu'une personne prête serment sur la vérité de ce qui est dit, ou sur la certitude que l'on va accomplir la requête ou l'ordre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐξορκίζω σε κατὰ τοῦ θεοῦ τοῦ ζῶντος ἵνα ἡμῖν εἴπῃς εἰ σὺ εἶ",
+              "ILLLemma": "ἐξορκίζω",
+              "ILLEntryCode": "33.467",
+              "ILLReferences": [
+                "04002606300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I charge you to swear in the name of the living God to tell us who you are’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001858001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.467",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001858001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁρκίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξορκίζω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

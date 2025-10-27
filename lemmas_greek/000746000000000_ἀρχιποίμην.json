@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0750"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000746000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ενος"
+          ],
+          "Form": "",
+          "Lemma": "ἀρχιποίμην",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "06000500400008{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "berger en chef",
+                "le chef des bergers (tel quel uniquement dans le NT",
+                "allusion figurée au Christ)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-29 09:55:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "le berger en chef qui dirige les activités des autres bergers"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ φανερωθέντος τοῦ ἀρχιποίμενος κομιεῖσθε τὸν ἀμαράντινον τῆς δόξης στέφανον",
+              "ILLLemma": "ἀρχιποίμην",
+              "ILLEntryCode": "44.5",
+              "ILLReferences": [
+                "06000500400008{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when the Chief Shepherd appears, you will receive the glorious crown which will never lose its brightness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000746001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "044",
+              "Domain": "Animal Husbandry, Fishing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "44.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἄρχω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιμαίνω"
+            }
+          ],
+          "Lemma": "ἀρχιποίμην"
+        }
+      ],
+      "BaseFormID": "000746001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρχιποίμην",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "{S:06000500400008} L'occurrence de ἀρχιποίμην \" chef des bergers \" dans {S:06000500400008} est un excellent exemple d'usage figuré. Rien n'indique qu'au moment où 1 Pierre a été écrit, ἀρχιποίμην avait acquis le sens conventionnel d'un titre désignant le Christ comme celui qui avait la responsabilité principale des croyants. Le sens de ἀρχιποίμην, par conséquent, est simplement \" chef des bergers \", mais la référence est au Christ dans une fonction qui n'implique pas le soin littéral des moutons. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

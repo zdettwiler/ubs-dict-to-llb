@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0035"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000036000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀγενεαλόγητος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800700300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans trace d'ancêtres"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-19 10:23:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à celui dont on a aucune trace de ses ancêtres"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπάτωρ ἀμήτωρ ἀγενεαλόγητος",
+              "ILLLemma": "ἀγενεαλόγητος",
+              "ILLEntryCode": "10.27",
+              "ILLReferences": [
+                "05800700300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘without record of father or mother or ancestors’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000036001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γίνομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "ἀγενεαλόγητος"
+        }
+      ],
+      "BaseFormID": "000036001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγενεαλόγητος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,175 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2042"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002060000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088023",
+              "Domain": "Resentful, Hold a Grudge Against",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100302100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "irriter",
+                "exaspérer",
+                "rendre amer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-18 14:34:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "causer du ressentiment chez quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ ἐρεθίζετε τὰ τέκνα ὑμῶν",
+              "ILLLemma": "ἐρεθίζω",
+              "ILLEntryCode": "88.168",
+              "ILLReferences": [
+                "05100302100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not cause your children to become resentful’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002060001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.168",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090012",
+              "Domain": "Agent dans un rôle causal marqué par des verbes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700900200040{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "causer",
+                "stimuler",
+                "encourager"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'action significative dans {S:04700900200040}b provient des déclarations qui précèdent dans {S:04700900100000}-{S:04700900200000}a.",
+              "LastEdited": "2021-06-03 15:49:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque une relation causale, avec l'idée de stimuler un changement de motivation ou d'attitude"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ ὑμῶν ζῆλος ἠρέθισεν τοὺς πλείονας",
+              "ILLLemma": "ἐρεθίζω",
+              "ILLEntryCode": "90.55",
+              "ILLReferences": [
+                "04700900200040{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your eagerness has caused most of them (to want to help)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002060001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002060001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐρεθίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5385"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005275000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "φιλοσοφία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032004",
+              "Domain": "Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100200800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "compréhension humaine",
+                "sagesse humaine",
+                "philosophie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05100200800020} φιλοσοφία peut être rendu dans certaines langues par \" la manière dont les gens sont sages \" ou \" la manière dont les gens comprennent les choses \" ou \" la manière dont les gens raisonnent \".",
+              "LastEdited": "2022-02-09 13:51:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "raisonnement ou sagesse humaine et, par voie de conséquence, à l'opposé de la connaissance révélée de façon divine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μή τις ὑμᾶς ἔσται ὁ συλαγωγῶν διὰ τῆς φιλοσοφίας καὶ κενῆς ἀπάτης",
+              "ILLLemma": "φιλοσοφία",
+              "ILLEntryCode": "32.38",
+              "ILLReferences": [
+                "05100200800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘lest anyone make you captive by means of human understanding and worthless deceit’ or ‘... by means of the worthless deceit of human wisdom’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005275001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "φιλέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "σοφίζω"
+            }
+          ],
+          "Lemma": "φιλοσοφία"
+        }
+      ],
+      "BaseFormID": "005275001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "φιλοσοφία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

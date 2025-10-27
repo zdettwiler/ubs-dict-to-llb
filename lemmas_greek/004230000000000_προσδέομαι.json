@@ -1,0 +1,109 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4326"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004230000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057005",
+              "Domain": "Besoin, manque",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir besoin de quelque chose de plus, avoir manque de quelque chose supplémentaire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On peut également traduire {S:04401702500012} par \"il ne lui manque rien que les gens ne puissent fournir en travaillant pour lui\".",
+              "LastEdited": "2022-01-13 17:18:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir besoin ou manquer quelque chose supplémentaire ou en plus "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδὲ ὑπὸ χειρῶν ἀνθρωπίνων θεραπεύεται προσδεόμενός τινος",
+              "ILLLemma": "προσδέομαι",
+              "ILLEntryCode": "57.45",
+              "ILLReferences": [
+                "04401702500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘nor does he need anything more that people can supply by working for him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004230001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004230001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "προσδέομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

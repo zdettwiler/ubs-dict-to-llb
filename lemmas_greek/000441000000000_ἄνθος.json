@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0438"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000441000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "ἄνθος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003005",
+              "Domain": "Non-Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900101000020",
+            "05900101100028",
+            "06000102400022",
+            "06000102400036"
+          ],
+          "LEXLinks": [
+            "flora:6.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être difficile d'utiliser des expressions génériques telles que \"fleur\" ou \"plante\". On peut donc être obligé d'utiliser une désignation plus spécifique d'un type de fleur qui ne dure qu'un jour ou deux. Dans {S:05900101000020}, c'est la nature fragile et temporaire de la fleur qui est importante dans ce contexte figuratif.",
+              "LastEdited": "2021-06-23 09:31:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "la floraison d'une plante"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς ἄνθος χόρτου παρελεύσεται",
+              "ILLLemma": "ἄνθος",
+              "ILLEntryCode": "3.56",
+              "ILLReferences": [
+                "05900101000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘will pass away like the flower of a plant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000441001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.56",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000441001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄνθος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

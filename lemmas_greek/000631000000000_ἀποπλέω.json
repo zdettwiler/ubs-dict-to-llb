@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0636"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000631000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπέπλευσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀποπλέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04401300400028",
+            "04401402600004",
+            "04402001500004",
+            "04402700100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire voile",
+                "prendre le large",
+                "embarquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-15 08:04:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre le large en bâteau"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκεῖθέν τε ἀπέπλευσαν εἰς Κύπρον",
+              "ILLLemma": "ἀποπλέω",
+              "ILLEntryCode": "54.7",
+              "ILLReferences": [
+                "04401300400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they sailed from there to Cyprus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000631001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000631001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποπλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

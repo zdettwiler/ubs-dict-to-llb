@@ -1,0 +1,99 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0741"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000737000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100905000026",
+            "04201403400026",
+            "05100400600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "assaisonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant {S:04201403400026}, il peut être nécessaire de traduire ἀρτυθήσεται par \" lui redonner le goût du sel \" ou \" lui redonner le bon goût \".",
+              "LastEdited": "2021-06-28 12:24:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "ajouter des condiments à un plat"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν δὲ καὶ τὸ ἅλας μωρανθῇ, ἐν τίνι ἀρτυθήσεται",
+              "ILLLemma": "ἀρτύω",
+              "ILLEntryCode": "46.14",
+              "ILLReferences": [
+                "04201403400026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if the salt loses its taste, there is no way to season it (again)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000737001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000737001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρτύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

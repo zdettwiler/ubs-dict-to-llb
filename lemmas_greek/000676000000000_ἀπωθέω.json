@@ -1,0 +1,197 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0683"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000676000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400702700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "repousser",
+                "écarter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-01 08:14:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "utiliser la force pour repousser ou écarter quelqu'un ou quelque chose "
+            }
+          ],
+          "LEXForms": [
+            "ἀπωθέομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ ἀδικῶν τὸν πλησίον ἀπώσατο αὐτὸν",
+              "ILLLemma": "ἀπωθέω",
+              "ILLEntryCode": "15.46",
+              "ILLReferences": [
+                "04400702700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who was mistreating the other pushed him aside’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000676001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400703900020",
+            "04401304600038",
+            "04501100100008",
+            "04501100200004",
+            "05400101900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "refuser d'écouter",
+                "rejeter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-16 07:50:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀπωθέω<SDBG:ἀπωθέω:000000>}[a] \"repousser\", {D:15.46}) ne plus prêter attention aux précédentes convictions"
+            }
+          ],
+          "LEXForms": [
+            "ἀπωθέομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔχων πίστιν καὶ ἀγαθὴν συνείδησιν, ἥν τινες ἀπωσάμενοι",
+              "ILLLemma": "ἀπωθέω",
+              "ILLEntryCode": "31.63",
+              "ILLReferences": [
+                "05400101900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘keeping your faith and a clear conscience, which some have refused to listen to’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000676001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000676001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "push"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "推"
+            }
+          ],
+          "Word": "ὠθέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπωθέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀπωθέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

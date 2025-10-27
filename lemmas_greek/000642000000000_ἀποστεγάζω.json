@@ -1,0 +1,103 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0648"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000642000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100200400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enlever le toit",
+                "découvrir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04100200400018} ἀποστεγάζω ne se réfère qu'à une partie du toit, et par conséquent, dans un certain nombre de langues, il peut être nécessaire de traduire par \" ils ont fait un trou dans le toit \". Compte tenu du type de maisons construites en Palestine à l'époque du NT, le toit aurait sans doute été plat, soutenu par de lourdes poutres sur lesquelles étaient posées des planches ou des bâtons, puis recouvert d'argile cuite au soleil.",
+              "LastEdited": "2021-03-15 17:54:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "enlever le toit d'une maison"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπεστέγασαν τὴν στέγην ὅπου ἦν",
+              "ILLLemma": "ἀποστεγάζω",
+              "ILLEntryCode": "45.11",
+              "ILLReferences": [
+                "04100200400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they took off the roof where he was’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000642001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "045",
+              "Domain": "Building, Constructing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "45.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000642001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποστεγάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

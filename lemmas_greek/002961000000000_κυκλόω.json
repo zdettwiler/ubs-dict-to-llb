@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2944"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002961000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015018",
+              "Domain": "Go Around, Surround",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801103000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aller autour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Une traduction strictement littérale du texte grec de {S:05801103000012}  peut être extemement difficile, puisque cela est usuellement necessaire d'employer une forme active impliquant un mouvement afin de spécifier quelles entités font le tour. Par conséquent, il peut être préférable de traduire \"les murs de Jéricho sont tombés après que les Israélites les ont contournés pendant sept jours\".",
+              "LastEdited": "2019-07-31 12:26:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "bouger autour d'un objet "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ τείχη Ἰεριχὼ ἔπεσαν κυκλωθέντα ἐπὶ ἑπτὰ ἡμέρας",
+              "ILLLemma": "κυκλόω",
+              "ILLEntryCode": "15.146",
+              "ILLReferences": [
+                "05801103000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the walls of Jericho fell, having been gone around for seven days’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002961001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.146",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015018",
+              "Domain": "Go Around, Surround",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102000008",
+            "04301002400002",
+            "04401402000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "entourer, être autour de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-31 12:27:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "bouger d'une telle façon à encercler un objet {N:001}\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκύκλωσαν οὖν αὐτὸν οἱ Ἰουδαῖοι",
+              "ILLLemma": "κυκλόω",
+              "ILLEntryCode": "15.147",
+              "ILLReferences": [
+                "04301002400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so the Jews surrounded him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002961001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.147",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002961001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κυκλεύω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κυκλόθεν"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κύκλῳ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περικυκλόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κυκλόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

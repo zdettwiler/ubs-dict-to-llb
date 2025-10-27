@@ -1,0 +1,204 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0175"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000173000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄκαρπος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023012",
+              "Domain": "Ripen, Produce Fruit, Bear Seed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001302200054",
+            "06500101200040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans fruit",
+                "ne portant pas de fruit",
+                "ne donnant pas de récolte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06500101200040}, l'expression littérale \"même en automne\" peut être trompeuse dans certaines régions où l'automne, en tant que terme du calendrier, n'est pas la période pour porter des fruits. Par conséquent, il serait peut-être préférable de traduire {S:06500101200040} par \"arbres qui ne portent pas de fruits même à la saison où ils devraient en porter\". ",
+              "LastEdited": "2020-12-10 16:45:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui ne produit pas de graine, fruit ou récolte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δένδρα φθινοπωρινὰ ἄκαρπα",
+              "ILLLemma": "ἄκαρπος",
+              "ILLEntryCode": "23.202",
+              "ILLReferences": [
+                "06500101200040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘trees that bear no fruit, even in autumn’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000173001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.202",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065004",
+              "Domain": "Utile, inutile",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100401900044",
+            "04601401400026",
+            "04900501100014",
+            "05600301400032",
+            "06100100800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inutile",
+                "improductif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 08:32:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est inutile, dans le sens d'être improductif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ συγκοινωνεῖτε τοῖς ἔργοις τοῖς ἀκάρποις τοῦ σκότους",
+              "ILLLemma": "ἄκαρπος",
+              "ILLEntryCode": "65.34",
+              "ILLReferences": [
+                "04900501100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have nothing to do with people who do unproductive things that belong to the darkness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000173001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "καρπός"
+            }
+          ],
+          "Lemma": "ἄκαρπος"
+        }
+      ],
+      "BaseFormID": "000173001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄκαρπος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

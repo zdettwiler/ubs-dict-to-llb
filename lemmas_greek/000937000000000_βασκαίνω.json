@@ -1,0 +1,174 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0940"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000937000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053010",
+              "Domain": "Magic",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800300100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ensorceler",
+                "user de magie contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "βασκαίνω[a] diffère de {L:μαγεύω<SDBG:μαγεύω:000000>} concernant la pratique de la magie ({D:53.96})en ce que le premier implique l'utilisation de la magie dite noire, mais pour une interprétation différente de βασκαίνω dans {S:04800300100012}, voir {D:88.159}.",
+              "LastEdited": "2021-04-02 07:21:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "ensorceler une personne, souvent en se servant du mauvais œil et avec une intention maléfique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὦ ἀνόητοι Γαλάται, τίς ὑμᾶς ἐβάσκανεν ...;",
+              "ILLLemma": "βασκαίνω",
+              "ILLEntryCode": "53.98",
+              "ILLReferences": [
+                "04800300100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you foolish Galatians, who bewitched you?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000937001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.98",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088021",
+              "Domain": "Duper, égarer, tromper",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800300100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tromper",
+                "ensorceler",
+                "envoûter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible que {L:βασκαίνω<SDBG:βασκαίνω:000000>} dans {S:04800300100012} doive être compris littéralement dans le sens d'ensorceler au moyen de la magie noire (voir {D:53.98}). ",
+              "LastEdited": "2021-04-02 07:23:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "tromper une personne par des moyens sournois et rusés, avec une possible connotation religieuse au vu du sens littéral de \"ensorceler\" (see {D:53.98})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὦ ἀνόητοι Γαλάται, τίς ὑμᾶς ἐβάσκανεν ...;",
+              "ILLLemma": "βασκαίνω",
+              "ILLEntryCode": "88.159",
+              "ILLReferences": [
+                "04800300100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you foolish Galatians, who has deceived you?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000937001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.159",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000937001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βασκαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

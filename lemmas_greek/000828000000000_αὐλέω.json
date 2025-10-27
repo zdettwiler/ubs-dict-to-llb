@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0832"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000828000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006012",
+              "Domain": "Musical Instruments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101700004",
+            "04200703200026",
+            "04601400700038"
+          ],
+          "LEXLinks": [
+            "realia:7.3.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jouer de la flûte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-07 08:37:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "dérivé de αὐλός flûte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ηὐλήσαμεν ὑμῖν καὶ οὐκ ὠρχήσασθε",
+              "ILLLemma": "αὐλέω",
+              "ILLEntryCode": "6.87",
+              "ILLReferences": [
+                "04001101700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we played the flute for you and you did not dance’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000828001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.87",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000828001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αὐλητής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "αὐλός"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὐλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

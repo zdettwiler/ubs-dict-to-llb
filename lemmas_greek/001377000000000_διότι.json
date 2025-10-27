@@ -1,0 +1,236 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1360"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001377000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200101300020",
+            "04200200700032",
+            "04202102800022",
+            "04401303500002",
+            "04401801000002",
+            "04401801000026",
+            "04402002600002",
+            "04402201800026",
+            "04500101900002",
+            "04500102100002",
+            "04500302000002",
+            "04500800700002",
+            "04601500900028",
+            "05000202600016",
+            "05200200800036",
+            "05200201800002",
+            "05200400600024",
+            "05801100500022",
+            "05801102300020",
+            "05900400300010",
+            "06000101600002",
+            "06000102400002",
+            "06000200600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "à cause de",
+                "en raison de",
+                "parce que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-07 12:02:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de cause ou de motif, en mettant l'accent sur l'instrumentalité, soit de choses, soit d'événements"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διότι οὐκ ἦν αὐτοῖς τόπος ἐν τῷ καταλύματι",
+              "ILLLemma": "διότι",
+              "ILLEntryCode": "89.26",
+              "ILLReferences": [
+                "04200200700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because there was no room for them in the inn’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐχ ηὑρίσκετο διότι μετέθηκεν αὐτὸν ὁ θεός",
+              "ILLLemma": "διότι",
+              "ILLEntryCode": "89.26",
+              "ILLReferences": [
+                "05801100500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was not found because God had taken him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001377001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090006",
+              "Domain": "Content",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500802000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "que",
+                "du fait que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le marquage du discours direct et indirect varie considérablement d'une langue à l'autre. Dans certains cas, il n'y a pas de marqueur du tout ; dans d'autres cas, un marqueur précède et un autre suit. Dans d'autres cas encore, la répétition d'une expression orale intervient à la fin d'une citation, qu'elle soit directe ou indirecte. Dans un certain nombre de langues, l'usage écrit diffère sensiblement de l'usage oral, car l'intonation marque si souvent le discours introduit dans la forme parlée d'une langue. |Dans {S:04500802100000} διότι semble être simplement une variante de {L:ὅτι<SDBG:ὅτι:000000>}[a], {D:89.26})",
+              "LastEdited": "2021-04-23 15:02:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque de la teneur d'un discours, soit direct, soit indirect"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐφ᾽ ἑλπίδι  διότι καὶ αὐτὴ ἡ κτίσις ἐλευθερωθήσεται ἀπὸ τῆς δουλείας τῆς φθορᾶς",
+              "ILLLemma": "διότι",
+              "ILLEntryCode": "90.21",
+              "ILLReferences": [
+                "04500802000002",
+                "04500802100000"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the hope that the creation itself will be freed from bondage to corruption’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "001377001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "διά τοῦτο"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "for the reason that"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "由於"
+                }
+              ],
+              "Word": "ὅτι"
+            }
+          ],
+          "Lemma": "διότι"
+        }
+      ],
+      "BaseFormID": "001377001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διότι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

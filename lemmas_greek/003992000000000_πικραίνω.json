@@ -1,0 +1,232 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4087"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003992000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πικρανῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "πικραίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπικράνθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "πικραίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079008",
+              "Domain": "Sweet, Bitter, Tasteless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600801100052",
+            "06601000900040",
+            "06601001000052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre amer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-25 13:57:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre quelque chose amère"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἐπικράνθησαν",
+              "ILLLemma": "πικραίνω",
+              "ILLEntryCode": "79.42",
+              "ILLReferences": [
+                "06600801100052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because (the water) had turned bitter’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πικρανεῖ σου τὴν κοιλίαν",
+              "ILLLemma": "πικραίνω",
+              "ILLEntryCode": "79.42",
+              "ILLReferences": [
+                "06601000900040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it will make your stomach bitter’ or ‘it will become bitter in your stomach’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003992001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088026",
+              "Domain": "Hate, Hateful",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100301900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être amer, avoir de l'amertume"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-25 13:58:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:πικρία<SDBG:πικρία:000001>}[b] \"amertume\", {D:88.201}) avoir du ressentiment amer ou de la haine envers quelqu'un d'autre"
+            }
+          ],
+          "LEXForms": [
+            "πικραίνομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οἱ ἄνδρες, ἀγαπᾶτε τὰς γυναῖκας καὶ μὴ πικραίνεσθε πρὸς αὐτάς",
+              "ILLLemma": "πικραίνω",
+              "ILLEntryCode": "88.202",
+              "ILLReferences": [
+                "05100301900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘husbands, love your wives, and do not be bitterly hateful toward them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003992001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.202",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003992001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "παραπικραίνω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παραπικρασμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πικρία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πικρός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πικρῶς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "πικραίνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "πικραίνομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

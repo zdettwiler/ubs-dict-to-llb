@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5208"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005099000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "ὕλη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003002",
+              "Domain": "Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900300500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "forêt"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05900300500030}, il est également possible d'interpréter ὕλη comme du bois coupé, soit du bois de chauffage, soit du bois de construction (voir ὕλη[b] bois, tas de bois, {D:3.64}).|Dans certaines langues parlées par des personnes vivant dans des zones de forêt tropicale, l'équivalent de \"forêt\" est simplement l'expression \"là où personne ne vit\", basée sur le fait que les gens vivent dans des clairières et que tout le reste est de la forêt. Une telle interprétation, cependant, peut ne pas conduire à une traduction satisfaisante de {S:05900300500030}. (la seule occurrence de ὕλη dans le NT), auquel cas il est préférable d'interpréter ὕλη dans le sens de 'tas de bois' ({D:3.64}).",
+              "LastEdited": "2022-02-05 18:41:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "une dense croissance des arbres couvrant un territoire relativement grand "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει",
+              "ILLLemma": "ὕλη",
+              "ILLEntryCode": "3.3",
+              "ILLReferences": [
+                "05900300500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a small fire sets a large forest ablaze’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005099001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003006",
+              "Domain": "Wood and Wood Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900300500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bois, tas de bois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05900300500030} ὕλη peut être interprété comme une forêt (voir {D:3.3}).|Comme on l'a déjà noté dans le cas de {L:ξύλον<SDBG:ξύλον:000000>}[a] ({D:3.60}), un certain nombre de langues font une distinction entre le bois utilisé comme matériau de construction et le bois employé pour le chauffage ou la cuisine.",
+              "LastEdited": "2022-02-05 18:43:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "la partie emboisé des arbres et arbustes "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει",
+              "ILLLemma": "ὕλη",
+              "ILLEntryCode": "3.64",
+              "ILLReferences": [
+                "05900300500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a small fire sets a large pile of wood ablaze’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005099001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005099001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "διϋλίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὕλη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

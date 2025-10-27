@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5150"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005039000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "τρίμηνος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801102300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pour trois mois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-02 15:10:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "une période de trois mois {N:001}\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πίστει Μωϋσῆς γεννηθεὶς ἐκρύβη τρίμηνον ὑπὸ τῶν πατέρων αὐτοῦ",
+              "ILLLemma": "τρίμηνος",
+              "ILLEntryCode": "67.175",
+              "ILLReferences": [
+                "05801102300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by faith, after Moses was born, he was hidden by his parents for three months’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005039001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.175",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τρεῖς"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μήν"
+            }
+          ],
+          "Lemma": "τρίμηνος"
+        }
+      ],
+      "BaseFormID": "005039001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τρίμηνος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "τρίμηνον"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

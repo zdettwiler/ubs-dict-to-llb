@@ -1,0 +1,311 @@
+{
+  "AlphaPos": "ι",
+  "StrongCodes": [
+    "G2413"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002417000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ά, -όν"
+          ],
+          "Form": "",
+          "Lemma": "ἱερός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053001",
+              "Domain": "Religious Practice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101600800090",
+            "04600901300012",
+            "05500301500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "saint",
+                "sacré",
+                "consacré"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04600901300012} la référence de l'expression οἱ τὰ ἱερὰ ἐργαζόμενοι est l'activité dans le Temple impliquant l'accomplissement de divers rituels.|Dans un certain nombre de langues, cependant, il est difficile de parler d'\"écrits saints\" ou d'\"activités saintes\". Dans certains cas, on peut utiliser une expression qui fait référence à un interdit positif, c'est-à-dire à quelque chose qui a été consacré exclusivement au service de Dieu, mais dans d'autres langues, il peut être nécessaire d'utiliser une expression qui identifie les objets ou les activités comme étant \" appropriés au culte \" ou \" caractéristiques du culte \" ou \" impliqués dans le culte \".",
+              "LastEdited": "2021-08-12 14:44:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est approprié pour exprimer l'adoration et la vénération"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ τὰ ἱερὰ ἐργαζόμενοι",
+              "ILLLemma": "ἱερός",
+              "ILLEntryCode": "53.9",
+              "ILLReferences": [
+                "04600901300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those engaged in holy activities’ or ‘those engaged in activities involving worship’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὅτι ἀπὸ βρέφους [τὰ] ἱερὰ γράμματα οἶδας",
+              "ILLLemma": "ἱερός",
+              "ILLEntryCode": "53.9",
+              "ILLReferences": [
+                "05500301500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because from the time you were a child, you have known the Holy Scriptures’ or ‘... the holy writings’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002417001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἱερόν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007002",
+              "Domain": "Bâtiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400500034",
+            "04001200500028",
+            "04001200600012",
+            "04002101200012",
+            "04002101200032",
+            "04002101400018",
+            "04002101500038",
+            "04002102300012",
+            "04002400100014",
+            "04002400100038",
+            "04002605500048",
+            "04101101100014",
+            "04101101500018",
+            "04101101500038",
+            "04101101600020",
+            "04101102700018",
+            "04101203500018",
+            "04101300100012",
+            "04101300300022",
+            "04101404900016",
+            "04200202700016",
+            "04200203700024",
+            "04200204600020",
+            "04200400900024",
+            "04201801000012",
+            "04201904500010",
+            "04201904700018",
+            "04202000100026",
+            "04202100500012",
+            "04202103700014",
+            "04202103800020",
+            "04202205200026",
+            "04202205300018",
+            "04202405300014",
+            "04300201400010",
+            "04300201500020",
+            "04300501400018",
+            "04300701400020",
+            "04300702800010",
+            "04300800200014",
+            "04300802000022",
+            "04300805900030",
+            "04301002300014",
+            "04301105600022",
+            "04301802000034",
+            "04400204600016",
+            "04400300100016",
+            "04400300200038",
+            "04400300200062",
+            "04400300300020",
+            "04400300800024",
+            "04400301000034",
+            "04400400100030",
+            "04400502000014",
+            "04400502100018",
+            "04400502400022",
+            "04400502500036",
+            "04400504200012",
+            "04401902700038",
+            "04402102600032",
+            "04402102700034",
+            "04402102800060",
+            "04402102900034",
+            "04402103000038",
+            "04402201700024",
+            "04402400600008",
+            "04402401200010",
+            "04402401800016",
+            "04402500800028",
+            "04402602100018",
+            "04600901300022"
+          ],
+          "LEXLinks": [
+            "realia:3.14.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "temple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "À l'exception de ἱερόν dans {S:04401902700038} (une référence au temple d'Artémis à Éphèse), ἱερόν dans le NT se réfère au Temple de Jérusalem, y compris l'ensemble de l'enceinte du Temple avec ses bâtiments, ses cours et ses réserves.| Dans un certain nombre de langues, ἱερόν est normalement rendu par \" la maison de Dieu \" ou, comme dans {S:04401902700038}, \" la maison de la déesse Artémis \". Dans un certain nombre de langues, cependant, il existe des termes techniques pour 'temple', et ceux-ci sont souvent soigneusement distingués d'une expression désignant un sanctuaire central dans lequel la divinité est censée habiter (ναός[a]).|Bien que dans un certain nombre de contextes il ne soit pas nécessaire de distinguer entre ἱερόν et ναός, dans {S:04002101200032} (et des passages parallèles : {S:04101101500038}, {S:04201904500010} et {S:04300201400010}), il est important d'indiquer cette distinction, afin de ne pas laisser l'impression que des animaux sacrifiés étaient effectivement vendus à l'intérieur du sanctuaire central.",
+              "LastEdited": "2021-08-12 14:46:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "temple ou sanctuaire ({L:ναός<SDBG:ναός:000000>}[a], {D:7.15}) et la zone consacrée qui l'entoure"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξέβαλεν πάντας τοὺς πωλοῦντας καὶ ἀγοράζοντας ἐν τῷ ἱερῷ",
+              "ILLLemma": "ἱερός",
+              "ILLEntryCode": "7.16",
+              "ILLReferences": [
+                "04002101200032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he drove out all those who bought and sold in the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "περιεπάτει ὁ Ἰησοῦς ἐν τῷ ἱερῷ ἐν τῇ στοᾷ τοῦ Σολομῶνος",
+              "ILLLemma": "ἱερός",
+              "ILLEntryCode": "7.16",
+              "ILLReferences": [
+                "04301002300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus was walking in Solomon's porch in the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐκ οἴδατε ὅτι οἱ τὰ ἱερὰ ἐργαζόμενοι [τὰ] ἐκ τοῦ ἱεροῦ ἐσθίουσιν",
+              "ILLLemma": "ἱερός",
+              "ILLEntryCode": "7.16",
+              "ILLReferences": [
+                "04600901300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘surely you know that the men who are engaged in holy work get their food from the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002417001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002417001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἱερατεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἱερός",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἱερόν"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,273 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5196"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005087000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ὕβρις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088016",
+              "Domain": "Maltraiter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701201000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "maltraitance",
+                "outrage et mauvais traitement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre ὕβρις dans {S:04701201000012} comme une violence physique réelle (voir {D:20.19}) ou comme des insultes (voir {D:33.391}).",
+              "LastEdited": "2022-02-05 17:58:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "être maltraité de façon outrancière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὸ εὐδοκῶ ἐν ἀσθενείαις, ἐν ὕβρεσιν, ἐν ἀνάγκαις",
+              "ILLLemma": "ὕβρις",
+              "ILLEntryCode": "88.131",
+              "ILLReferences": [
+                "04701201000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am content with weaknesses, mistreatment, hardships’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005087001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.131",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020002",
+              "Domain": "Harm, Wound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402701000014",
+            "04402702100054",
+            "04701201000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tort",
+                "dommage",
+                "blessure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible d'interpréter {L:ὕβρις<SDBG:ὕβρις:000000>} dans {S:04701201000012} comme des 'insultes' (voir {D:33.391}) ou comme de ' mauvais traitements injurieux' (voir {D:88.131}).",
+              "LastEdited": "2022-02-05 17:58:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "la condition qui résulte des violences et mauvais traitements"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μετὰ ὕβρεως καὶ πολλῆς ζημίας οὐ μόνον τοῦ φορτίου καὶ τοῦ πλοίου",
+              "ILLLemma": "ὕβρις",
+              "ILLEntryCode": "20.19",
+              "ILLReferences": [
+                "04402701000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘with damage and much loss not only to the cargo and the ship’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εὐδοκῶ ἐν ἀσθενείαις, ἐν ὕβρεσιν",
+              "ILLLemma": "ὕβρις",
+              "ILLEntryCode": "20.19",
+              "ILLReferences": [
+                "04701201000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am content with weaknesses, injuries ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005087001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033042",
+              "Domain": "Insult, Slander",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701201000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "insulte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04701201000012}, il n'est pas possible de déterminer si ὕβρις fait référence au contenu des paroles calomnieuses ou à l'événement d'être calomnié. Pour d'autres interprétations de ὕβρις dans {S:04701201000012}, voir {D:88.131} et {D:20.19}.",
+              "LastEdited": "2022-02-05 17:59:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὑβρίζω<SDBG:ὑβρίζω:000001>}[b] \"insulter\", {D:33.390}) la teneur d'un propos outrancier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐδοκῶ ἐν ἀσθενείαις, ἐν ὕβρεσιν",
+              "ILLLemma": "ὕβρις",
+              "ILLEntryCode": "33.391",
+              "ILLReferences": [
+                "04701201000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am content with weaknesses, insults’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005087001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.391",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005087001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὑβρίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὕβρις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

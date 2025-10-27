@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0612"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000608000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἀπόκρισις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033014",
+              "Domain": "Question, Answer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200204700024",
+            "04202002600028",
+            "04300102200014",
+            "04301900900034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réponse",
+                "réplique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-12 09:53:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀποκρίνομαι<SDBG:ἀποκρίνομαι:000000>}[a] \"répondre\", {D:33.184}) ce qui est dit en réponse à une question"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει τῷ Ἰησοῦ, Πόθεν εἶ σύ; ὁ δὲ Ἰησοῦς ἀπόκρισιν οὐκ ἔδωκεν αὐτῷ",
+              "ILLLemma": "ἀπόκρισις",
+              "ILLEntryCode": "33.185",
+              "ILLReferences": [
+                "04301900900034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said to Jesus, “Where do you come from?” But Jesus gave him no answer’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000608001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.185",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000608001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπόκρισις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

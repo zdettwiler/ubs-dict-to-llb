@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1120"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001133000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017003",
+              "Domain": "Kneel",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001701400018",
+            "04002702900036",
+            "04100104000018",
+            "04101001700018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'agenouiller",
+                "se mettre à genoux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de cultures, l'agenouillement n'implique ni révérence ni acte de supplication. Dans certains cas, les traducteurs ont utilisé un substitut fonctionnel impliquant un type de posture similaire, à savoir \"s'incliner bas devant\", mais il peut être nécessaire d'utiliser une description plus ou moins littérale de \"s'agenouiller devant\", puis de placer dans une note en marge une indication sur les implications d'un tel acte.",
+              "LastEdited": "2021-04-21 13:46:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'agenouiller devant, impliquant une marque de respect ou d'imploration "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσῆλθεν αὐτῷ ἄνθρωπος γονυπετῶν αὐτὸν",
+              "ILLLemma": "γονυπετέω",
+              "ILLEntryCode": "17.19",
+              "ILLReferences": [
+                "04001701400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a man came to him and knelt down before him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001133001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "γόνυ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πίπτω"
+            }
+          ],
+          "Lemma": "γονυπετέω"
+        }
+      ],
+      "BaseFormID": "001133001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γονυπετέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4849"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004753000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "συμπόσιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011001",
+              "Domain": "Généralités",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100603900012{N:001}",
+            "04100603900014{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "un groupe mangeant ensemble"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Notez que Luc emploie κλισίας essentiellement dans le même type de contexte que celui dans lequel Marc utilise συμπόσια.",
+              "LastEdited": "2022-01-26 15:57:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "une groupe de personnes qui mange ensemble "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπέταξεν αὐτοῖς ἀνακλῖναι πάντας συμπόσια συμπόσια ἐπὶ τῷ χλωρῷ χόρτῳ",
+              "ILLLemma": "συμπόσιον",
+              "ILLEntryCode": "11.5",
+              "ILLReferences": [
+                "04100603900012{N:001}",
+                "04100603900014{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he ordered them to have all the people sit down in groups on the green grass’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004753001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004753001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμπόσιον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

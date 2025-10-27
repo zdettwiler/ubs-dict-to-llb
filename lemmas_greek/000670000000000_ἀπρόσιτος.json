@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0676"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000670000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀπρόσιτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015005",
+              "Domain": "Come Near, Approach",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400601600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inaccessible",
+                "qui ne peut être approché"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire d'indiquer, soit dans le texte, soit dans une note marginale, la raison pour laquelle la lumière ne peut être approchée, car on pourrait interpréter ce passage comme signifiant que la lumière était soit si petite qu'elle n'était pas généralement visible, soit si éloignée qu'elle ne pouvait être atteinte. En revanche, si l'on utilise pour \"lumière\" un terme qui implique une intensité lumineuse extrême, le contexte doit indiquer la raison pour laquelle elle est inaccessible.",
+              "LastEdited": "2021-03-26 08:26:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas pouvoir être approché"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ μόνος ἔχων ἀθανασίαν, φῶς οἰκῶν ἀπρόσιτον",
+              "ILLLemma": "ἀπρόσιτος",
+              "ILLEntryCode": "15.80",
+              "ILLReferences": [
+                "05400601600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he alone is immortal and lives in the light that cannot be approached by anyone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000670001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.80",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000670001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, come"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "來，去"
+            }
+          ],
+          "Word": "εἶμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπρόσιτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

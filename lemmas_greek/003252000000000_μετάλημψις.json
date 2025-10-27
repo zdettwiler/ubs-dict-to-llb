@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3336"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003252000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "μετάλημψις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400400300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "recevoir une partie de, avoir une part de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05400400300020}, la référence de μετάλημψιν concerne l'activité de manger, et on peut donc traduire par \" que Dieu a créé pour que les gens mangent \", mais il ne faut pas confondre la référence de μετάλημψιν avec le sens du terme.",
+              "LastEdited": "2021-09-03 08:35:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "recevoir en tant que part ou comme partie de\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἃ ὁ θεὸς ἔκτισεν εἰς μετάλημψιν",
+              "ILLLemma": "μετάλημψις",
+              "ILLEntryCode": "57.129",
+              "ILLReferences": [
+                "05400400300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which God created for people to share in’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003252001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003252001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λαμβάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μετάλημψις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1913"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001930000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015009",
+              "Domain": "Come/Go Onto",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201003400022",
+            "04201903500030",
+            "04402302400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire monter sur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201003400022}, il est difficile de savoir si l'aspect causatif du verbe implique \"l'aider à monter\" ou \"le faire monter\".",
+              "LastEdited": "2021-05-28 07:17:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire monter, notamment sur le dos d'un animal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιβιβάσας δὲ αὐτὸν ἐπὶ τὸ ἴδιον κτῆνος",
+              "ILLLemma": "ἐπιβιβάζω",
+              "ILLEntryCode": "15.98",
+              "ILLReferences": [
+                "04201003400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he had him get on his own riding animal’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001930001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.98",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001930001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "lift up"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "舉起"
+            }
+          ],
+          "Word": "βιβάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιβιβάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0176"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000174000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀκατάγνωστος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033045",
+              "Domain": "Criticize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05600200800006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "exempt de critique",
+                "sans reproche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire dans certaines langues de reformuler ἀκατάγνωστος et ἀνεπίλημπτος comme des propositions complètes, de sorte qu'au lieu de 'mots sonores qui sont au-dessus de tout reproche' dans {S:05600200800006}, on peut traduire 'mots sonores que personne ne peut critiquer' ou '... contre lesquels personne ne peut rien dire.' 'Au-dessus de tout reproche' dans {S:05400601400012} peut être rendu par 'de telle manière que personne ne peut le critiquer.'",
+              "LastEdited": "2022-03-12 17:44:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui ne peut pas être critiqué"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λόγον ὑγιῆ ἀκατάγνωστον",
+              "ILLLemma": "ἀκατάγνωστος",
+              "ILLEntryCode": "33.415",
+              "ILLReferences": [
+                "05600200800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘sound words which are above criticism’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000174001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.415",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γινώσκω"
+            }
+          ],
+          "Lemma": "ἀκατάγνωστος"
+        }
+      ],
+      "BaseFormID": "000174001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκατάγνωστος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

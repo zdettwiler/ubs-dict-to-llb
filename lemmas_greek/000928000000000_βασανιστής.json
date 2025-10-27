@@ -1,0 +1,115 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0930"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000928000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "βασανιστής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037009",
+              "Domain": "Guard, Watch Over",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001803400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garde de prison",
+                "tortionnaire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est difficile de savoir dans le cas de {S:04001803400018} si βασανιστής doit être compris dans le sens spécifique de 'tortionnaire' (auquel cas il pourrait être classé selon {D:38.13}) ou seulement en termes de 'gardien de prison'. L'utilisation de βασανιστής dans {S:04001803400018} peut simplement être un exemple d'hyperbole littéraire. En tant que tel, il est possible de traduire l'expression dans {S:04001803400018} par 'son maître était très en colère et l'a remis à des gardiens de prison pour le torturer jusqu'à ce qu'il rembourse la totalité de la somme.'",
+              "LastEdited": "2021-04-01 16:53:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:βασανίζω<SDBG:βασανίζω:000000>} \"torturer\", {D:38.13}) personne agissant comme gardien de prison, dont le rôle était de torturer les prisonniers comme étape de l'examen judiciaire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀργισθεὶς ὁ κύριος αὐτοῦ παρέδωκεν αὐτὸν τοῖς βασανισταῖς ἕως οὗ ἀποδῷ πᾶν τὸ ὀφειλόμενον",
+              "ILLLemma": "βασανιστής",
+              "ILLEntryCode": "37.126",
+              "ILLReferences": [
+                "04001803400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his master was very angry and handed him over to the prison guards until he should pay back the whole amount’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000928001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.126",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000928001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βασανιστής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

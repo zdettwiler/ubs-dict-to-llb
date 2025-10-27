@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2004"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002023000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100102700042",
+            "04100602700014",
+            "04100603900004",
+            "04100902500042",
+            "04200403600040",
+            "04200802500044",
+            "04200803100012",
+            "04201402200016",
+            "04402300200010",
+            "05700100800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordonner",
+                "commander",
+                "instruire",
+                "dire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-06-03 08:03:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner des instructions précises à propos de ce qui doit être fait{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρρησίαν ἔχων ἐπιτάσσειν σοι τὸ ἀνῆκον",
+              "ILLLemma": "ἐπιτάσσω",
+              "ILLEntryCode": "33.325",
+              "ILLReferences": [
+                "05700100800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘being bold enough to order you to do what should be done’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002023001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.325",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002023001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιτάσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

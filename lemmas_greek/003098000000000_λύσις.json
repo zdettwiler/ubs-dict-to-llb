@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3080"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003098000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "λύσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034010",
+              "Domain": "Marriage, Divorce",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600702700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "divorcer",
+                "se séparer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les expressions relatives au divorce sont souvent basées sur des termes signifiant littéralement \"renvoyer\", \"se séparer de\" ou \"se quitter\". Cependant, dans un certain nombre de langues, des expressions idiomatiques sont employées, comme par exemple \" le renvoyer avec ses vêtements \", \" défaire le lien qui les unit \" ou \" jeter ses pierres de foyer \".|Certaines personnes ont tenté d'établir une distinction importante entre ἀφίημι dans {S:04600701100008} et χωρίζω dans {S:04600701500010} en partant du principe que ἀφίημι implique un divorce légal, tandis que χωρίζω ne concerne que la séparation. Une telle distinction semble toutefois bien artificielle.",
+              "LastEdited": "2021-08-27 06:49:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "dissoudre les liens du mariage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δέδεσαι γυναικί, μὴ ζήτει λύσιν",
+              "ILLLemma": "λύσις",
+              "ILLEntryCode": "34.78",
+              "ILLReferences": [
+                "04600702700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do you have a wife? Then do not try to get a divorce’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003098001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.78",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003098001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λύσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1284"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001299000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διέρρηξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "διαρρήγνυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019003",
+              "Domain": "Split, Tear",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002606500008",
+            "04101406300008",
+            "04200500600016",
+            "04200802900046",
+            "04401401400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déchirer",
+                "arracher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le NT, le déchirement des vêtements était un symbole d'horreur associé au sacrilège. Dans de nombreuses cultures, cependant, la déchirure des vêtements peut être associée uniquement à la folie. Il peut donc être important d'ajouter une phrase pour décrire \"le déchirement des vêtements\" afin d'en marquer la signification, par exemple, \"pour montrer l'horreur\" ({S:04002606500008}, {S:04401401400016}) et dans l'AT \"pour montrer le deuil\" ({S:00103703400000}, {S:00701103500000}). ",
+              "LastEdited": "2021-04-23 08:12:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "déchirer ou arracher en deux (comme pour des vêtements){N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διαρρήξαντες τὰ ἱμάτια αὐτῶν ἐξεπήδησαν εἰς τὸν ὄχλον",
+              "ILLLemma": "διαρρήγνυμι",
+              "ILLEntryCode": "19.32",
+              "ILLReferences": [
+                "04401401400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they tore their clothes and ran into the middle of the crowd’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001299001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001299001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ῥήγνυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαρρήγνυμι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "διαρρήγνυμι diffère de ῥήγνυμι[a] ({D:19.31}) en ce qu'il spécifie une action plus décisive et plus approfondie."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

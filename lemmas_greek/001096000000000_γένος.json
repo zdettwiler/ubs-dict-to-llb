@@ -1,0 +1,299 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1085"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001096000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "γένος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400400600030",
+            "04401702800040",
+            "04401702900002",
+            "06602201600038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "descendant",
+                "rejeton"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En {S:06602201600038}, {L:ῥίζα<SDBG:ῥίζα:000001>}[b] ({D:10.33}) et γένος[a]  ont un sens très proche, et il est souvent préférable de fusionner les deux termes en une seule expression, par exemple : \" Je suis un descendant de David \" ou \" J'appartiens à la lignée de David \".",
+              "LastEdited": "2021-04-16 07:05:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "descendant éloigné (pouvant impliquer un écart de plusieurs générations), soit masculin, soit féminin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγώ εἰμι ἡ ῥίζα καὶ τὸ γένος Δαυίδ",
+              "ILLLemma": "γένος",
+              "ILLEntryCode": "10.32",
+              "ILLReferences": [
+                "06602201600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am the root and descendant of David’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001096001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010001",
+              "Domain": "Groups and Members of Groups of Persons Regarded as Related by Blood but without Special Reference to Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100702600016",
+            "04400403600034",
+            "04400701300032",
+            "04400701900008",
+            "04401302600008",
+            "04401800200018",
+            "04401802400016",
+            "04701102600018",
+            "04800101400022",
+            "05000300500008",
+            "06000200900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "race",
+                "groupe ethnique",
+                "nation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être difficile, dans certaines langues, de distinguer clairement la culture de la nation, comme dans {S:04100702600016}. Parfois, cette différence peut être indiquée en disant \"la femme vivait comme un Grec, mais elle était syrophénicienne\" ou \"... ses parents étaient de Syrophénicie\". En traduisant \"les gens de ma propre nation\" dans {S:04501101400012}, il peut être nécessaire de dire \"tous mes compatriotes juifs\" ou \"tous ces gens dont je fais partie\" ou \"ces gens qui sont mes racines\" ou \"... mon tronc\", en se basant sur l'analogie du tronc et des branches d'un arbre.",
+              "LastEdited": "2021-04-16 07:09:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "assez grand groupe de personnes considérées comme étant biologiquement apparentées{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ δὲ γυνὴ ἦν Ἑλληνίς, Συροφοινίκισσα τῷ γένει",
+              "ILLLemma": "γένος",
+              "ILLEntryCode": "10.1",
+              "ILLReferences": [
+                "04100702600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the woman was Greek in culture, of the Syrophoenician race’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001096001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058004",
+              "Domain": "Class, Kind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001304700032",
+            "04100902900012",
+            "04400400600030",
+            "04601201000026",
+            "04601202800046",
+            "04601401000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sorte",
+                "genre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 13:14:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "catégorie ou classification fondée sur une provenance et/ou un lignage implicite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκ παντὸς γένους συναγαγούσῃ",
+              "ILLLemma": "γένος",
+              "ILLEntryCode": "58.23",
+              "ILLReferences": [
+                "04001304700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘gathering (fish) of every kind’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τοσαῦτα εἰ τύχοι γένη φωνῶν εἰσιν ἐν κόσμῳ",
+              "ILLLemma": "γένος",
+              "ILLEntryCode": "58.23",
+              "ILLReferences": [
+                "04601401000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there are perhaps a great many kinds of languages in the world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001096001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001096001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γένος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "πατριά[a] et φυλή[b] nation, peuple ({D:11.56}) concentrent l'attention sur un peuple particulier en tant qu'unité fonctionnant socialement, tandis que la caractéristique de la descendance biologique est largement secondaire. Mais dans le cas de γένος[b] et de σάρξ[e], la caractéristique de l'ascendance biologique est centrale, tandis que le fonctionnement du groupe est largement secondaire."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

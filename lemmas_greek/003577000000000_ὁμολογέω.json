@@ -1,0 +1,297 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3670"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003577000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033021",
+              "Domain": "Profess Allegiance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001003200008",
+            "04001003200020",
+            "04201200800014",
+            "04201200800036",
+            "04300902200038",
+            "04301204200032",
+            "04402300800028",
+            "04501000900006",
+            "04501001000016",
+            "05400601200030",
+            "05600101600004",
+            "06200202300022",
+            "06200400200022",
+            "06200400300012",
+            "06200401500006",
+            "06300100700020",
+            "06600300500042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "professer",
+                "confesser",
+                "confession"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est souvent extrêmement difficile, voire impossible, de traduire ὁμολογέω[a], ὁμολογία, et ἐξομολογέω[b] par l'expression habituelle de \" confesser \", car cela impliquerait généralement que l'on a fait quelque chose de mal. Il est donc normalement nécessaire d'employer un tout autre type de relation, impliquant généralement une déclaration publique et une expression de confiance ou d'allégeance. Par exemple, dans {S:04001003200020}, il peut être nécessaire de traduire \"quiconque dit publiquement qu'il m'est fidèle, je dirai à mon Père que je lui suis fidèle\". De même, dans {S:05801002300006}, on peut traduire \"tenons fermement l'espoir à propos duquel nous avons dit aux gens que nous avions une telle confiance\". De même, dans {S:04501500900026}, on peut traduire : \"C'est pourquoi je dirai aux païens comment j'ai mis ma confiance en toi\".",
+              "LastEdited": "2021-10-11 14:37:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "manifester ouvertement sa loyauté envers une opinion ou une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅστις ὁμολογήσει ἐν ἐμοὶ ἔμπροσθεν τῶν ἀνθρώπων, ὁμολογήσω κἀγὼ ἐν αὐτῷ ἔμπροσθεν τοῦ πατρός μου",
+              "ILLLemma": "ὁμολογέω",
+              "ILLEntryCode": "33.274",
+              "ILLReferences": [
+                "04001003200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever confesses me before people, I will confess him before my Father’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003577001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.274",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033022",
+              "Domain": "Admit, Confess, Deny",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300102000014",
+            "04402401400002",
+            "05801101300034",
+            "06200100900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître",
+                "avouer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05000201100008}, l'énoncé πᾶσα γλῶσσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστός (\"que chacun confesse que Jésus-Christ est Seigneur\") signifie simplement reconnaître un fait publiquement, et dans ce cas, il n'y a aucune implication d'un mauvais comportement antérieur.",
+              "LastEdited": "2021-10-11 14:36:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "reconnaître publiquement un fait, souvent en rapport avec un mauvais comportement antérieur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν ὁμολογῶμεν τὰς ἁμαρτίας ἡμῶν",
+              "ILLLemma": "ὁμολογέω",
+              "ILLEntryCode": "33.275",
+              "ILLReferences": [
+                "06200100900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if we confess our sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003577001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.275",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033016",
+              "Domain": "Affirmer, Déclarer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000702300006",
+            "04001400700008",
+            "04300102000004",
+            "04300102000014",
+            "04400701700018",
+            "05600101600004",
+            "05801301500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déclarer",
+                "affirmer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-30 13:03:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire une déclaration catégorique, souvent publique, et parfois en réponse à une contrainte ou une accusation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τότε ὁμολογήσω αὐτοῖς ὅτι Οὐδέποτε ἔγνων ὑμᾶς",
+              "ILLLemma": "ὁμολογέω",
+              "ILLEntryCode": "33.221",
+              "ILLReferences": [
+                "04000702300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then I will declare to them, I never knew you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τῆς ἐπαγγελίας ἧς ὡμολόγησεν ὁ θεὸς τῷ Ἀβραάμ",
+              "ILLLemma": "ὁμολογέω",
+              "ILLEntryCode": "33.221",
+              "ILLReferences": [
+                "04400701700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the promise which God had declared to Abraham’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003577001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.221",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὁμοιόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "ὁμολογέω"
+        }
+      ],
+      "BaseFormID": "003577001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὁμολογέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

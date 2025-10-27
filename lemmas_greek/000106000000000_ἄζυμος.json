@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0106"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000106000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄζυμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002601700010",
+            "04101400100014",
+            "04101401200012",
+            "04202200100012",
+            "04202200700012",
+            "04401200300034",
+            "04402000600016",
+            "04600500700022",
+            "04600500800030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans levain",
+                "n'ayant pas de levain",
+                "azyme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression \"pain azyme\" peut être traduite par \"pain sans levure\" ou \"pain qui ne lève pas\". Le rapport entre les \"jours\" et les \"pains sans levain\" pose peut-être un problème plus difficile et, par conséquent, l'expression \"les jours de pain sans levain\" peut être traduite par \"les jours où les gens mangeaient du pain sans levain\". À l'exception de {S:04600500700022}, dans lequel ἄζυμος apparaît dans un passage très figuratif faisant référence à la vie pure et vraie, ce terme est utilisé exclusivement en référence à la fête ou au festival des Pains Sans Levain.",
+              "LastEdited": "2020-10-16 14:46:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à l'absence de levain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἦσαν δὲ [αἱ] ἡμέραι τῶν ἀζύμων",
+              "ILLLemma": "ἄζυμος",
+              "ILLEntryCode": "5.13",
+              "ILLReferences": [
+                "04401200300034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this was during the days of Unleavened Bread’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000106001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ζυμόω"
+            }
+          ],
+          "Lemma": "ἄζυμος"
+        }
+      ],
+      "BaseFormID": "000106001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄζυμος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

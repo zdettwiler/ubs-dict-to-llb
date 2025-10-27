@@ -1,0 +1,143 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0867"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000865000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἄφιξις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402002900014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'en aller",
+                "départ",
+                "quitter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-28 14:17:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "déplacement s'éloignant d'un point de repère en insistant sur le départ, mais sans enjeux pour la situation de séparation ou de rupture qui en résulte{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ οἶδα ὅτι εἰσελεύσονται μετὰ τὴν ἄφιξίν μου λύκοι βαρεῖς εἰς ὑμᾶς",
+              "ILLLemma": "ἄφιξις",
+              "ILLEntryCode": "15.37",
+              "ILLReferences": [
+                "04402002900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I know that after I leave, fierce wolves will come among you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000865001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000865001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "come to"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "來到"
+            }
+          ],
+          "Word": "ἱκνέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἱκανός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄφιξις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "L'ἀπέρχομαι[a] et l'ἄφιξις diffèrent en termes de sens de l'πορεύομαι[c], de l'ἄγω[c], de l'ὑπάγω[b] et de l'μεταίρω ({D:15.34},35)  en marquant le départ de manière plus spécifique et manifeste par les formes préfixales ἀπ- et ἀφ-."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

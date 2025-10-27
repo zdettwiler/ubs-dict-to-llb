@@ -1,0 +1,810 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4102"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004009000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "πίστις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401703100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qui est pleinement crédible",
+                "ce qui est digne de foi",
+                "indice crédible",
+                "preuve"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 08:41:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui est complètement vraisemblable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πίστιν παρασχὼν πᾶσιν ἀναστήσας αὐτὸν ἐκ νεκρῶν",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.43",
+              "ILLReferences": [
+                "04401703100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having provided proof to all by raising him from the dead’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004009001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801000032",
+            "04000900200028",
+            "04000902200024",
+            "04000902900018",
+            "04001502800024",
+            "04001702000030",
+            "04002102100024",
+            "04100200500012",
+            "04100404000018",
+            "04100503400014",
+            "04101005200016",
+            "04101102200016",
+            "04200502000008",
+            "04200700900044",
+            "04200705000014",
+            "04200802500012",
+            "04200804800014",
+            "04201701900014",
+            "04201804200016",
+            "04400301600008",
+            "04400301600038",
+            "04401400900026",
+            "04402402400052",
+            "04402601800056",
+            "04500101700016",
+            "04500101700020",
+            "04500101700034",
+            "04500302200010",
+            "04500302500016",
+            "04500400500028",
+            "04500400900038",
+            "04500401100018",
+            "04500401200036",
+            "04500401300042",
+            "04500401400018",
+            "04500401600008",
+            "04500401600054",
+            "04500401900010",
+            "04500402000028",
+            "04500903000032",
+            "04500903200012",
+            "04501200300062",
+            "04501200600034",
+            "04501402200004",
+            "04501402300020",
+            "04501402300032",
+            "04601200900004",
+            "04601300200038",
+            "04700401300014",
+            "04700500700004",
+            "04800201600026",
+            "04800201600050",
+            "04800202000034",
+            "04900301200024",
+            "04900301700012",
+            "05100100400006",
+            "05100201200024",
+            "05200100300012",
+            "05200100800046",
+            "05200300200048",
+            "05200300500022",
+            "05200300700034",
+            "05200500800016",
+            "05300100400034",
+            "05300101100046",
+            "05300201300052",
+            "05400100400032",
+            "05500101300020",
+            "05500201800030",
+            "05500202200018",
+            "05500301000024",
+            "05600100100018",
+            "05600201000010",
+            "05700100500014",
+            "05700100600010",
+            "05800400200036",
+            "05800600100044",
+            "05800601200018",
+            "05801002200014",
+            "05801003900018",
+            "05801100100006",
+            "05801100300002",
+            "05801100400002",
+            "05801100500002",
+            "05801100600006",
+            "05801100700002",
+            "05801100700048",
+            "05801100800002",
+            "05801100900002",
+            "05801101100002",
+            "05801101300004",
+            "05801101700002",
+            "05801102000002",
+            "05801102100002",
+            "05801102200002",
+            "05801102300002",
+            "05801102400002",
+            "05801102700002",
+            "05801102800002",
+            "05801102900002",
+            "05801103000002",
+            "05801103100002",
+            "05801103300006",
+            "05801103900014",
+            "05801300700040",
+            "05900100300014",
+            "05900100600008",
+            "05900200500030",
+            "05900201400014",
+            "05900201400036",
+            "05900201700008",
+            "05900201800010",
+            "05900201800026",
+            "05900201800052",
+            "05900202000018",
+            "05900202200008",
+            "05900202200028",
+            "05900202400020",
+            "05900202600024",
+            "05900501500010",
+            "06000100500014",
+            "06000100700012",
+            "06000102100036",
+            "06200500400042",
+            "06600201300036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "croire en",
+                "être assuré de",
+                "avoir foi en",
+                "faire confiance",
+                "foi",
+                "confiance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant πιστεύω[b] et πίστις[b], il serait erroné de choisir un terme qui signifierait simplement \"confiance\" ou \"dépendance\" ou même \"confiance\", car il devrait également y avoir une part importante de \"croyance\", puisque la confiance réelle, la foi et la fiabilité ne peuvent être placées que dans une personne dont on croit qu'elle détient les qualités attribuées à une telle personne.",
+              "LastEdited": "2021-12-24 09:44:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "croire au point d'être complètement confiant et dépendant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔχετε πίστιν θεοῦ",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "04101102200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have faith in God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἤκουσεν αὐτοῦ περὶ τῆς εἰς Χριστὸν Ἰησοῦν πίστεως",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "04402402400052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he listened to him (as he talked) about faith in Christ Jesus’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "04500101700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he who is righteous because of his faith shall live’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀκούσαντες τὴν πίστιν ὑμῶν ἐν Χριστῷ Ἰησοῦ",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "05100100400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we heard about your faith in Christ Jesus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004009001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.85",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002302300060",
+            "04500300300022",
+            "04800502200026",
+            "05200300200048",
+            "05200300500022",
+            "05300100400034",
+            "05300201300052",
+            "05500101300020",
+            "05500202200018",
+            "05500301000024",
+            "05600201000010",
+            "06600201900020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "digne de confiance",
+                "fiabilité",
+                "fidélité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 08:54:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait d'être quelqu'un en qui on peut mettre une entière confiance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ ἡ ἀπιστία αὐτῶν τὴν πίστιν τοῦ θεοῦ καταργήσει",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.88",
+              "ILLReferences": [
+                "04500300300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that doesn't mean that their lack of faithfulness annuls the faithfulness of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004009001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.88",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031010",
+              "Domain": "Etre croyant, la foi chrétienne",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201700500018",
+            "04201700600014",
+            "04201800800038",
+            "04202203200020",
+            "04400600500028",
+            "04400600700046",
+            "04401102400020",
+            "04401300800038",
+            "04401402200018",
+            "04401402700040",
+            "04401500900020",
+            "04401600500014",
+            "04402002100022",
+            "04500100500018",
+            "04500100800030",
+            "04500101200022",
+            "04500302600050",
+            "04500302700030",
+            "04500302800008",
+            "04500303000018",
+            "04500303000028",
+            "04500303100012",
+            "04500500100008",
+            "04500500200016",
+            "04501000600008",
+            "04501000800046",
+            "04501001700006",
+            "04501102000016",
+            "04501602600030",
+            "04600200500006",
+            "04601301300008",
+            "04601501400030",
+            "04601501700016",
+            "04601601300010",
+            "04700102400012",
+            "04700102400030",
+            "04700800700012",
+            "04701001500028",
+            "04701300500014",
+            "04800300200032",
+            "04800300500036",
+            "04800300700012",
+            "04800300800014",
+            "04800300900008",
+            "04800301100030",
+            "04800301200014",
+            "04800301400042",
+            "04800302200026",
+            "04800302300012",
+            "04800302300028",
+            "04800302400022",
+            "04800302500008",
+            "04800302600016",
+            "04800500500010",
+            "04800500600024",
+            "04800601000034",
+            "04900101500016",
+            "04900200800014",
+            "04900400500008",
+            "04900401300018",
+            "04900601600014",
+            "04900602300014",
+            "05000102500036",
+            "05000201700022",
+            "05000300900030",
+            "05000300900046",
+            "05100200500050",
+            "05200100300012",
+            "05200300600026",
+            "05300100300030",
+            "05300300200028",
+            "05400100200010",
+            "05400100500030",
+            "05400101400018",
+            "05400101900004",
+            "05400101900022",
+            "05400201500018",
+            "05400301300026",
+            "05400401200036",
+            "05400601100024",
+            "05500100500014",
+            "05500300800044",
+            "05500301500032",
+            "05500400700018",
+            "05600100100018",
+            "05600301500024",
+            "05700100600010",
+            "05801003800012",
+            "05801003900018",
+            "05801200200010",
+            "05900200100016",
+            "05900200500030",
+            "05900201400014",
+            "05900201400036",
+            "05900201700008",
+            "05900201800010",
+            "05900201800026",
+            "05900201800052",
+            "05900202000018",
+            "05900202200008",
+            "05900202200028",
+            "05900202400020",
+            "05900202600024",
+            "06000100900010",
+            "06000500900010",
+            "06100100100024",
+            "06100100500022",
+            "06200500400042",
+            "06500102000018",
+            "06601301000046",
+            "06601401200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être croyant",
+                "être chrétien",
+                "foi chrétienne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 08:10:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "croire en la Bonne Nouvelle de Jésus-Christ et se mettre à sa suite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ πίστις ὑμῶν καταγγέλλεται ἐν ὅλῳ τῷ κόσμῳ",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.102",
+              "ILLReferences": [
+                "04500100800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the whole world is hearing that you have faith’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τῇ γὰρ χάριτί ἐστε σεσῳσμένοι διὰ πίστεως",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.102",
+              "ILLReferences": [
+                "04900200800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for it is by his grace that you have been saved because you have faith’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004009001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.102",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031010",
+              "Domain": "Etre croyant, la foi chrétienne",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501400100010",
+            "04800102300026",
+            "05000102700058",
+            "05100102300010",
+            "05100200700018",
+            "05200301000034",
+            "05300300200028",
+            "05400200700030",
+            "05400300900010",
+            "05400400100026",
+            "05400400600028",
+            "05400500800024",
+            "05400601000030",
+            "05400601200012",
+            "05400602100012",
+            "05500100500014",
+            "05600100400012",
+            "05600101300032",
+            "05600200200016",
+            "05700100600010",
+            "05900200100016",
+            "06500100300046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "la foi",
+                "croyances",
+                "doctrine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire πίστις dans {S:06500100300046} et {S:04800102300026} comme le fait de croire et placer sa confiance en Jésus Christ (voir {D:31.102}).",
+              "LastEdited": "2021-12-24 09:45:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé sémite de {L:πίστις<SDBG:πίστις:000003>}[d] être croyant, foi chrétienne, {D:31.102}) la teneur de ce que les chrétiens croient"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ διώκων ἡμᾶς ποτε νῦν εὐαγγελίζεται τὴν πίστιν ἥν ποτε ἐπόρθει",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.104",
+              "ILLReferences": [
+                "04800102300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the man who used to persecute us is now preaching the faith he once tried to destroy’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "31.104",
+              "ILLReferences": [
+                "06500100300046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘fight on for the faith which once and for all God has given to his people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004009001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033025",
+              "Domain": "Promise",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400501200012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "promesse",
+                "serment d'être fidèle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 09:00:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "promesse ou serment de fidélité et loyauté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔχουσαι κρίμα ὅτι τὴν πρώτην πίστιν ἠθέτησαν",
+              "ILLLemma": "πίστις",
+              "ILLEntryCode": "33.289",
+              "ILLReferences": [
+                "05400501200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘guilty of breaking their earlier pledge of faithfulness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004009001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.289",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004009001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πιστεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πίστις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

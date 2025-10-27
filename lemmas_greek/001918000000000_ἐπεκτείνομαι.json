@@ -1,0 +1,180 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1901"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001918000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05000301300032{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se tendre en avant",
+                "s'étirer vers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05000301300032}, ἐπεκτείνομαι est utilisé au sens figuré pour suggérer un effort intense ainsi qu'un but ferme.",
+              "LastEdited": "2021-05-27 15:42:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "se tendre ou s'étirer en avant vers un certain but"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ μὲν ὀπίσω ἐπιλανθανόμενος τοῖς δὲ ἔμπροσθεν ἐπεκτεινόμενος",
+              "ILLLemma": "ἐπεκτείνομαι",
+              "ILLEntryCode": "16.20",
+              "ILLReferences": [
+                "05000301300032{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to forget what is behind me and to reach out to what is ahead’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001918001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000301300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se tendre vers",
+                "s'efforcer de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-09 11:03:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "tenter avec énergie d'atteindre un état un une condition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῖς δὲ ἔμπροσθεν ἐπεκτεινόμενος",
+              "ILLLemma": "ἐπεκτείνομαι",
+              "ILLEntryCode": "13.20",
+              "ILLReferences": [
+                "05000301300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘doing one's best to attain those things that are ahead’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001918001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001918001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "stretch, reach"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "伸長，達到"
+            }
+          ],
+          "Word": "τείνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπεκτείνομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

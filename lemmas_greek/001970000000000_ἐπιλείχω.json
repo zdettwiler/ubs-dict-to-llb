@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G0621a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001970000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023002",
+              "Domain": "Processes Involving the Mouth, Other Than Eating and Drinking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201602100034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lécher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être nécessaire de formuler de manière un peu plus précise l'expression \"léchait ses plaies\", de sorte que le texte puisse se lire \"léchait le pus de ses plaies\".",
+              "LastEdited": "2021-05-28 08:30:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "passer la langue sur un objet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ κύνες ἐρχόμενοι ἐπέλειχον τὰ ἕλκη αὐτοῦ",
+              "ILLLemma": "ἐπιλείχω",
+              "ILLEntryCode": "23.42",
+              "ILLReferences": [
+                "04201602100034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the dogs came and licked his sores’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001970001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001970001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "lick"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "舔"
+            }
+          ],
+          "Word": "λείχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιλείχω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,150 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3396"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003304000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔμιξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "μίγνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μέμιγμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "μίγνυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "063003",
+              "Domain": "Mix",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002703400014",
+            "04201300100034",
+            "06600800700020",
+            "06601500200012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mixer, mélanger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette déclaration dans {S:04201300100034} doit être comprise au sens figuré, et on peut souvent la traduire par \"Pilate les fit tuer pendant qu'ils offraient des sacrifices à Dieu\" ou \"Pilate ordonna qu'ils soient tués pendant qu'ils offraient des sacrifices\".",
+              "LastEdited": "2021-09-03 09:32:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "mixer ou mélanger, liquides ou solides, impliquant souvent des substances qui normallement ne vont pas ensemble "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἶνον μετὰ χολῆς μεμιγμένον",
+              "ILLLemma": "μίγνυμι",
+              "ILLEntryCode": "63.10",
+              "ILLReferences": [
+                "04002703400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘wine mixed with gall’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὧν τὸ αἷμα Πιλᾶτος ἔμιξεν μετὰ τῶν θυσιῶν αὐτῶν",
+              "ILLLemma": "μίγνυμι",
+              "ILLEntryCode": "63.10",
+              "ILLReferences": [
+                "04201300100034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whose blood Pilate mingled with their sacrifices’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003304001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "063",
+              "Domain": "Whole, Unite, Part, Divide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "63.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003304001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μίγμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συναναμίγνυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μίγνυμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

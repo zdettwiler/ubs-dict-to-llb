@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0798"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000795000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄστρον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001004",
+              "Domain": "Heavenly Bodies",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102500018",
+            "04400704300018",
+            "04402702000010",
+            "05801101200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "étoile",
+                "planète"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En choisissant un terme pour \"étoile\", il est important d'éviter une expression qui ne peut se rapporter qu'à un seul ensemble d'étoiles, c'est-à-dire une constellation particulière, car il peut y avoir des connotations associées à une telle constellation qui peuvent modifier radicalement l'intention d'un passage particulier. Certaines constellations, par exemple, peuvent être considérées comme bienveillantes envers l'humanité, tandis que d'autres peuvent être considérées comme hostiles.",
+              "LastEdited": "2021-03-26 10:24:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "une étoile ou une planète"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὼς τὰ ἄστρα τοῦ οὐρανοῦ τῷ πλήθει",
+              "ILLLemma": "ἄστρον",
+              "ILLEntryCode": "1.30",
+              "ILLReferences": [
+                "05801101200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as numerous as the stars in the sky’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000795001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001004",
+              "Domain": "Heavenly Bodies",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400704300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "constellation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Normalement, une constellation peut être décrite comme \" un groupe d'étoiles \" ou \" une famille d'étoiles \" ou \" des étoiles qui voyagent ensemble \" ou même \" des étoiles qui vivent ensemble \". Il est toutefois possible d'interpréter l'occurrence de ἄστρον dans {S:04400704300018} comme étant une référence à une planète particulière (à savoir, Saturne) plutôt qu'à une constellation.",
+              "LastEdited": "2021-03-26 10:25:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "un ensemble d'étoiles"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνελάβετε τὴν σκηνὴν τοῦ Μόλοχ καὶ τὸ ἄστρον τοῦ θεοῦ [ὑμῶν] Ῥαιφάν",
+              "ILLLemma": "ἄστρον",
+              "ILLEntryCode": "1.31",
+              "ILLReferences": [
+                "04400704300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was the tent of the god Moloch that you carried, and the image of the constellation of your god Rephan’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000795001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000795001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀστήρ"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄστρον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

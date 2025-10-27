@@ -1,0 +1,426 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2507"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002513000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "καθελῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "καθαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "καθεῖλον"
+          ],
+          "Form": "aor.",
+          "Lemma": "καθαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "καθελών"
+          ],
+          "Form": "ptc.",
+          "Lemma": "καθαιρέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015011",
+              "Domain": "Come/Go Down, Descend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101503600036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "descendre",
+                "abaisser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de καθαιρέω dans {S:04101503600036}, voir {D:15.199}.",
+              "LastEdited": "2021-08-13 07:01:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose ou une personne soit abaissée ou descendue à terre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἴδωμεν εἰ ἔρχεται Ἠλίας καθελεῖν αὐτόν",
+              "ILLLemma": "καθαιρέω",
+              "ILLEntryCode": "15.110",
+              "ILLReferences": [
+                "04101503600036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us see if Elijah will come and lower him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002513001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.110",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015024",
+              "Domain": "Porter, Soutenir, Supporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101503600036",
+            "04101504600008",
+            "04200105200002",
+            "04202305300004",
+            "04401302900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "descendre",
+                "abattre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:καθαιρέω<SDBG:καθαιρέω:000000>} dans {S:04101503600036}, voir {D:15.110}.",
+              "LastEdited": "2021-08-13 07:02:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire descendre quelque chose d'un point à un autre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἴδωμεν εἰ ἔρχεται Ἠλίας καθελεῖν αὐτόν",
+              "ILLLemma": "καθαιρέω",
+              "ILLEntryCode": "15.199",
+              "ILLReferences": [
+                "04101503600036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us see if Elijah will come and take him down’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002513001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.199",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201201800010",
+            "04701000400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "démolir",
+                "abattre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être important dans le rendu de {S:04201201800010} d'indiquer clairement qu'il y a un but dans la démolition des granges, et que les matériaux résultant du démantèlement des granges seraient probablement utilisés pour en construire de plus grandes.",
+              "LastEdited": "2021-08-13 07:09:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "détruire complètement en démolissant et en démantelant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθελῶ μου τὰς ἀποθήκας καὶ μείζονας οἰκοδομήσω",
+              "ILLLemma": "καθαιρέω",
+              "ILLEntryCode": "20.54",
+              "ILLReferences": [
+                "04201201800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will tear my barns down and build bigger ones’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002513001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.54",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401301900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "détruire",
+                "conquérir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-12 13:46:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "détruire par la conquête et le pouvoir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθελὼν ἔθνη ἑπτὰ ἐν γῇ Χανάαν",
+              "ILLLemma": "καθαιρέω",
+              "ILLEntryCode": "20.42",
+              "ILLReferences": [
+                "04401301900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he destroyed seven nations in the land of Canaan’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002513001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401902700052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en finir avec",
+                "enlever",
+                "éliminer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-15 10:38:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la cessation d'une situation{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθαιρεῖσθαι τῆς μεγαλειότητος αὐτῆς",
+              "ILLLemma": "καθαιρέω",
+              "ILLEntryCode": "13.38",
+              "ILLReferences": [
+                "04401902700052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and to have her greatness done away with’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002513001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κατά"
+            },
+            {
+              "WordSenses": [],
+              "Word": "αἱρέομαι"
+            }
+          ],
+          "Lemma": "καθαιρέω"
+        }
+      ],
+      "BaseFormID": "002513001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "καθαιρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

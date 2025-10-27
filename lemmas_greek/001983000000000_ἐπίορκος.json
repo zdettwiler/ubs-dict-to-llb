@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1965"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001983000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἐπίορκος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400101000010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parjure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:06:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἐπιορκέω<SDBG:ἐπιορκέω:000001>}[b] \"prononcer un faux serment\", {D:33.465}) celui qui prononce un faux serment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δικαίῳ νόμος οὐ κεῖται, ἀνόμοις δὲ καὶ ... ἁμαρτωλοῖς ... ἐπιόρκοις",
+              "ILLLemma": "ἐπίορκος",
+              "ILLEntryCode": "33.466",
+              "ILLReferences": [
+                "05400100900000",
+                "05400101000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘laws are not made for good people, but for lawbreakers and ... sinners and ... perjurers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001983001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.466",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001983001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁρκίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπίορκος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3550"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003453000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "νομοθέτης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033033",
+              "Domain": "Law, Regulation, Ordinance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900401200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "législateur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'est pas possible de parler littéralement d'un \"législateur\" comme de \"celui qui donne des lois\", car les lois semblent bien distinctes des dons. Cependant, le même sens est souvent communiqué par des expressions quelque peu différentes, telles que \"celui qui décide ce que les gens doivent faire\", \"celui qui fait respecter une loi\" ou \"celui qui donne de la force à une loi\".",
+              "LastEdited": "2021-09-27 18:08:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "dérivé de {L:νομοθετέω<SDBG:νομοθετέω:000000>} \"donner une loi\", {D:33.339}) celui qui donne ou promulgue les lois"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἷς ἐστιν ὁ νομοθέτης καὶ κριτὴς",
+              "ILLLemma": "νομοθέτης",
+              "ILLEntryCode": "33.340",
+              "ILLReferences": [
+                "05900401200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(God) is the only lawgiver and judge’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003453001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.340",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τίθημι"
+            }
+          ],
+          "Lemma": "νομοθέτης"
+        }
+      ],
+      "BaseFormID": "003453001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νομοθέτης",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

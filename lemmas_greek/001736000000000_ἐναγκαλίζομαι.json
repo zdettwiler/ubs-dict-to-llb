@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1723"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001736000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034009",
+              "Domain": "Embrasser, Etreindre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100903600020",
+            "04101001600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "étreindre",
+                "serrer",
+                "prendre dans ses bras"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains cas, il peut être important d'indiquer la valeur symbolique d'une étreinte par un type de phrase de classification, par exemple, \"montrer son amour en mettant ses bras autour\" ou \"embrasser pour montrer son affection\".",
+              "LastEdited": "2021-05-10 17:31:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre quelqu'un dans ses bras comme signe d'affection et de sollicitude"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐναγκαλισάμενος αὐτὰ κατευλόγει τιθεὶς τὰς χεῖρας ἐπ᾽ αὐτά",
+              "ILLLemma": "ἐναγκαλίζομαι",
+              "ILLEntryCode": "34.63",
+              "ILLReferences": [
+                "04101001600004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he put his arms around them and placed his hands on them and blessed them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001736001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001736001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "take in ones arms"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "抱入懷中"
+            }
+          ],
+          "Word": "ἀγκαλίζομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀγκάλη"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐναγκαλίζομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

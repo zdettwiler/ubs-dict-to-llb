@@ -1,0 +1,512 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0891"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000889000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002403800036",
+            "04200102000018",
+            "04200401300020",
+            "04201702700010",
+            "04202102400034",
+            "04400100200002",
+            "04400202900050",
+            "04400302100012",
+            "04400701800002",
+            "04401301100030",
+            "04402001100026",
+            "04402202200008",
+            "04402300100034",
+            "04402602200016",
+            "04500101300030",
+            "04500501300002",
+            "04500802200020",
+            "04501102500046",
+            "04600401100002",
+            "04601102600034",
+            "04601502500010",
+            "04700301400012",
+            "04800301900018",
+            "04800400200014",
+            "05000100500024",
+            "05000100600024",
+            "05800301300014",
+            "05800601100028",
+            "06600201000048",
+            "06600202500010",
+            "06600202600014",
+            "06600700300024",
+            "06601201100046",
+            "06601500800046",
+            "06601701700048",
+            "06602000300038",
+            "06602000500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jusqu'à",
+                "pour",
+                "à la fin",
+                "au long de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase εἰ μὴ ὅταν est souvent traduite par \" jusqu'à ce que \" (par exemple, μηδενὶ ἅ εἶδον διηγήσωνταιεἰ μὴ ὅταν ὁ υἱὸς τοῦ ἀνθρώπου ἐκ νεκρῶν ἀναστῇ \" ne dire à personne ce qu'ils ont vu jusqu'à ce que le Fils de l'homme soit ressuscité de la mort \" {S:04100900900028}), mais cette phrase peut être analysée comme signifiant \" si ce n'est pas quand \", expression sémantiquement équivalente à \" jusqu'à ce que \".",
+              "LastEdited": "2021-03-29 15:01:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "durée ininterrompue qui s'étend jusqu'à un certain point{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄχρι οὗ ἀνέστη βασιλεὺς ἕτερος",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.119",
+              "ILLReferences": [
+                "04400701800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at last another king arose’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁμιλήσας ἄχρι αὐγῆς",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.119",
+              "ILLReferences": [
+                "04402001100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he talked with them until sunrise’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὸν θάνατον τοῦ κυρίου καταγγέλλετε ἄχρι οὗ ἔλθῃ",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.119",
+              "ILLReferences": [
+                "04601102600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you proclaim the death of the Lord until he comes’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "δεῖ γὰρ αὐτὸν βασιλεύειν ἄχρι οὗ θῇ πάντας τοὺς ἐχθροὺς ὑπὸ τοὺς πόδας αὐτοῦ",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.119",
+              "ILLReferences": [
+                "04601502500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for he (Christ) must rule until he (God) defeats all enemies’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000889001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.119",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401301100030",
+            "04402000600036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ensuite",
+                "qu'après"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 08:33:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "moment qui vient après une durée ou en même temps qu'un autre moment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἤλθομεν πρὸς αὐτοὺς εἰς τὴν Τρῳάδα ἄχρι ἡμερῶν πέντε",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.49",
+              "ILLReferences": [
+                "04402000600036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘five days later we joined them in Troas’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000889001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "084002",
+              "Domain": "Extension To a Goal",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101600800078",
+            "04401100500052",
+            "04401300600012",
+            "04402200400012",
+            "04402801500024",
+            "04701001300042",
+            "04701001400020",
+            "05800401200034",
+            "06601402000028",
+            "06601800500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "à",
+                "jusqu'à",
+                "aussi loin que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 08:38:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "prolongation jusqu'à un but ou aussi loin{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διελθόντες δὲ ὅλην τὴν νῆσον ἄχρι Πάφου",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "84.19",
+              "ILLReferences": [
+                "04401300600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they went all the way across the island to Paphos’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἄχρι τῶν χαλινῶν τῶν ἵππων",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "84.19",
+              "ILLReferences": [
+                "06601402000028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘up to the bridles of the horses’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000889001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "084",
+              "Domain": "Extensions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "84.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402703300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avant",
+                "précédent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 08:54:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "un moment qui en précède un autre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἄχρι δὲ οὗ ἡμέρα ἤμελλεν γίνεσθαι",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.17",
+              "ILLReferences": [
+                "04402703300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘just before it began to dawn’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000889001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067007",
+              "Domain": "Duration of Time with Reference to Some Unit of Time: During, In, While, Throughout",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800301300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tant que",
+                "pendant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 09:01:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "une durée de même longueur qu'une autre durée ou qu'une unité de temps"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρακαλεῖτε ἑαυτοὺς καθ᾽ ἑκάστην ἡμέραν, ἄχρις οὗ τὸ Σήμερον καλεῖται",
+              "ILLLemma": "ἄχρι(ς)",
+              "ILLEntryCode": "67.139",
+              "ILLReferences": [
+                "05800301300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you must help one another each day as long as the term today applies’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000889001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.139",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "prep. (with gen.), conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000889001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄκρον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄχρι(ς)",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "ἕως, ἄχρι, et μέχρι se présentent fréquemment avec un marqueur postposé de référence temporelle indéfinie : οὗ, qui se présente avec les trois marqueurs, et ὅτου avec ἕως."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Il est probable que les ἕως[c], ἄχρι[c] et μέχρι[b] diffèrent légèrement de sens, mais cela ne peut pas être facilement déterminé à partir des contextes existants. "
+    }
+  ],
+  "AlternateLemmas": [
+    "ἄχρι",
+    "ἄχρι | ἄχρις",
+    "ἄχρις"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

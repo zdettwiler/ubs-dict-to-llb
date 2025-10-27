@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G5512a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001330000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033044",
+              "Domain": "Mock, Ridicule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400201300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se moquer",
+                "railler",
+                "ridiculiser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 09:16:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "se moquer d'une personne par raillerie ou dérision{N:001}\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἕτεροι δὲ διαχλευάζοντες ἔλεγον ὅτι Γλεύκους μεμεστωμένοι εἰσίν",
+              "ILLLemma": "διαχλευάζω",
+              "ILLEntryCode": "33.408",
+              "ILLReferences": [
+                "04400201300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘others jeered at them, saying, They are drunk’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001330001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.408",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001330001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "χλευάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαχλευάζω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que διαχλευάζω soit un peu plus emphatique que χλευάζω, et évidemment χλευάζω et διαχλευάζω diffèrent de ἐμπαίζω[a], ἐμπαιγμός, et ἐμπαιγμονή ({D:33.406}) en ce que les principaux vecteurs du ridicule sont verbaux. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

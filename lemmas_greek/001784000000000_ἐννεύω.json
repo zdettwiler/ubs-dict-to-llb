@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1770"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001784000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033056",
+              "Domain": "Non-Verbal Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200106200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire des gestes",
+                "hocher de la tête",
+                "faire signe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire d'être très spécifique en ce qui concerne les types de gestes ou de mouvements de la tête ou des mains et des bras. Par exemple, dans {S:04301302400002}, une question évidente est posée, ce qui peut nécessiter dans certaines langues un signal particulier au moyen des mains ou du visage. Il en va de même dans le cas de {S:04200106200002}. Dans {S:04200102200036}, le geste devrait être quelque chose qui expliquerait ou indiquerait l'incapacité de Zacharie à parler, tandis que dans {S:04200500700004}, un tout autre geste serait sans doute nécessaire, puisque les personnes concernées sont assez éloignées les unes des autres.",
+              "LastEdited": "2021-05-14 10:14:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire signe à quelqu'un à l'aide de parties du corps, surtout au moyen de la tête ou des mains{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐνένευον δὲ τῷ πατρὶ αὐτοῦ τὸ τί ἂν θέλοι καλεῖσθαι αὐτό",
+              "ILLLemma": "ἐννεύω",
+              "ILLEntryCode": "33.485",
+              "ILLReferences": [
+                "04200106200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they made gestures to his father (to ask him) what name he would like the boy to have’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001784001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.485",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001784001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐννεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2678"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002687000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033056",
+              "Domain": "Non-Verbal Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401201700002",
+            "04401301600010",
+            "04401903300028",
+            "04402104000020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire signe",
+                "signaler",
+                "agiter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le rendu de cette déclaration dans {S:04401201700002} doit souvent être modifié en fonction de la nature particulière du signal dans la langue réceptrice, par exemple, \"en levant la main, il leur a dit de se taire\" ou \"il a fait un geste de la main et ils ont compris qu'ils devaient se taire\".",
+              "LastEdited": "2021-08-17 11:39:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "communiquer au moyen d'un signe ou signal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατασείσας δὲ αὐτοῖς τῇ χειρὶ σιγᾶν",
+              "ILLLemma": "κατασείω",
+              "ILLEntryCode": "33.478",
+              "ILLReferences": [
+                "04401201700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he gave them a signal with his hand to be quiet’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002687001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.478",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002687001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σείω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατασείω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

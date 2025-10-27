@@ -1,0 +1,109 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1957"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001975000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033020",
+              "Domain": "Witness, Testify",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06000501200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "témoigner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire d'indiquer spécifiquement le contenu d'un témoignage, de sorte que, par exemple, en {S:04202101300008}, il peut être nécessaire de dire \"c'est votre chance de témoigner de la bonne nouvelle\" ou \"... de raconter la bonne nouvelle\" ou \"... de raconter ce que vous savez de la bonne nouvelle\".",
+              "LastEdited": "2021-05-28 16:40:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "dfournir des informations sur une personne ou un événement dont le locuteur a une connaissance directe{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δι᾽ ὀλίγων ἔγραψα παρακαλῶν καὶ ἐπιμαρτυρῶν ταύτην εἶναι ἀληθῆ χάριν τοῦ θεοῦ",
+              "ILLLemma": "ἐπιμαρτυρέω",
+              "ILLEntryCode": "33.262",
+              "ILLReferences": [
+                "06000501200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I write you this brief letter to encourage you and to witness that this is the true grace of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001975001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.262",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001975001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μαρτυρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιμαρτυρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

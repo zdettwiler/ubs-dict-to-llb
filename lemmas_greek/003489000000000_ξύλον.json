@@ -1,0 +1,469 @@
+{
+  "AlphaPos": "ξ",
+  "StrongCodes": [
+    "G3586"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003489000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ξύλον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003006",
+              "Domain": "Wood and Wood Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600301200024",
+            "06601801200040",
+            "06601801200060"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un certain nombre de langues font une distinction claire entre le bois en tant que substance utilisée dans les créations et les constructions et le bois utilisé pour le chauffage ou la cuisson. Une autre distinction peut être faite entre le bois durable (qui n'est pas facilement sujet à la pourriture ou aux effets des termites et des rongeurs) et le bois moins durable et donc relativement médiocre.",
+              "LastEdited": "2021-10-04 17:14:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "bois en tant que matière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν σκεῦος ἐκ ξύλου τιμιωτάτου",
+              "ILLLemma": "ξύλον",
+              "ILLEntryCode": "3.60",
+              "ILLReferences": [
+                "06601801200040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all kinds of objects made of valuable wood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003489001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003006",
+              "Domain": "Wood and Wood Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202303100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bois (de chauffage)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:ξύλον<SDBG:ξύλον:000000>} dans {S:04202303100012} peut également être interprété comme un arbre vert vivant (voir {D:3.4}). Si l'on suppose que le sens ici est \" bois de chauffage \", il peut être nécessaire de traduire \" bois qui n'a pas eu l'occasion de sécher \" ou \" bois encore vert \" ou \" ... qui est encore humide de sève \".",
+              "LastEdited": "2021-10-04 17:15:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "bois en tant que matiériau utilisé pour se chauffer en le brûlant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ἐν τῷ ὑγρῷ ξύλῳ ταῦτα ποιοῦσιν, ἐν τῷ ξηρῷ τί γένηται;",
+              "ILLLemma": "ξύλον",
+              "ILLEntryCode": "3.61",
+              "ILLReferences": [
+                "04202303100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if they do these things to moist firewood, what will happen in the case of dry firewood?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003489001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003002",
+              "Domain": "Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202303100012",
+            "04800301300040",
+            "06600200700036",
+            "06602200200024",
+            "06602200200056",
+            "06602201400028",
+            "06602201900042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arbre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre ξύλον dans {S:04202303100012} comme 'bois de chauffage'. On peut donc traduire la première partie de cette phrase conditionnelle par \"s'ils font ces choses à du bois de chauffage qui a été récemment coupé\" ou \"s'ils font ces choses à du bois de chauffage qui n'a pas séché\" (voir {D:3.61}).|Dans {S:06600200700036} et {S:06602200200024} ξύλον τῆς ζωῆς 'arbre de vie' peut entraîner certaines complications si le passage est traduit plus ou moins littéralement 'je lui donnerai à manger de l'arbre de vie'. Dans certaines langues, une traduction littérale signifierait \"ronger l'arbre de vie\", c'est-à-dire manger le bois ou l'écorce. Il peut donc être nécessaire de traduire \"manger le fruit de l'arbre de vie\" ou \"... le fruit de l'arbre qui donne la vie\" ou \"... qui fait vivre\".",
+              "LastEdited": "2021-10-04 17:16:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "grande plante pérenne, ayant généralement une souche centrale, appelée tronc sur lequel poussent des branches auxiliaires"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ἐν τῷ ὑγρῷ ξύλῳ ταῦτα ποιοῦσιν, ἐν τῷ ξηρῷ τί γένηται;",
+              "ILLLemma": "ξύλον",
+              "ILLEntryCode": "3.4",
+              "ILLReferences": [
+                "04202303100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if they do these things to a green tree, what will happen in the case of a dry one?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003489001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006007",
+              "Domain": "Weapons and Armor",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002604700038",
+            "04002605500034",
+            "04101404300036",
+            "04101404800028",
+            "04202205200046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bâton"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:30:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "lourd bâton utilisé au combat"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὄχλος μετὰ μαχαιρῶν καὶ ξύλων",
+              "ILLLemma": "ξύλον",
+              "ILLEntryCode": "6.31",
+              "ILLReferences": [
+                "04101404300036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a crowd with swords and clubs’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003489001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006004",
+              "Domain": "Instruments Used in Binding and Fastening",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401602400036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "entraves"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les entraves étaient utilisées principalement comme un instrument d'emprisonnement, mais aussi comme un moyen de punition.",
+              "LastEdited": "2021-10-04 17:19:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "instrument composé de lourds blocs de bois dans lesquels on plaçait les jambes pour ensuite les attacher solidement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοὺς πόδας ἠσφαλίσατο αὐτῶν εἰς τὸ ξύλον",
+              "ILLLemma": "ξύλον",
+              "ILLEntryCode": "6.21",
+              "ILLReferences": [
+                "04401602400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he fastened their feet in stocks’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003489001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006006",
+              "Domain": "Instruments Used in Punishment and Execution",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400503000026",
+            "04401003900042",
+            "04401302900024",
+            "06000202400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "croix"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Hors du NT ξύλον[f] désigne souvent la potence, mais pour le NT dans les cas parlant de la peine capitale, la mention renvoie à la croix sur laquelle Jésus a été crucifié",
+              "LastEdited": "2019-02-08 09:30:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ξύλον<SDBG:ξύλον:000000>}[a] 'bois', {D:3.60}) instrument de supplice."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰησοῦν ὃν ὑμεῖς διεχειρίσασθε κρεμάσαντες ἐπὶ ξύλου",
+              "ILLLemma": "ξύλον",
+              "ILLEntryCode": "6.28",
+              "ILLReferences": [
+                "04400503000026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus, whom you had killed by nailing him to a cross’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003489001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003489001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ξύλινος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ξύλον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,150 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2328"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002333000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079014",
+              "Domain": "Chaud, Tiède, Froid",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101405400044",
+            "04101406700010",
+            "04301801800028",
+            "04301801800048",
+            "04301802500014",
+            "05900201600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se réchauffer",
+                "se chauffer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, le sens littéral de \"se réchauffer\" signifierait \"augmenter sa colère\", et il peut donc être nécessaire, dans un cas comme {S:04101406700010}, de dire simplement \"quand elle a vu Pierre près du feu\".",
+              "LastEdited": "2021-08-12 09:53:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "se faire devenir bien chaud"
+            }
+          ],
+          "LEXForms": [
+            "θερμαίνομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἰδοῦσα τὸν Πέτρον θερμαινόμενον",
+              "ILLLemma": "θερμαίνω",
+              "ILLEntryCode": "79.73",
+              "ILLReferences": [
+                "04101406700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when she saw Peter warming himself’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "θερμαίνεσθε καὶ χορτάζεσθε",
+              "ILLLemma": "θερμαίνω",
+              "ILLEntryCode": "79.73",
+              "ILLReferences": [
+                "05900201600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘warm yourselves and eat well’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002333001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002333001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θερίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θερισμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θεριστής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θέρμη"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θέρος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "θερμαίνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "θερμαίνομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

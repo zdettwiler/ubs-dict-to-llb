@@ -1,0 +1,136 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3671"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003578000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ὁμολογία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033021",
+              "Domain": "Profess Allegiance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700901300028",
+            "05400601200036",
+            "05400601300040",
+            "05800300100026",
+            "05800401400030",
+            "05801002300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "professer",
+                "confesser",
+                "confession"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est souvent extrêmement difficile, voire impossible, de traduire ὁμολογέω[a], ὁμολογία, et ἐξομολογέω[b] par l'expression habituelle de \" confesser \", car cela impliquerait généralement que l'on a fait quelque chose de mal. Il est donc normalement nécessaire d'employer un tout autre type de relation, impliquant généralement une déclaration publique et une expression de confiance ou d'allégeance. Par exemple, dans {S:04001003200020}, il peut être nécessaire de traduire \"quiconque dit publiquement qu'il m'est fidèle, je dirai à mon Père que je lui suis fidèle\". De même, dans {S:05801002300006}, on peut traduire \"tenons fermement l'espoir à propos duquel nous avons dit aux gens que nous avions une telle confiance\". De même, dans {S:04501500900026}, on peut traduire : \"C'est pourquoi je dirai aux païens comment j'ai mis ma confiance en toi\".<br>",
+              "LastEdited": "2021-10-11 14:37:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "manifester ouvertement sa loyauté envers une opinion ou une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατέχωμεν τὴν ὁμολογίαν τῆς ἐλπίδος",
+              "ILLLemma": "ὁμολογία",
+              "ILLEntryCode": "33.274",
+              "ILLReferences": [
+                "05801002300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us hold on to the hope we profess’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003578001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.274",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὁμοιόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "ὁμολογία"
+        }
+      ],
+      "BaseFormID": "003578001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὁμολογία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0869"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000867000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400200200006",
+            "04401602600002",
+            "04402800600018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "soudainement",
+                "tout de suite",
+                "immédiatement (il y a dans un certain nombre de cas l'idée d'inattendu",
+                "mais cela semble provenir du contexte dans son entier sans que cela fasse partie du sens des éléments lexicaux)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-27 08:38:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à une période de temps extrêmement brève entre une précédente situation ou fait et la situation ou le fait suivant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄφνω δὲ σεισμὸς ἐγένετο μέγας",
+              "ILLLemma": "ἄφνω",
+              "ILLEntryCode": "67.113",
+              "ILLReferences": [
+                "04401602600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘suddenly there was a violent earthquake’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000867001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.113",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000867001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐξαίφνης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξάπινα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄφνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

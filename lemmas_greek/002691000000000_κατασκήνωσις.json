@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2682"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002691000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "κατασκήνωσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006016",
+              "Domain": "Containers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802000030",
+            "04200905800030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nid"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre κατασκήνωσις dans {S:04000802000030} comme étant simplement un endroit abrité, mais l'interprétation la plus naturelle semble être \" nid \".",
+              "LastEdited": "2021-08-17 11:40:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "structure construite par des oiseaux comme lieu pour couver et élever leurs petits{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Αἱ ἀλώπεκες φωλεοὺς ἔχουσιν καὶ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνώσεις",
+              "ILLLemma": "κατασκήνωσις",
+              "ILLEntryCode": "6.146",
+              "ILLReferences": [
+                "04000802000030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘foxes have holes and birds have nests’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002691001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.146",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002691001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατασκηνόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατασκήνωσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

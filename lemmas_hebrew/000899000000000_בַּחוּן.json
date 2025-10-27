@@ -1,0 +1,142 @@
+{
+  "AlphaPos": "ב",
+  "StrongCodes": [
+    "H0971"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000899000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02302301300028{N:001}",
+            "02302301300030"
+          ],
+          "LEXLinks": [
+            "Realia:2.19.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Building",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "189",
+              "Domain": "Warfare",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "158",
+              "Domain": "Siege",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "02302301300030"
+              ],
+              "CONValencies": null,
+              "CONID": "000899001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "קום בַּחוּן"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tour de siège"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-28 12:11:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "sens exact incertain, probablement: = structure haute en bois avec une plate-forme au sommet; ► érigée pour permettre à des soldats de tirer des projectiles contre une cité assiégée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "Assyrian_Attack_on_a_Town",
+            "SiegeTower-02-031"
+          ],
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000899001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001004001020",
+              "Domain": "Armes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000899001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "בַּחַן"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "בַּחוּן",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

@@ -1,0 +1,174 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2526"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002532000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04500802600028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tout comme",
+                "selon que",
+                "de même que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:09:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque une similarité entre des événements et des états, avec l'idée possible d'être en accord avec autre chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τί προσευξώμεθα καθὸ δεῖ οὐκ οἴδαμεν",
+              "ILLLemma": "καθό",
+              "ILLEntryCode": "64.14",
+              "ILLReferences": [
+                "04500802600028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we do not know what we should pray for as we ought to’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002532001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "064",
+              "Domain": "Comparaison",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "64.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078005",
+              "Domain": "Up To, As Much As, To the Degree That [Marked Extent of Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700801200012",
+            "04700801200022",
+            "06000401300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "selon que",
+                "dans la mesure où"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut y avoir un certain nombre de problèmes de réarticulation pour rendre la relation entre les propositions marquées par καθό[b], καθώς[a], et καθότι[b]. Par exemple, dans le cas de {S:06000401300004}, il peut être nécessaire de traduire \" la mesure avec laquelle vous partagez les souffrances du Christ est la mesure avec laquelle vous pouvez vous réjouir.\"",
+              "LastEdited": "2021-08-13 07:30:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "en accord avec un degré tel que spécifié par le contexte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὸ κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν, χαίρετε",
+              "ILLLemma": "καθό",
+              "ILLEntryCode": "78.53",
+              "ILLReferences": [
+                "06000401300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to the degree that you share Christ's sufferings, rejoice’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002532001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002532001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὅ [ὅς, ἥ, ὅ]"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καθό",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

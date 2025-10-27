@@ -1,0 +1,310 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1807"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001822000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξεῖλον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐξαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔξελε"
+          ],
+          "Form": "impv.",
+          "Lemma": "ἐξαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξειλάμην"
+          ],
+          "Form": "aor.midd.",
+          "Lemma": "ἐξαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξελέσθαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐξαιρέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085002",
+              "Domain": "Put, Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000502900020",
+            "04001800900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "retirer",
+                "enlever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-06 08:59:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "retirer quelque chose de sa place"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔξελε αὐτὸν καὶ βάλε ἀπὸ σοῦ",
+              "ILLLemma": "ἐξαιρέω",
+              "ILLEntryCode": "85.43",
+              "ILLReferences": [
+                "04000502900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘take it out and throw it away from you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001822001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021005",
+              "Domain": "Cause To Be Safe, Free from Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400701000004",
+            "04400703400036",
+            "04401201100038",
+            "04402302700034",
+            "04402601700002",
+            "04800100400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "délivrer",
+                "secourir",
+                "libérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-06 09:03:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "secourir ou délivrer quelqu'un d'un danger"
+            }
+          ],
+          "LEXForms": [
+            "ἐξαιρέομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ κατέβην ἐξελέσθαι αὐτούς",
+              "ILLLemma": "ἐξαιρέω",
+              "ILLEntryCode": "21.17",
+              "ILLReferences": [
+                "04400703400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and I came down to rescue them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξαπέστειλεν [ὁ] κύριος τὸν ἄγγελον αὐτοῦ καὶ ἐξείλατό με",
+              "ILLLemma": "ἐξαιρέω",
+              "ILLEntryCode": "21.17",
+              "ILLReferences": [
+                "04401201100038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Lord sent his angel and rescued me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001822001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402601700002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter ἐξαιρέομαι dans {S:04402601700002} comme signifiant \"sauver de\" (voir {D:21.17}).",
+              "LastEdited": "2021-05-14 10:47:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "choisir au sein de"
+            }
+          ],
+          "LEXForms": [
+            "ἐξαιρέομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξαιρούμενός σε ἐκ τοῦ λαοῦ",
+              "ILLLemma": "ἐξαιρέω",
+              "ILLEntryCode": "30.90",
+              "ILLReferences": [
+                "04402601700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have chosen you from among the people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001822001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001822001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἱρέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξαιρέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐξαιρέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

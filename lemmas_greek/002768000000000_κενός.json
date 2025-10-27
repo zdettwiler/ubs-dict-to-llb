@@ -1,0 +1,459 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2756"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002768000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "κενός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057005",
+              "Domain": "Besoin, manque",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101200300014",
+            "04200105300014",
+            "04202001000044",
+            "04202001100026",
+            "05200200100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans rien",
+                "vide",
+                "main vide"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-26 08:00:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être sans rien"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀπέστειλαν κενόν",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "57.42",
+              "ILLReferences": [
+                "04101200300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and sent him back without anything’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ πλουτοῦντας ἐξαπέστειλεν κενούς",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "57.42",
+              "ILLReferences": [
+                "04200105300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and sent the rich away empty-handed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002768001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400402500038",
+            "05900202000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "insensé",
+                "stupide"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-26 08:00:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:κενός<SDBG:κενός:000000>}[a] vide, {D:57.42}) relatif à une absence totale de compréhension et de perspicacité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θέλεις δὲ γνῶναι, ὦ ἄνθρωπε κενέ, ὅτι ἡ πίστις χωρὶς τῶν ἔργων ἀργή ἐστιν;",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "32.60",
+              "ILLReferences": [
+                "05900202000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you fool! Do you want to be shown that faith without works is useless?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002768001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089008",
+              "Domain": "Résultat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601501000030",
+            "04601501400012",
+            "04601501400024",
+            "04601505800044",
+            "04700600100014",
+            "04800200200046",
+            "05000201600026",
+            "05000201600034",
+            "05100200800024",
+            "05200200100026",
+            "05200300500042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans résultat",
+                "sans effet"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans {S:04601501400024}, on peut comprendre le but plutôt que le résultat et on peut donc traduire \"notre message est en effet sans but\" (voir {D:89.64}). Pour une autre interprétation de κενός dans {S:04601501400024}, voir {D:72.10}.",
+              "LastEdited": "2019-07-26 08:02:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui manque d'effet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ χάρις αὐτοῦ ἡ εἰς ἐμὲ οὐ κενὴ ἐγενήθη",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "89.53",
+              "ILLReferences": [
+                "04601501000030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his grace was not without effect in me’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰ δὲ Χριστὸς οὐκ ἐγήγερται, κενὸν ἄρα [καὶ] τὸ κήρυγμα ἡμῶν",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "89.53",
+              "ILLReferences": [
+                "04601501400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if Christ has not been raised from the dead, our message is indeed without any result’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὴν εἴσοδον ἡμῶν τὴν πρὸς ὑμᾶς ὅτι οὐ κενὴ γέγονεν",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "89.53",
+              "ILLReferences": [
+                "05200200100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘our visit to you was not without results’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002768001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089009",
+              "Domain": "But",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601501000030",
+            "04601501400012",
+            "04601501400024",
+            "04700600100014",
+            "05200200100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en vain",
+                "sans raison"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Pour d'autres interprétations de κενός en {S:04601501400024}, voir {D:72.10} and {D:89.53}.<br>",
+              "LastEdited": "2019-07-26 08:01:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est complètement sans raison"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ Χριστὸς οὐκ ἐγήγερται, κενὸν ἄρα [καὶ] τὸ κήρυγμα ἡμῶν",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "89.64",
+              "ILLReferences": [
+                "04601501400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if Christ has not been raised, our message is indeed in vain’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002768001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "072001",
+              "Domain": "Vrai, Faux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601501400012",
+            "04601501400024",
+            "04900500600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "erroné",
+                "manquant de véricité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Pour d'autres interprétations de κενός en {S:04601501400024}, voir {D:89.53} et {D:89.64}.<br>",
+              "LastEdited": "2019-07-26 08:02:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est erroné compte tenu du manque de véracité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κενὸν ἄρα [καὶ] τὸ κήρυγμα ἡμῶν",
+              "ILLLemma": "κενός",
+              "ILLEntryCode": "72.10",
+              "ILLReferences": [
+                "04601501400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘our preaching is then untrue’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002768001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "072",
+              "Domain": "Vrai, Faux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "72.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002768001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κενόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κενός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

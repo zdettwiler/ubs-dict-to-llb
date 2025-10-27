@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3688"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003595000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὄνος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002100200026",
+            "04002100500030",
+            "04002100700006",
+            "04201301500040",
+            "04301201500026"
+          ],
+          "LEXLinks": [
+            "fauna:2.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "âne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le contexte de {S:04301201500026}, il est évident qu'il s'agit d'une ânesse.|Dans les langues où il n'existe pas de mot pour désigner l'âne, il est généralement préférable d'emprunter un terme à une langue dominante plutôt que de tenter d'obtenir un équivalent descriptif. Par exemple, dans une langue, une désignation descriptive, à savoir \"un animal à longues oreilles\", a été comprise par les gens comme désignant un lapin.|En grec, l'article et/ou d'autres attributs du nom ὄνος indiquent par leur forme si ὄνος doit être compris comme masculin ou féminin, mais dans un certain nombre de langues, des termes très différents sont employés pour désigner un âne mâle ou femelle.",
+              "LastEdited": "2021-10-11 14:53:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "animal domestique de la même famille que le cheval, mais plus petit avec des oreilles plus longues ; la diversité des couleurs peut aller du brun foncé au gris, en passant par le brun clair, parfois le blanc ; Equus africanus asinus ; sert de monture, à porter des charges ou à d'autres travaux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ βασιλεύς σου ἔρχεται, καθήμενος ἐπὶ πῶλον ὄνου",
+              "ILLLemma": "ὄνος",
+              "ILLEntryCode": "4.31",
+              "ILLReferences": [
+                "04301201500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your king is coming sitting on the foal of a donkey’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003595001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m./f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003595001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀνάριον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀνικός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὄνος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G3726a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001789000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200502700002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre sous serment",
+                "faire jurer",
+                "conjurer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est extrêmement difficile de traduire ὁρκίζω, ἐνορκίζω, et ἐξορκίζω de manière littérale, bien que dans certains contextes on puisse dire \"je vous mets sous serment\", mais dans un certain nombre de passages, la personne qui parle implore et n'est pas nécessairement en position de commander ou d'insister. Par conséquent, dans un passage tel que {S:04100500700032}, on peut rendre le sens idiomatique en disant \"pour l'amour de Dieu, je vous le demande, ne me punissez pas\". Dans {S:05200502700002}, on peut traduire \"au nom du Seigneur, je te demande de lire cette lettre à tous les frères chrétiens\", et dans {S:04002606300020}, on peut traduire \"au nom du Dieu vivant, je t'ordonne de nous dire qui tu es\".| Dans la plupart des langues, on peut traduire ὁρκίζω, ἐνορκίζω et ἐξορκίζω en ajoutant simplement une composante causale aux termes signifiant \"jurer\" ou \"faire un serment\". En d'autres termes, ὁρκίζω, ἐνορκίζω et ἐξορκίζω peuvent être rendus par \"faire dire à une personne sous serment\".",
+              "LastEdited": "2021-05-14 10:23:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "exiger qu'une personne prête serment sur la vérité de ce qui est dit, ou sur la certitude que l'on va accomplir la requête ou l'ordre {N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐνορκίζω ὑμᾶς τὸν κύριον ἀναγνωσθῆναι τὴν ἐπιστολὴν πᾶσιν τοῖς ἀδελφοῖς",
+              "ILLLemma": "ἐνορκίζω",
+              "ILLEntryCode": "33.467",
+              "ILLReferences": [
+                "05200502700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I ask you to swear by the name of the Lord to read this letter to all the Christian brothers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001789001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.467",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001789001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁρκίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐνορκίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

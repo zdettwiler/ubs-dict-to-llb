@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1518"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001532000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-όν"
+          ],
+          "Form": "",
+          "Lemma": "εἰρηνοποιός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "040001",
+              "Domain": "Reconciliation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pacificateur",
+                "celui qui œuvre à la paix"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans {S:04000500900006} la cessation de la guerre ne soit nullement exclue, le centre de gravité du sens du εἰρηνοποιός est la réconciliation entre les personnes et non pas prioritairement de faire cesser les guerres.",
+              "LastEdited": "2021-04-28 15:13:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:εἰρηνοποιέω<SDBG:εἰρηνοποιέω:000000>} \"faire la paix\", {D:40.4}) personne qui rétablit la paix entre les gens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μακάριοι οἱ εἰρηνοποιοί",
+              "ILLLemma": "εἰρηνοποιός",
+              "ILLEntryCode": "40.5",
+              "ILLReferences": [
+                "04000500900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘happy are those who work for peace among people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001532001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "040",
+              "Domain": "Réconciliation, pardon",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "40.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "εἰρηνεύω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιέω"
+            }
+          ],
+          "Lemma": "εἰρηνοποιός"
+        }
+      ],
+      "BaseFormID": "001532001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἰρηνοποιός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

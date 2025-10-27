@@ -1,0 +1,419 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1843"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001857000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033023",
+              "Domain": "Accepter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202200600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accepter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut rendre \"il a accepté\" en disant simplement \"il a dit, je vais le faire\".",
+              "LastEdited": "2021-05-27 14:10:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner son accord pour une proposition ou une offre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνέθεντο αὐτῷ ἀργύριον δοῦναι. καὶ ἐξωμολόγησεν",
+              "ILLLemma": "ἐξομολογέω",
+              "ILLEntryCode": "33.278",
+              "ILLReferences": [
+                "04202200500000",
+                "04202200600004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they offered to pay him money, and he agreed to it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001857001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.278",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033021",
+              "Domain": "Profess Allegiance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501401100030{N:001}",
+            "04501500900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "professer",
+                "confesser",
+                "confession"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est souvent extrêmement difficile, voire impossible, de traduire {L:ὁμολογέω<SDBG:ὁμολογέω:000000>}[a], {L:ὁμολογία<SDBG:ὁμολογία:000000>}, et ἐξομολογέω[b] par l'expression habituelle pour \" avouer \", car cela impliquerait généralement que l'on a fait quelque chose de mal. Il est donc normalement nécessaire d'employer un tout autre type de relation, impliquant généralement une énonciation publique et une expression de confiance ou d'allégeance. Par exemple, dans {S:04001003200020}, il peut être nécessaire de traduire \"quiconque dit publiquement qu'il m'est fidèle, je dirai à mon Père que je suis fidèle à cette personne\". De même, dans {S:05801002300006}, on peut traduire \" gardons l'espoir dans lequel nous avons déclaré aux personnes que nous avions une telle confiance \". De même, dans {S:04501500900026}, on peut traduire \"c'est pourquoi je dirai aux païens comment j'ai mis ma confiance en toi.'|Pour une autre interprétation de ἐξομολογέομαι dans {S:04501500900026}, voir {D:33.359}.",
+              "LastEdited": "2021-05-27 14:11:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "manifester ouvertement sa loyauté envers une opinion ou une personne"
+            }
+          ],
+          "LEXForms": [
+            "ἐξομολογέομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσιν",
+              "ILLLemma": "ἐξομολογέω",
+              "ILLEntryCode": "33.274",
+              "ILLReferences": [
+                "04501500900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore I will confess you before the Gentiles’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001857001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.274",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033022",
+              "Domain": "Admit, Confess, Deny",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300600018",
+            "04100100500042",
+            "04401901800012",
+            "05000201100008",
+            "05900501600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître",
+                "avouer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05000201100008}, la déclaration πᾶσα γλῶσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστός (\"que tout le monde confesse que Jésus-Christ est Seigneur\") signifie simplement reconnaître publiquement un fait, et dans ce cas, il n'y a aucune implication d'un mauvais comportement antérieur. |En traduisant {S:04000300600018} dans certaines langues, il peut être utile de reformuler quelque peu l'expression, par exemple, en disant \"ils ont admis aux autres qu'ils avaient péché\" ou \"ils ont admis publiquement à Dieu ...\".",
+              "LastEdited": "2021-05-27 14:14:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "reconnaître publiquement un fait, souvent en rapport avec une mauvaise conduite antérieure"
+            }
+          ],
+          "LEXForms": [
+            "ἐξομολογέομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξομολογούμενοι τὰς ἁμαρτίας αὐτῶν",
+              "ILLLemma": "ἐξομολογέω",
+              "ILLEntryCode": "33.275",
+              "ILLReferences": [
+                "04000300600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they confessed their sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001857001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.275",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033036",
+              "Domain": "Merci",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001102500018",
+            "04201002100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "remercier",
+                "être reconnaissant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:04:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "exprimer sa reconnaissance, l'utilisation dans le NT se limite aux situations où c'est Dieu qui doit être remercié"
+            }
+          ],
+          "LEXForms": [
+            "ἐξομολογέομαι[c]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ Ἰησοῦς εἶπεν, Ἐξομολογοῦμαί σοι, πάτερ, κύριε τοῦ οὐρανοῦ καὶ τῆς γῆς",
+              "ILLLemma": "ἐξομολογέω",
+              "ILLEntryCode": "33.351",
+              "ILLReferences": [
+                "04001102500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus said, “I thank you, Father, Lord of heaven and earth”’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001857001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.351",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033037",
+              "Domain": "Praise",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202200600004",
+            "04501401100030{N:001}",
+            "04501500900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre gloire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce sens de ἐξομολογέομαι est presque confirmé par le parallélisme de la deuxième ligne de la citation dans {S:04501500900026}, mais pour une autre interprétation de {S:04501500900026}, voir {D:33.274}.",
+              "LastEdited": "2021-05-27 14:15:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire l'éloge ou témoigner du respect, impliquant peut-être une reconnaissance du caractère de quelqu'un ou d'une chose (apparaît dans le NT uniquement dans les ciattions de la Septante)"
+            }
+          ],
+          "LEXForms": [
+            "ἐξομολογέομαι[d]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Διὰ τοῦτο ἐξομολογήσομαί σοι ἐν ἔθνεσιν",
+              "ILLLemma": "ἐξομολογέω",
+              "ILLEntryCode": "33.359",
+              "ILLReferences": [
+                "04501500900026{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and so I will praise you among the Gentiles’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001857001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.359",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὅμοιος"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "ἐξομολογέω"
+        }
+      ],
+      "BaseFormID": "001857001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξομολογέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [
+    "ἐξομολογέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,270 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1407"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001427000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δρέπανον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006002",
+              "Domain": "Instruments Used in Agriculture and Husbandry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100402900018",
+            "06601401400054",
+            "06601401500038",
+            "06601401600018",
+            "06601401700030",
+            "06601401800042",
+            "06601401800056",
+            "06601401900012"
+          ],
+          "LEXLinks": [
+            "realia:1.1.6"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faucille"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Lorsqu'il n'existe pas de terme dans la langue réceptrice pour désigner la faucille, on peut souvent utiliser une expression descriptive telle que \"un couteau pour récolter le grain\" ou \"un couteau incurvé pour couper le grain\".",
+              "LastEdited": "2021-04-23 15:33:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "large lame incurvée utilisée pour couper le grain mûr ou les grappes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν δὲ παραδοῖ ὁ καρπός, εὐθὺς ἀποστέλλει τὸ δρέπανον",
+              "ILLLemma": "δρέπανον",
+              "ILLEntryCode": "6.5",
+              "ILLReferences": [
+                "04100402900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but when the grain is ripe, he starts cutting it with a sickle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001427001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "βάλλω τὸ δρέπανον"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "06601401600018",
+            "06601401900012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "utiliser une faucille",
+                "brandir la faucille",
+                "commencer la récolte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06601401600018} et {S:06601401900012}, cet adage est utilisé dans un contexte figuratif, et il peut donc être nécessaire dans certaines langues de parler de \"récolte\" plutôt que d'utiliser une phrase qui mentionne l'utilisation littérale d'une faucille.",
+              "LastEdited": "2021-04-23 15:35:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : envoyer la faucille) commencer la récolte en fauchant le blé mûr à la faucille"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔβαλεν ὁ ἄγγελος τὸ δρέπανον αὐτοῦ εἰς τὴν γῆν",
+              "ILLLemma": "δρέπανον",
+              "ILLEntryCode": "43.17",
+              "ILLReferences": [
+                "06601401900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the angel swung his sickle on the earth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001427001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀποστέλλω τὸ δρέπανον",
+            "πέμπω τὸ δρέπανον"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100402900018",
+            "06601401500038",
+            "06601401800056"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "utiliser une faucille",
+                "brandir la faucille",
+                "commencer la récolte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06601401500038} et {S:06601401800056}, cet adage est utilisé dans un contexte figuratif, et il peut donc être nécessaire dans certaines langues de parler de \"récolte\" plutôt que d'utiliser une phrase qui mentionne l'utilisation littérale d'une faucille.",
+              "LastEdited": "2021-04-23 15:35:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : envoyer la faucille) commencer la récolte en fauchant le blé mûr à la faucille"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐθὺς ἀποστέλλει τὸ δρέπανον",
+              "ILLLemma": "δρέπανον",
+              "ILLEntryCode": "43.17",
+              "ILLReferences": [
+                "04100402900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘immediately he begins to harvest the grain’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Πέμψον τὸ δρέπανόν σου καὶ θέρισον, ὅτι ἦλθεν ἡ ὥρα θερίσαι",
+              "ILLLemma": "δρέπανον",
+              "ILLEntryCode": "43.17",
+              "ILLReferences": [
+                "06601401500038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘use your sickle and harvest, because the time to harvest has come’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001427001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001427001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δρέπανον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

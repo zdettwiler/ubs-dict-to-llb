@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G1349a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002622000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "καταδίκη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056005",
+              "Domain": "Judge, Condemn, Acquit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402501500036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "condamner",
+                "rendre un verdict de culpabilité",
+                "condamnation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-26 14:53:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "juger quelqu'un comme définitivement coupable et donc sujet à punition{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αἰτούμενοι κατ᾽ αὐτοῦ καταδίκην",
+              "ILLLemma": "καταδίκη",
+              "ILLEntryCode": "56.31",
+              "ILLReferences": [
+                "04402501500036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they asked that he be condemned’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002622001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002622001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δικαιόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καταδίκη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

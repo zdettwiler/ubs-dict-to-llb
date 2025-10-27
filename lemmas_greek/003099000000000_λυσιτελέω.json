@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3081"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003099000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065005",
+              "Domain": "Avantageuse, pas avantageux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201700200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être avantageux",
+                "être mieux loti",
+                "être à l'avantage de quelqu'un"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'idée d'\"avantage\" implique une comparaison, soit un avantage supérieur à celui d'une autre personne, soit un avantage qui rend l'état futur meilleur que l'état précédent. Par exemple, dans le cas de {S:04301105000008}, on peut traduire \"vous ne vous rendez pas compte que si un homme meurt pour le peuple, votre situation est bien meilleure\".",
+              "LastEdited": "2021-08-27 06:50:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "être un avantage pour quelqu'un"
+            }
+          ],
+          "LEXForms": [
+            "λυσιτελεῖ"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λυσιτελεῖ αὐτῷ εἰ λίθος μυλικὸς περίκειται περὶ τὸν τράχηλον αὐτοῦ καὶ ἔρριπται εἰς τὴν θάλασσαν",
+              "ILLLemma": "λυσιτελέω",
+              "ILLEntryCode": "65.44",
+              "ILLReferences": [
+                "04201700200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it would be to his advantage if a millstone were tied around his neck and he were thrown into the sea’ or ‘he would be better off if a millstone were tied around his neck ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003099001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "λύω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τελέω"
+            }
+          ],
+          "Lemma": "λυσιτελέω"
+        }
+      ],
+      "BaseFormID": "003099001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λυσιτελέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "λυσιτελεῖ"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

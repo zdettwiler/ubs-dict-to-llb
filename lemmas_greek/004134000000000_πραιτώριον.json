@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4232"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004134000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "πραιτώριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007002",
+              "Domain": "Bâtiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002702700022",
+            "04101501600022",
+            "04301802800020",
+            "04301802800040",
+            "04301803300012",
+            "04301900900010",
+            "04402303500026"
+          ],
+          "LEXLinks": [
+            "realia:3.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "palais",
+                "prétoire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il existe des divergences d'opinion quant à la particularité du πραιτώριον mentionné à Jérusalem. Il peut s'agir soit du palais d'Hérode dans la partie occidentale de la ville, soit de la forteresse Antonia au nord-ouest de la zone du Temple. Le πραιτώριον de Césarée était le palais construit par Hérode le Grand (voir {S:04402303500026}).|Dans les Évangiles, il est satisfaisant de traduire πραιτώριον[a] par \" le palais où habitait le gouverneur \" ou encore \" la grande demeure où habitait le souverain \". Dans un certain nombre de langues, le terme \" palais \" évoque souvent une fortification militaire, et ce terme serait donc tout à fait approprié pour l'usage du NT.",
+              "LastEdited": "2022-01-06 08:27:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "la demeure d'un roi ou d'un chef ; généralement plus grande et plus recherchée que la demeure d'une personne ordinaire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παραλαβόντες τὸν Ἰησοῦν εἰς τὸ πραιτώριον",
+              "ILLLemma": "πραιτώριον",
+              "ILLEntryCode": "7.7",
+              "ILLReferences": [
+                "04002702700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘taking Jesus into the palace/fortress’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004134001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055003",
+              "Domain": "Army",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000101300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "groupe de soldats",
+                "garde du palais"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-13 14:49:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "détachement de soldat servant de garde pour le palais"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥστε τοὺς δεσμούς μου φανεροὺς ἐν Χριστῷ γενέσθαι ἐν ὅλῳ τῷ πραιτωρίῳ καὶ τοῖς λοιποῖς πᾶσιν",
+              "ILLLemma": "πραιτώριον",
+              "ILLEntryCode": "55.12",
+              "ILLReferences": [
+                "05000101300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that all the palace guard and all others recognize that my being in prison is because of Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004134001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004134001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πραιτώριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

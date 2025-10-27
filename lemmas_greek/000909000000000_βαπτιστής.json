@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0910"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000909000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "βαπτιστής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053005",
+              "Domain": "Baptize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300100018",
+            "04001101100024",
+            "04001101200014",
+            "04001400200020",
+            "04001400800036",
+            "04001601400016",
+            "04001701300018",
+            "04100602500044",
+            "04100802800018",
+            "04200702000020",
+            "04200703300010",
+            "04200901900014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "baptiseur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 10:29:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:βαπτίζω<SDBG:βαπτίζω:000001>}[b] \"baptiser\", {D:53.41}) celui qui baptise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐν δὲ ταῖς ἡμέραις ἐκείναις παραγίνεται Ἰωάννης ὁ βαπτιστὴς κηρύσσων ἐν τῇ ἐρήμῳ τῆς Ἰουδαίας",
+              "ILLLemma": "βαπτιστής",
+              "ILLEntryCode": "53.42",
+              "ILLReferences": [
+                "04000300100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in those days John the baptizer appeared, preaching in the wilderness of Judea’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000909001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000909001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βαπτιστής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

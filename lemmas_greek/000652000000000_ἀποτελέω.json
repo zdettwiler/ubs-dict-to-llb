@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0658"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000652000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068003",
+              "Domain": "Complete, Finish, Succeed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201303200028",
+            "05900101500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "achever",
+                "terminer",
+                "finir",
+                "accomplir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire ἀποτελέω dans {S:04201303200028} par \" j'accomplis \", mais l'accent est évidemment mis sur l'achèvement d'une série de telles guérisons. La dernière phrase de {S:04201303200028}, καὶ τῇ τρίτω τελειοῦμαι 'et le troisième jour, je serai achevé', indique une distinction possible entre ἀποτελέω et τελειόω, dans laquelle le premier sert apparemment à marquer la fin d'une série particulière, tandis que le second indique l'achèvement de tout ce qui est impliqué.",
+              "LastEdited": "2021-03-17 13:23:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "mener à bonne fin une activité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰάσεις ἀποτελῶ σήμερον καὶ αὔριον",
+              "ILLLemma": "ἀποτελέω",
+              "ILLEntryCode": "68.22",
+              "ILLReferences": [
+                "04201303200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am completing cures today and tomorrow’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἡ δὲ ἁμαρτία ἀποτελεσθεῖσα ἀποκύει θάνατον",
+              "ILLLemma": "ἀποτελέω",
+              "ILLEntryCode": "68.22",
+              "ILLReferences": [
+                "05900101500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘sin, when it has completed its action, produces death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000652001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000652001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τελέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποτελέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il existe sans doute certaines distinctions subtiles, notamment d'accentuation, dans la série τελέω, ἐκτελέω[a], ἀποτελέω, ἐπιτελέω[a], συντελέω[a], et τελειόω[c], mais il n'est pas possible de déterminer avec précision les distinctions particulières sur la base des contextes existants, bien qu'il soit possible que ἐκτελέω et ἀποτελέω mettent davantage l'accent sur la finalité, tandis que ἐπιτελέω[a] peut se concentrer sur le but résultant."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

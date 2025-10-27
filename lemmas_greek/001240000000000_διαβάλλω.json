@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1225"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001240000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διεβλήθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "διαβάλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033048",
+              "Domain": "Accuse, Blame",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201600100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accuser",
+                "porter une accusation contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-09 07:35:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "déposer une plainte officielle ou officieuse, normalement auprès d'une tierce personne, impliquant que celui qui est l'objet de la plainte s'est rendu coupable d'avoir fait quelque chose de mal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗτος διεβλήθη αὐτῷ ὡς διασκορπίζων τὰ ὑπάρχοντα αὐτοῦ",
+              "ILLLemma": "διαβάλλω",
+              "ILLEntryCode": "33.426",
+              "ILLReferences": [
+                "04201600100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was accused before him (the master) of having wasted his (masters) possessions’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001240001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.426",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001240001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαβάλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

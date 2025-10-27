@@ -1,0 +1,207 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1611"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001625000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἔκστασις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025020",
+              "Domain": "Surprise, Astonish",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100504200030",
+            "04101600800024",
+            "04200502600004",
+            "04400301000044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "stupéfaction",
+                "étonnement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans de nombreuses langues, il est tout simplement impossible de parler d'\"être hors de soi avec étonnement\" ou de \"voir l'étonnement saisir quelqu'un\". Bien que ces expressions puissent sembler tout à fait appropriées en français, leur traduction littérale peut être presque totalement dénuée de sens dans d'autres langues. Dans {S:04100504200030}, par exemple, on peut aisément traduire \"ils étaient extrêmement étonnés\" ou dans {S:04200502600004}, \"ils étaient tous très étonnés\".|Dans un certain nombre de langues, bien sûr, l'étonnement est formulé de manière idiomatique, par exemple, \"ils ont dû regarder trois fois\" ou \"ils ont regardé mais ils ne pouvaient pas croire\".",
+              "LastEdited": "2021-05-04 08:06:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "état de très grande surprise, au point d'être vraiment extrêmement étonné"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξέστησαν [εὐθὺς] ἐκστάσει μεγάλῃ",
+              "ILLLemma": "ἔκστασις",
+              "ILLEntryCode": "25.217",
+              "ILLReferences": [
+                "04100504200030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then they were beside themselves with astonishment’ (literally ‘they were astonished with big astonishment’)"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔκστασις ἔλαβεν ἅπαντας",
+              "ILLLemma": "ἔκστασις",
+              "ILLEntryCode": "25.217",
+              "ILLReferences": [
+                "04200502600004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘astonishment seized all of them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001625001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.217",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033056",
+              "Domain": "Non-Verbal Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401001000026",
+            "04401100500020",
+            "04402201700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vision extatique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-02 09:49:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "vision accompagnée d'un état psychique extactique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγένετο ἐπ᾽ αὐτὸν ἔκστασις",
+              "ILLLemma": "ἔκστασις",
+              "ILLEntryCode": "33.489",
+              "ILLReferences": [
+                "04401001000026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an ecstatic vision came to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001625001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.489",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001625001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἵστημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔκστασις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

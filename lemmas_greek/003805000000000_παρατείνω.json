@@ -1,0 +1,195 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3905"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003805000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρέτεινα"
+          ],
+          "Form": "aor.",
+          "Lemma": "παρατείνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402000700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prolonger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Pour une autre interprétation de παρατείνω en {S:04402000700038}, voir {D:68.21}.<br>",
+              "LastEdited": "2019-09-17 12:34:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "élargir une période de temps"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρέτεινέν τε τὸν λόγον μέχρι μεσονυκτίου",
+              "ILLLemma": "παρατείνω",
+              "ILLEntryCode": "67.120",
+              "ILLReferences": [
+                "04402000700038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and prolonged his speech until midnight’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003805001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.120",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402000700038{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prolonger, s'étendre, continuer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-17 12:38:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'un événement continue au délà d'une période de temps attendue. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ Παῦλος διελέγετο αὐτοῖς ... παρέτεινέν τε τὸν λόγον μέχρι μεσονυκτίου",
+              "ILLLemma": "παρατείνω",
+              "ILLEntryCode": "68.21",
+              "ILLReferences": [
+                "04402000700038{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Paul spoke to the people ... and prolonged his speech until midnight’ or ‘... he kept on speaking until midnight’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003805001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003805001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "stretch, reach"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "伸長，達到"
+            }
+          ],
+          "Word": "τείνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παρατείνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4979"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004883000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σχοινίον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006004",
+              "Domain": "Instruments Used in Binding and Fastening",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300201500010",
+            "04402703200012"
+          ],
+          "LEXLinks": [
+            "realia:1.14"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "corde",
+                "cordage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les cordes mentionnées dans {S:04402703200012} devaient évidemment être assez épaisses, tandis que dans {S:04300201500010}, le fouet que Jésus a utilisé pour chasser les animaux et les marchands du Temple était probablement constitué de cordes solides.",
+              "LastEdited": "2022-01-28 16:13:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "épaisse corde formée de plusieurs brins torsadés ou tressés ensemble ; fait de matériaux divers, dont les fibres de palmiers, le lin ou les roseaux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπέκοψαν οἱ στρατιῶται τὰ σχοινία τῆς σκάφης",
+              "ILLLemma": "σχοινίον",
+              "ILLEntryCode": "6.18",
+              "ILLReferences": [
+                "04402703200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the soldiers cut the ropes of the boat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004883001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004883001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σχοινίον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

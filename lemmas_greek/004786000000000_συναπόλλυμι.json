@@ -1,0 +1,126 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4881"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004786000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801103100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être détruit avec, périr avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on doit traduire συναπόλλυμαι dans {S:05801103100012} par \" mourir \", comme par exemple : \" Rahab la prostituée n'est pas morte avec ceux qui ont désobéi.\"",
+              "LastEdited": "2022-01-27 13:48:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "être détruit avec d'autres personnes ou d'autres choses "
+            }
+          ],
+          "LEXForms": [
+            "συναπόλλυμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ῥαὰβ ἡ πόρνη οὐ συναπώλετο τοῖς ἀπειθήσασιν",
+              "ILLLemma": "συναπόλλυμι",
+              "ILLEntryCode": "20.32",
+              "ILLReferences": [
+                "05801103100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Rahab the harlot did not perish with those who were disobedient’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004786001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004786001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "destroy"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "毀壞"
+            }
+          ],
+          "Word": "ὄλλυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὄλεθρος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συναπόλλυμι",
+  "Notes": [],
+  "AlternateLemmas": [
+    "συναπόλλυμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,208 @@
+{
+  "AlphaPos": "ζ",
+  "StrongCodes": [
+    "G2219"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002232000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "ζύμη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001303300022",
+            "04001601200018",
+            "04201302100006",
+            "04600500600020",
+            "04800500900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "levain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, la levure est décrite simplement comme \"ce qui fait lever le pain\", mais souvent la levure est décrite en termes de caractéristiques ou sur la base de sa source, par exemple, \"mousse aigre\" ou \"mousse de bière\".",
+              "LastEdited": "2021-08-06 07:41:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "ferment utilisé pour faire lever le pain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ",
+              "ILLLemma": "ζύμη",
+              "ILLEntryCode": "5.11",
+              "ILLReferences": [
+                "04600500600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a little yeast leavens the whole lump’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002232001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088029",
+              "Domain": "Hypocrisy, Pretense",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001600600022",
+            "04001601100028",
+            "04100801500018",
+            "04100801500028",
+            "04201200100044",
+            "04600500700008",
+            "04600500800010",
+            "04600500800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hypocrisie",
+                "faux-semblant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04001600600022}, la ζύμη des pharisiens et des sadducéens est assimilée à leur enseignement, mais le contexte indiquerait clairement qu'il s'agit d'un type d'enseignement hypocrite, puisque les chefs religieux disaient une chose mais en faisaient une autre.|Dans {S:04600500600000 04600500700000}, il y a une référence figurative étendue à la ζύμη. Dans un premier temps, la ζύμη doit être comprise au sens littéral (comme dans le domaine 5), pourtant la ζύμη du verset 7 fait référence à un mauvais comportement. Il est cependant important d'essayer de préserver la continuité de la référence figurative, et c'est pour cette raison que la phrase παλαιὰ ζύμη est parfois traduite par \" le vieux levain du péché \". Il est difficile de savoir dans quelle mesure il peut y avoir à ce stade une référence à l'hypocrisie qui accompagne le comportement légaliste.",
+              "LastEdited": "2021-08-06 07:44:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ζύμη<SDBG:ζύμη:000000>}[a] \"levain\", {D:5.11}) conduite hypocrite, impliquant probablement des comportements et des motivations cachées"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βλέπετε ἀπὸ τῆς ζύμης τῶν Φαρισαίων καὶ τῆς ζύμης Ἡρῴδου",
+              "ILLLemma": "ζύμη",
+              "ILLEntryCode": "88.237",
+              "ILLReferences": [
+                "04100801500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘beware of the hypocrisy of the Pharisees and the hypocrisy of Herod’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Προσέχετε ἑαυτοῖς ἀπὸ τῆς ζύμης, ἥτις ἐστὶν ὑπόκρισις, τῶν Φαρισαίων",
+              "ILLLemma": "ζύμη",
+              "ILLEntryCode": "88.237",
+              "ILLReferences": [
+                "04201200100044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘guard yourselves from the pretense of the Pharisees which is hypocrisy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002232001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.237",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002232001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ζύμη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

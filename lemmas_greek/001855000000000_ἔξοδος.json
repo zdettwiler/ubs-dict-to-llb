@@ -1,0 +1,207 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1841"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001855000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἔξοδος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801102200012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sortie",
+                "l'Exode",
+                "le départ (d'Israël de l'Égypte)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-06 14:29:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "déplacement depuis ou hors d'une région (en {S:05801102200012}, la seule occurrence de ἔξοδος[a] dans le NT, fait référence à la sortie d'Israël de l'Égypte)\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πίστει Ἰωσὴφ τελευτῶν περὶ τῆς ἐξόδου τῶν υἱῶν Ἰσραὴλ ἐμνημόνευσεν",
+              "ILLLemma": "ἔξοδος",
+              "ILLEntryCode": "15.42",
+              "ILLReferences": [
+                "05801102200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was faith that made Joseph, when he was about to die, speak of the departure of the Israelites (from Egypt)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001855001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200903100014",
+            "06100101500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quitter ce monde",
+                "mourir",
+                "mort",
+                "départ"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-29 13:53:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "quitter la vie, euphémisme pour exprimer la mort{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔλεγον τὴν ἔξοδον αὐτοῦ ... ἐν Ἰερουσαλήμ",
+              "ILLLemma": "ἔξοδος",
+              "ILLEntryCode": "23.101",
+              "ILLReferences": [
+                "04200903100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they talked about his dying ... in Jerusalem’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μετὰ τὴν ἐμὴν ἔξοδον",
+              "ILLLemma": "ἔξοδος",
+              "ILLEntryCode": "23.101",
+              "ILLReferences": [
+                "06100101500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after my death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001855001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001855001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁδός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔξοδος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

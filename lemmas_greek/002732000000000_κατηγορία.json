@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2724"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002732000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "κατηγορία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033048",
+              "Domain": "Accuse, Blame",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301802900022",
+            "05400501900006",
+            "05600100600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accusation",
+                "charge"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:05400501900006} κατηγορία puisse désigner soit l'événement d'accusation, soit le contenu de l'accusation. Si κατηγορία dans {S:05400501900006} est compris comme le fait d'accuser, il peut être classé avec les éléments de {D:33.427}.",
+              "LastEdited": "2021-08-18 06:49:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:κατηγορέω<SDBG:κατηγορέω:000000>} \"accuser\", {D:33.427}) le contenu de l'accusation ou charge portée contre quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατὰ πρεσβυτέρου κατηγορίαν μὴ παραδέχου, ἐκτὸς εἰ μὴ ἐπὶ δύο ἢ τριῶν μαρτύρων",
+              "ILLLemma": "κατηγορία",
+              "ILLEntryCode": "33.428",
+              "ILLReferences": [
+                "05400501900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not listen to an accusation against an elder unless it is brought by two or three witnesses’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002732001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.428",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002732001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατηγορέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατηγορία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

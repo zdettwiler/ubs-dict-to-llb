@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1688"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001703000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015008",
+              "Domain": "Come/Go Into",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402700600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire monter à bord",
+                "faire embarquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le causatif dans ce type de contexte peut être simplement rendu par \"il nous a commandé\", ou il peut être un peu affaibli par une expression en français \"il nous a fait monter à bord\".",
+              "LastEdited": "2021-05-06 08:57:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire aller quelqu'un dans, comme dans le cas d'un bateau."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐνεβίβασεν ἡμᾶς εἰς αὐτό",
+              "ILLLemma": "ἐμβιβάζω",
+              "ILLEntryCode": "15.96",
+              "ILLReferences": [
+                "04402700600022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he had us go aboard’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001703001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.96",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001703001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "lift up"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "舉起"
+            }
+          ],
+          "Word": "βιβάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμβιβάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

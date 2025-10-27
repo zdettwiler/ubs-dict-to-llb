@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1955"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001973000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἐπίλυσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100102000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "expliquer, signification, explication"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06100102000018}, ἐπίλυσις implique clairement l'interprétation, et non la formulation, d'un texte.",
+              "LastEdited": "2021-05-28 16:38:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "expliquer la signification de quelque chose, avec l'implication que le texte en question est difficile ou complèxe"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶσα προφητεία γραφῆς ἰδίας ἐπιλύσεως οὐ γίνεται",
+              "ILLLemma": "ἐπίλυσις",
+              "ILLEntryCode": "33.141",
+              "ILLReferences": [
+                "06100102000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one can explain by himself a prophecy in the Scriptures’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001973001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.141",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001973001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπίλυσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

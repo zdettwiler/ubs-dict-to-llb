@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0498"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000498000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401800600002",
+            "04501300200006",
+            "05900400600020",
+            "05900500600012",
+            "06000500500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'opposer",
+                "être hostile envers",
+                "faire preuve d'hostilité",
+                "être contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il se peut que, dans certaines langues, on puisse mieux rendre ἀντιτάσσομαι dans {S:04401800600002} par \" parler contre \", bien que, dans certaines langues, l'opposition soit souvent exprimée de manière idiomatique par \" montrer un visage aigre envers \", \" avoir un cœur méchant envers \" ou \" tourner le dos \".",
+              "LastEdited": "2021-06-23 13:37:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'opposer à quelqu'un, ne constituant pas uniquement une disposition psychologique mais aussi le comportement qui va avec{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "ἀντιτάσσομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀντιτασσομένων δὲ αὐτῶν καὶ βλασφημούντων",
+              "ILLLemma": "ἀντιτάσσω",
+              "ILLEntryCode": "39.1",
+              "ILLReferences": [
+                "04401800600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they opposed him and said evil things about him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000498001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000498001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντιτάσσω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il existe probablement certaines distinctions importantes de signification dans les différents verbes énumérés au point {D:39.1}, mais sur la base de l'usage du NT, il n'est pas possible de déterminer précisément quelles peuvent être ces distinctions."
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀντιτάσσομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

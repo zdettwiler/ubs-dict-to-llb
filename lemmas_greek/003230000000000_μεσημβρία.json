@@ -1,0 +1,197 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3314"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003230000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "μεσημβρία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067004",
+              "Domain": "A Point of Time with Reference to Units of Time: Daybreak, Midday, Midnight, Late",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400802600024",
+            "04402200600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le midi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, {L:μεσημβρία<SDBG:μεσημβρία:000000>}[a] peut être rendu par \" lorsque le soleil est haut \" ou \" lorsque le soleil est au-dessus de sa tête \" ou \" juste au moment où le soleil commence à se coucher \". Pour une autre interprétation de {L:μεσημβρία<SDBG:μεσημβρία:000000>} dans {S:04400802600024}, voir {D:82.4}.",
+              "LastEdited": "2021-09-02 14:31:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "le milieu d'une journée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πορεύου κατὰ μεσημβρίαν ἐπὶ τὴν ὁδὸν τὴν καταβαίνουσαν ἀπὸ Ἰερουσαλὴμ εἰς Γάζαν",
+              "ILLLemma": "μεσημβρία",
+              "ILLEntryCode": "67.74",
+              "ILLReferences": [
+                "04400802600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘about noon, go on the road that goes from Jerusalem to Gaza’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003230001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "082001",
+              "Domain": "North, South, East, West",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400802600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sud"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter κατὰ μεσημβρίαν dans {S:04400802600024} comme signifiant \"vers midi\", puisque {L:μεσημβρία<SDBG:μεσημβρία:000000>} est une expression normale pour \"mi-journée\" ou \"midi\" (voir {D:67.74}). Voir aussi la discussion à {D:82.3}.<br>",
+              "LastEdited": "2021-09-02 14:36:49",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πορεύου κατὰ μεσημβρίαν",
+              "ILLLemma": "μεσημβρία",
+              "ILLEntryCode": "82.4",
+              "ILLReferences": [
+                "04400802600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘go toward the south’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003230001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "082",
+              "Domain": "Spacial Orientations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "82.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "μεσόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἡμέρα"
+            }
+          ],
+          "Lemma": "μεσημβρία"
+        }
+      ],
+      "BaseFormID": "003230001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μεσημβρία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

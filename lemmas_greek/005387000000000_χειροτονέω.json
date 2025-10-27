@@ -1,0 +1,195 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5500"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005387000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700801900012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir, élire, sélectionner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-25 14:51:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "choisir ou sélectionner, vraisemblablement par un groupe et possiblement par la lévée des mains "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χειροτονηθεὶς ὑπὸ τῶν ἐκκλησιῶν συνέκδημος ἡμῶν",
+              "ILLLemma": "χειροτονέω",
+              "ILLEntryCode": "30.101",
+              "ILLReferences": [
+                "04700801900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he has been chosen by the churches to travel with us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005387001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037005",
+              "Domain": "Assign to a Role or Function",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401402300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nommer, attribuer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401402300002} {L:χειροτονέω<SDBG:χειροτονέω:000000>} peut toutefois être compris dans le sens de \"choisir ou élire à une fonction en levant la main\" (voir {D:30.101}).",
+              "LastEdited": "2022-02-11 08:06:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "formellement nommer ou attribuer quelqu'un à une tâche précise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χειροτονήσαντες δὲ αὐτοῖς κατ᾽ ἐκκλησίαν πρεσβυτέρους",
+              "ILLLemma": "χειροτονέω",
+              "ILLEntryCode": "37.103",
+              "ILLReferences": [
+                "04401402300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in each church they appointed elders for them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005387001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.103",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "χείρ"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "stretch, reach"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "伸長，達到"
+                }
+              ],
+              "Word": "τείνω"
+            }
+          ],
+          "Lemma": "χειροτονέω"
+        }
+      ],
+      "BaseFormID": "005387001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χειροτονέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,199 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2530"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002536000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100700012",
+            "04201900900028",
+            "04400202400020",
+            "04401703100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parce que",
+                "puisque",
+                "car",
+                "vu que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 07:53:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque la cause ou la raison, fondée sur un fait évident"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθότι ἦν ἡ Ἐλισάβετ στεῖρα",
+              "ILLLemma": "καθότι",
+              "ILLEntryCode": "89.33",
+              "ILLReferences": [
+                "04200100700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in view of the fact that Elizabeth was barren’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καθότι οὐκ ἦν δυνατὸν κρατεῖσθαι αὐτὸν ὑπ᾽ αὐτοῦ",
+              "ILLLemma": "καθότι",
+              "ILLEntryCode": "89.33",
+              "ILLReferences": [
+                "04400202400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because it was not possible for him to be held by it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002536001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078005",
+              "Domain": "Up To, As Much As, To the Degree That [Marked Extent of Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400204500024",
+            "04400403500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "selon que",
+                "dans la mesure où"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut y avoir un certain nombre de problèmes de réorganisation pour rendre la relation entre les propositions marquées par καθό[b], καθώς[a], et καθότι[b]. Par exemple, dans le cas de {S:06000401300004}, il peut être nécessaire de traduire καθὸ κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν χαίρετε par \" la mesure dans laquelle vous partagez les souffrances du Christ est la mesure dans laquelle vous pouvez vous réjouir.\"",
+              "LastEdited": "2021-08-13 07:41:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "en accord avec un degré tel que spécifié par le contexte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διεμέριζον αὐτὰ πᾶσιν καθότι ἄν τις χρείαν εἶχεν",
+              "ILLLemma": "καθότι",
+              "ILLEntryCode": "78.53",
+              "ILLReferences": [
+                "04400204500024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they divided these among all to the extent that anyone had need’ or ‘... in proportion to anyone's need’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002536001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002536001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὅτι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "καθότι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

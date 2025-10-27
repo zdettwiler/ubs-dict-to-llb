@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0314"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000316000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέγνων"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναγνῶναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀναγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναγνούς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἀναγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναγνωσθῆναι"
+          ],
+          "Form": "aor.pass.inf.",
+          "Lemma": "ἀναγινώσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001200300012",
+            "04001200500006",
+            "04001900400012",
+            "04002101600030",
+            "04002104200012",
+            "04002203100016",
+            "04002401500038",
+            "04100202500010",
+            "04101201000010",
+            "04101202600016",
+            "04101301400026",
+            "04200401600048",
+            "04200600300020",
+            "04201002600024",
+            "04301902000012",
+            "04400802800022",
+            "04400803000014",
+            "04400803000034",
+            "04400803200014",
+            "04401302700042",
+            "04401502100036",
+            "04401503100002",
+            "04402303400002",
+            "04700101300018",
+            "04700300200026",
+            "04700301500012",
+            "04900300400008",
+            "05100401600006",
+            "05100401600030",
+            "05100401600046",
+            "05200502700010",
+            "06600100300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lire",
+                "lecture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les régions où l'alphabétisation est un facteur relativement nouveau dans la culture, des expressions idiomatiques sont souvent utilisées pour la lecture, par exemple, \"laisser parler le papier\" ou \"dire les marques sur le papier\" ou \"voir la parole\". ",
+              "LastEdited": "2021-03-05 15:45:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "lire ce qui est écrit, normalement à haute voix impliquant ainsi une verbalisation{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐδέποτε ἀνέγνωτε τί ἐποίησεν Δαυὶδ",
+              "ILLLemma": "ἀναγινώσκω",
+              "ILLEntryCode": "33.68",
+              "ILLReferences": [
+                "04100202500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have you never read what David did’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000316001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000316001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γινώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναγινώσκω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "ἀναγινώσκω et ἀνάγνωσις sont placés dans ce sous-domaine comme une sorte d'équivalent sémantique de γράφω ({D:33.61}) et des termes connexes signifiant \"écrire\". "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

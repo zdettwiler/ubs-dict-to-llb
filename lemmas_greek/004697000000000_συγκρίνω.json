@@ -1,0 +1,170 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4793"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004697000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04701001200012",
+            "04701001200038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "juger par dégré de similitude, comparer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-01-16 14:18:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "juger une chose comme étant comme une autre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐ γὰρ τολμῶμεν ἐγκρῖναι ἢ συγκρῖναι ἑαυτούς τισιν τῶν ἑαυτοὺς συνιστανόντων",
+              "ILLLemma": "συγκρίνω",
+              "ILLEntryCode": "64.6",
+              "ILLReferences": [
+                "04701001200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for we do not dare to classify ourselves or compare ourselves with those who rate themselves so highly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004697001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "064",
+              "Domain": "Comparaison",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "64.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600201300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "expliquer, rendre clair"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression πνευματικοῖς πνευματικὰ συγκρίνοντες dans {S:04600201300032} est très ambiguë et peut signifier, en plus du rendu donné ici, \" nous expliquons les vérités spirituelles à ceux qui ont l'Esprit \" ou \" nous expliquons les vérités spirituelles avec des mots donnés par l'Esprit \".",
+              "LastEdited": "2022-01-25 12:54:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "expliquer, par le moyen de comparaison"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πνευματικοῖς πνευματικὰ συγκρίνοντες",
+              "ILLLemma": "συγκρίνω",
+              "ILLEntryCode": "33.154",
+              "ILLReferences": [
+                "04600201300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we explain spiritual truths by means of spiritual matters’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004697001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.154",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004697001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συγκρίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

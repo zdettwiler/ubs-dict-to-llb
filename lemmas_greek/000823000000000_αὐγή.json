@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0827"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000823000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "αὐγή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067004",
+              "Domain": "A Point of Time with Reference to Units of Time: Daybreak, Midday, Midnight, Late",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402001100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aube",
+                "lever du soleil",
+                "aurore"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-12 07:34:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "le moment où la journée commence{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐφ᾽ ἱκανόν τε ὁμιλήσας ἄχρι αὐγῆς, οὕτως ἐξῆλθεν",
+              "ILLLemma": "αὐγή",
+              "ILLEntryCode": "67.73",
+              "ILLReferences": [
+                "04402001100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after talking with them for a long time until dawn, he left’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000823001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000823001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αὐγάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὐγή",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il peut y avoir de légères différences de sens entre αὐγή et ὄρθρος[b] dans la mesure où αὐγή se concentre principalement sur la lumière et ὄρθρος[b] peut-être sur la première partie de l'aube, mais cela ne peut être déterminé précisément à partir des contextes existants. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

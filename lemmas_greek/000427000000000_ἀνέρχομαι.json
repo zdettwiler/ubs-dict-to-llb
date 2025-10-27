@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0424"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000427000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀνέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015010",
+              "Domain": "Come/Go Up, Ascend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300600300002",
+            "04800101700004",
+            "04800101800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se lever",
+                "monter",
+                "gravir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le mouvement ascendant peut avoir presque n'importe quelle inclinaison, comme par exemple lorsqu'on monte vers Jérusalem par la route ({S:04800101700004}), lorsqu'on monte dans un arbre ({S:04201900400012}) ou lorsqu'on monte au ciel ({S:04400203400008}).",
+              "LastEdited": "2022-02-18 10:00:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "aller vers le haut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδὲ ἀνῆλθον εἰς Ἱεροσόλυμα πρὸς τοὺς πρὸ ἐμοῦ ἀποστόλους",
+              "ILLLemma": "ἀνέρχομαι",
+              "ILLEntryCode": "15.101",
+              "ILLReferences": [
+                "04800101700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘neither did I go up to Jerusalem to those who were apostles before me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000427001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000427001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνέρχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

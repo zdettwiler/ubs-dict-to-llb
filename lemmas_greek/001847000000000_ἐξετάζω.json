@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1833"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001847000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027004",
+              "Domain": "Try To Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200800016",
+            "04001001100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enquêter",
+                "se renseigner exactement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 13:41:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'engager dans une recherche minutieuse afin d'acquérir des informations, mais avant tout par interrogation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πορευθέντες ἐξετάσατε ἀκριβῶς περὶ τοῦ παιδίου",
+              "ILLLemma": "ἐξετάζω",
+              "ILLEntryCode": "27.37",
+              "ILLReferences": [
+                "04000200800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘go and carefully find out all about the child’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001847001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033014",
+              "Domain": "Question, Answer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302101200024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enquêter",
+                "interroger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 13:39:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "interroger intensément, avec l'idée d'un examen attentif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς δὲ ἐτόλμα τῶν μαθητῶν ἐξετάσαι αὐτόν, Σὺ τίς εἶ;",
+              "ILLLemma": "ἐξετάζω",
+              "ILLEntryCode": "33.182",
+              "ILLReferences": [
+                "04302101200024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘none of his disciples dared to ask him, Who are you?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001847001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.182",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001847001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "examine, test"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "調查，試驗"
+            }
+          ],
+          "Word": "ἐτάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξετάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

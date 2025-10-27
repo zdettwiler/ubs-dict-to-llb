@@ -1,0 +1,200 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0249"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000246000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄλογος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100201200008",
+            "06500101000026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans intelligence",
+                "incapable de réfléchir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans la version {S:06100201200008}, on peut traduire \"créatures incapables de raisonner\" par \"animaux sauvages\", car c'est clairement la référence de l'expression ἄλογα ζῷα. ",
+              "LastEdited": "2021-03-05 09:24:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au manque de capacité à réfléchir ou penser correctement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς ἄλογα ζῷα γεγεννημένα",
+              "ILLLemma": "ἄλογος",
+              "ILLEntryCode": "30.12",
+              "ILLReferences": [
+                "06100201200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having become like creatures unable to reason’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000246001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402502700002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déraisonnable",
+                "sans fondement",
+                "absurde"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, l'équivalent d'être déraisonnable est quelque chose que les gens ne devraient pas penser. Notez que ἄλογος[b] fait référence à ce qui est contraire au bon raisonnement, tandis que ἄλογος[a] ({D:30.12}) concerne l'incapacité à raisonner. ",
+              "LastEdited": "2021-03-05 09:26:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas fournir de raison ou de motif, compte tenu d'une chose qui est contraire à la raison"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄλογον γάρ μοι δοκεῖ",
+              "ILLLemma": "ἄλογος",
+              "ILLEntryCode": "89.19",
+              "ILLReferences": [
+                "04402502700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it seems unreasonable to me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000246001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "ἄλογος"
+        }
+      ],
+      "BaseFormID": "000246001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄλογος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

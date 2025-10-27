@@ -1,0 +1,214 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5449"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005336000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "φύσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058001",
+              "Domain": "Nature, Character",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500102600044",
+            "04500201400016",
+            "04500202700010",
+            "04501102100014",
+            "04501102400014",
+            "04501102400024",
+            "04501102400042",
+            "04601101400006",
+            "04800201500004",
+            "04800400800018",
+            "04900200300050",
+            "05900300700032",
+            "06100100400032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nature"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour les langues dans lesquelles il n'existe pas d'équivalent immédiat du terme lexical \"nature\", il est possible de rendre l'expression dans {S:04800400800018} par \"des êtres qui ne sont vraiment pas des dieux\", et dans {S:06100100400032} on peut traduire \"participer à ce que Dieu est\" ou \"être comme Dieu à certains égards\".",
+              "LastEdited": "2022-02-10 22:08:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "la nature de quelque chose comme le résultat de son développement naturel ou condition "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῖς φύσει μὴ οὖσιν θεοῖς",
+              "ILLLemma": "φύσις",
+              "ILLEntryCode": "58.8",
+              "ILLReferences": [
+                "04800400800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘beings who by nature are not gods’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "θείας κοινωνοὶ φύσεως",
+              "ILLLemma": "φύσις",
+              "ILLEntryCode": "58.8",
+              "ILLReferences": [
+                "06100100400032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘sharers in the divine nature’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005336001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058004",
+              "Domain": "Class, Kind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900300700006{N:001}",
+            "05900300700032{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "type, classe, espèces"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-25 11:30:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "une classe d'entités basée sur la similitude physiologique et génétique  "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶσα γὰρ φύσις θηρίων τε καὶ πετεινῶν, ἑρπετῶν τε καὶ ἐναλίων δαμάζεται καὶ δεδάμασται τῇ φύσει τῇ ἀνθρωπίνῃ",
+              "ILLLemma": "φύσις",
+              "ILLEntryCode": "58.24",
+              "ILLReferences": [
+                "05900300700006{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every kind of wild animal, bird, reptile, and fish can be tamed and has been tamed by people’ (literally ‘... humankind)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005336001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005336001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φύσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

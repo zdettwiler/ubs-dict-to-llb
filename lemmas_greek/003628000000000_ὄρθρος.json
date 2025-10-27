@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3722"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003628000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὄρθρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04300800200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tôt le matin, à l'aube"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 10:08:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "le début de la journée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὄρθρου δὲ πάλιν παρεγένετο εἰς τὸ ἱερὸν",
+              "ILLLemma": "ὄρθρος",
+              "ILLEntryCode": "67.187",
+              "ILLReferences": [
+                "04300800200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the early morning he went back to the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003628001001000",
+          "LEXDomains": null,
+          "LEXEntryCode": "67.187",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067004",
+              "Domain": "A Point of Time with Reference to Units of Time: Daybreak, Midday, Midnight, Late",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202400100012",
+            "04400502100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aube",
+                "lever du soleil",
+                "aurore"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-12 07:34:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "le moment où la journée commence{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῇ δὲ μιᾷ τῶν σαββάτων ὄρθρου βαθέως ἐπὶ τὸ μνῆμα ἦλθον",
+              "ILLLemma": "ὄρθρος",
+              "ILLEntryCode": "67.73",
+              "ILLReferences": [
+                "04202400100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at early dawn on the first day of the week they went to the grave’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰσῆλθον ὑπὸ τὸν ὄρθρον εἰς τὸ ἱερὸν",
+              "ILLLemma": "ὄρθρος",
+              "ILLEntryCode": "67.73",
+              "ILLReferences": [
+                "04400502100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at daybreak they entered the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003628001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003628001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀρθρίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὄρθρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

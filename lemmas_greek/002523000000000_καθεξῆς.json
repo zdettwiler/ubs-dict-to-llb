@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2517"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002523000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04200100300014",
+            "04200800100010",
+            "04400302400020",
+            "04401100400012",
+            "04401802300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "à la suite",
+                "successivement",
+                "l'un après l'autre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression 'de Samuel' dans {S:04400302400020} semble inclure Samuel. Par conséquent, on peut aussi rendre {S:04400302400020} par 'Samuel et tous les prophètes qui sont venus après lui'.",
+              "LastEdited": "2021-08-13 07:17:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "une suite d'une chose après l'autre dans le temps, l'espace ou la logique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθεξῆς σοι γράψαι",
+              "ILLLemma": "καθεξῆς",
+              "ILLEntryCode": "61.1",
+              "ILLReferences": [
+                "04200100300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to write to you in sequence’ or ‘... in an orderly manner’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πάντες δὲ οἱ προφῆται ἀπὸ Σαμουὴλ καὶ τῶν καθεξῆς",
+              "ILLLemma": "καθεξῆς",
+              "ILLEntryCode": "61.1",
+              "ILLReferences": [
+                "04400302400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the prophets from Samuel and those that followed in order’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διερχόμενος καθεξῆς τὴν Γαλατικὴν χώραν καὶ Φρυγίαν",
+              "ILLLemma": "καθεξῆς",
+              "ILLEntryCode": "61.1",
+              "ILLReferences": [
+                "04401802300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘going from one place to another in Galatia and Phrygia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002523001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "061",
+              "Domain": "Séquence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "61.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002523001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καθεξῆς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

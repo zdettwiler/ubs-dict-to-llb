@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2027a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001962000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπέκειλα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐπικέλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04402704100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "échouer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains cas, il peut être nécessaire de traduire ἐπικέλλω par \" ils ont provoqué l'enlisement du navire dans le sable \" ou \" ... dans la boue \".",
+              "LastEdited": "2021-05-28 08:12:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "(terme technique, nautique) faire qu'un navire monte sur ou contre un rivage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περιπεσόντες δὲ εἰς τόπον διθάλασσον ἐπέκειλαν τὴν ναῦν",
+              "ILLLemma": "ἐπικέλλω",
+              "ILLEntryCode": "54.18",
+              "ILLReferences": [
+                "04402704100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the ship hit a sandbank and went aground’ (literally ‘but striking a sandbank they ran the ship aground’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001962001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001962001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "run ashore; urge on, command"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "擱淺；催促，命令"
+            }
+          ],
+          "Word": "κέλλω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κελεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπικέλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

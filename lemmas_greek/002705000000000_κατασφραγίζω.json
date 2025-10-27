@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2696"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002705000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006010",
+              "Domain": "Instruments Used in Marking and Writing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600500100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sceller",
+                "cacheter",
+                "sécuriser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une discussion de certains problèmes de traduction liés au mot 'sceau', voir {D:6.54}.|Dans le contexte immédiat de {S:06600500100032}, il n'est pas possible de déterminer si le rouleau en question avait sept sceaux à l'extérieur ou si le rouleau était scellé à sept endroits différents. Cependant, puisque selon le chapitre 6 de l'Apocalypse, les sceaux ont été brisés l'un après l'autre, il semblerait que le rouleau ait été scellé à sept endroits différents lorsqu'il a été enroulé.",
+              "LastEdited": "2021-08-18 06:06:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "utiliser un sceau pour fermer ou sécuriser quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατεσφραγισμένον σφραγῖσιν ἑπτά",
+              "ILLLemma": "κατασφραγίζω",
+              "ILLEntryCode": "6.55",
+              "ILLReferences": [
+                "06600500100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘sealed with seven seals’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002705001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002705001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σφραγίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κατασφραγίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

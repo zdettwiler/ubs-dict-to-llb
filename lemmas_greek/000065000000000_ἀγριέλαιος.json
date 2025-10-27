@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0065"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000065000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἀγριέλαιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003002",
+              "Domain": "Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501101700018",
+            "04501102400018"
+          ],
+          "LEXLinks": [
+            "flora:2.8"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "olivier sauvage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En parlant de l'olivier sauvage comme d'un \"olivier non cultivé\", il est important de préciser que ce n'est pas la négligence qui produit l'arbre sauvage, mais le fait qu'un tel arbre est essentiellement différent de l'arbre cultivé. Une note marginale à cet effet peut être utile dans le contexte de {S:04501101700018}. L'identification précise de l'\"olivier sauvage\" ne peut être faite avec certitude. Dans certains cas, il est possible de parler d'un tel arbre comme d'un \"olivier non cultivé\" par opposition à un \"olivier cultivé\". Il est également possible de parler de l'olivier sauvage comme de \"l'olivier produisant des fruits amers\", bien qu'en réalité, toutes les olives soient amères avant d'être traitées.|Cette référence dans {S:04501101700018} est intentionnellement étrange, car la ligne de conduite habituelle consistait à greffer des branches cultivées sur des arbres sauvages.",
+              "LastEdited": "2020-10-09 16:38:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "arbre considéré par certains (probablement à tord) comme étant l'ancêtre de l'olivier domestique ; moins grand, produisant un fruit plus petit et moins d'huile que l'espèce domestique ; Olea europaea sylvestris"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σὺ δὲ ἀγριέλαιος ὢν ἐνεκεντρίσθης ἐν αὐτοῖς",
+              "ILLLemma": "ἀγριέλαιος",
+              "ILLEntryCode": "3.11",
+              "ILLReferences": [
+                "04501101700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and you being a wild olive have been grafted into them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000065001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀγρός"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἔλαιον"
+            }
+          ],
+          "Lemma": "ἀγριέλαιος"
+        }
+      ],
+      "BaseFormID": "000065001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγριέλαιος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5518"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005403000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ικος"
+          ],
+          "Form": "",
+          "Lemma": "χοῖνιξ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081005",
+              "Domain": "Mesures spécifiques du volume",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600600600022",
+            "06600600600032"
+          ],
+          "LEXLinks": [
+            "realia:11.3.2.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une mesure de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le texte grec de {S:06600600600032} contient littéralement \"denier\" (voir {D:6.75}), mais il est préférable, dans la traduction de {S:06600600600032}, de rapporter un denier à son pouvoir d'achat en termes de salaire journalier pour un travailleur moyen.",
+              "LastEdited": "2022-02-11 10:32:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "une mesure sec d'à peu près un quart ou un litre "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Χοῖνιξ σίτου δηναρίου καὶ τρεῖς χοίνικες κριθῶν δηναρίου",
+              "ILLLemma": "χοῖνιξ",
+              "ILLEntryCode": "81.24",
+              "ILLReferences": [
+                "06600600600022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a quart of wheat for a days wages and three quarts of barley for a days wages’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005403001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005403001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "χοῖνιξ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

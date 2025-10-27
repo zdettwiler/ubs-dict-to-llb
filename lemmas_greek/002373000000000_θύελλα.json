@@ -1,0 +1,149 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2366"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002373000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "θύελλα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014002",
+              "Domain": "Wind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801201800026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tempête",
+                "tourbillon",
+                "bourrasque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, un vent fort qui provoque des vagues ou une tempête sur l'eau doit être désigné par un terme spécial. Comparez, par exemple, le terme français bourrasque/rafale ; il désigne un vent de durée relativement courte mais suffisamment intense pour créer des vagues relativement hautes.",
+              "LastEdited": "2021-08-12 14:19:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "rafales de vent soudaines et violentes, provenant souvent de divers endroits{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐ γὰρ προσεληλύθατε ... γνόφῳ καὶ ζόφῳ καὶ θυέλλῃ",
+              "ILLLemma": "θύελλα",
+              "ILLEntryCode": "14.6",
+              "ILLReferences": [
+                "05801201800026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you did not experience ... the darkness and the gloom and the strong wind’ or ‘you have not come to ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002373001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "rush on，storm"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "急劇向前，暴風雨"
+                }
+              ],
+              "Word": "θύω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "stormy wind，whirlwind"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "暴風，旋風"
+                }
+              ],
+              "Word": "ἄελλα"
+            }
+          ],
+          "Lemma": "θύελλα"
+        }
+      ],
+      "BaseFormID": "002373001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θύελλα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

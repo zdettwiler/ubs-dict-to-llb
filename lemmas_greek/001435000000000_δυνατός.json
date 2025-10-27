@@ -1,0 +1,433 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1415"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001435000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "δυνατός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001902600032",
+            "04002402400030",
+            "04002603900028",
+            "04100902300020",
+            "04101002700030",
+            "04101302200030",
+            "04101403500024",
+            "04101403600014",
+            "04201802700016",
+            "04400202400026",
+            "04402001600038",
+            "04501201800004",
+            "04800401500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "possible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 07:15:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est possible, impliquant un pouvoir ou une aptitude à changer ou contrôler les circonstances"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πάτερ μου, εἰ δυνατόν ἐστιν, παρελθάτω ἀπ᾽ ἐμοῦ τὸ ποτήριον τοῦτο",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "71.2",
+              "ILLReferences": [
+                "04002603900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my Father, if it is possible, take this cup away from me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001435001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201403100030",
+            "04401101700044",
+            "04500402100012",
+            "04500902200024",
+            "04501102300018",
+            "04501500100010",
+            "04701000400020",
+            "04701201000038",
+            "04701300900016",
+            "05500101200034",
+            "05600100900018",
+            "05801101900014",
+            "05900300200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être capable",
+                "pouvoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de δυνατός dans {S:05600100900018}, voir {D:74.4}.",
+              "LastEdited": "2021-04-23 15:45:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:δύναμις<SDBG:δύναμις:000000>}[a] \"capacité\", {D:74.1}) relatif au fait d'avoir la capacité d'accomplir une certaine fonction"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βουλεύσεται εἰ δυνατός ἐστιν ἐν δέκα χιλιάσιν ὑπαντῆσαι τῷ μετὰ εἴκοσι χιλιάδων ἐρχομένῳ ἐπ᾽ αὐτόν",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "74.2",
+              "ILLReferences": [
+                "04201403100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will decide whether he is able with ten thousand men to face one who is coming out against him with twenty thousand men’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἵνα δυνατὸς ᾖ καὶ παρακαλεῖν",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "74.2",
+              "ILLReferences": [
+                "05600100900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that he may be able to encourage (others)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001435001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04202401900036",
+            "04400702200020",
+            "04401802400028",
+            "04600102600030",
+            "05600100900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "particulièrement apte",
+                "expert, compétent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de δυνατός dans {S:05600100900018}, voir {D:74.2}.",
+              "LastEdited": "2021-04-23 15:45:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'avoir une compétence particulière pour accomplir une fonction donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δυνατὸς ὢν ἐν ταῖς γραφαῖς",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "74.4",
+              "ILLReferences": [
+                "04401802400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘particularly competent in the Scriptures’ or ‘expert in interpreting the Scriptures’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἵνα δυνατὸς ᾖ καὶ παρακαλεῖν ἐν τῇ διδασκαλίᾳ τῇ ὑγιαινούσῃ",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "74.4",
+              "ILLReferences": [
+                "05600100900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order to be specially competent to encourage (others) by sound teaching’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001435001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ὁ δυνατός"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04200104900012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le Puissant",
+                "Dieu Puissant",
+                "le Tout-Puissant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 07:18:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "(désignation pour Dieu, littéralement : celui qui peut) celui qui a la capacité de faire toute chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἐποίησέν μοι μεγάλα ὁ δυνατός",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "74.3",
+              "ILLReferences": [
+                "04200104900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because the Mighty One has done great things for me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001435001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "οἱ δυνατοί"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087003",
+              "Domain": "High Status or Rank [including persons of high status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402500500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "important",
+                "influent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-28 14:17:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "personnes importantes, fondé sur leur pouvoir ou leur influence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οἱ οὖν ἐν ὑμῖν, φησίν, δυνατοὶ συγκαταβάντες εἴ τί ἐστιν ἐν τῷ ἀνδρὶ ἄτοπον κατηγορείτωσαν αὐτοῦ",
+              "ILLLemma": "δυνατός",
+              "ILLEntryCode": "87.43",
+              "ILLReferences": [
+                "04402500500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let your important persons go (to Caesarea) with me, he said, and accuse the man if he has done anything wrong’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001435001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001435001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δύναμαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δυνατός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

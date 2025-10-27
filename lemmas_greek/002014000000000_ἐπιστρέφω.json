@@ -1,0 +1,522 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1994"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002014000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπεστράφην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐπιστρέφω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιστραφείς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἐπιστρέφω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015007",
+              "Domain": "Return",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001001300048",
+            "04001204400014",
+            "04002401800014",
+            "04100503000026",
+            "04100803300006",
+            "04101301600014",
+            "04200203900020",
+            "04200805500004",
+            "04201700400022",
+            "04201703100054",
+            "04302102000002",
+            "04400904000026",
+            "04401503600018",
+            "04401601800022",
+            "06100202200016",
+            "06600101200004",
+            "06600101200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "revenir",
+                "faire un retour",
+                "retourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-10 08:33:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "revenir au point ou à l'endroit où on était auparavant, en mettant sans doute l'accent sur le retournement "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπέστρεψαν εἰς τὴν Γαλιλαίαν",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "15.90",
+              "ILLReferences": [
+                "04200203900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they returned to Galilee’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002014001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400301900008",
+            "04400903500024",
+            "04401401500038",
+            "04401501900020",
+            "04700301600008",
+            "04800400900022",
+            "05200100900026",
+            "06000202500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se tourner",
+                "en venir à croire",
+                "finir par accepter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En analysant le sens de {L:στρέφω<SDBG:στρέφω:000006>}[g], ἐπιστρέφω[b], et {L:ἐπιστροφή<SDBG:ἐπιστροφή:000000>}[a] dans des passages tels que {S:04800400900022} et {S:06000202500014}, il est difficile de déterminer dans quelle mesure la croyance ou le comportement est principalement visé. Dans le cas de {S:06000202500014}, on pourrait certainement soutenir que l'accent est mis sur la relation interpersonnelle. Il est donc essentiel, lorsqu'on rend ces termes, de ne pas trop restreindre leur sens, car on ferait ainsi violence à certains traits sémantiques cruciaux.",
+              "LastEdited": "2021-06-03 08:51:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "changer de convictions, en mettant l'accent sur ce vers quoi on se tourne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πῶς ἐπιστρέφετε πάλιν ἐπὶ τὰ ἀσθενῆ καὶ πτωχὰ στοιχεῖα",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "31.60",
+              "ILLReferences": [
+                "04800400900022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how is it that you want to turn back again to those weak and pitiful ruling spirits?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐπεστράφητε νῦν ἐπὶ τὸν ποιμένα",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "31.60",
+              "ILLReferences": [
+                "06000202500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘now you have returned to the Shepherd’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002014001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200101600012",
+            "04402601800010",
+            "05900501900024",
+            "05900502000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire changer de conviction",
+                "ramener"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-10 08:49:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une personne change de convictions, en mettant l'accent sur ce vers quoi on se tourne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πολλοὺς τῶν υἱῶν Ἰσραὴλ ἐπιστρέψει ἐπὶ κύριον τὸν θεὸν αὐτῶν",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "31.61",
+              "ILLReferences": [
+                "04200101600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will cause many of the people of Israel to turn to the Lord their God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002014001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041005",
+              "Domain": "Change Behavior",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001301500062",
+            "04100401200028",
+            "04202203200030",
+            "04401102100024",
+            "04402602000042",
+            "04402802700062"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "changer de façon de faire",
+                "se tourner vers Dieu",
+                "repentance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'est pas suffisant de traduire simplement \"changer sa manière de vivre\", car cela pourrait être neutre ou même suggérer un changement pour le pire. Par conséquent, il peut être nécessaire, dans un certain nombre de cas, de traduire \"changer sa façon de vivre comme Dieu le voudrait\" ou \"changer et vivre comme Dieu voudrait que l'on vive\".",
+              "LastEdited": "2021-06-03 08:53:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "changer de mode de vie dans une certaine orientation, impliquant un retour à Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μήποτε ἐπιστρέψωσιν καὶ ἀφεθῇ αὐτοῖς",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "41.51",
+              "ILLReferences": [
+                "04100401200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for if they did, they might turn to God and he would forgive them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002014001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐπιστρέφω καρδίας ἐπί"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025008",
+              "Domain": "Acceptable To, To Be Pleased With",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200101700022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre bien-disposé envers",
+                "rendre amical envers",
+                "rendre satisfaisant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-10 09:00:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : tourner les cœurs vers) provoquer un changement de comportement dans une direction positive et satisfaisante"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιστρέψαι καρδίας πατέρων ἐπὶ τέκνα καὶ ἀπειθεῖς ἐν φρονήσει δικαίων",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "25.95",
+              "ILLReferences": [
+                "04200101700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will cause fathers to be well-disposed to their children and he will cause disobedient people to accept the way of thinking of the righteous’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002014001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100503000026",
+            "04100803300006",
+            "04302102000002",
+            "05900501900024",
+            "05900502000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se retourner",
+                "se tourner vers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-10 09:02:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "se retourner ou se tourner vers"
+            }
+          ],
+          "LEXForms": [
+            "ἐπιστρέφομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιστραφεὶς ἐν τῷ ὄχλῳ ἔλεγεν",
+              "ILLLemma": "ἐπιστρέφω",
+              "ILLEntryCode": "16.13",
+              "ILLReferences": [
+                "04100503000026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘turning around in the crowd, he said’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002014001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002014001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιστρέφω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐπιστρέφομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

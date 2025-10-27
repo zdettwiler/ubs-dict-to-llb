@@ -1,0 +1,167 @@
+{
+  "AlphaPos": "ג",
+  "StrongCodes": [
+    "H1509",
+    "A1510"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001380000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "אֶרֶץ גְּזֵרָה"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00301602200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "097",
+              "Domain": "Land",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "002",
+              "Domain": "Access",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "séparé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-09 09:30:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "= une parcelle de terre qui est inaccessible, comme détachée physiquement de son entourage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "001380001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001005002002001",
+              "Domain": "Land",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001380001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "גזר"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02700401400004",
+            "02700402100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "décret"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-04-24 13:03:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "= une déclaration officielle qui oblige les gens à se comporter selon ses règles ou ses directives."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "001380002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003003015",
+              "Domain": "Lois/Législation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001380002000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": true,
+  "Lemma": "גְּזֵרָה",
+  "Notes": [],
+  "AlternateLemmas": [
+    "גָּזֵר"
+  ],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

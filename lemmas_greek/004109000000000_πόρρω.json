@@ -1,0 +1,199 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4206"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004109000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "083005",
+              "Domain": "At, Beside, Near, Far",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001500800024",
+            "04100700600052",
+            "04201403200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "loin, à une distance de , très loin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-06 16:05:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "une position à une distance relativement grande, avec la possible implication de la comparaison{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔτι αὐτοῦ πόρρω ὄντος",
+              "ILLLemma": "πόρρω",
+              "ILLEntryCode": "83.31",
+              "ILLReferences": [
+                "04201403200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘while he was still a long way off’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004109001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "083",
+              "Domain": "Positions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "83.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "083005",
+              "Domain": "At, Beside, Near, Far",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202402800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "plus loin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-06 16:05:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "une position à une distance encore plus grande que {L:πόρρω<SDBG:πόρρω:000000>} \"loin\" ({D:83.31}){N:002}"
+            }
+          ],
+          "LEXForms": [
+            "πορρώτερον"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς προσεποιήσατο πορρώτερον πορεύεσθαι",
+              "ILLLemma": "πόρρω",
+              "ILLEntryCode": "83.32",
+              "ILLReferences": [
+                "04202402800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he acted as if he were going farther’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004109001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "083",
+              "Domain": "Positions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "83.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004109001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πρωτεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πόρρω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [
+    "πορρώτερον"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

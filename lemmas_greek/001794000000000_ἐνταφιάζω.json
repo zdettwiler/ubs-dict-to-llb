@@ -1,0 +1,104 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1779"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001794000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002601200026",
+            "04301904000038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "préparer pour l'ensevelissement",
+                "préparatif de l'inhumation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-06 07:33:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "apprêter un corps pour l'ensevelissement{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδησαν αὐτὸ ὀθονίοις μετὰ τῶν ἀρωμάτων, καθὼς ἔθος ἐστὶν τοῖς Ἰουδαίοις ἐνταφιάζειν",
+              "ILLLemma": "ἐνταφιάζω",
+              "ILLEntryCode": "52.6",
+              "ILLReferences": [
+                "04301904000038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they wrapped the body in linen cloths with spices, as is the custom of the Jews in preparing (a body) for burial’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001794001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "052",
+              "Domain": "Funerals and Burial",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "52.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001794001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θάπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐνταφιάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1090"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001103000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05800600700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cultiver la terre",
+                "exploiter",
+                "jardiner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-19 07:37:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "se livrer à l'agriculture ou au jardinage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τίκτουσα βοτάνην εὔθετον ἐκείνοις δι᾽ οὓς καὶ γεωργεῖται",
+              "ILLLemma": "γεωργέω",
+              "ILLEntryCode": "43.1",
+              "ILLReferences": [
+                "05800600700038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which grows plants that are useful to those for whom it is cultivated’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001103001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "γῆ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἐργάζομαι"
+            }
+          ],
+          "Lemma": "γεωργέω"
+        }
+      ],
+      "BaseFormID": "001103001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γεωργέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

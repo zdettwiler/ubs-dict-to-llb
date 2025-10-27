@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0161"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000160000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "αἰχμαλωσία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055005",
+              "Domain": "Prisoners of War",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900400800014",
+            "06601301000008",
+            "06601301000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "captivité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être nécessaire de rendre \"captivité\" en termes d'\"être captif\", et donc cette expression dans Apoc 13:10 {S:06601301000012} peut être rendue comme \"si quelqu'un est destiné à devenir captif, il deviendra effectivement captif\". ",
+              "LastEdited": "2020-11-20 08:47:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "la situation d'être fait prisonnier de guerre et maintenu captif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς αἰχμαλωσίαν ὑπάγει· εἴ τις ἐν μαχαίρῃ ἀποκτανθῆναι",
+              "ILLLemma": "αἰχμαλωσία",
+              "ILLEntryCode": "55.23",
+              "ILLReferences": [
+                "06601301000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone is meant for captivity, he (will) go into captivity’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000160001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "spear"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "矛槍"
+                }
+              ],
+              "Word": "αἰχμή"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἅλωσις"
+            }
+          ],
+          "Lemma": "αἰχμαλωσία"
+        }
+      ],
+      "BaseFormID": "000160001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἰχμαλωσία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

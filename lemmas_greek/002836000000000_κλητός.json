@@ -1,0 +1,194 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2822"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002836000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "κλητός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033029",
+              "Domain": "Call",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500100100010",
+            "04500100600012",
+            "04500100700016",
+            "04500802800030",
+            "04600100100004",
+            "04600100200026",
+            "04600102400008",
+            "06500100100034",
+            "06601701400044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appélé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Comme dans le cas de la signification en {D:33.312} and {D:33.313}, il peut être necéssaire également de faire un certain ajustement semantique dans la traduction de κλητός[a] . Par example, la phrase en {S:04500100100010}  peut être traduite comme \" a été invité en urgence pour être un apôtre\" ou même \"convoqué et chargé d'être apôtre\". ",
+              "LastEdited": "2019-07-29 09:13:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à avoir été appélé "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κλητὸς ἀπόστολος",
+              "ILLLemma": "κλητός",
+              "ILLEntryCode": "33.314",
+              "ILLReferences": [
+                "04500100100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘called to be an apostle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002836001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.314",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033030",
+              "Domain": "Invite",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002201400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "invité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Il est possible que l'expression en {S:04002201400008} était un dicton populaire commun, connu comme un adage. Il y a certains problémes dans la compréhension de cet adage en {S:04002201400008}, car il semblerait que beaucoup de personnes soient invitées à faire quelque chose, mais peu sont autorisées à le faire. Cela devrait peut-être être compris dans le sens où \"beaucoup sont invités à postuler, mais peu sont sélectionnés\". Dans ce contexte, bien entendu, l'invitation et la sélection seraient toutes deux faites par Dieu.",
+              "LastEdited": "2019-07-29 09:18:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "rélatif à avoir été invité "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πολλοὶ γάρ εἰσιν κλητοί, ὀλίγοι δὲ ἐκλεκτοί",
+              "ILLLemma": "κλητός",
+              "ILLEntryCode": "33.318",
+              "ILLReferences": [
+                "04002201400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for many are invited, but few are chosen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002836001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.318",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002836001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κλητός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,217 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2727"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002736000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033017",
+              "Domain": "Enseigner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100400010",
+            "04401802500006",
+            "04500201800018",
+            "04601401900028",
+            "04800600600008",
+            "04800600600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "instruire",
+                "enseigner",
+                "faire écho"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre κατηχέω dans {S:04200100400010} comme désignant simplement ce qui a été dit plutôt que ce qui a été enseigné (voir {L:κατηχέω<SDBG:κατηχέω:000001>}[b], {D:33.190}). Cette distinction est importante car elle implique un rapport tout à fait différent de Théophile au texte de l'Évangile de Luc. Si {S:04200100400010} se rapporte simplement au fait que Théophile \"se fait dire\" quelque chose, alors on pourrait supposer que Théophile n'était pas chrétien, auquel cas il aurait pu être un fonctionnaire du gouvernement à qui les publications conjointes (l'Évangile de Luc et les Actes des Apôtres) auraient été destinées pour défendre le christianisme. En revanche, si l'on comprend κατηχέω dans le sens de \" être enseigné \" ou \" être instruit \", on peut supposer que Théophile était un chrétien qui avait été instruit dans la foi. La relation de Théophile au message déterminerait alors dans un certain nombre de contextes la différence entre le \" nous \" inclusif et le \" nous \" exclusif.",
+              "LastEdited": "2021-08-18 06:51:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "enseigner de manière systématique ou détaillée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περὶ ὧν κατηχήθης λόγων",
+              "ILLLemma": "κατηχέω",
+              "ILLEntryCode": "33.225",
+              "ILLReferences": [
+                "04200100400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘concerning the things that you have been taught’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὗτος ἦν κατηχημένος τὴν ὁδὸν τοῦ κυρίου",
+              "ILLLemma": "κατηχέω",
+              "ILLEntryCode": "33.225",
+              "ILLReferences": [
+                "04401802500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this man was instructed in the Way of the Lord’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002736001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.225",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100400010",
+            "04402102100002",
+            "04402102400038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rapporter",
+                "raconter",
+                "faire écho"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:κατηχέω<SDBG:κατηχέω:000000>} dans {S:04200100400010} comme un enseignement systématique (voir {D:33.225}).",
+              "LastEdited": "2021-08-18 06:52:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "rapporter d'une façon relativement détaillée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περὶ ὧν κατηχήθης λόγων",
+              "ILLLemma": "κατηχέω",
+              "ILLEntryCode": "33.190",
+              "ILLReferences": [
+                "04200100400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘concerning those things of which you have been informed’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "γνώσονται πάντες ὅτι ὧν κατήχηνται περὶ σοῦ οὐδέν ἐστιν",
+              "ILLLemma": "κατηχέω",
+              "ILLEntryCode": "33.190",
+              "ILLReferences": [
+                "04402102400038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all will know that there is no truth in what they have been told about you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002736001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.190",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002736001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἠχέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατηχέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

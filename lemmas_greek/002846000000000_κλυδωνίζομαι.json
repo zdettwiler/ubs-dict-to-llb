@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2831"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002846000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04900401400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être ballotté par les vagues"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'imagerie de {S:04900401400010} est basée sur une personne dans un bateau, ballottée par les vagues. Il peut donc être nécessaire d'introduire un bateau ou un navire dans le contexte.",
+              "LastEdited": "2022-03-08 07:36:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "être ballotté d'avant en arrière par le mouvement des vagaues "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα μηκέτι ὦμεν νήπιοι, κλυδωνιζόμενοι καὶ περιφερόμενοι παντὶ ἀνέμῳ τῆς διδασκαλίας",
+              "ILLLemma": "κλυδωνίζομαι",
+              "ILLEntryCode": "16.12",
+              "ILLReferences": [
+                "04900401400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then we shall no longer be children tossed about by the waves and carried about by every wind of teaching’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002846001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002846001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατακλύζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατακλυσμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κλύδων"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κλυδωνίζομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

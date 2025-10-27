@@ -1,0 +1,196 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1813"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001828000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "047003",
+              "Domain": "Application and Removal of Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600701700038",
+            "06602100400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "essuyer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 12:48:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "enlever un liquide en essuyant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν",
+              "ILLLemma": "ἐξαλείφω",
+              "ILLEntryCode": "47.18",
+              "ILLReferences": [
+                "06600701700038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and God will wipe away every tear from their eyes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001828001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "047",
+              "Domain": "Activities Involving Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "47.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400301900014",
+            "05100201400002",
+            "06600300500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "éliminer",
+                "effacer",
+                "essuyer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 12:51:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré d'{L:ἐξαλείφω<SDBG:ἐξαλείφω:000000>}[a] \"essuyer, effacer\", {D:47.18}) faire cesser quelque chose en oblitérant toute preuve"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς τὸ ἐξαλειφθῆναι ὑμῶν τὰς ἁμαρτίας",
+              "ILLLemma": "ἐξαλείφω",
+              "ILLEntryCode": "13.102",
+              "ILLReferences": [
+                "04400301900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that your sins may be wiped out’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξαλείψας τὸ καθ᾽ ἡμῶν χειρόγραφον τοῖς δόγμασιν ὃ ἦν ὑπεναντίον ἡμῖν",
+              "ILLLemma": "ἐξαλείφω",
+              "ILLEntryCode": "13.102",
+              "ILLReferences": [
+                "05100201400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will wipe out the record of our debts which were against us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001828001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.102",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001828001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀλείφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξαλείφω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

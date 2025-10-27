@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G1125a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002616000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300800600034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "écrire (au sol)",
+                "inscrire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible d'interpréter καταγράφω dans {S:04300800600034} comme impliquant uniquement la position de Jésus écrivant quelque chose sur le sol, mais au vu du contexte total, on peut aussi l'interpréter dans le sens d'écrire une accusation.",
+              "LastEdited": "2021-08-17 09:17:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "écrire quelque chose d'en haut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῷ δακτύλῳ κατέγραφεν εἰς τὴν γῆν",
+              "ILLLemma": "καταγράφω",
+              "ILLEntryCode": "33.63",
+              "ILLReferences": [
+                "04300800600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he wrote on the ground with his finger’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002616001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002616001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γράφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καταγράφω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

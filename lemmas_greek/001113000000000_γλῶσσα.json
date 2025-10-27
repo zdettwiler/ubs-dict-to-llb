@@ -1,0 +1,592 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1100"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001113000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "γλῶσσα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100703300042",
+            "04100703500024",
+            "04201602400046",
+            "04400200300010",
+            "05900300500008",
+            "05900300600006",
+            "05900300600020",
+            "05900300800006",
+            "06601601000044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "langue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans {S:05900300500008} la langue soit mentionnée comme une partie du corps, elle est utilisée essentiellement comme symbole de la parole, et comme dans certaines langues la langue n'est pas considérée comme un organe de la parole, mais simplement comme une partie de la bouche, il peut être nécessaire de formuler l'expression comme suit : \"la bouche est un petit membre du corps\" ou \"parler n'est qu'une petite partie de la vie\". Ce n'est évidemment pas la langue en tant qu'organe qui corrompt toute la personne, mais la disposition à la parole qui a un tel effet corrupteur.",
+              "LastEdited": "2021-04-21 07:54:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "organe de la bouche utilisé pour parler et manger"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ γλῶσσα μικρὸν μέλος ἐστὶν",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "8.21",
+              "ILLReferences": [
+                "05900300500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the tongue is a small member of the body’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033001",
+              "Domain": "Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101601700026",
+            "04400200400020",
+            "04400201100026",
+            "04401004600010",
+            "04401900600034",
+            "04601202800048",
+            "04601203000016",
+            "04601300100006",
+            "04601400200008",
+            "04601400400006",
+            "04601400500012",
+            "04601400500036",
+            "04601400600016",
+            "04601401300008",
+            "04601401400008",
+            "04601401800014",
+            "04601401900038",
+            "04601402200006",
+            "04601402300026",
+            "04601402600028",
+            "04601402700004",
+            "04601403900024",
+            "06600500900060",
+            "06600700900042",
+            "06601001100026",
+            "06601100900018",
+            "06601300700044",
+            "06601400600050",
+            "06601701500038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "langue",
+                "dialecte",
+                "parole"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le miracle décrit dans {S:04400200400020} peut avoir été un miracle de la parole ou un miracle de l'ouïe, mais en tout cas les gens ont compris pleinement, et il semble donc approprié dans ce contexte de parler de \"langues\", contrairement à {S:04601400200008}, dans lequel les gens avaient besoin d'un interprète pour recevoir le contenu du discours présumé (voir {D:33.3}).",
+              "LastEdited": "2021-04-21 07:56:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "un langage, pouvant impliquer une forme caractéristique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἤρξαντο λαλεῖν ἑτέραις γλώσσαις",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "33.2",
+              "ILLReferences": [
+                "04400200400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they began to talk in other languages’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033001",
+              "Domain": "Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101601700026",
+            "04401004600010",
+            "04401900600034",
+            "04601201000028",
+            "04601201000036",
+            "04601202800048",
+            "04601203000016",
+            "04601300800020",
+            "04601400200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "langue extatique",
+                "langue",
+                "parole extatique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La plupart des chercheurs supposent que les phénomènes décrits dans {S:04400200400000} (voir {D:33.2}) et dans {S:04601400200000} sont sensiblement différents dans la mesure où, dans un cas, les gens comprenaient dans leur propre langue ou dialecte régional et, dans l'autre cas, un interprète était nécessaire. C'est pour cette raison que beaucoup interprètent γλῶσσα dans {S:04601400200008} comme un discours extatique, qui était également un élément dans les religions hellénistiques et constituait un symbole d'inspiration divine.",
+              "LastEdited": "2021-04-21 08:19:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "un énoncé qui a l'apparence d'un langage mais qui nécessite un interprète inspiré pour en comprendre la teneur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ γὰρ λαλῶν γλώσσῃ οὐκ ἀνθρώποις λαλεῖ ἀλλὰ θεῷ",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "33.3",
+              "ILLReferences": [
+                "04601400200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he who speaks in a tongue does not speak to people but to God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400202600020",
+            "04500301300014",
+            "04601400900012",
+            "05900102600016",
+            "06000301000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parole",
+                "parler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 08:16:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:γλῶσσα<SDBG:γλῶσσα:000000>}[a] \"langue\", {D:8.21}) communiquer oralement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἠγαλλιάσατο ἡ γλῶσσά μου",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "33.74",
+              "ILLReferences": [
+                "04400202600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my speech exulted’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200106400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parole",
+                "faculté de parler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200106400018}, στόμα et γλῶσσα semblent avoir le même référence et peuvent donc être considérés comme essentiellement synonymes. ",
+              "LastEdited": "2021-04-21 08:20:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:γλῶσσα<SDBG:γλῶσσα:000000>}[a] \"langue\", {D:8.21}) la faculté ou la capacité de parler"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνεῴχθη δὲ τὸ στόμα αὐτοῦ παραχρῆμα καὶ ἡ γλῶσσα αὐτοῦ",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "33.75",
+              "ILLReferences": [
+                "04200106400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and immediately his speech was restored’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.75",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06200301800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qui est dit",
+                "exposé",
+                "paroles"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 08:24:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui a été dit ou prononcé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ ἀγαπῶμεν λόγῳ μηδὲ τῇ γλώσσῃ",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "33.101",
+              "ILLReferences": [
+                "06200301800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘our love should not be just words and talk’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501401100028",
+            "05000201100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "personne",
+                "individu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 08:28:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:γλῶσσα<SDBG:γλῶσσα:000000>}[a] \"langue\", {D:8.21}) une personne comme disant quelque chose{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ πᾶσα γλῶσσα ἐξομολογήσηται ὅτι κύριος Ἰησοῦς Χριστὸς",
+              "ILLLemma": "γλῶσσα",
+              "ILLEntryCode": "9.18",
+              "ILLReferences": [
+                "05000201100006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and every person will confess that Jesus Christ is Lord’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001113001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001113001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γλωσσόκομον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἑτερόγλωσσος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γλῶσσα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Dans ce sous-domaine (Êtres humains), un certain nombre d'expressions se référant aux personnes sont basées sur des métonymies impliquant des termes désignant des parties ou des aspects des personnes. De telles figures de style métonymiques sont impliquées dans σὰρξ καὶ αἷμα ({D:9.14}), γόνυ[b] ({D:9.16}), χείρ[b] ({D:9.17}), γλῶσσα[g] ({D:9.18}), ὄνομα[b] ({D:9.19}), and ψυχή[c] ({D:9.20})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

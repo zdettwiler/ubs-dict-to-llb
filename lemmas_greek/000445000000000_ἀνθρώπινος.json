@@ -1,0 +1,194 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0442"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000445000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-η, -ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀνθρώπινος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500601900002",
+            "04600201300014",
+            "04600400300024",
+            "04601001300014",
+            "05900300700036",
+            "06000201300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "humain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "De nombreuses langues, cependant, n'ont pas de forme adjectivale équivalente à \"humain\", et on peut donc parler de \"sagesse humaine\" comme étant \"la sagesse que les gens ont\". Dans le même temps, certaines langues peuvent manquer d'un terme abstrait tel que \"sagesse\", et il peut donc être nécessaire de traduire \"enseigné par la sagesse humaine\" par \"enseigné par les personnes qui sont sages\".",
+              "LastEdited": "2021-06-23 09:34:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἄνθρωπος<SDBG:ἄνθρωπος:000000>}[a] \"gens\", {D:9.1}) relatif au fait d'être une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαλοῦμεν οὐκ ἐν διδακτοῖς ἀνθρωπίνης σοφίας λόγοις",
+              "ILLLemma": "ἀνθρώπινος",
+              "ILLEntryCode": "9.6",
+              "ILLReferences": [
+                "04600201300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we do not speak in words taught by human wisdom’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000445001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "χεὶρ ἀνθρωπίνη"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "personne",
+                "gens"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-14 09:13:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : main humaine) un être humain qui sert de moyen pour accomplir quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδὲ ὑπὸ χειρῶν ἀνθρωπίνων θεραπεύεται προσδεόμενός τινος",
+              "ILLLemma": "ἀνθρώπινος",
+              "ILLEntryCode": "9.5",
+              "ILLReferences": [
+                "04401702500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he does not need anything that people can supply by working for him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000445001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000445001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄνθρωπος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνθρώπινος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5162"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005051000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "τροφός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035006",
+              "Domain": "Rear, Bring Up",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200200700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nourrice",
+                "nurse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:05200200700032} τροφός signifie une mère qui allaite et élève ses enfants.",
+              "LastEdited": "2022-02-03 16:15:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "personne qui fait fonction de remplaçante de la mère dans la procédure d'éducation des enfants"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγενήθημεν νήπιοι ἐν μέσῳ ὑμῶν. ὡς ἐὰν τροφὸς θάλπῃ τὰ ἑαυτῆς τέκνα",
+              "ILLLemma": "τροφός",
+              "ILLEntryCode": "35.52",
+              "ILLReferences": [
+                "05200200700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we were as gentle with you as a nurse caring for her children’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005051001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005051001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τροφός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

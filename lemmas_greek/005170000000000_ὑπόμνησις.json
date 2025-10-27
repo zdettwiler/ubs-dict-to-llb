@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5280"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005170000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ὑπόμνησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029002",
+              "Domain": "Recalling from Memory",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500100500002",
+            "06100101300028",
+            "06100300100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rappeler",
+                "faire se souvenir",
+                "amener à reconsidérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05500100500002}, la phrase ὑπόμνησιν λαμβάνω peut être interprétée comme une phrase passive causative (comparer λαμβάνω dans {D:90.63} et {D:90.85}), comme par exemple : ὑπόμνησιν λαβὼν τῆς ἐν σοὶ ἀνυποκρίτου πίστεως \" On m'a rappelé ta foi sincère \", mais on peut aussi le traduire de manière appropriée comme un exemple de souvenir actif et le traduire en conséquence par \" Je me souviens de la foi sincère que tu as.|Il est également possible d'interpréter ὑπόμνησις dans {S:06100101300028} comme signifiant simplement 'se souvenir', et on peut donc traduire par 'vous inciter à vous souvenir'.",
+              "LastEdited": "2022-02-07 08:10:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire se souvenir et amener à reconsidérer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διεγείρειν ὑμᾶς ἐν ὑπομνήσει",
+              "ILLLemma": "ὑπόμνησις",
+              "ILLEntryCode": "29.10",
+              "ILLReferences": [
+                "06100101300028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to stir you up by reminding you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005170001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005170001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μιμνῄσκομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπόμνησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

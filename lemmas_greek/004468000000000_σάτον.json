@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4568"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004468000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σάτον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081005",
+              "Domain": "Mesures spécifiques du volume",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001303300036",
+            "04201302100020"
+          ],
+          "LEXLinks": [
+            "realia:11.3.2.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mesure, lot"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04001303300036}, la quantité précise de farine n'est pas importante. Ce qui est important, c'est de fournir un type de mesure qui indique une quantité considérable.",
+              "LastEdited": "2022-01-18 18:27:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "la mesure hebraique pour grain, environ un picot et demi en quelque sorte moins qu'un demi boisseau (un boisseau se compose de quatre picots) ou environ douze litres dans le système métrique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἣν λαβοῦσα γυνὴ ἐνέκρυψεν εἰς ἀλεύρου σάτα τρία",
+              "ILLLemma": "σάτον",
+              "ILLEntryCode": "81.23",
+              "ILLReferences": [
+                "04001303300036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the woman takes it and mixes it with a batch of flour’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004468001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004468001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σάτον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

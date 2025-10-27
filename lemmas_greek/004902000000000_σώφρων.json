@@ -1,0 +1,144 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4998"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004902000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "σώφρων",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ονος"
+          ],
+          "Form": "gen.",
+          "Lemma": "σώφρων",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088012",
+              "Domain": "Comportement sensé, comportement insensé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400300200022",
+            "05600100800008",
+            "05600200200010",
+            "05600200500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "raisonnable",
+                "raisonnablement",
+                "modéré",
+                "modérément"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, des termes tels que {L:σωφρονισμός<SDBG:σωφρονισμός:000001>}[b] ({D:88.93}), {L:σωφροσύνη<SDBG:σωφροσύνη:000001>}[b] ({D:88.93}), σώφρων, et {L:σωφρόνως<SDBG:σωφρόνως:000000>} peuvent être rendus par \" avoir des pensées justes sur ce que l'on doit faire \" ou \" laisser son esprit guider son corps \".",
+              "LastEdited": "2022-02-02 08:40:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de la racine σωφρο- \"se conduire de façon raisonnable\", {D:88.93}) relatif au fait d'être raisonnable et modéré dans sa conduite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρεσβύτας νηφαλίους εἶναι, σεμνούς, σώφρονας",
+              "ILLLemma": "σώφρων",
+              "ILLEntryCode": "88.94",
+              "ILLReferences": [
+                "05600200200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the older men should be sober, proper, sensible’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004902001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.94",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "σῴζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φρονέω"
+            }
+          ],
+          "Lemma": "σώφρων"
+        }
+      ],
+      "BaseFormID": "004902001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σώφρων",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

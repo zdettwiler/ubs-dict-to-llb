@@ -1,0 +1,1241 @@
+{
+  "AlphaPos": "η",
+  "StrongCodes": [
+    "G2250"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002259000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἡμέρα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002600200010",
+            "04101400100020",
+            "04101401200008",
+            "04200105900010",
+            "04200202100008",
+            "04200204300008",
+            "04200401600032",
+            "04201301400034",
+            "04201301400062",
+            "04201301600046",
+            "04201400500038",
+            "04202200700008",
+            "04202305400004",
+            "04300500900040",
+            "04300703700010",
+            "04300901400012",
+            "04301200100012",
+            "04301903100044",
+            "04302001900010",
+            "04400200100012",
+            "04400700800030",
+            "04401200300030",
+            "04401301400036",
+            "04401601300006",
+            "04402000600012",
+            "04402001600046",
+            "04402102600018",
+            "04402102600042",
+            "04402102700012",
+            "04501400600008",
+            "04800401000002",
+            "05800400400028",
+            "06600101000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:24:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "d'après le mode de calcul hebreu (tel qu'on le trouve dans le NT), laps de temps qui débute au coucher du soleil et s'achève au coucher suivant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἓξ ἡμέραι εἰσὶν ἐν αἷς δεῖ ἐργάζεσθαι",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.178",
+              "ILLReferences": [
+                "04201301400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there are six days in which we should work’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.178",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000603400028",
+            "04001204000022",
+            "04001204000054",
+            "04001300100006",
+            "04001503200030",
+            "04001602100062",
+            "04001700100006",
+            "04001702300014",
+            "04002000200018",
+            "04002000600034",
+            "04002001200036",
+            "04002001900032",
+            "04002202300008",
+            "04002204600026",
+            "04002403800040",
+            "04002405000016",
+            "04002606100026",
+            "04002704000020",
+            "04002706300026",
+            "04002706400018",
+            "04100402700014",
+            "04100403500014",
+            "04100602100006",
+            "04100800200014",
+            "04100803100058",
+            "04100900200006",
+            "04100903100050",
+            "04101003400030",
+            "04101405800034",
+            "04101502900042",
+            "04200204400018",
+            "04200204600008",
+            "04200501700012",
+            "04200802200012",
+            "04200901200006",
+            "04200902200048",
+            "04200902800016",
+            "04200903700010",
+            "04201204600016",
+            "04201501300010",
+            "04201700400010",
+            "04201702700014",
+            "04201702900006",
+            "04201803300014",
+            "04201904200014",
+            "04202000100012",
+            "04202103700008",
+            "04202206600008",
+            "04202301200026",
+            "04202400700036",
+            "04202401300018",
+            "04202402100040",
+            "04202402900032",
+            "04202404600032",
+            "04300103900034",
+            "04300200100006",
+            "04300201200048",
+            "04300201900026",
+            "04300202000034",
+            "04300404000034",
+            "04300404300010",
+            "04300900400020",
+            "04301100600028",
+            "04301100900016",
+            "04301101700018",
+            "04301105300010",
+            "04301200700020",
+            "04301402000008",
+            "04301602300010",
+            "04302002600006",
+            "04400100200006",
+            "04400100500032",
+            "04400101500008",
+            "04400102200016",
+            "04400201500026",
+            "04400204100026",
+            "04400504200006",
+            "04400702600008",
+            "04400800100026",
+            "04400900900006",
+            "04400901900024",
+            "04400902300008",
+            "04400904300006",
+            "04401000300020",
+            "04401003000014",
+            "04401004000016",
+            "04401004800028",
+            "04401202100006",
+            "04401303100008",
+            "04401701700036",
+            "04402000600038",
+            "04402000600046",
+            "04402001800024",
+            "04402002600014",
+            "04402100400014",
+            "04402100700032",
+            "04402300100040",
+            "04402400100008",
+            "04402401100018",
+            "04402500100016",
+            "04402500600010",
+            "04402601300002",
+            "04402602200020",
+            "04402703300032",
+            "04402800700040",
+            "04402801200012",
+            "04402801300018",
+            "04402801400016",
+            "04402801700008",
+            "04402802300008",
+            "04501002100016",
+            "04501100800042",
+            "04501301200012",
+            "04501400500010",
+            "04501400500014",
+            "04501400500024",
+            "04601000800020",
+            "04601500400016",
+            "04700301400020",
+            "04800101800028",
+            "05000100500022",
+            "05100100600042",
+            "05100100900014",
+            "05800400700008",
+            "05800400800026",
+            "05801103000018",
+            "06100101900038",
+            "06100300800020",
+            "06100300800040",
+            "06600201000040",
+            "06600801200058",
+            "06600901500024",
+            "06601100300018",
+            "06601100900030",
+            "06601101100010",
+            "06601200600040",
+            "06601800800010",
+            "06602102500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jour",
+                "journée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:24:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "le temps pendant lequel il fait jour, du lever au coucher du soleil (divisé en douze heures)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμᾶς δεῖ ἐργάζεσθαι ... ἕως ἡμέρα ἐστίν· ἔρχεται νὺξ ὅτε οὐδεὶς δύναται ἐργάζεσθαι",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.186",
+              "ILLReferences": [
+                "04300900400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we must work ... as long as it is day; the night comes when no one can work’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.186",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200100020",
+            "04000300100008",
+            "04000901500044",
+            "04001101200008",
+            "04001702300014",
+            "04002303000014",
+            "04002401900026",
+            "04002402200012",
+            "04002402200038",
+            "04002402900014",
+            "04002403700008",
+            "04002403800012",
+            "04002801500038",
+            "04002802000032",
+            "04100100900012",
+            "04100200100014",
+            "04100202000006",
+            "04100202000032",
+            "04100800100008",
+            "04101301700026",
+            "04101301900008",
+            "04101302000014",
+            "04101302000042",
+            "04101302400010",
+            "04200100500008",
+            "04200102000022",
+            "04200102300012",
+            "04200102400010",
+            "04200102500014",
+            "04200103900012",
+            "04200107500018",
+            "04200108000028",
+            "04200200100010",
+            "04200200600020",
+            "04200202200010",
+            "04200400200026",
+            "04200402500022",
+            "04200503500006",
+            "04200503500032",
+            "04200601200010",
+            "04200602300010",
+            "04200903600038",
+            "04200905100014",
+            "04201702200014",
+            "04201702600012",
+            "04201702600026",
+            "04201702800012",
+            "04201904300006",
+            "04202100600010",
+            "04202102200004",
+            "04202102300024",
+            "04202300700042",
+            "04202302900008",
+            "04202401800044",
+            "04300805600018",
+            "04301602600008",
+            "04400201700012",
+            "04400201800028",
+            "04400202900054",
+            "04400302400032",
+            "04400503600010",
+            "04400503700018",
+            "04400600100008",
+            "04400704100010",
+            "04400704500052",
+            "04400903700010",
+            "04401102700010",
+            "04401304100028",
+            "04401500700032",
+            "04401503600008",
+            "04401601200038",
+            "04401601800012",
+            "04401801800012",
+            "04402100500014",
+            "04402101000006",
+            "04402101500008",
+            "04402103800022",
+            "04402402400006",
+            "04402501300002",
+            "04402501400008",
+            "04402700700008",
+            "04402702000018",
+            "04500803600018",
+            "04700600200018",
+            "04700600200038",
+            "04900501600012",
+            "04900601300026",
+            "05500300100014",
+            "05800100200008",
+            "05800300800024",
+            "05800500700008",
+            "05800700300012",
+            "05800800800012",
+            "05800800900022",
+            "05800801000024",
+            "05801001600020",
+            "05801003200010",
+            "05801201000012",
+            "05900500300052",
+            "06000301000016",
+            "06000302000020",
+            "06100300300018",
+            "06100300700032",
+            "06100301800042",
+            "06600201300046",
+            "06600601700008",
+            "06600900600008",
+            "06601000700008",
+            "06601100600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "temps",
+                "période"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de terme spécifique tel que 'période' se référant à une durée indéfinie. On peut cependant rendre {S:04200102300012} par \"lorsqu'il ne devait plus servir dans le Temple\" ou \"lorsqu'il avait terminé les jours où il servait dans le Temple\".",
+              "LastEdited": "2021-08-06 08:46:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "unité de temps indéterminée (grammaticalement aussi bien singulier que pluriel), mais pas spécialement longue (relever la distinction avec {L:αἰών<SDBG:αἰών:000000>}[a] \"âge\", {D:67.143}, et {L:γενεά<SDBG:γενεά:000003>}[d] \"âge\", {D:67.144})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγένετο ὡς ἐπλήσθησαν αἱ ἡμέραι τῆς λειτουργίας αὐτοῦ",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.142",
+              "ILLReferences": [
+                "04200102300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when his period of service (in the Temple) was over’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.142",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014006",
+              "Domain": "Lumière",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200404200006",
+            "04200601300008",
+            "04301100900028",
+            "04401201800006",
+            "04401603500002",
+            "04402301200006",
+            "04402702900030",
+            "04402703300008",
+            "04402703900006",
+            "04501301300006",
+            "05200500500018",
+            "05200500800006",
+            "06100201300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Afin d'attirer l'attention sur le début du jour, on peut traduire {S:04200404200006} par \"lorsque le soleil a commencé à briller\" ou \"lorsque le ciel a commencé à s'éclairer\" ou même \"lorsqu'il ne faisait plus nuit\".|Dans certaines langues, il n'y a pas de substantif pour \"jour\" ou \"lumière du jour\", mais on peut employer une expression verbale qui peut être rendue littéralement par \"au jour\" ou \"devenir jour\".",
+              "LastEdited": "2021-08-06 08:47:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "la lumière du jour en opposition avec l'obscurité de la nuit (voir {L:νύξ<SDBG:νύξ:000001>}[b] \"nuit\", {D:14.59}){N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Γενομένης δὲ ἡμέρας ἐξελθὼν ἐπορεύθη",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "14.40",
+              "ILLReferences": [
+                "04200404200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when daylight came, he left (town)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056001",
+              "Domain": "Court of Justice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600400300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cour",
+                "cour de justice"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les langues qui ne disposent pas de termes techniques pour désigner un tribunal, il est généralement possible d'utiliser des expressions telles que \"être traduit devant un juge\" ou \"être jugé par des juges\".",
+              "LastEdited": "2021-08-06 08:48:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "cour de justice pour établir la culpabilité ou l'innocence{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐμοὶ δὲ εἰς ἐλάχιστόν ἐστιν, ἵνα ὑφ᾽ ὑμῶν ἀνακριθῶ ἢ ὑπὸ ἀνθρωπίνης ἡμέρας",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "56.1",
+              "ILLReferences": [
+                "04600400300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am not at all concerned about being judged by you or by any human court’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἡμέρα ἐξ ἡμέρας",
+            "καθ᾽ ἡμέραν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002605500042",
+            "04101404900004",
+            "04200902300038",
+            "04201100300020",
+            "04201601900026",
+            "04201904700012",
+            "04202205300004",
+            "04400204600004",
+            "04400204700036",
+            "04400300200028",
+            "04401600500026",
+            "04401701100032",
+            "04401900900040",
+            "04601503100004",
+            "04701102800018",
+            "05800301300012",
+            "05800702700010",
+            "05801001100014",
+            "06100200800020",
+            "06100200800024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pour longtemps",
+                "pour un bon moment",
+                "jour après jour",
+                "chaque jour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:24:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locutions, littéralement et respectivement : le jour du jour et durant le jour) laps de temps assez long"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμέραν ἐξ ἡμέρας ψυχὴν δικαίαν ἀνόμοις ἔργοις ἐβασάνιζεν",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.92",
+              "ILLReferences": [
+                "06100200800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for a long time his righteous soul was tormented by (their) evil deeds’ (literally ‘... he tormented his righteous soul ...’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.92",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἡμέρα σφαγῆς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056005",
+              "Domain": "Judge, Condemn, Acquit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900500500024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jour de condamnation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La référence de la phrase ἡμέρᾳ σφαγῆς dans {S:05900500500024} est le jugement de Dieu qui détruit, mais il est possible que σφαγῆς doive être interprété dans un sens plus littéral de \" destruction \" plutôt que de simple condamnation.",
+              "LastEdited": "2021-08-06 08:50:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : jour du massacre) un temps de jugement dévastateur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐθρέψατε τὰς καρδίας ὑμῶν ἐν ἡμέρᾳ σφαγῆς",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "56.33",
+              "ILLReferences": [
+                "05900500500024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have nourished your hearts for the day of condemnation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα",
+            "ἡμέρας τεσσεράκοντα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400200006",
+            "04100101300014",
+            "04200400200002",
+            "04400100300028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "un long moment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La plupart des traductions rendent ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα soit par \" quarante jours et quarante nuits \", soit par \" quarante jours \", bien qu'il soit possible, compte tenu de la signification symbolique du nombre \" quarante \", que cette expression doive être comprise comme signifiant une longue période de temps.",
+              "LastEdited": "2021-08-06 08:51:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locutions, littéralement et respectivement : quarante jours et quarante nuits, quarante jours) peut-être expression de temps symbolique indiquant une durée assez longue"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νηστεύσας ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα, ὕστερον ἐπείνασεν",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.93",
+              "ILLReferences": [
+                "04000400200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after spending a long time without food, he was hungry’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "προβαίνω ἐν ἡμέραις"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100700032",
+            "04200101800044",
+            "04200203600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être âgé",
+                "être vieux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:24:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : avancé en jours) être d'un âge assez avancé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀμφότεροι προβεβηκότες ἐν ταῖς ἡμέραις αὐτῶν ἦσαν",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.99",
+              "ILLReferences": [
+                "04200100700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and they were both old’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.99",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "νυκτὸς καὶ ἡμέρας",
+            "ἡμέρας καὶ νυκτός",
+            "ἡμέρᾳ καὶ ἡμέρᾳ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100500500012",
+            "04200203700038",
+            "04201800700030",
+            "04400902400026",
+            "04402003100016",
+            "04402600700020",
+            "04700401600034",
+            "04700401600038",
+            "05200200900024",
+            "05200301000006",
+            "05300300800028",
+            "05400500500038",
+            "05500100300050",
+            "06600400800044",
+            "06600701500024",
+            "06601201000084",
+            "06601401100030",
+            "06602001000048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jour et nuit",
+                "tout le temps",
+                "sans cesse",
+                "continuellement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:24:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locutions, littéralement et respectivement : nuit et jour, jour et nuit, jour et jour) durée de temps, aussi bien continue qu'épisodique, mais sans limite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "002259001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.92a",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000702200014",
+            "04001001500022",
+            "04001102200020",
+            "04001102400020",
+            "04001203600034",
+            "04002403600008",
+            "04002404200014",
+            "04002501300014",
+            "04002602900034",
+            "04101303200008",
+            "04101402500032",
+            "04201001200014",
+            "04201702200024",
+            "04201702400048",
+            "04201703000012",
+            "04201703100008",
+            "04202102200004",
+            "04202103400044",
+            "04300603900048",
+            "04300604000058",
+            "04300604400042",
+            "04300605400038",
+            "04301102400028",
+            "04301204800048",
+            "04400202000026",
+            "04401703100006",
+            "04500200500026",
+            "04500201600004",
+            "04600100800020",
+            "04600301300016",
+            "04600500500032",
+            "04700101400034",
+            "04900403000028",
+            "05000100600026",
+            "05000101000026",
+            "05000201600016",
+            "05200500200012",
+            "05200500400020",
+            "05300101000046",
+            "05300200200056",
+            "05500101200052",
+            "05500101800024",
+            "05500400800032",
+            "05801002500036",
+            "06000201200050",
+            "06100200900020",
+            "06100301000006",
+            "06100301200018",
+            "06200401700026",
+            "06500100600034",
+            "06601601400042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Jour du Seigneur",
+                "Jour du jugement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "",
+              "Comments": "",
+              "LastEdited": "",
+              "DefinitionLong": "",
+              "DefinitionShort": "moment de la trame eschatologique, se référant au jugement final ou à la venue du Christ"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "002259001011000",
+          "LEXDomains": null,
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "δι᾽ ἡμερῶν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100200100014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "après quelques jours"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-07 08:46:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : par les jours) moment qui fait suite à un autre après un espace de quelques jours"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰσελθὼν πάλιν εἰς Καφαρναοὺμ δι᾽ ἡμερῶν",
+              "ILLLemma": "ἡμέρα",
+              "ILLEntryCode": "67.59",
+              "ILLReferences": [
+                "04100200100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a few days later he came back to Capernaum’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002259001012000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002259001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐφημερία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐφήμερος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθημερινός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μεσημβρία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "νυχθήμερον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀκταήμερος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σήμερον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἡμέρα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

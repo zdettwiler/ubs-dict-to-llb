@@ -1,0 +1,160 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3330"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003246000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μεταδιδόναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "μεταδίδωμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μεταδιδούς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "μεταδίδωμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μεταδῶ"
+          ],
+          "Form": "aor.subj.",
+          "Lemma": "μεταδίδωμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μεταδότω"
+          ],
+          "Form": "impv.3sg.",
+          "Lemma": "μεταδίδωμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μεταδοῦναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "μεταδίδωμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200301100018",
+            "04500101100014",
+            "04501200800016",
+            "04900402800032",
+            "05200200800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "partager",
+                "donner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-23 10:36:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "partager avec quelqu'un d'autre ce qu'on a"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ ἔχων δύο χιτῶνας μεταδότω τῷ μὴ ἔχοντι",
+              "ILLLemma": "μεταδίδωμι",
+              "ILLEntryCode": "57.96",
+              "ILLReferences": [
+                "04200301100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a person who has two shirts must share with another who doesn't have any’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003246001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.96",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003246001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δίδωμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μεταδίδωμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

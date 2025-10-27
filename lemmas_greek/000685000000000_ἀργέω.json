@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0691"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000685000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042001",
+              "Domain": "Function",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100200300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être inactif",
+                "ne pas être en vigueur",
+                "ne pas être opérationnel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-22 09:13:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀργός<SDBG:ἀργός:000000>}[a] \"inactif, non fonctionnel\" {D:42.46}) qui ne fonctionne pas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἷς τὸ κρίμα ἔκπαλαι οὐκ ἀργεῖ",
+              "ILLLemma": "ἀργέω",
+              "ILLEntryCode": "42.2",
+              "ILLReferences": [
+                "06100200300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for them the judgment pronounced long ago is not idle’ or ‘... is not without force’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000685001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἐργάζομαι"
+            }
+          ],
+          "Lemma": "ἀργέω"
+        }
+      ],
+      "BaseFormID": "000685001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀργέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

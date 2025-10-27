@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1371"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001389000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019002",
+              "Domain": "Pierce, Cut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002405100004",
+            "04201204600038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "couper en deux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter διχοτομέω dans {S:04201204600038} comme une 'punition sévère' (voir {L:διχοτομέω<SDBG:διχοτομέω:000000>}[b], {D:38.12}).",
+              "LastEdited": "2021-06-29 10:27:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "couper une chose en deux parties"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει",
+              "ILLLemma": "διχοτομέω",
+              "ILLEntryCode": "19.19",
+              "ILLReferences": [
+                "04201204600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(the master) will cut him in two and make him share the fate of the disobedient’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001389001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "038001",
+              "Domain": "Punish",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002405100004",
+            "04201204600038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "punir sévèrement",
+                "châtier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre διχοτομέω dans {S:04002405100004} et le passage parallèle dans {S:04201204600038} dans un sens strictement littéral, à savoir \" couper en deux \" ou \" couper en morceaux \" (voir {D:19.19}).",
+              "LastEdited": "2021-04-23 15:09:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:διχοτομέω<SDBG:διχοτομέω:000000>}[a] \"couper en deux\", {D:19.19}) punir avec une grande sévérité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ ... καὶ διχοτομήσει αὐτὸν",
+              "ILLLemma": "διχοτομέω",
+              "ILLEntryCode": "38.12",
+              "ILLReferences": [
+                "04002405000000",
+                "04002405100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the servants master will come on a day when he does not expect him ... and will punish him severely’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001389001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "038",
+              "Domain": "Punish, Reward",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "38.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δύο"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τομός"
+            }
+          ],
+          "Lemma": "διχοτομέω"
+        }
+      ],
+      "BaseFormID": "001389001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διχοτομέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

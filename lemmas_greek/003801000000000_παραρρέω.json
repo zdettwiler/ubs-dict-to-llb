@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3901"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003801000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παραρυῶ"
+          ],
+          "Form": "aor.pass.subj.",
+          "Lemma": "παραρρέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800200100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "renoncer une croyance, s'écarter d'une croyance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Il est également possible de définir μήποτε παραρυῶμεν dans {S:05800200100020} de manière à ne pas renoncer progressivement à croire en ce que nous avons cru dans le passé.",
+              "LastEdited": "2019-09-16 14:46:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "un sens figuratif élargi de παραρρέω \"s'écouler le long de\", sans occurence dans le NT) désister progresivement de croire dans la vérité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μήποτε παραρυῶμεν",
+              "ILLLemma": "παραρρέω",
+              "ILLEntryCode": "31.69",
+              "ILLReferences": [
+                "05800200100020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that we will not drift away (from the faith)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003801001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003801001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ῥέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "παραρρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5596"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005481000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ψωμίον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301302600020",
+            "04301302600034",
+            "04301302700008",
+            "04301303000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "morceau de pain",
+                "bouchée de pain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04301302600034}, il peut être nécessaire d'utiliser une expression telle qu''un morceau de pain rompu', sinon on pourrait en déduire que ψωμίον n'était qu'un simple morceau ou une miette de pain. Dans certaines langues, l'équivalent approprié de ψωμίον dans ce type de contexte est 'une bouchée de pain'.",
+              "LastEdited": "2022-02-14 16:48:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "petit morceau ou bouchée de pain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ βάψω τὸ ψωμίον καὶ δώσω αὐτῷ",
+              "ILLLemma": "ψωμίον",
+              "ILLEntryCode": "5.4",
+              "ILLReferences": [
+                "04301302600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will dip a piece of bread and give it to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005481001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005481001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ψώχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ψωμίον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

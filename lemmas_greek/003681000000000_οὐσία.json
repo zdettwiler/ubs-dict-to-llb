@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3776"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003681000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "οὐσία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057001",
+              "Domain": "Have, Possess, Property, Owner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201501200030",
+            "04201501300038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "propriété",
+                "richesse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans la pluspart de contextes dans lequel οὐσία apparaît dans le grec non-biblique, la référence est aux biens considérables ou richesse, et  en conséquence il serait approprié dans {S:04201501200030} de parler de \"biens\". ",
+              "LastEdited": "2021-11-11 13:30:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:εἰμί<SDBG:εἰμί:000002>}[c] \"exister\", {D:13.69}) ce qui subsiste en tant que propriété et richesse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πάτερ, δός μοι τὸ ἐπιβάλλον μέρος τῆς οὐσίας",
+              "ILLLemma": "οὐσία",
+              "ILLEntryCode": "57.19",
+              "ILLReferences": [
+                "04201501200030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘father, give me now my share of the property’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003681001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003681001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "εἰμί"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οὐσία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

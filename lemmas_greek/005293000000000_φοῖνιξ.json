@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5404"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005293000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ικος"
+          ],
+          "Form": "",
+          "Lemma": "φοῖνιξ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003002",
+              "Domain": "Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301201300010",
+            "06600700900068"
+          ],
+          "LEXLinks": [
+            "flora:2.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "palmier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir la discussion dans {D:3.53}.",
+              "LastEdited": "2022-02-09 15:49:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "espèce de plante florescente de la famille des Arecaceae ; pousse jusqu'à 10-20 m de haut ; touffe de grandes feuilles au sommet ; Phoenix dactilifera ; cultivé pour son fruit comestible sucré, de la taille d'un pouce humain ; symbole d'élégance et de grâce : le palmier est symbole de paix mais aussi de victoire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔλαβον τὰ βαΐα τῶν φοινίκων",
+              "ILLLemma": "φοῖνιξ",
+              "ILLEntryCode": "3.8",
+              "ILLReferences": [
+                "04301201300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they took palm branches’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005293001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003005",
+              "Domain": "Non-Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600700900068"
+          ],
+          "LEXLinks": [
+            "flora:2.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "branche de palmier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "βάϊον est un terme technique signifiant 'branche de palmier', et dans {S:04301201300010} τῶν φοινίκων 'de palmiers' a pu être ajouté de manière redondante, le terme βάϊον n'étant peut-être pas considéré comme suffisamment connu des lecteurs. |Dans les contextes dans lesquels {L:φοῖνιξ<SDBG:φοῖνιξ:000000>}[a] ({S:04301201300010} ; voir {D:3.8}) et φοῖνιξ[b] ({S:06600700900068}) apparaissent dans le NT, il est important d'obtenir un terme satisfaisant pour la branche, car dans un certain nombre de langues, une distinction très importante est faite entre les branches des palmiers, qui sont souvent appelées feuilles (techniquement, elles le sont), et les branches de la plupart des autres arbres (dont on parle souvent de manière idiomatique comme des bras des arbres).",
+              "LastEdited": "2022-02-09 15:50:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "branche de palmier (φοῖνιξ{N:001})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὄχλος πολύς ... ἑστῶτες ... φοίνικες ἐν ταῖς χερσὶν αὐτῶν",
+              "ILLLemma": "φοῖνιξ",
+              "ILLEntryCode": "3.53",
+              "ILLReferences": [
+                "06600700900068"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a great crowd ... stood there ... holding palm branches in their hands’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005293001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005293001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φοῖνιξ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

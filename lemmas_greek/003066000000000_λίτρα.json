@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3046"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003066000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "λίτρα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "086002",
+              "Domain": "Pound, Talent [Specific Units of Weight]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301200300010",
+            "04301903900036"
+          ],
+          "LEXLinks": [
+            "realia:11.1.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "livre",
+                "pinte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En parlant de parfum dans {S:04301200300010}, il vaut peut-être mieux indiquer la quantité plutôt que le poids, et on peut donc traduire 'alors Marie prit un demi-litre de parfum'. En traduisant λίτρα dans le NT, il n'est pas nécessaire d'identifier la livre comme étant 'une livre romaine'. Il est préférable d'employer un terme courant pour désigner la livre (pesant normalement seize onces) ou de fournir un équivalent arrondi de la quantité en unités métriques, comme par exemple trois cents grammes ou un demi-litre.",
+              "LastEdited": "2021-08-26 07:11:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "une livre romaine, pesant à peu près douze onces ou à peu près 325 grammes. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ οὖν Μαριὰμ λαβοῦσα λίτραν μύρου",
+              "ILLLemma": "λίτρα",
+              "ILLEntryCode": "86.4",
+              "ILLReferences": [
+                "04301200300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then Mary took a pound of perfume’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003066001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "086",
+              "Domain": "Weight",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "86.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003066001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λίτρα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

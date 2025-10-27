@@ -1,0 +1,220 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3114"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003139000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025015",
+              "Domain": "Patience, Endurance, Perseverance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001802600016",
+            "04001802900018",
+            "04201800700038",
+            "04601300400006",
+            "05200501400028",
+            "05800601500006",
+            "05900500700002",
+            "05900500700036",
+            "05900500800002",
+            "06100300900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être patient, rester patient, attendre de façon patiente"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-05 12:11:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivatif de {L:μακροθυμία<SDBG:μακροθυμία:000000>} \"patience\", {D:25.167}) démontrer de la patience malgré les difficultés."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μακροθύμησον ἐπ᾽ ἐμοί, καὶ πάντα ἀποδώσω σοι",
+              "ILLLemma": "μακροθυμέω",
+              "ILLEntryCode": "25.168",
+              "ILLReferences": [
+                "04001802600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘be patient with me and I will repay you everything’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ οὕτως μακροθυμήσας ἐπέτυχεν τῆς ἐπαγγελίας",
+              "ILLLemma": "μακροθυμέω",
+              "ILLEntryCode": "25.168",
+              "ILLReferences": [
+                "05800601500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and so after waiting patiently, he received what was promised’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003139001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.168",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201800700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être lent à",
+                "retarder en"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-05 12:12:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "étendre une période de temps sur la base d'une attitude mentale particulière "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ μακροθυμεῖ ἐπ᾽ αὐτοῖς;",
+              "ILLLemma": "μακροθυμέω",
+              "ILLEntryCode": "67.126",
+              "ILLReferences": [
+                "04201800700038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and will he be slow to help them?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003139001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.126",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "μηκύνομαι"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "soul, heart"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "靈魂，心"
+                }
+              ],
+              "Word": "θυμός"
+            }
+          ],
+          "Lemma": "μακροθυμέω"
+        }
+      ],
+      "BaseFormID": "003139001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μακροθυμέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

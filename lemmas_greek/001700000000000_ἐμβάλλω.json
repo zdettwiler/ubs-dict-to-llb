@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1685"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001700000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐμβαλεῖν"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "ἐμβάλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085002",
+              "Domain": "Put, Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201200500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre dans",
+                "jeter dans"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Malgré l'utilisation du verbe ἐμβάλλω dans {S:04201200500026}, le sens central ne concerne pas tant le fait de lancer ou balancer mais plutôt le fait d'amener quelqu'un à être à un endroit particulier.",
+              "LastEdited": "2021-05-06 08:23:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre ou jeter dans un lieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φοβήθητε τὸν μετὰ τὸ ἀποκτεῖναι ἔχοντα ἐξουσίαν ἐμβαλεῖν εἰς τὴν γέενναν",
+              "ILLLemma": "ἐμβάλλω",
+              "ILLEntryCode": "85.35",
+              "ILLReferences": [
+                "04201200500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘fear the one who after killing has the power to put (you) into hell’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001700001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001700001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμβάλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

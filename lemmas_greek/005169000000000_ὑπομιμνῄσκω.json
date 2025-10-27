@@ -1,0 +1,232 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5279"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005169000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπομνήσω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ὑπομιμνῄσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπομνῆσαι"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "ὑπομιμνῄσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπεμνήσθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ὑπομιμνῄσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029002",
+              "Domain": "Recalling from Memory",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202206100018",
+            "04301402600042",
+            "05500201400004",
+            "05600300100002",
+            "06100101200010",
+            "06400101000010",
+            "06500100500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rappeler",
+                "faire se souvenir",
+                "amener à reconsidérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans 2 Tim 1.5, ὑπόμνησιν λαμβάνω peut être interprété comme une phrase causative passive (vérifier λαμβάνω en 90.63 et 90. 85) et, dans ce cas, ὑπόμνησιν λαβὼν τῆς ἐν σοὶ ἀνυποκρίτου πίστεως serait traduit \" Je me suis souvenu de votre foi sincère \". Cependant, cet usage peut également être considéré comme un cas de souvenir actif et la traduction sera donc \"Je me souviens de la foi sincère que tu as\".<br>(LUK 22:61 ; JHN 14:26 ; 2TI 2:14 ; TIT 3:1 ; 2PE 1:12 ; 3JN 1:10 ; JUD 1:5) ",
+              "LastEdited": "2022-02-07 08:08:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire se souvenir et amener à reconsidérer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκεῖνος ὑμᾶς διδάξει πάντα καὶ ὑπομνήσει ὑμᾶς πάντα ἃ εἶπον ὑμῖν [ἐγώ]",
+              "ILLLemma": "ὑπομιμνῄσκω",
+              "ILLEntryCode": "29.10",
+              "ILLReferences": [
+                "04301402600042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will teach you everything and remind you of everything I've said to you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐὰν ἔλθω, ὑπομνήσω αὐτοῦ τὰ ἔργα ἃ ποιεῖ",
+              "ILLLemma": "ὑπομιμνῄσκω",
+              "ILLEntryCode": "29.10",
+              "ILLReferences": [
+                "06400101000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when I come, I will remind him of everything he has done’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005169001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029002",
+              "Domain": "Recalling from Memory",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202206100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se rappeler",
+                "se souvenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-07 08:34:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire en sorte de se rappeler ou être amené à se souvenir"
+            }
+          ],
+          "LEXForms": [
+            "ἀναμιμνῄσκομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "στραφεὶς ὁ κύριος ἐνέβλεψεν τῷ Πέτρῳ, καὶ ὑπεμνήσθη ὁ Πέτρος τοῦ ῥήματος τοῦ κυρίου",
+              "ILLLemma": "ὑπομιμνῄσκω",
+              "ILLEntryCode": "29.9",
+              "ILLReferences": [
+                "04202206100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Lord turned around and looked straight at Peter, and Peter remembered the Lord's words’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005169001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005169001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μιμνῄσκομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπομιμνῄσκω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀναμιμνῄσκομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

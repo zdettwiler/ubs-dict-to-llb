@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5422"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005309000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031002",
+              "Domain": "Hold a Wrong View, Be Mistaken",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800600300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tromper",
+                "égarer",
+                "trompeur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-26 15:47:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un ait des avis qui s'égarent ou erronés au sujet de la vérité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ γὰρ δοκεῖ τις εἶναί τι μηδὲν ὤν, φρεναπατᾷ ἑαυτόν",
+              "ILLLemma": "φρεναπατάω",
+              "ILLEntryCode": "31.12",
+              "ILLReferences": [
+                "04800600300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if a person thinks he is something when he really is nothing, he is only deceiving himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005309001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "φρονέω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "walk"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "走，走路"
+                }
+              ],
+              "Word": "πατέω"
+            }
+          ],
+          "Lemma": "φρεναπατάω"
+        }
+      ],
+      "BaseFormID": "005309001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπατάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φρεναπατάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

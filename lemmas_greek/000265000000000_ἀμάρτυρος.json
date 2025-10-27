@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0267"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000265000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀμάρτυρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033020",
+              "Domain": "Witness, Testify",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401401700006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans témoignage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401401700006}, il peut être assez difficile d'introduire ce qui est essentiellement un double négatif, impliqué par \"pas\" et \"sans\". En conséquence, {S:04401401700006} peut être rendu comme suit : \"par les bonnes choses qu'il fait, chacun peut le connaître par expérience\". ",
+              "LastEdited": "2021-03-05 09:53:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas avoir de témoignage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἀμάρτυρον αὐτὸν ἀφῆκεν ἀγαθουργῶν",
+              "ILLLemma": "ἀμάρτυρος",
+              "ILLEntryCode": "33.267",
+              "ILLReferences": [
+                "04401401700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by the good things he does, he did not leave himself without witness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000265001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.267",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μαρτυρέω"
+            }
+          ],
+          "Lemma": "ἀμάρτυρος"
+        }
+      ],
+      "BaseFormID": "000265001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀμάρτυρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

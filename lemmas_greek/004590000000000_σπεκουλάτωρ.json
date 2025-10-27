@@ -1,0 +1,181 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4688"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004590000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ορος"
+          ],
+          "Form": "",
+          "Lemma": "σπεκουλάτωρ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100602700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "messager"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04100602700012} {L:σπεκουλάτωρ<SDBG:σπεκουλάτωρ:000000>} peut également avoir le sens de 'bourreau' (voir {D:20.70}).",
+              "LastEdited": "2022-01-20 16:39:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "un soldat qui intervient en tant que messager et qui porte avec lui des informations confidentielles. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποστείλας ὁ βασιλεὺς σπεκουλάτορα ἐπέταξεν ἐνέγκαι τὴν κεφαλὴν αὐτοῦ",
+              "ILLLemma": "σπεκουλάτωρ",
+              "ILLEntryCode": "33.196",
+              "ILLReferences": [
+                "04100602700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the king sent a messenger to arrange to bring his head’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004590001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.196",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100602700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "exécuteur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:σπεκουλάτωρ<SDBG:σπεκουλάτωρ:000000>} (un emprunt au latin) comme signifiant \" coursier \", sans doute un soldat qui avait pour mission spéciale de porter des messages de nature confidentielle (voir {D:33.196}).",
+              "LastEdited": "2022-01-20 16:40:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui exécute les exécutions officielles à partir des ordonnances des officiers militaires ou des officiers du gouvernement "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐθὺς ἀποστείλας ὁ βασιλεὺς σπεκουλάτορα ἐπέταξεν ἐνέγκαι τὴν κεφαλὴν αὐτοῦ",
+              "ILLLemma": "σπεκουλάτωρ",
+              "ILLEntryCode": "20.70",
+              "ILLReferences": [
+                "04100602700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the king sent off the executioner at once with orders to bring his head’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004590001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004590001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σπεκουλάτωρ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001740000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401304500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'opposer",
+                "être hostile envers",
+                "faire preuve d'hostilité",
+                "être contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve que dans une version variante de la lecture : ἐναντιούμενοι καὶ βλασφημοῦντες 'ils s'opposèrent à lui et l'insultèrent' {S:04401304500028}. (appareil).",
+              "LastEdited": "2021-05-10 17:36:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'opposer à quelqu'un, ne constituant pas uniquement une disposition psychologique mais aussi le comportement qui va avec{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐναντιούμενοι καὶ βλασφημοῦντες",
+              "ILLLemma": "ἐναντιόομαι",
+              "ILLEntryCode": "39.1",
+              "ILLReferences": [
+                "04401304500028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they opposed him and insulted him’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "001740001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἐν"
+            },
+            {
+              "WordSenses": [],
+              "Word": "αντί"
+            }
+          ],
+          "Lemma": "ἐναντιόομαι"
+        }
+      ],
+      "BaseFormID": "001740001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐναντιόομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0423"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000426000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀνεπίλημπτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033045",
+              "Domain": "Criticize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400300200010",
+            "05400500700010",
+            "05400601400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "exempt de critique",
+                "sans reproche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire dans certaines langues de reformuler ἀκατάγνωστος et ἀνεπίλημπτος comme des propositions complètes, de sorte qu'au lieu de 'mots sonores qui sont au-dessus de tout reproche' dans {S:05600200800006}, on puisse traduire 'mots sonores que personne ne peut critiquer' ou '... contre lesquels personne ne peut rien dire.' 'Au-dessus de tout reproche' dans {S:05400601400012} peut être rendu par 'de telle manière que personne ne peut le critiquer.'",
+              "LastEdited": "2021-06-18 14:44:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui ne peut pas être critiqué"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τηρῆσαί σε τὴν ἐντολὴν ἄσπιλον ἀνεπίλημπτον",
+              "ILLLemma": "ἀνεπίλημπτος",
+              "ILLEntryCode": "33.415",
+              "ILLReferences": [
+                "05400601400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘obey the commandment and keep it pure and above reproach’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000426001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.415",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000426001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λαμβάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνεπίλημπτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

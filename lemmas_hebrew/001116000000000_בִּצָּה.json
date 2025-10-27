@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "ב",
+  "StrongCodes": [
+    "H1207"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001116000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01800801100012",
+            "01804002100016",
+            "02604701100002{N:001}",
+            "02604701100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "115",
+              "Domain": "Nature",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "101",
+              "Domain": "Liquids",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "02604701100002{N:001}",
+                "02604701100004"
+              ],
+              "CONValencies": null,
+              "CONID": "001116001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": [
+                "verb nif"
+              ],
+              "CONCollocations": [
+                "רפא בִּצָּה"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "marais",
+                "marécage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-04 14:38:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "= une surface de terre basse qui est inondée en saisons humides ou à marée haute, et reste typiquement gorgée d'eau en tout temps; un lieu où poussent {L:roseaux<SDBH:קָנֶה>} et {L:papyrus<SDBH:גֹּמֶא>}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "001116001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001005002002005",
+              "Domain": "Plans d'eau",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "גֶּבֶא"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001116001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "בֹּץ"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "בִּצָּה",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

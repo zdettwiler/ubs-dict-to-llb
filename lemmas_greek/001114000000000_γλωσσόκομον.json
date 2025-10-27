@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1101"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001114000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "γλωσσόκομον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006016",
+              "Domain": "Containers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301200600034",
+            "04301302900012"
+          ],
+          "LEXLinks": [
+            "realia:5.18.1.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "caisse d'argent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut cependant être utile, pour rendre {S:04301302900012}, de dire simplement \"Judas avait la charge de l'argent\" ou \"Judas était le trésorier du groupe\", car l'expression grecque peut être comprise comme un idiome.",
+              "LastEdited": "2021-04-21 08:53:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "boîte dans laquelle l'argent était gardé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπεὶ τὸ γλωσσόκομον εἶχεν Ἰούδας",
+              "ILLLemma": "γλωσσόκομον",
+              "ILLEntryCode": "6.143",
+              "ILLReferences": [
+                "04301302900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘since Judas was in charge of the money box’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001114001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.143",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "γλῶσσα"
+            },
+            {
+              "WordSenses": [],
+              "Word": "κοσμέω"
+            }
+          ],
+          "Lemma": "γλωσσόκομον"
+        }
+      ],
+      "BaseFormID": "001114001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γλωσσόκομον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

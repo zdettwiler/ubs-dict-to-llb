@@ -1,0 +1,144 @@
+{
+  "AlphaPos": "ק",
+  "StrongCodes": [
+    "H7120"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "006550000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00100802200020",
+            "03801400600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": [
+            "קַיִץ"
+          ],
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "178",
+              "Domain": "Temperature",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": [
+                "קַיִץ"
+              ],
+              "CONLinks": null,
+              "CONReferences": [
+                "00100802200020"
+              ],
+              "CONValencies": null,
+              "CONID": "006550001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": [
+                "חֹרֶף"
+              ],
+              "CONForms": null,
+              "CONCollocations": null,
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "194",
+                  "Domain": "Weather",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "CON"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "froid"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-05-31 17:25:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "= état dans lequel l'atmosphère a une température relativement basse "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "006550001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001014",
+              "Domain": "Froid",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "חֹרֶף"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "006550001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "קרר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "קָרוּת"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "קֹר",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Graham S. Ogden"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

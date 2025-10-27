@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3315"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003231000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031003",
+              "Domain": "Agree, Consent",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800601700034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parvenir à un accord",
+                "provoquer un accord"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque celui qui était un {L:μεσίτης<SDBG:μεσίτης:000000>} ({D:31.22}) a souvent agi comme celui qui a fourni la caution ou la garantie d'un accord ou d'un arrangement, il y a une composante significative de certitude impliquée dans {L:μεσιτεύω<SDBG:μεσιτεύω:000000>}. On peut donc comprendre que cela implique non seulement l'accord mais aussi la garantie de sa validité.",
+              "LastEdited": "2021-09-02 14:37:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "pour parvenir à un accord mutuellement accepté entre deux ou plusieurs parties, avec la composante supplémentaire probable de rendre quelque chose de certain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐμεσίτευσεν ὅρκῳ",
+              "ILLLemma": "μεσιτεύω",
+              "ILLEntryCode": "31.21",
+              "ILLReferences": [
+                "05800601700034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so he used a vow to help bring about the agreement and make it certain’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003231001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003231001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μεσόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μεσιτεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

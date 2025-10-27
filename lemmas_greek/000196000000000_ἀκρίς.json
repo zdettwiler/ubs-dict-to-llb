@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0200"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000196000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ίδος"
+          ],
+          "Form": "",
+          "Lemma": "ἀκρίς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004003",
+              "Domain": "Insects",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300400048",
+            "04100100600034",
+            "06600900300012",
+            "06600900700010"
+          ],
+          "LEXLinks": [
+            "fauna:6.9"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sauterelle",
+                "criquet"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les quatre contextes NT dans lesquels ἀκρίς se trouve se réfèrent à ces insectes soit comme étant comestibles ({S:04000300400048}; {S:04100100600034}) soit comme étant très destructeurs ({S:06600900300012}). |Certaines personnes ont supposé que la référence aux sauterelles mangées par Jean-Baptiste devait être comprise non pas comme des insectes mais comme des gousses de caroube, mais il n'existe aucune preuve linguistique ou culturelle pour étayer une telle interprétation.|Dans un certain nombre de régions du monde, il existe différentes sortes de sauterelles/crousses, dont certaines sont comestibles et d'autres non. Il est donc important, dans le contexte de {S:04000300400048} et {S:04100100600034}, de sélectionner un terme qui désigne les insectes comestibles.",
+              "LastEdited": "2020-12-17 16:57:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "insecte ailé à six pattes, dont la troisième paire de pattes a la particularité d'être alongée et adaptée au saut : famille des Acrididae ; se déplace en essaims qui migrent vers de nouveaux lieux qu'ils colonisent ; à d'autres périodes vit seul ou en petits groupes ; se mange en étant rôti, grillé, frit ou bouilli, bien qu'en certains endroits ils sont mangés crus ; à cause de leur grand nombre et de leur particularités d'essaimage, les criquets étaient symbole d'une attaque d'une vaste armée contre laquelle on ne pouvait se défendre et aussi symbole du châtiment divin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσθίων ἀκρίδας καὶ μέλι ἄγριον",
+              "ILLLemma": "ἀκρίς",
+              "ILLEntryCode": "4.47",
+              "ILLReferences": [
+                "04100100600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘eating grasshoppers and wild honey’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξῆλθον ἀκρίδες εἰς τὴν γῆν",
+              "ILLLemma": "ἀκρίς",
+              "ILLEntryCode": "4.47",
+              "ILLReferences": [
+                "06600900300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘grasshoppers came on the earth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000196001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000196001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκρίς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

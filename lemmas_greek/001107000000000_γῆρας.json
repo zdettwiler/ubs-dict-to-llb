@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1094"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001107000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ως",
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "γῆρας",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γήρᾳ",
+            "γήρει"
+          ],
+          "Form": "dat.",
+          "Lemma": "γῆρας",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200103600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vieillesse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 14:42:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "la période de grand âge, normalement pour une personne après la fleur de l'âge{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὴ συνείληφεν υἱὸν ἐν γήρει αὐτῆς",
+              "ILLLemma": "γῆρας",
+              "ILLEntryCode": "67.157",
+              "ILLReferences": [
+                "04200103600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she herself has received a son in her old age’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001107001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.157",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001107001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γηράσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γῆρας",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les significations des termes des paragraphes {D:67.152}-{D:67.158} pourraient presque aussi bien être traitées dans le cadre des processus et états physiologiques (domaine 23), puisque ceux-ci pourraient être considérés comme de simples dérivés d'états physiologiques. Cependant, l'accent mis sur la signification dans les contextes respectifs semble porter davantage sur une période de temps particulière que sur un état ou une condition physique. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,103 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0229"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000224000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002404100004",
+            "04201703500006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "moudre du grain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201703500006} et aussi dans {S:04002404100004}, il est manifestement question d'un moulin à main, qui était normalement actionné par deux femmes travaillant ensemble. Dans les sociétés où de tels moulins ne sont pas connus, les traducteurs ont souvent remplacé le processus de pilonnage du grain par un mortier et un pilon.",
+              "LastEdited": "2021-03-05 08:26:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "moudre du grain à la meule"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσονται δύο ἀλήθουσαι ἐπὶ τὸ αὐτό",
+              "ILLLemma": "ἀλήθω",
+              "ILLEntryCode": "46.16",
+              "ILLReferences": [
+                "04201703500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘two will be grinding grain at the same place’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000224001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000224001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄλευρον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀλήθω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

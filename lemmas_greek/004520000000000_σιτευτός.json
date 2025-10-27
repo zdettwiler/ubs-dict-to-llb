@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4618"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004520000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "σιτευτός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201502300012",
+            "04201502700036",
+            "04201503000036"
+          ],
+          "LEXLinks": [
+            "fauna:2.10"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gras",
+                "engraissé",
+                "engraissé au grain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201502700036} {L:σιτευτός<SDBG:σιτευτός:000000>} peut toutefois signifier \" précieux \" ou \" prix \". Il s'agirait simplement d'un sens étendu de {L:σιτευτός<SDBG:σιτευτός:000000>} au vu de l'état ou de la valeur qui en résulte pour un animal nourri au grain. Pour cette interprétation de {L:σιτευτός<SDBG:σιτευτός:000000>} dans {S:04201502700036}, voir {D:65.8}.",
+              "LastEdited": "2022-01-19 11:08:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être bien nourri de céréales et donc d'engraisser"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔθυσεν ὁ πατήρ σου τὸν μόσχον τὸν σιτευτόν",
+              "ILLLemma": "σιτευτός",
+              "ILLEntryCode": "44.2",
+              "ILLReferences": [
+                "04201502700036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your father slaughtered the grain-fattened calf’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004520001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "044",
+              "Domain": "Animal Husbandry, Fishing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "44.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065001",
+              "Domain": "Précieux, sans valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201502300012",
+            "04201502700036",
+            "04201503000036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de valeur",
+                "de choix"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:σιτευτός<SDBG:σιτευτός:000000>} dans {S:04201502700036}, voir {D:44.2}.",
+              "LastEdited": "2022-01-19 11:09:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est inestimable ou apprécié du fait d'avoir été bien nourri et d'être gras (se rencontre en lien avec un veau)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔθυσεν ὁ πατήρ σου τὸν μόσχον τὸν σιτευτόν",
+              "ILLLemma": "σιτευτός",
+              "ILLEntryCode": "65.8",
+              "ILLReferences": [
+                "04201502700036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your father slaughtered the prize calf’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004520001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004520001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σῖτος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σιτευτός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

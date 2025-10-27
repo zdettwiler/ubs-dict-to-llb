@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4806"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004710000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900200500014",
+            "05100201300028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réveiller avec d'autres"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction littérale de συνεγείρω ou συζωοποιέω soulève de sérieuses difficultés sémantiques, car un rendu littéral pourrait soit être interprété comme \" être ressuscité à la vie en même temps que \" ou \" être ressuscité à la vie de la même manière que \", mais dans {S:05100300100006} et {S:04900200500014}, il est question d'une existence spirituelle plus que d'une résurrection littérale du corps. Cela signifie que tant συνεγείρω que συζωοποιέω doivent être compris comme hautement figuratifs. Par conséquent, dans {S:05100300100006}, il peut être nécessaire de traduire εἰ οὖν συνηγέρθητε τῷ Χριστῷ par \"puisque vous avez été ressuscités à la vie, pour ainsi dire, avec le Christ\" ou \"puisque, pour ainsi dire, vous avez été ressuscités à la vie avec le Christ\". De cette manière, on peut signaler le fait qu'un élément figuratif est impliqué.",
+              "LastEdited": "2022-01-25 14:17:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire vivre à nouveaux avec d'autres "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνεζωοποίησεν τῷ Χριστῷ",
+              "ILLLemma": "συζωοποιέω",
+              "ILLEntryCode": "23.95",
+              "ILLReferences": [
+                "04900200500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he brought to life with Christ’ or ‘he caused to live again together with Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004710001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ζάω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιέω"
+            }
+          ],
+          "Lemma": "συζωοποιέω"
+        }
+      ],
+      "BaseFormID": "004710001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συζωοποιέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

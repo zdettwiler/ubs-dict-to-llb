@@ -1,0 +1,205 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3887"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003787000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παραμείνας"
+          ],
+          "Form": "aor.ptc.",
+          "Lemma": "παραμένω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085003",
+              "Domain": "Remain, Stay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601600600010",
+            "05000102500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rester avec, demeurer avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans {S:05000102500016} παραμενῶ en contraste vers quelque étendu avec μενῶ.<br>L'implication est servir les intérêts ou les besoins des croyants en Philippes. Il est aussi possible que certaines de ces implications de service peut être trouvé en {S:04601600600010}.",
+              "LastEdited": "2019-09-16 13:56:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "rester avec quelqu'un dans un lieu "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρὸς ὑμᾶς δὲ τυχὸν παραμενῶ",
+              "ILLLemma": "παραμένω",
+              "ILLEntryCode": "85.56",
+              "ILLReferences": [
+                "04601600600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I shall probably stay (some time) with you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ παραμενῶ πᾶσιν ὑμῖν",
+              "ILLLemma": "παραμένω",
+              "ILLEntryCode": "85.56",
+              "ILLReferences": [
+                "05000102500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and I will remain with all of you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003787001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.56",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800702300024",
+            "05900102500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "persister",
+                "demeurer",
+                "maintenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-10 14:46:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "persister dans une occupation ou une situation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γεγονότες ἱερεῖς διὰ τὸ θανάτῳ κωλύεσθαι παραμένειν",
+              "ILLLemma": "παραμένω",
+              "ILLEntryCode": "68.11",
+              "ILLReferences": [
+                "05800702300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because they were hindered by death from continuing their work as priests’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003787001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003787001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μένω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παραμένω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

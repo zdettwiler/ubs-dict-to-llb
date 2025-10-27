@@ -1,0 +1,217 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0730a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000729000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εν",
+            "-ενος"
+          ],
+          "Form": "",
+          "Lemma": "ἄρσην",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079022",
+              "Domain": "Male, Female",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001900400024",
+            "04101000600010",
+            "04500102700010",
+            "04500102700038",
+            "04500102700042",
+            "04800302800026",
+            "06601200500008",
+            "06601201300034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mâle",
+                "homme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-27 08:33:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "le mâle de n'importe quelle créature vivante"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄρσεν καὶ θῆλυ ἐποίησεν αὐτούς",
+              "ILLLemma": "ἄρσην",
+              "ILLEntryCode": "79.102",
+              "ILLReferences": [
+                "04001900400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he made them male and female’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οἱ ἄρσενες ἀφέντες τὴν φυσικὴν χρῆσιν τῆς θηλείας",
+              "ILLLemma": "ἄρσην",
+              "ILLEntryCode": "79.102",
+              "ILLReferences": [
+                "04500102700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘males giving up natural sexual relations with females’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000729001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.102",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἄρσην διανοίγων μήτραν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200202300016{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fils premier-né",
+                "premier-né mâle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La traduction littérale de l'expression \"le mâle qui ouvre le ventre\" peut être extrêmement trompeuse dans certaines langues, car elle peut faire référence au premier rapport sexuel et non à la naissance du premier enfant mâle.",
+              "LastEdited": "2021-03-26 09:34:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : le mâle qui ouvre le ventre, en lien étroit avec le sens de {L:πρωτότοκος<SDBG:πρωτότοκος:000000>}[a], \"premier-né\", {D:10.43}) le premier-né mâle d'une femelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πᾶν ἄρσεν διανοῖγον μήτραν ἅγιον τῷ κυρίῳ κληθήσεται",
+              "ILLLemma": "ἄρσην",
+              "ILLEntryCode": "10.45",
+              "ILLReferences": [
+                "04200202300016{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every firstborn male shall be dedicated to the Lord’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000729001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000729001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄρσην",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "LUK 2:23 Cet idiome est également discuté en 8.69 en relation avec la signification de {μήτρα}."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1224"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001239000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διέβην"
+          ],
+          "Form": "aor.",
+          "Lemma": "διαβαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διαβάς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "διαβαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015003",
+              "Domain": "Passer, traverser, contourner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201602600030",
+            "04401600900038",
+            "05801102900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "traverser",
+                "passer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-07 12:29:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer d'un côté à l'autre sur un domaine géographique donné (par exemple une masse d'eau, un gouffre, une vallée, etc.)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπως οἱ θέλοντες διαβῆναι ἔνθεν πρὸς ὑμᾶς μὴ δύνωνται",
+              "ILLLemma": "διαβαίνω",
+              "ILLEntryCode": "15.31",
+              "ILLReferences": [
+                "04201602600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that those who want to cross over from here to you cannot do it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001239001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001239001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαβαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

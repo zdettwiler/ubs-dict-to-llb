@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5040"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004939000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τεκνίον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009005",
+              "Domain": "Persons For Whom There Is Affectionate Concern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301303300002",
+            "06200200100002",
+            "06200201200006",
+            "06200202800006",
+            "06200300700002",
+            "06200301800002",
+            "06200400400012",
+            "06200502100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mon enfant",
+                "mon cher ami",
+                "cher monsieur",
+                "mon cher",
+                "mon cher garçon"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être impossible de traduire τεκνία littéralement par \" mes enfants \" dans {S:06200300700002}, car cela pourrait suggérer un lien de parenté entre l'auteur de 1 Jean et les personnes auxquelles il adresse sa lettre. Un équivalent plus satisfaisant dans certaines langues est souvent \" mes chers amis \" ou \" mes chers \".",
+              "LastEdited": "2022-02-02 14:25:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi de {L:τέκνον<SDBG:τέκνον:000000>}[a] \"enfant, descendant\", {D:10.36}) une personne, quel que soit son âge, avec qui on a une relation particulière d'affection et d'intimité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τεκνία, μηδεὶς πλανάτω ὑμᾶς (GNT4) ",
+              "ILLLemma": "τεκνίον",
+              "ILLEntryCode": "9.46",
+              "ILLReferences": [
+                "06200300700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my children, let no one deceive you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004939001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004939001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίκτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τεκνίον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4367"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004272000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προσέταξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "προστάσσω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προστέταγμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "προστάσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102400020",
+            "04000800400040",
+            "04100104400042",
+            "04200501400040",
+            "04401003300044",
+            "04401004800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordonner, instruire, dire, commander"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-18 15:00:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner des instructions précises à propos de ce qui doit être fait{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐποίησεν ὡς προσέταξεν αὐτῷ ὁ ἄγγελος",
+              "ILLLemma": "προστάσσω",
+              "ILLEntryCode": "33.325",
+              "ILLReferences": [
+                "04000102400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he did what the angel had told him (to do)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004272001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.325",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "062002",
+              "Domain": "Organize [of events and states]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401004800002",
+            "04401702600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prescrire, coordonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être important de remanier dans une certaine mesure le rendu de la deuxième partie de {S:04401702600030} de manière à combiner à la fois le lieu et le temps, en disant par exemple : \"il fixa des limites au temps et détermina les lieux où ils habiteraient\".",
+              "LastEdited": "2022-01-14 10:36:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "organiser dans une manière prescrite. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁρίσας προστεταγμένους καιροὺς",
+              "ILLLemma": "προστάσσω",
+              "ILLEntryCode": "62.9",
+              "ILLReferences": [
+                "04401702600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having set limits to prescribed times’ or ‘having fixed beforehand the prescribed periods of time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004272001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "062",
+              "Domain": "Arrange, Organize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "62.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004272001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "προστάσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

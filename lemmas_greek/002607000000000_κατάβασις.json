@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2600"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002607000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "κατάβασις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015011",
+              "Domain": "Come/Go Down, Descend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201903700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "descente",
+                "pente"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἐγγίζοντος δὲ αὐτοῦ ἤδη πρὸς τῇ καταβάσει τοῦ Ὄρους τῶν Ἐλαιῶν 'il approchait déjà de la pente du mont des Oliviers' ou 'il approchait déjà de la descente du mont des Oliviers' {S:04201903700014}. Cette dernière traduction pourrait représenter le moyen de descente, à savoir \"la route qui descend du mont des Oliviers\".",
+              "LastEdited": "2021-08-17 09:03:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:καταβαίνω<SDBG:καταβαίνω:000000>} \"descendre, aller en bas\" {D:15.107}) la pente ou déclivité d'un objet que l'on peut descendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγγίζοντος δὲ αὐτοῦ ἤδη πρὸς τῇ καταβάσει τοῦ Ὄρους τῶν Ἐλαιῶν",
+              "ILLLemma": "κατάβασις",
+              "ILLEntryCode": "15.109",
+              "ILLReferences": [
+                "04201903700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was already approaching the slope of the Mount of Olives’ or ‘he was already approaching the descent of the Mount of Olives’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002607001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.109",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002607001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατάβασις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

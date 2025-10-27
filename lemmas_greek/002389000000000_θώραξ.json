@@ -1,0 +1,200 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2382"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002389000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ακος"
+          ],
+          "Form": "",
+          "Lemma": "θώραξ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006007",
+              "Domain": "Weapons and Armor",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900601400024",
+            "05200500800014",
+            "06600900900006",
+            "06600900900010",
+            "06600901700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cuirasse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-31 07:16:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "élément d'armure qui couvre la poitrine pour la protéger des coups et des flèches"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐνδυσάμενοι θώρακα πίστεως καὶ ἀγάπης",
+              "ILLLemma": "θώραξ",
+              "ILLEntryCode": "6.39",
+              "ILLReferences": [
+                "05200500800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we must wear faith and love as a breastplate’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἶχον θώρακας ὡς θώρακας σιδηροῦς",
+              "ILLLemma": "θώραξ",
+              "ILLEntryCode": "6.39",
+              "ILLReferences": [
+                "06600900900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their chests were covered with what looked like iron breastplates’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002389001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600900900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "poitrine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Notons toutefois que dans {S:06600900900006}, il est possible de comprendre la première occurrence de {L:θώραξ<SDBG:θώραξ:000000>} dans le sens de 'cuirasse', sens qu'il a normalement dans d'autres contextes bibliques (par exemple, {S:04900601400024} et {S:05200500800014}). Le passage pourrait alors être traduit par \"leurs cuirasses étaient des cuirasses de fer\" (voir {D:6.39}).",
+              "LastEdited": "2021-08-12 14:30:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "la partie supérieure du tronc recouverte de la cuirasse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶχον θώρακας ὡς θώρακας σιδηροῦς",
+              "ILLLemma": "θώραξ",
+              "ILLEntryCode": "8.38",
+              "ILLReferences": [
+                "06600900900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they had (on) their chests breastplates of iron’ or ‘... what looked like breastplates of iron’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002389001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002389001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θώραξ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

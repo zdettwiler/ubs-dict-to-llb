@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1372"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001390000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002503500014",
+            "04002503700030",
+            "04002504200016",
+            "04002504400024",
+            "04300401300026",
+            "04300401400028",
+            "04300401500028",
+            "04300603500050",
+            "04301902800030",
+            "04501202000020",
+            "04600401100016",
+            "06600701600010",
+            "06602100600038",
+            "06602201700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir soif",
+                "soif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-27 14:02:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "état qui résulte du fait de n'avoir rien bu depuis un certain moment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδίψησα καὶ ἐποτίσατέ με",
+              "ILLLemma": "διψάω",
+              "ILLEntryCode": "23.39",
+              "ILLReferences": [
+                "04002503500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I was thirsty and you gave me something to drink’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001390001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025002",
+              "Domain": "Désirer fortement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500600010",
+            "04300703700036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "désirer vivement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04000500600010}, les deux termes διψάω et πεινάω renforcent mutuellement le sens de grand désir.",
+              "LastEdited": "2021-04-23 15:10:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de  {L:διψάω<SDBG:διψάω:000000>}[a] \"être assoiffé\" {D:23.39}) avoir une forte envie d'atteindre un certain but, impliquant un réel manque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μακάριοι οἱ πεινῶντες καὶ διψῶντες τὴν δικαιοσύνην",
+              "ILLLemma": "διψάω",
+              "ILLEntryCode": "25.17",
+              "ILLReferences": [
+                "04000500600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘happy are those who desire intensely to do what God requires’ or ‘... to see right prevail’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001390001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001390001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δίψος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διψάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

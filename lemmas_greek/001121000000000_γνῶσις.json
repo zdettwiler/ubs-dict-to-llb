@@ -1,0 +1,370 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1108"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001121000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "γνῶσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200107700006",
+            "05000300800024",
+            "06100301800012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connaître",
+                "savoir",
+                "avoir connaissance de",
+                "être familiarisé avec",
+                "connaissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 07:02:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir des renseignements sur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ δοῦναι γνῶσιν σωτηρίας τῷ λαῷ αὐτοῦ",
+              "ILLLemma": "γνῶσις",
+              "ILLEntryCode": "28.1",
+              "ILLReferences": [
+                "04200107700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to let his people know that they will be saved’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001121001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028002",
+              "Domain": "Known [the content of knowledge]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500202000018",
+            "04501103300014",
+            "04501501400038",
+            "04600100500024",
+            "04600800100016",
+            "04600800100022",
+            "04600800700012",
+            "04600801000016",
+            "04600801100016",
+            "04601200800026",
+            "04601300200026",
+            "04601300800026",
+            "04601400600044",
+            "04700201400032",
+            "04700400600038",
+            "04700600600008",
+            "04700800700020",
+            "04701000500014",
+            "04701100600020",
+            "04900301900012",
+            "05100200300020",
+            "06100100500040",
+            "06100100600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connaissance",
+                "ce qui est connu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-20 07:55:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "la teneur de ce qui est connu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔχοντα τὴν μόρφωσιν τῆς γνώσεως καὶ τῆς ἀληθείας ἐν τῷ νόμῳ",
+              "ILLLemma": "γνῶσις",
+              "ILLEntryCode": "28.17",
+              "ILLReferences": [
+                "04500202000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because you have in the Law the embodiment of knowledge and truth’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οἴδαμεν ὅτι πάντες γνῶσιν ἔχομεν",
+              "ILLLemma": "γνῶσις",
+              "ILLEntryCode": "28.17",
+              "ILLReferences": [
+                "04600800100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we know that we all have knowledge’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001121001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028002",
+              "Domain": "Known [the content of knowledge]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400602000028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "savoir ésotérique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05400602000028}, ψευδωνύμου γνώσεως peut être rendu par \" ce qui est faussement appelé connaissance \" ou \" la connaissance que les gens pensent être vraie mais qui est réellement fausse \". ",
+              "LastEdited": "2021-04-21 09:20:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "savoir ésotérique (principalement philosophique et religieux), impliquant le fait d'être hérétique à l'encontre de l'évangile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκτρεπόμενος τὰς βεβήλους κενοφωνίας καὶ ἀντιθέσεις τῆς ψευδωνύμου γνώσεως",
+              "ILLLemma": "γνῶσις",
+              "ILLEntryCode": "28.19",
+              "ILLReferences": [
+                "05400602000028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘avoid the godless talk and foolish arguments of Knowledge, as some people wrongly call it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001121001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032002",
+              "Domain": "Venir à comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200107700006",
+            "04201105200020",
+            "04600100500024",
+            "04700600600008",
+            "06000300700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arriver à comprendre",
+                "saisir",
+                "concevoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 07:53:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "parvenir à une compréhension grâce à la capacité d'expérimenter et d'apprendre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἤρατε τὴν κλεῖδα τῆς γνώσεως",
+              "ILLLemma": "γνῶσις",
+              "ILLEntryCode": "32.16",
+              "ILLReferences": [
+                "04201105200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have taken away the means by which people are able to understand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001121001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001121001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γινώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γνῶσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

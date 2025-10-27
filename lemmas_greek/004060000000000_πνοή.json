@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4157"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004060000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "πνοή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014002",
+              "Domain": "Wind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400200200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vent",
+                "soufflant",
+                "souffler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans le cas du français (qui a, par exemple, des termes tels que brise, zéphyr, rafale, tempête, tourbillon, cyclone, tornade, etc.), les autres langues ont normalement un certain nombre de termes différents selon la force du vent et si le vent peut transporter des substances telles que le sable ou la poussière. Dans certaines langues, l'utilisation des termes désignant le \"vent\" peut également poser un problème, car certains d'entre eux peuvent avoir des significations d'esprits malveillants ou malfaisants, ou peuvent impliquer un événement porteur de maladie.",
+              "LastEdited": "2021-12-24 14:43:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "masse d'air en déplacement plutôt rapide, mais sans précision sur la force de ce mouvement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἦχος ὥσπερ φερομένης πνοῆς βιαίας",
+              "ILLLemma": "πνοή",
+              "ILLEntryCode": "14.4",
+              "ILLReferences": [
+                "04400200200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a sound as of a strong wind blowing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004060001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023010",
+              "Domain": "Breathe, Breath",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "souffle",
+                "faculté de respirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Plutôt que de rendre {S:04401702500026} par \"donne la vie et le souffle à tous les gens\", il serait peut-être préférable de dire \"fait vivre et respirer tous les gens\". Dans certaines langues, cependant, \"respirer\" est synonyme de \"vie\", et donc dire \"vivre et respirer\" est à la fois redondant et répétitif. On peut donc traduire \"qui fait vivre tous les hommes\".",
+              "LastEdited": "2021-12-24 14:44:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "le processus de la respiration"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς διδοὺς πᾶσιν ζωὴν καὶ πνοὴν",
+              "ILLLemma": "πνοή",
+              "ILLEntryCode": "23.187",
+              "ILLReferences": [
+                "04401702500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is he himself who gives life and breath to all people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004060001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.187",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004060001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πνέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πνοή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

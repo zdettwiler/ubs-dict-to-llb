@@ -1,0 +1,658 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3775"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003680000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ὠτός"
+          ],
+          "Form": "",
+          "Lemma": "οὖς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101500006",
+            "04001300900006",
+            "04001301500048",
+            "04001301600020",
+            "04001304300032",
+            "04100400900010",
+            "04100402300008",
+            "04100703300030",
+            "04100801800012",
+            "04200800800038",
+            "04201403500028",
+            "04202205000028",
+            "04400705100014",
+            "04501100800028",
+            "04600200900018",
+            "04601201600010",
+            "06600200700006",
+            "06600201100006",
+            "06600201700006",
+            "06600202900006",
+            "06600300600006",
+            "06600301300006",
+            "06600302200006",
+            "06601300900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "oreille{N:001}"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-23 09:07:12",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἔχων ὦτα ἀκουέτω",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "8.24",
+              "ILLReferences": [
+                "04001101500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he who has ears, let him hear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200104400024",
+            "04200402100028",
+            "04401102200014",
+            "04402802700048",
+            "05900500400046",
+            "06000301200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "écouter, entendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-23 09:12:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension figurative du sens de {L:οὖς<SDBG:οὖς:000000>}[a] \"ouïe\", {D:8.24}) l'activité d'écouter"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Σήμερον πεπλήρωται ἡ γραφὴ αὕτη ἐν τοῖς ὠσὶν ὑμῶν",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "24.54",
+              "ILLReferences": [
+                "04200402100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘today this scripture is fulfilled in your hearing’ or ‘... as you hear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.54",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰς τὸ οὖς",
+            "πρὸς τὸ οὖς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028005",
+              "Domain": "Not Able To Be Known, Secret",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002700030",
+            "04201200300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en secret",
+                "en privé",
+                "confidentiellement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une phrase telle que \"tout ce que vous entendez en secret\" peut être interprétée comme \"tout ce que vous entendez lorsque personne d'autre n'écoute\".|Pour un autre traitement de la phrase πρὸς τὸ οὖς λαλέω, voir {D:33.91}.<br>",
+              "LastEdited": "2021-11-11 13:27:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locutions, littéralement : dans l'oreille et à l'oreille) relatif à ce qui n'est connu que de ceux qui entendent un certain message en particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃ εἰς τὸ οὖς ἀκούετε κηρύξατε ἐπὶ τῶν δωμάτων",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "28.73",
+              "ILLReferences": [
+                "04001002700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whatever you hear in secret, proclaim publicly’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὃ πρὸς τὸ οὖς ἐλαλήσατε ἐν τοῖς ταμείοις κηρυχθήσεται ἐπὶ τῶν δωμάτων",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "28.73",
+              "ILLReferences": [
+                "04201200300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whatever you say privately in the inner room will be proclaimed publicly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "πρὸς τὸ οὖς λαλέω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201200300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chuchoter",
+                "parler doucement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Pour un autre taitement de la phrase πρὸς τὸ οὖς, voir {D:28.73}.<br>",
+              "LastEdited": "2019-08-23 09:11:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littérallement: parler à l'oreille) parler discrètement et vraisemblablement à un public restreint"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃ πρὸς τὸ οὖς ἐλαλήσατε ἐν τοῖς ταμείοις κηρυχθήσεται ἐπὶ τῶν δωμάτων",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "33.91",
+              "ILLReferences": [
+                "04201200300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whatever you have whispered in the inner room will be shouted from the housetops’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "συνέχω τὰ ὦτα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400705700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réfuser d'entendre, réfuser de prêter attention"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans certaines langues le refus d'entendre peut être exprimé idiomatiquement comme \" ils ont posé leurs mains sur leurs oreilles \" ou \" ils ont fermé leurs oreilles\" ou \" les mots ne sont pas entrés dans leurs oreilles\". ",
+              "LastEdited": "2019-08-23 09:35:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: garder les oreilles fermées) réfuser d'écouter ce qui a été dit "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κράξαντες δὲ φωνῇ μεγάλῃ συνέσχον τὰ ὦτα αὐτῶν",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "24.70",
+              "ILLReferences": [
+                "04400705700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they shouted loudly and refused to listen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τίθεμαι εἰς τὰ ὦτα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200904400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "écouter attentivement à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de cette expression dans {S:04200904400010}, voir {D:29.5}.<br>",
+              "LastEdited": "2021-11-11 13:28:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "un expression, littérallement: mettre dans les oreilles) écouter attentivement à, avec l'implication de ne pas oublier "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Θέσθε ὑμεῖς εἰς τὰ ὦτα ὑμῶν τοὺς λόγους τούτους",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "24.64",
+              "ILLReferences": [
+                "04200904400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen carefully to what I am about to tell you’ (literally ‘... to these words’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τίθεμαι εἰς τὰ ὦτα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029001",
+              "Domain": "Storing of Information",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200904400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garder à l'esprit, bien se souvenir, pour ne pas oublier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de l'expression τίθεμαι εἰς τὰ ὦτα dans {S:04200904400010}, voir {D:24.64}.<br>",
+              "LastEdited": "2021-11-11 13:28:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: placer dans les oreilles) continuer à garder quelque chose à l'esprit"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Θέσθε ὑμεῖς εἰς τὰ ὦτα ὑμῶν τοὺς λόγους τούτους",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "29.5",
+              "ILLReferences": [
+                "04200904400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘bear in mind these words’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τοῖς ὠσὶν βαρέως ἀκούω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001301500020",
+            "04402802700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être lent à comprendre",
+                "être lent d'esprit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-22 09:12:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : les oreilles écoutent avec lourdeur) être lent d'esprit ou lourdaud pour comprendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τοῖς ὠσὶν βαρέως ἤκουσαν",
+              "ILLLemma": "οὖς",
+              "ILLEntryCode": "32.46",
+              "ILLReferences": [
+                "04402802700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and they were slow to understand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003680001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003680001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐνωτίζομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὠτάριον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὠτίον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οὖς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

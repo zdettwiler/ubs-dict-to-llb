@@ -1,0 +1,207 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4267"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004167000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προέγνων"
+          ],
+          "Form": "aor.",
+          "Lemma": "προγινώσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402600500002",
+            "04500802900006",
+            "04501100200018",
+            "06000102000002",
+            "06100301700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "savoir à l'avance, savoir de première main, avoir dejà la connaissance de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:προγινώσκω<SDBG:προγινώσκω:000000>} dans {S:06000102000002} comme signifiant \"choisi à l'avance\" (voir {D:30.100}).",
+              "LastEdited": "2022-01-06 10:05:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "connaître préalablement quelque chose en réference à un moment dans le temps, par exemple, savoir sur un événement avant qu'il arrive"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προγινώσκοντές με ἄνωθεν, ἐὰν θέλωσιν μαρτυρεῖν",
+              "ILLLemma": "προγινώσκω",
+              "ILLEntryCode": "28.6",
+              "ILLReferences": [
+                "04402600500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they have already known me beforehand, if they are willing to testify’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "προεγνωσμένου μὲν πρὸ καταβολῆς κόσμου",
+              "ILLLemma": "προγινώσκω",
+              "ILLEntryCode": "28.6",
+              "ILLReferences": [
+                "06000102000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘known already before the world was made’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004167001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500802900006",
+            "04501100200018",
+            "06000102000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir préalablement, sélectionner en avance."
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04500802900006} {L:προγινώσκω<SDBG:προγινώσκω:000000>} peut également être compris comme signifiant \"savoir à l'avance\" ({D:28.6}).",
+              "LastEdited": "2022-01-06 10:05:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "choisir ou sélectionner en avance par rapport à un autre événement\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὓς προέγνω, καὶ προώρισεν συμμόρφους τῆς εἰκόνος τοῦ υἱοῦ αὐτοῦ",
+              "ILLLemma": "προγινώσκω",
+              "ILLEntryCode": "30.100",
+              "ILLReferences": [
+                "04500802900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those whom he had chosen beforehand, he had already decided should become like his Son’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004167001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.100",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004167001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γινώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "προγινώσκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

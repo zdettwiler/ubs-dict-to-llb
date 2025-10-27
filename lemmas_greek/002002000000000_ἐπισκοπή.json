@@ -1,0 +1,302 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1984"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002002000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἐπισκοπή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034006",
+              "Domain": "Visit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201904400050",
+            "06000201200052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venue",
+                "visitation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06000201200052}, il peut s'agir de la venue de Dieu pour régner ou de sa venue pour juger.",
+              "LastEdited": "2021-05-28 17:28:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "la venue d'une puissance divine, soit à profit, soit pour le jugement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνθ᾽ ὧν οὐκ ἔγνως τὸν καιρὸν τῆς ἐπισκοπῆς σου",
+              "ILLLemma": "ἐπισκοπή",
+              "ILLEntryCode": "34.51",
+              "ILLReferences": [
+                "04201904400050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because you did not recognize the time (of God's) coming (to save) you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "δοξάσωσιν τὸν θεὸν ἐν ἡμέρᾳ ἐπισκοπῆς",
+              "ILLLemma": "ἐπισκοπή",
+              "ILLEntryCode": "34.51",
+              "ILLReferences": [
+                "06000201200052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will praise God on the day of his coming’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002002001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400102000040",
+            "05400300100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fonction",
+                "poste",
+                "ministère comme dirigeant d'église"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir la discussion à {D:53.71}. Pour une interprétation plus probable de ἐπισκοπή dans {S:04400102000040}, voir {D:35.40}.",
+              "LastEdited": "2021-05-28 17:28:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "fonction religieuse qui implique à la fois service et direction"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τὴν ἐπισκοπὴν αὐτοῦ λαβέτω ἕτερος",
+              "ILLLemma": "ἐπισκοπή",
+              "ILLEntryCode": "53.69",
+              "ILLReferences": [
+                "04400102000040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let someone else take his office’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Εἴ τις ἐπισκοπῆς ὀρέγεται, καλοῦ ἔργου ἐπιθυμεῖ",
+              "ILLLemma": "ἐπισκοπή",
+              "ILLEntryCode": "53.69",
+              "ILLReferences": [
+                "05400300100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if a man is eager to fulfill a ministry as a church leader, he desires an excellent work’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002002001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035004",
+              "Domain": "Prendre soin de, s'occuper de",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400102000040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "poste de responsabilité",
+                "poste de surveillant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans certains contextes, ἐπισκοπή ait été considéré traditionnellement comme une position d'autorité, en réalité, l'accent est mis sur la responsabilité de prendre soin des autres, et dans le contexte de {S:04400102000040}, la mention fait clairement référence à la responsabilité de prendre soin de l'église (voir {D:53.69}).",
+              "LastEdited": "2021-05-28 17:29:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἐπισκοπέω<SDBG:ἐπισκοπέω:000000>}[a] \"prendre soin de\", {D:35.39}) le poste de celui qui est en charge de veiller sur quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τὴν ἐπισκοπὴν αὐτοῦ λαβέτω ἕτερος",
+              "ILLLemma": "ἐπισκοπή",
+              "ILLEntryCode": "35.40",
+              "ILLReferences": [
+                "04400102000040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘may someone else take his position of responsibility for the care of (the church)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002002001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002002001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "look-out place"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "瞭望的地方"
+            }
+          ],
+          "Word": "σκοπή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκοπέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπισκοπή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

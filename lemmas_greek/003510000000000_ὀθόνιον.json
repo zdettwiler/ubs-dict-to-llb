@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3608"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003510000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὀθόνιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006017",
+              "Domain": "Cloth, Leather, and Objects Made of Such Materials",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202401200026",
+            "04301904000020",
+            "04302000500012",
+            "04302000600032",
+            "04302000700026"
+          ],
+          "LEXLinks": [
+            "realia:1.5.3.7"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tissu en lin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le NT, ὀθόνιον n'apparaît qu'en référence à des bandes de tissu utilisées pour préparer un cadavre à l'enterrement.",
+              "LastEdited": "2021-10-04 17:37:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "morceau de tissu en lin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδησαν αὐτὸ ὀθονίοις μετὰ τῶν ἀρωμάτων",
+              "ILLLemma": "ὀθόνιον",
+              "ILLEntryCode": "6.154",
+              "ILLReferences": [
+                "04301904000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they bound it in linen cloths with the spices’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003510001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.154",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003510001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀθόνη"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀθόνιον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

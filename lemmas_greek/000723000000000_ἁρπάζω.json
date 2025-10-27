@@ -1,0 +1,378 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0726"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000723000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἡρπάγην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἁρπάζω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἁρπαγείς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἁρπάζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018001",
+              "Domain": "Grasp, Hold",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001301900028",
+            "04300601500016",
+            "04400803900018",
+            "04402301000036",
+            "04701200200044",
+            "04701200400004",
+            "05200401700020",
+            "06500102300012",
+            "06601200500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "saisir",
+                "s'emparer",
+                "enlever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04001301900028}, le contexte dans son ensemble est figuratif, mais une interprétation plus ou moins littérale de \"arrache\" ou \"saisit\" est probablement satisfaisante.",
+              "LastEdited": "2021-03-26 09:29:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre ou se saisir de force, dans l'intention d'enlever et/ou d'avoir la maîtrise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔρχεται ὁ πονηρὸς καὶ ἁρπάζει τὸ ἐσπαρμένον ἐν τῇ καρδίᾳ αὐτοῦ",
+              "ILLLemma": "ἁρπάζω",
+              "ILLEntryCode": "18.4",
+              "ILLReferences": [
+                "04001301900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Evil One comes and snatches away the seed that was sown in his heart’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐκέλευσεν τὸ στράτευμα καταβὰν ἁρπάσαι αὐτὸν ἐκ μέσου αὐτῶν",
+              "ILLLemma": "ἁρπάζω",
+              "ILLEntryCode": "18.4",
+              "ILLReferences": [
+                "04402301000036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he ordered soldiers to go down (into the group) and snatch him away from them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000723001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039010",
+              "Domain": "Attaque",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101200034",
+            "04301001200052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'attaquer à",
+                "s'emparer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible qu'en {S:04001101200034} ἁρπάζω doive être compris dans le sens d'\" attaque \" : βιασταὶ ἁρπάζουσιν αὐτήν \" des hommes violents l'attaquent \".",
+              "LastEdited": "2021-03-26 09:30:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'attaquer à, impliquant le fait de s'emparer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ λύκος ἁρπάζει αὐτὰ καὶ σκορπίζει",
+              "ILLLemma": "ἁρπάζω",
+              "ILLEntryCode": "39.49",
+              "ILLReferences": [
+                "04301001200052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so the wolf attacks (the sheep) and scatters them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000723001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057021",
+              "Domain": "Voler, Dérober",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001202900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dérober",
+                "enlever",
+                "piller",
+                "s'emparer de force"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-26 08:11:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "enlever de force quelque chose à quelqu'un, impliquant souvent une attaque surprise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πῶς δύναταί τις εἰσελθεῖν εἰς τὴν οἰκίαν τοῦ ἰσχυροῦ καὶ τὰ σκεύη αὐτοῦ ἁρπάσαι",
+              "ILLLemma": "ἁρπάζω",
+              "ILLEntryCode": "57.235",
+              "ILLReferences": [
+                "04001202900030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one can break into a strong man's house and carry off his belongings’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000723001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.235",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037001",
+              "Domain": "Contrôler, Restreindre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301002800030",
+            "04301002900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prendre le contrôle",
+                "saisir",
+                "s'emparer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Même si dans {S:04301002800030} ἁρπάζω semblent se placer dans un contexte littéral au vu de l'expression ἐκ τῆς χειρός μου \" de ma main \", il n'empêche que ἁρπάζω a certainement un sens figuré, de même que χείρ \" main \".",
+              "LastEdited": "2021-06-28 12:22:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre le contrôle par la force"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐχ ἁρπάσει τις αὐτὰ ἐκ τῆς χειρός μου",
+              "ILLLemma": "ἁρπάζω",
+              "ILLEntryCode": "37.28",
+              "ILLReferences": [
+                "04301002800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one will seize them from my hand, meaning no one will be able to take them away from my control’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000723001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000723001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁρπαγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἁρπαγμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἅρπαξ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαρπάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συναρπάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἁρπάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

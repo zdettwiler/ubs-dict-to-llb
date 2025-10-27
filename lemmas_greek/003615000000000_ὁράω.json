@@ -1,0 +1,1689 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3708"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003615000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἑώρων"
+          ],
+          "Form": "impf.3pl.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὄψομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἶδα",
+            "εἶδον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἰδών"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἴδετε"
+          ],
+          "Form": "impv.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἑώρακα",
+            "ἑόρακα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὤφθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὀφθείς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὀφθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ὁράω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500800020",
+            "04001700300006",
+            "04002403000042",
+            "04002606400024",
+            "04002800700044",
+            "04002801000040",
+            "04100802400020",
+            "04100900400004",
+            "04101302600006",
+            "04101406200016",
+            "04101600700036",
+            "04200101100002",
+            "04200102200022",
+            "04200903100004",
+            "04200903600044",
+            "04201302800022",
+            "04201602300024",
+            "04202102700006",
+            "04202204300002",
+            "04202304900034",
+            "04202402300024",
+            "04202403400016",
+            "04300101800006",
+            "04300103400004",
+            "04300103900010",
+            "04300105000036",
+            "04300105100016",
+            "04300301100022",
+            "04300303200004",
+            "04300404500024",
+            "04300503700036",
+            "04300603600012",
+            "04300604600010",
+            "04300604600030",
+            "04300803800006",
+            "04300805700026",
+            "04300903700012",
+            "04301104000022",
+            "04301502400036",
+            "04301601600020",
+            "04301601700048",
+            "04301601900054",
+            "04301602200020",
+            "04301903500006",
+            "04301903700012",
+            "04302001800018",
+            "04302002500014",
+            "04302002900012",
+            "04400200300004",
+            "04400201700064",
+            "04400700200026",
+            "04400702600010",
+            "04400703000010",
+            "04400703500050",
+            "04400704400048",
+            "04400901700048",
+            "04401303100004",
+            "04401600900016",
+            "04402002500016",
+            "04402201500018",
+            "04402601600024",
+            "04402601600050",
+            "04600900100024",
+            "04601500500006",
+            "04601500600004",
+            "04601500700004",
+            "04601500800014",
+            "05100200100034",
+            "05100201800024",
+            "05400301600032",
+            "05800200800042",
+            "05801102700028",
+            "06000100800018",
+            "06200100100016",
+            "06200100200012",
+            "06200100300004",
+            "06200300200038",
+            "06200300600024",
+            "06200402000046",
+            "06200402000056",
+            "06400101100036",
+            "06600100700014",
+            "06601101900024",
+            "06601200100008",
+            "06601200300004",
+            "06602200400004",
+            "04000200200018",
+            "04000200900024",
+            "04000201000002",
+            "04000201100012",
+            "04000300700002",
+            "04000301600034",
+            "04000401800016",
+            "04000402100008",
+            "04000500100002",
+            "04000501600020",
+            "04000801400018",
+            "04000801800002",
+            "04000803400024",
+            "04000900200020",
+            "04000900800002",
+            "04000900900012",
+            "04000901100004",
+            "04000902200012",
+            "04000902300022",
+            "04000903600002",
+            "04001100800008",
+            "04001100900008",
+            "04001200200008",
+            "04001203800030",
+            "04001301400042",
+            "04001301500038",
+            "04001301700022",
+            "04001301700032",
+            "04001401400006",
+            "04001402600008",
+            "04001602800034",
+            "04001700800014",
+            "04001803100002",
+            "04002000300012",
+            "04002101500002",
+            "04002101900004",
+            "04002102000004",
+            "04002103200046",
+            "04002103800008",
+            "04002201100016",
+            "04002303900014",
+            "04002401500006",
+            "04002403300010",
+            "04002503700020",
+            "04002503800008",
+            "04002503900008",
+            "04002504400018",
+            "04002600800002",
+            "04002607100012",
+            "04002702400002",
+            "04002704900012",
+            "04002800600018",
+            "04002801700004",
+            "04100101000014",
+            "04100101600016",
+            "04100101900008",
+            "04100200500004",
+            "04100201200044",
+            "04100201400006",
+            "04100201600012",
+            "04100401200012",
+            "04100500600004",
+            "04100501600010",
+            "04100502200018",
+            "04100503200006",
+            "04100603300004",
+            "04100603400006",
+            "04100604800004",
+            "04100604900006",
+            "04100605000008",
+            "04100700200004",
+            "04100803300010",
+            "04100900100040",
+            "04100900800012",
+            "04100900900024",
+            "04100901400012",
+            "04100901500012",
+            "04100902000014",
+            "04100902500002",
+            "04100903800012",
+            "04101001400002",
+            "04101101300004",
+            "04101102000008",
+            "04101201500032",
+            "04101202800018",
+            "04101203400008",
+            "04101302900010",
+            "04101406700004",
+            "04101406900008",
+            "04101503200024",
+            "04101503900002",
+            "04101600500012",
+            "04200101200008",
+            "04200201500044",
+            "04200201700002",
+            "04200202000030",
+            "04200202600032",
+            "04200203000004",
+            "04200204800004",
+            "04200500200004",
+            "04200500800002",
+            "04200501200032",
+            "04200502000004",
+            "04200502600028",
+            "04200701300004",
+            "04200702200018",
+            "04200702500008",
+            "04200702600008",
+            "04200703900002",
+            "04200802800002",
+            "04200803400002",
+            "04200803600010",
+            "04200804700002",
+            "04200900900034",
+            "04200903200026",
+            "04200904900012",
+            "04201002400020",
+            "04201002400032",
+            "04201003100024",
+            "04201003200022",
+            "04201003300018",
+            "04201103800008",
+            "04201205400014",
+            "04201301200002",
+            "04201303500024",
+            "04201401800034",
+            "04201502000026",
+            "04201701400004",
+            "04201701500010",
+            "04201801500020",
+            "04201802400002",
+            "04201804300028",
+            "04201900300006",
+            "04201900400020",
+            "04201900700004",
+            "04201903700054",
+            "04201904100008",
+            "04202001400002",
+            "04202100100006",
+            "04202100200002",
+            "04202102000006",
+            "04202102900010",
+            "04202103100010",
+            "04202204900002",
+            "04202205600002",
+            "04202205800010",
+            "04202300800008",
+            "04202300800030",
+            "04202300800052",
+            "04202304700002",
+            "04202402400042",
+            "04202403900002",
+            "04202403900032",
+            "04300103300036",
+            "04300103900018",
+            "04300104700002",
+            "04300104800042",
+            "04300105000020",
+            "04300402900004",
+            "04300404800024",
+            "04300500600004",
+            "04300601400008",
+            "04300602200020",
+            "04300602400006",
+            "04300602600030",
+            "04300603000020",
+            "04300900100006",
+            "04301103100028",
+            "04301103200018",
+            "04301103300008",
+            "04301103400022",
+            "04301200900048",
+            "04301204000024",
+            "04301204100010",
+            "04301802600036",
+            "04301900600006",
+            "04301902600006",
+            "04301903300014",
+            "04302000800030",
+            "04302002000030",
+            "04302002500032",
+            "04302002700022",
+            "04302002900024",
+            "04302102100006",
+            "04400300300004",
+            "04400300900004",
+            "04400301200002",
+            "04400402000012",
+            "04400601500022",
+            "04400702400004",
+            "04400703100008",
+            "04400703400002",
+            "04400703400004",
+            "04400705500020",
+            "04400801800002",
+            "04400803900028",
+            "04400901200004",
+            "04400902700032",
+            "04400903500004",
+            "04400904000054",
+            "04401000300002",
+            "04401001700028",
+            "04401100500016",
+            "04401100600012",
+            "04401101300010",
+            "04401200300002",
+            "04401201600016",
+            "04401301200004",
+            "04401304100002",
+            "04401304500002",
+            "04401400900020",
+            "04401401100008",
+            "04401601000010",
+            "04401602700014",
+            "04402103200024",
+            "04402201400032",
+            "04402201800004",
+            "04402601300012",
+            "04402601600042",
+            "04402800400006",
+            "04402801500038",
+            "04402802700038",
+            "04600200900014",
+            "04600801000008",
+            "04800200700006",
+            "04800201400006",
+            "04800601100002",
+            "05000103000012",
+            "05000202800012",
+            "05000400900018",
+            "05200201700036",
+            "05200300600054",
+            "05200301000016",
+            "05400601600018",
+            "05400601600026",
+            "05800300900018",
+            "05801100500012",
+            "05801101300026",
+            "05801102300022",
+            "05900501100026",
+            "06000100800006",
+            "06200300100002",
+            "06200501600006",
+            "06600100200026",
+            "06600101200024",
+            "06600101700006",
+            "06600101900008",
+            "06600102000014",
+            "06600400100006",
+            "06600500100004",
+            "06600500200004",
+            "06600500600004",
+            "06600501100004",
+            "06600600100004",
+            "06600600200004",
+            "06600600500030",
+            "06600600800004",
+            "06600600900014",
+            "06600601200004",
+            "06600700100006",
+            "06600700200004",
+            "06600700900006",
+            "06600800200004",
+            "06600801300004",
+            "06600900100014",
+            "06600901700006",
+            "06601000100004",
+            "06601000500010",
+            "06601201300006",
+            "06601300100004",
+            "06601300200010",
+            "06601301100004",
+            "06601400100004",
+            "06601400600004",
+            "06601401400004",
+            "06601500100004",
+            "06601500200004",
+            "06601500500008",
+            "06601601300004",
+            "06601700300018",
+            "06601700600004",
+            "06601700600040",
+            "06601700800008",
+            "06601701200012",
+            "06601701500014",
+            "06601701600012",
+            "06601701800010",
+            "06601800100006",
+            "06601901100004",
+            "06601901700004",
+            "06601901900004",
+            "06602000100004",
+            "06602000400004",
+            "06602001100004",
+            "06602001200004",
+            "06602100100004",
+            "06602100200016",
+            "06602102200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "voir",
+                "vue",
+                "vision"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans un certain nombre d'autres contextes, ἀδελφοῖς dans {S:04601500600004} peut être rendu par \" coreligionnaires \" ou simplement \" croyants \".",
+              "LastEdited": "2021-11-09 08:23:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "voir{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔπειτα ὤφθη ἐπάνω πεντακοσίοις ἀδελφοῖς ἐφάπαξ",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "24.1",
+              "ILLReferences": [
+                "04601500600004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then he was seen by more than five hundred of the brothers at the same time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030002",
+              "Domain": "Réfléchir, avec le but implicite de répondre de façon appropriée",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000800400012",
+            "04000903000024",
+            "04001600600012",
+            "04001801000002",
+            "04002400600016",
+            "04100104400008",
+            "04100801500010",
+            "04201201500010",
+            "04401801500028",
+            "05800800500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire attention à, considérer, être attentif à, se concerner sur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que les termes ἐπιβλέπω, ἐπεῖδον (ἐφοράω) et ὁράω suggèrent, en raison de leurs significations centrales, un certain degré de perception visuelle, ce qui est impliqué dans ces contextes spécifiques représente bien plus que la perception visuelle. L'accent est en fait mis sur l'activité et la préoccupation intellectuelles.",
+              "LastEdited": "2021-11-09 08:24:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire attention à quelque chose, avec le souci de se concerner"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁρᾶτε μηδεὶς γινωσκέτω",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "30.45",
+              "ILLReferences": [
+                "04000903000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘see to it that no one knows about this’ or ‘be sure you tell no one’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032002",
+              "Domain": "Venir à comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300803800006",
+            "04400802300016",
+            "05801201400022",
+            "05900202400002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comprendre",
+                "percevoir",
+                "voir",
+                "reconnaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-25 08:19:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "parvenir à comprendre dû au fait de percevoir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "32.11",
+              "ILLReferences": [
+                "05900202400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you can understand then that a person is justified by what he does’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034006",
+              "Domain": "Visit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200802000026",
+            "04301202100036",
+            "04401604000022",
+            "04401902100060",
+            "04402802000016",
+            "04402802600042",
+            "04500101100006",
+            "04601600700016",
+            "04800101900012",
+            "05000102700024",
+            "05200201700036",
+            "05500100400006",
+            "05800902800032",
+            "05801302300024",
+            "06400101400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre visite, aller voir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 09:29:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "aller voir une personne sur la base de l'amitié et avec l'intention d'aider "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μεθ᾽ οὗ ἐὰν τάχιον ἔρχηται ὄψομαι ὑμᾶς",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "34.50",
+              "ILLReferences": [
+                "05801302300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if he comes soon enough, I will have him with me when I visit you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200300600004",
+            "04201702200040",
+            "04300303600030",
+            "04300803800006",
+            "04301400700030",
+            "04301400900032",
+            "04301400900036",
+            "04501502100018",
+            "06200300600024",
+            "04000401600016",
+            "04002705400022",
+            "04200202600022",
+            "04200902700034",
+            "04201702200034",
+            "04300104600034",
+            "04300300300034",
+            "04300805600014",
+            "04400202700028",
+            "04400203100034",
+            "04401102300008",
+            "04401303500022",
+            "04401303600038",
+            "04401303700014",
+            "05801100500012",
+            "06000301000014",
+            "06601800700058"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Faire l'expérience de, subir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 09:22:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension figurative du sens de {L:ὁράω<SDBG:ὁράω:000000>}[a] \"voir\" {D:24.1}) faire l'expérience d'un événement ou état, normallement en expressions négatives indiquant ce qu'on ne connaitra pas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ ἀπειθῶν τῷ υἱῷ οὐκ ὄψεται ζωήν",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "90.79",
+              "ILLReferences": [
+                "04300303600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one who does not obey the Son will not experience life’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Πίστει Ἑνὼχ μετετέθη τοῦ μὴ ἰδεῖν θάνατον",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "90.79",
+              "ILLReferences": [
+                "05801100500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was faith that kept Enoch from experiencing death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.79",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201600006",
+            "04000900400004",
+            "04002605800040",
+            "04002700300004",
+            "04100501400034",
+            "04100603800018",
+            "04101301400006",
+            "04101503600028",
+            "04200803500006",
+            "04200905400002",
+            "04300705200028",
+            "04300805600026",
+            "04401102300008",
+            "04401500600016",
+            "04401601900002",
+            "04402802600042",
+            "04501102200002",
+            "05900501100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "apprendre sur, découvrir que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 09:19:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "acquérir information, avec un focus sur l'événement de perception "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐραύνησον καὶ ἴδε ὅτι ἐκ τῆς Γαλιλαίας προφήτης οὐκ ἐγείρεται",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "27.5",
+              "ILLReferences": [
+                "04300705200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘search and learn that from Galilee no prophet ever arises’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002700400026",
+            "04002702400056",
+            "05200501500002",
+            "06601901000024",
+            "06602200900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire en sorte que la chose arrive",
+                "veiller à ce que la chose se produise"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-25 09:33:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "se charger de veiller à ce qu'une chose se produise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑμεῖς ὄψεσθε",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "13.134",
+              "ILLReferences": [
+                "04002702400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you see to it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.134",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "091003",
+              "Domain": "Prompters of Attention",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002502000036",
+            "04002502200028",
+            "04002502500022",
+            "04002606500030",
+            "04100202400012",
+            "04100303400018",
+            "04101102100016",
+            "04101300100028",
+            "04101302100014",
+            "04101302100022",
+            "04101500400022",
+            "04101503500014",
+            "04101600600034",
+            "04300102900022",
+            "04300103600014",
+            "04300104700026",
+            "04300302600040",
+            "04300501400026",
+            "04300702600004",
+            "04301100300018",
+            "04301103600010",
+            "04301201900024",
+            "04301602900010",
+            "04301802100020",
+            "04301900400020",
+            "04301901400028",
+            "04301902600032",
+            "04301902700010",
+            "04800500200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "regarde",
+                "écoute",
+                "fais attention",
+                "venons en",
+                "alors"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-20 10:07:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "capteur d'attention, qui sert aussi à mettre en valeur la déclaration qui va suivre"
+            }
+          ],
+          "LEXForms": [
+            "ἴδε"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἴδε νῦν ἠκούσατε τὴν βλασφημίαν",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "04002606500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen, you have just now heard the blasphemy’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἰδοὺ ἐξῆλθεν ὁ σπείρων σπεῖραι",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "04100400300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen, there was a man who went out to sow’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "04800500200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen, I, Paul, tell you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "091",
+              "Domain": "Marqueurs de discours",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "91.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "091003",
+              "Domain": "Prompters of Attention",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102000010",
+            "04000102300002",
+            "04000200100028",
+            "04000200900016",
+            "04000201300008",
+            "04000201900010",
+            "04000301600022",
+            "04000301700004",
+            "04000401100014",
+            "04000700400032",
+            "04000800200004",
+            "04000802400004",
+            "04000802900004",
+            "04000803200026",
+            "04000803400004",
+            "04000900200004",
+            "04000900300004",
+            "04000901000018",
+            "04000901800010",
+            "04000902000004",
+            "04000903200008",
+            "04001001600002",
+            "04001100800018",
+            "04001101000012",
+            "04001101900022",
+            "04001200200014",
+            "04001201000004",
+            "04001201800002",
+            "04001204100042",
+            "04001204200052",
+            "04001204600012",
+            "04001204700010",
+            "04001204900022",
+            "04001300300016",
+            "04001502200004",
+            "04001700300004",
+            "04001700500008",
+            "04001700500020",
+            "04001901600004",
+            "04001902700014",
+            "04002001800002",
+            "04002003000004",
+            "04002100500010",
+            "04002200400018",
+            "04002303400006",
+            "04002303800002",
+            "04002402300012",
+            "04002402500002",
+            "04002402600010",
+            "04002402600024",
+            "04002500600012",
+            "04002604500028",
+            "04002604600006",
+            "04002604700010",
+            "04002605100004",
+            "04002705100004",
+            "04002800200004",
+            "04002800700028",
+            "04002800700046",
+            "04002800900004",
+            "04002801100008",
+            "04002802000018",
+            "04100100200016",
+            "04100303200018",
+            "04100400300004",
+            "04101002800012",
+            "04101003300004",
+            "04101404100034",
+            "04101404200006",
+            "04200102000004",
+            "04200103100004",
+            "04200103600004",
+            "04200103800008",
+            "04200104400002",
+            "04200104800018",
+            "04200201000016",
+            "04200202500004",
+            "04200203400024",
+            "04200204800034",
+            "04200501200024",
+            "04200501800004",
+            "04200602300016",
+            "04200701200018",
+            "04200702500020",
+            "04200702700012",
+            "04200703400022",
+            "04200703700004",
+            "04200804100004",
+            "04200903000004",
+            "04200903800004",
+            "04200903900004",
+            "04201000300004",
+            "04201001900002",
+            "04201002500004",
+            "04201103100056",
+            "04201103200042",
+            "04201104100014",
+            "04201301100004",
+            "04201303000004",
+            "04201303200018",
+            "04201303500002",
+            "04201400200004",
+            "04201502900016",
+            "04201702100006",
+            "04201702100014",
+            "04201702300008",
+            "04201702300014",
+            "04201802800010",
+            "04201803100016",
+            "04201900200004",
+            "04201900800016",
+            "04201902000014",
+            "04202201000010",
+            "04202202100004",
+            "04202203100006",
+            "04202203800010",
+            "04202204700008",
+            "04202301400028",
+            "04202301500020",
+            "04202302900004",
+            "04202305000004",
+            "04202400400020",
+            "04202401300004",
+            "04202404900004",
+            "04300403500024",
+            "04301201500010",
+            "04301603200002",
+            "04301900500034",
+            "04400101000022",
+            "04400200700014",
+            "04400500900028",
+            "04400502500014",
+            "04400502800026",
+            "04400705600006",
+            "04400802700010",
+            "04400803600030",
+            "04400901000042",
+            "04400901100044",
+            "04401001700030",
+            "04401001900024",
+            "04401002100016",
+            "04401003000042",
+            "04401101100004",
+            "04401200700004",
+            "04401301100006",
+            "04401302500032",
+            "04401304600058",
+            "04401600100020",
+            "04402002200006",
+            "04402002500006",
+            "04402702400020",
+            "04500903300006",
+            "04601505100002",
+            "04700501700022",
+            "04700600200026",
+            "04700600200034",
+            "04700600900016",
+            "04700701100002",
+            "04701201400002",
+            "05800201300020",
+            "05801000700006",
+            "05801000900006",
+            "05900300400002",
+            "05900300500022",
+            "05900500400002",
+            "05900500700018",
+            "05900500900018",
+            "05900501100002",
+            "06000200600010",
+            "06500101400020",
+            "06600100700002",
+            "06600101800016",
+            "06600201000012",
+            "06600202200002",
+            "06600300800010",
+            "06600300900002",
+            "06600302000002",
+            "06600400100010",
+            "06600400200012",
+            "06600500500020",
+            "06600600200008",
+            "06600600500034",
+            "06600600800008",
+            "06600700900010",
+            "06600901200012",
+            "06601101400012",
+            "06601200300018",
+            "06601400100008",
+            "06601401400008",
+            "06601601500002",
+            "06601901100014",
+            "06602100300018",
+            "06602100500016",
+            "06602200700004",
+            "06602201200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "regarde",
+                "écoute",
+                "fais attention",
+                "venons en",
+                "alors"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-20 10:07:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "capteur d'attention, qui sert aussi à mettre en valeur la déclaration qui va suivre"
+            }
+          ],
+          "LEXForms": [
+            "ἰδού[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἴδε νῦν ἠκούσατε τὴν βλασφημίαν",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "04002606500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen, you have just now heard the blasphemy’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἰδοὺ ἐξῆλθεν ὁ σπείρων σπεῖραι",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "04100400300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen, there was a man who went out to sow’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "04800500200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘listen, I, Paul, tell you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "091",
+              "Domain": "Marqueurs de discours",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "91.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "091002",
+              "Domain": "Markers of Emphasis",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201300700012",
+            "04201301600020",
+            "04601505100002",
+            "04800102000010",
+            "05800800800010",
+            "06600300900036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en effet, certainement, du tout, au moins, en tout cas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 09:18:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur de forte enphase, indicant une validation complète de ce qui est dit "
+            }
+          ],
+          "LEXForms": [
+            "ἰδού[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἣν ἔδησεν ὁ Σατανᾶς ἰδοὺ δέκα καὶ ὀκτὼ ἔτη",
+              "ILLLemma": "ὁράω",
+              "ILLEntryCode": "91.10",
+              "ILLReferences": [
+                "04201301600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whom Satan bound indeed for eighteen years’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003615001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "091",
+              "Domain": "Marqueurs de discours",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "91.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003615001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀόρατος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "αὐτόπτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀφοράω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐνώπιον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐποπτεύω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπόπτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔσοπτρον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐπροσωπέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐφοράω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθοράω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατενώπιον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μυωπάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀπτάνομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀπτασία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὅραμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὅρασις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὁρατός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀφθαλμοδουλία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὄψις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προοράω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσωπολημπτέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσωπολήμπτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσωπολημψία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πρόσωπον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκυθρωπός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνοράω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπεροράω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπωπιάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "φρουρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὁράω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "εἶδον",
+    "ἴδε",
+    "ἰδού"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

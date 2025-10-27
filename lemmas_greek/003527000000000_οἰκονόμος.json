@@ -1,0 +1,280 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3623"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003527000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "οἰκονόμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201204200020",
+            "04201600100026",
+            "04201600300012",
+            "04201600800012",
+            "04800400200012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le manager d'une maison, intendant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire dans certaines langues d'indiquer que le οἰκονόμος[a] était une personne engagée pour exercer une activité particulière, et donc dans {S:04201600100026} de dire 'il y avait un homme riche qui avait engagé un homme chargé de gérer son domaine domestique'.",
+              "LastEdited": "2021-10-04 18:00:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui est en charge de gérer une maison "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἄνθρωπός τις ἦν πλούσιος ὃς εἶχεν οἰκονόμον, ... διασκορπίζων τὰ ὑπάρχοντα αὐτοῦ",
+              "ILLLemma": "οἰκονόμος",
+              "ILLEntryCode": "46.4",
+              "ILLReferences": [
+                "04201600100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a rich man who had a manager of his household ... wasting his masters money’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003527001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037003",
+              "Domain": "Exercise Authority",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600400100018",
+            "04600400200012",
+            "05600100700018",
+            "06000401000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui est en charge de, celui qui est responsable pour, administrateur, manager"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-19 12:40:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui a l'authorité et responsabilité pour quelque chose. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ οἰκονόμους μυστηρίων θεοῦ",
+              "ILLLemma": "οἰκονόμος",
+              "ILLEntryCode": "37.39",
+              "ILLReferences": [
+                "04600400100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and those who are responsible for the mysteries of God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὡς καλοὶ οἰκονόμοι ποικίλης χάριτος θεοῦ",
+              "ILLLemma": "οἰκονόμος",
+              "ILLEntryCode": "37.39",
+              "ILLReferences": [
+                "06000401000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as good managers of God's varied gifts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003527001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "οἰκονόμος τῆς πόλεως"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057020",
+              "Domain": "Keep Records",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501602300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "trésorier de la ville"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-19 12:38:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: administrateur d'une ville) celui qui est en charge des finances d'une ville"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀσπάζεται ὑμᾶς Ἔραστος ὁ οἰκονόμος τῆς πόλεως",
+              "ILLLemma": "οἰκονόμος",
+              "ILLEntryCode": "57.231",
+              "ILLReferences": [
+                "04501602300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Erastus, the city treasurer, sends you his greetings’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003527001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.231",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οἰκέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            }
+          ],
+          "Lemma": "οἰκονόμος"
+        }
+      ],
+      "BaseFormID": "003527001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "οἰκονόμος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1707"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001721000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500200400006{N:001}",
+            "06100202000038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'intriquer",
+                "s'emmêler",
+                "s'embarrasser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-06-27 13:13:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré d'ἐμπλέκομαι \"s'emmêler\", qui n'apparaît pas dans le NT) s'impliquer dans une certaine activité au point de rencontrer de sévères restrictions sur ce qu'on peut faire."
+            }
+          ],
+          "LEXForms": [
+            "ἐμπλέκομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς στρατευόμενος ἐμπλέκεται ταῖς τοῦ βίου πραγματείαις",
+              "ILLLemma": "ἐμπλέκω",
+              "ILLEntryCode": "90.81",
+              "ILLReferences": [
+                "05500200400006{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one who is a soldier becomes involved in the affairs of civilian life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001721001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001721001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πλέκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμπλέκω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐμπλέκομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0155"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000155000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "αἴτημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033012",
+              "Domain": "Ask For, Request",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202302400012",
+            "05000400600028",
+            "06200501500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "requête",
+                "demande",
+                "ce qui est demandé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-17 11:09:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:αἰτέω<SDBG:αἰτέω:000000>} \"demander\", {D:33.163}) ce qui est demandé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πιλᾶτος ἐπέκρινεν γενέσθαι τὸ αἴτημα αὐτῶν",
+              "ILLLemma": "αἴτημα",
+              "ILLEntryCode": "33.164",
+              "ILLReferences": [
+                "04202302400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Pilate passed the sentence that they were asking for’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000155001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.164",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000155001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἰτέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "αἴτημα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

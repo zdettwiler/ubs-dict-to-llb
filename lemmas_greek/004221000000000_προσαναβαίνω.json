@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4320"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004221000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προσανάβηθι"
+          ],
+          "Form": "aor.impv.",
+          "Lemma": "προσαναβαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015010",
+              "Domain": "Come/Go Up, Ascend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201401000038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "monter vers, arriver à, aller vers le haut"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire dans certaines langues de traduire cette expression dans {S:04201401000038} par \"monter dans un lieu plus élevé\" ou \" accéder à un meilleur siège \" ou \" accéder à une place plus importante \".",
+              "LastEdited": "2022-01-13 16:54:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "monter vers une position (avec la possible implication de position plus élevée) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Φίλε, προσανάβηθι ἀνώτερον",
+              "ILLLemma": "προσαναβαίνω",
+              "ILLEntryCode": "15.106",
+              "ILLReferences": [
+                "04201401000038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘friend, come up higher’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004221001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004221001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "προσαναβαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

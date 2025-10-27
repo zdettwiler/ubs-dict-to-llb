@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0454"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000455000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἄνοια",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500300900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manque d'intelligence",
+                "absence de savoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἄνοια ne signifie pas dans {S:05500300900016} que les gens sont incapables de comprendre, mais qu'ils ne veulent manifestement pas comprendre.",
+              "LastEdited": "2021-06-23 12:51:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "état dans lequel on est dépourvu d'intelligence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ γὰρ ἄνοια αὐτῶν ἔκδηλος ἔσται πᾶσιν",
+              "ILLLemma": "ἄνοια",
+              "ILLEntryCode": "32.51",
+              "ILLReferences": [
+                "05500300900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their lack of understanding will be evident to everyone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000455001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088024",
+              "Domain": "Anger, Be Indignant With",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200601100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fureur extrême",
+                "immense rage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-15 08:08:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "état de colère extrême au point de susciter une impossibilité à se servir de sa tête"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτοὶ δὲ ἐπλήσθησαν ἀνοίας",
+              "ILLLemma": "ἄνοια",
+              "ILLEntryCode": "88.183",
+              "ILLReferences": [
+                "04200601100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they were extremely furious’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000455001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.183",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νοέω"
+            }
+          ],
+          "Lemma": "ἄνοια"
+        }
+      ],
+      "BaseFormID": "000455001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄνοια",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

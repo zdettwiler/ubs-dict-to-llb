@@ -1,0 +1,969 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0165"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000164000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῶνος"
+          ],
+          "Form": "",
+          "Lemma": "αἰών",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001203200058",
+            "04001302200034",
+            "04001303900028",
+            "04001304000030",
+            "04001304900014",
+            "04002400300062",
+            "04002802000042",
+            "04101003000052",
+            "04201803000026",
+            "04202003500010",
+            "04600102000016",
+            "04600200600022",
+            "04600200600034",
+            "04600200700030",
+            "04600200800012",
+            "04601001100032",
+            "04700400400012",
+            "04800100400026",
+            "04900102100036",
+            "04900200700010",
+            "04900301100008",
+            "05400101700010",
+            "05500401000016",
+            "05600201200040",
+            "05800100800024",
+            "05800600500018",
+            "05800902600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "âge, ère"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de terme spécifique pour l'\"âge\" ou l'\"époque\". L'approximation la plus proche dans le contexte de {S:04001203200058} peut être \"pas dans ces nombreuses années et pas dans les nombreuses années qui suivront\".|Dans {S:05400101700010} (τῷ δὲ βασιλεῖ τῶν αἰώνων littéralement \"au roi des âges\"), l'expression au génitif τῶν αἰώνων est mieux comprise comme un résumé d'une durée illimitée et, par conséquent, on peut la traduire plus précisément par \"le roi éternel\". Comparer avec {D:67.95}.",
+              "LastEdited": "2020-11-20 08:57:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "unité de temps comme étape ou période donnée de l'histoire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἀφεθήσεται αὐτῷ οὔτε ἐν τούτῳ τῷ αἰῶνι οὔτε ἐν τῷ μέλλοντι",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.143",
+              "ILLReferences": [
+                "04001203200058"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will not be forgiven, not in this age, neither in the following’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.143",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001001",
+              "Domain": "Universe, Creation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800100200038",
+            "05801100300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "univers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05800100200038}, il peut être essentiel dans un certain nombre de langues de traduire \"il est celui par qui Dieu a tout créé\", bien que dans certains cas, une façon plus idiomatique et satisfaisante de rendre le sens impliquerait une expression telle que \"... a créé à la fois la terre et le ciel\" ou \"... les cieux et la terre\". ",
+              "LastEdited": "2020-11-20 11:14:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'univers, peut-être avec l'acception associée de \"éon\" ou \"époque\" dans le sens où l'univers serait de nature transitoire (mais ceci est constestable dans le cadre de {S:05800100200038} et {S:05801100300010})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δι᾽ οὗ καὶ ἐποίησεν τοὺς αἰῶνας",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "1.2",
+              "ILLReferences": [
+                "05800100200038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘through whom (God) made the universe’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041003",
+              "Domain": "Particular Patterns of Behavior",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100401900010",
+            "04501200200010",
+            "04600102000016",
+            "04600301800026",
+            "04700400400012",
+            "05400601700012",
+            "05500401000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordre de ce monde",
+                "normes de ce monde",
+                "monde"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "αἰών dans {S:04600301800026} peut également être rendu comme \"par la façon dont les gens de ce monde pensent\" ou \"par les choses que les gens de ce monde pensent être justes\". Dans {S:04100401900010}, l'expression αἱ μέριμναι τοῦ αἰῶνος peut être rendue par \"les soins que les gens de ce monde ont\" ou \"la façon dont les gens de ce monde s'inquiètent des choses\". ",
+              "LastEdited": "2020-11-20 15:22:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "un régime de pratiques et de normes liées à une société civile (à savoir, sans aucune allusion aux attentes ou exigences de Dieu)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴ τις δοκεῖ σοφὸς εἶναι ἐν ὑμῖν ἐν τῷ αἰῶνι τούτῳ, μωρὸς γενέσθω",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "41.38",
+              "ILLReferences": [
+                "04600301800026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone among you thinks that he is a wise man by this worlds standards, he should become a fool’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀπ᾽ αἰῶνος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200107000016",
+            "04400302100038",
+            "04401501800006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "il y a longtemps, il y a si longtemps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines personnes ont conclu que ἀπ᾽ αἰῶνος doit être compris dans le sens de \"depuis un âge plus tôt\", mais rien ne semble justifier la lecture d'une implication dispensationnelle dans cette expression idiomatique.",
+              "LastEdited": "2020-11-20 15:26:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : d'une époque) un moment dans le temps qui en précède un autre, avec un très long entre-deux (plus emphatique que {L:πάλαι<SDBG:πάλαι:000000>}[a], {L:ἔκπαλαι<SDBG:ἔκπαλαι:000000>}[a], {D:67.24})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐλάλησεν διὰ στόματος τῶν ἁγίων ἀπ᾽ αἰῶνος προφητῶν αὐτοῦ",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.25",
+              "ILLReferences": [
+                "04200107000016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘long ago (God) spoke by means of his holy prophets’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐκ τοῦ αἰῶνος",
+            "ἀπὸ τῶν αἰώνων",
+            "πρὸ παντὸς τοῦ αἰῶνος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300903200006",
+            "04900300900026",
+            "05100102600014",
+            "06500102500038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de tout temps",
+                "au long des âges",
+                "depuis le commencement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:10:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "une période de temps extrêmement longue allant d'un commencement supposé jusqu'au temps présent"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκ τοῦ αἰῶνος οὐκ ἠκούσθη ὅτι ἠνέῳξέν τις ὀφθαλμοὺς τυφλοῦ γεγεννημένου",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.133",
+              "ILLReferences": [
+                "04300903200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘from the beginning of time it has never been heard that someone opened the eyes of a man born blind’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὸ μυστήριον τὸ ἀποκεκρυμμένον ἀπὸ τῶν αἰώνων καὶ ἀπὸ τῶν γενεῶν",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.133",
+              "ILLReferences": [
+                "05100102600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the secret which he hid since all ages past from mankind’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "θεῷ ... ἐξουσία πρὸ παντὸς τοῦ αἰῶνος",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.133",
+              "ILLReferences": [
+                "06500102500038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to God ... be the authority since all ages past’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.133",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰς αἰῶνα",
+            "εἰς τὸν αἰῶνα",
+            "εἰς τοὺς αἰῶνας",
+            "εἰς ἡμέραν αἰῶνος",
+            "εἰς παντὰς τοὺς αἰῶνας",
+            "εἰς τὸν αἰῶνα τοῦ αἰῶνος",
+            "εἰς τὸν αἰῶνα τῶν αἰώνων",
+            "εἰς τοὺς αἰῶνας τῶν αἰώνων"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002101900060",
+            "04100302900030",
+            "04101101400016",
+            "04200103300018",
+            "04200105500030",
+            "04300401400034",
+            "04300605100044",
+            "04300605800048",
+            "04300803500022",
+            "04300803500034",
+            "04300805100034",
+            "04300805200062",
+            "04301002800024",
+            "04301102600028",
+            "04301203400034",
+            "04301300800024",
+            "04301401600030",
+            "04500102500048",
+            "04500900500040",
+            "04501103600034",
+            "04501602700024",
+            "04600801300028",
+            "04700900900026",
+            "04701103100028",
+            "04800100500012",
+            "04800100500016",
+            "04900302100032",
+            "04900302100036",
+            "05000402000022",
+            "05000402000026",
+            "05400101700030",
+            "05400101700034",
+            "05500401800044",
+            "05500401800048",
+            "05800100800028",
+            "05800500600020",
+            "05800602000030",
+            "05800701700016",
+            "05800702100038",
+            "05800702400018",
+            "05800702800042",
+            "05801302100054",
+            "05801302100058",
+            "06000102500016",
+            "06000401100070",
+            "06000401100074",
+            "06000501100012",
+            "06100301800044",
+            "06200201700038",
+            "06300100200028",
+            "06500101300032",
+            "06500102500052",
+            "06600100600038",
+            "06600100600042",
+            "06600101800026",
+            "06600101800030",
+            "06600400900040",
+            "06600400900044",
+            "06600401000036",
+            "06600401000040",
+            "06600501300096",
+            "06600501300100",
+            "06600701200056",
+            "06600701200060",
+            "06601000600016",
+            "06601000600020",
+            "06601101500060",
+            "06601101500064",
+            "06601401100016",
+            "06601401100018",
+            "06601500700046",
+            "06601500700050",
+            "06601900300024",
+            "06601900300028",
+            "06602001000058",
+            "06602001000062",
+            "06602200500052",
+            "06602200500056"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "toujours",
+                "à jamais",
+                "perpétuellement",
+                "éternellement",
+                "(avec nég.) jamais"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir aussi {S:04200103300018}; {S:06100301800044}; {S:06500102500052}; {S:05800100800028}. Les expressions les plus élaborées employant αἰών ont un sens un peu plus emphatique et se retrouvent surtout dans le style solennel des doxologies.",
+              "LastEdited": "2020-11-20 15:29:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "durée de temps illimitée, avec une attention particulière sur l'avenir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ Χριστὸς μένει εἰς τὸν αἰῶνα",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.95",
+              "ILLReferences": [
+                "04301203400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Messiah will remain forever’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "αὐτῷ ἡ δόξα ... εἰς πάσας τὰς γενεὰς τοῦ αἰῶνος τῶν αἰώνων",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.95",
+              "ILLReferences": [
+                "04900302100032",
+                "04900302100036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to him be the glory ... for all ages forever and ever’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ᾧ ἐστιν ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.95",
+              "ILLReferences": [
+                "06000401100070",
+                "06000401100074"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to him belong the glory and the power forever and ever’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰς αἰῶνα τετήρηται",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.95",
+              "ILLReferences": [
+                "06500101300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘has been reserved forever’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "αἰὼν τοῦ κόσμου τούτου"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "012002",
+              "Domain": "Supernatural Powers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900200200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puissance",
+                "autorité, seigneurie",
+                "chef",
+                "force mauvaise"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains chercheurs ont cru qu'il était possible de reconstituer au moins en partie la hiérarchie représentée par ces diverses forces et pouvoirs surnaturels, sur la base du système néoplatonicien de neuf pouvoirs de ce type disposés en trois ordres de trois chacun. La terminologie et l'usage du NT ne se prêtent cependant pas à une telle classification, et il est difficile, voire impossible, de déterminer quelles sont les différences significatives entre ces forces et pouvoirs surnaturels. |Pour la plupart, les traducteurs se sont efforcés de rendre les différents termes de manière quelque peu différente, par exemple, ἐξουσία comme \"autorité\", δύναμις comme \"pouvoir\", κυριότης comme \"dirigeant\" et des expressions telles que τὰ πνευματικὰ τῆς πονηρίας ἐν τοῖς ἐπουρανίοις comme \"forces spirituelles maléfiques dans le monde céleste\". Dans un certain nombre de langues, cependant, il n'y a tout simplement pas assez de termes pour désigner les différents types de pouvoirs, d'autorités et de forces qui pourraient être utilisés pour parler de ces pouvoirs impersonnels surnaturels. En conséquence, certains traducteurs ont simplement utilisé une expression telle que \"toutes sortes de pouvoirs surnaturels\". Lorsqu'il est possible d'établir certaines distinctions lexicales entre des termes et des phrases, cela doit bien sûr être fait, mais dans un certain nombre de contextes, cela peut être impossible et, par conséquent, une explication dans une note marginale peut être nécessaire si le lecteur veut comprendre de manière satisfaisante l'intention des passages en question.",
+              "LastEdited": "2020-11-20 15:40:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "désignation pour des forces et des puissances surnaturelles : une puissance surnaturelle qui joue un rôle particulier dans la conduite de la destinée et les activités des êtres humains"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν αἷς ποτε περιεπατήσατε κατὰ τὸν αἰῶνα τοῦ κόσμου τούτου, κατὰ τὸν ἄρχοντα τῆς ἐξουσίας τοῦ ἀέρος, τοῦ πνεύματος τοῦ νῦν ἐνεργοῦντος ἐν τοῖς υἱοῖς τῆς ἀπειθείας",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "12.44",
+              "ILLReferences": [
+                "04900200200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at that time you lived according to the supernatural forces of this world, according to the ruler of the supernatural powers in space, the spiritual power who now controls the people disobeying God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "012",
+              "Domain": "Êtres et pouvoirs surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "12.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ὁ θεὸς τοῦ αἰῶνος τούτου"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "012001",
+              "Domain": "Êtres surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700400400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le dieu de ce monde",
+                "le Diable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression \"le dieu de ce monde\" peut être comprise dans deux sens : (1) le dieu qui règne sur ce monde ou (2) le dieu en qui les gens de ce monde ont confiance ou qu'ils adorent. Bien que de nombreuses personnes aient traditionnellement interprété \"le dieu de ce monde\" comme celui qui règne sur ce monde, c'est la deuxième signification qui correspond probablement le mieux au contexte de {S:04700400400012}.",
+              "LastEdited": "2020-11-20 15:42:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "(désignation pour le Diable, littéralement : le dieu de ce monde) celui qui a pouvoir et autorité sur ce monde (ou cette période) et qui est reconnu comme tel par les gens de ce monde"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ θεὸς τοῦ αἰῶνος τούτου ἐτύφλωσεν τὰ νοήματα τῶν ἀπίστων",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "12.24",
+              "ILLReferences": [
+                "04700400400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the god of this world has blinded the minds of the unbelievers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "012",
+              "Domain": "Êtres et pouvoirs surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "12.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "υἱοὶ τοῦ αἰῶνος τούτου"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201600800032",
+            "04202003400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gens non-religieux",
+                "gens de ce monde",
+                "gens de ce siècle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains cas, \"les gens de ce monde\" peut être traduit par \"les gens qui vivent comme la plupart des gens dans le monde\" ou \"les gens qui ne se préoccupent que de ce que les gens disent\". Parfois, l'identification au monde s'exprime en contraste avec l'attitude des gens à l'égard de Dieu, par exemple, \"les gens qui n'ont pas besoin de Dieu\".",
+              "LastEdited": "2020-11-20 15:44:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : enfants de ce siècle) personnes qui s'en tiennent au système de valeur de ce monde"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ υἱοὶ τοῦ αἰῶνος τούτου φρονιμώτεροι ὑπὲρ τοὺς υἱοὺς τοῦ φωτὸς εἰς τὴν γενεὰν τὴν ἑαυτῶν εἰσιν",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "11.16",
+              "ILLReferences": [
+                "04201600800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the people of this world are much more shrewd in handling their affairs than the people who serve God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Οἱ υἱοὶ τοῦ αἰῶνος τούτου γαμοῦσιν καὶ γαμίσκονται",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "11.16",
+              "ILLReferences": [
+                "04202003400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘people of this age marry and are given in marriage’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐχθὲς καὶ σήμερον καὶ εἰς τοὺς αἰῶνας"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801300800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "toujours",
+                "éternellement",
+                "passé, présent et à venir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:10:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littérallement: hier, aujourd'hui et pour toujours) une prolongation illimitée de temps, depuis le passé jusque dans l'avenir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰησοῦς Χριστὸς ἐχθὲς καὶ σήμερον ὁ αὐτὸς καὶ εἰς τοὺς αἰῶνας",
+              "ILLLemma": "αἰών",
+              "ILLEntryCode": "67.87",
+              "ILLReferences": [
+                "05801300800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus Christ is eternally the same’ or ‘Jesus Christ is the same in the past, in the present, and in the future’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000164001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.87",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000164001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἰώνιος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἰών",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

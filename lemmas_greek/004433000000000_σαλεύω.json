@@ -1,0 +1,284 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4531"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004433000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04001100700042",
+            "04002402900064",
+            "04101302500032",
+            "04200603800016",
+            "04200604800056",
+            "04200702400044",
+            "04202102600032",
+            "04400403100008",
+            "04401602600014",
+            "05801202600012",
+            "05801202700016",
+            "05801202700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "secouer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il existe des termes très différents pour désigner les secousses, selon la vigueur du mouvement et/ou les objets qui sont secoués. Par conséquent, il faut faire preuve de prudence dans le choix des termes qui représentent de manière précise et adéquate la nature du tremblement dans les différents contextes. Par exemple, dans {S:05801202600012}, la secousse impliquerait vraisemblablement une sorte de réverbération, mais dans {S:06600601300038}, l'action du vent suggère de fouetter quelque chose d'avant en arrière.|Il est possible d'interpréter σαλεύω dans {S:04002402900064} (αἱ δυνάμεις τῶν οὐρανῶν σαλευθήσονται 'les hôtes du ciel seront secoués') comme signifiant une secousse littérale, mais il peut être utilisé au sens figuré dans le sens de destituer les hôtes du ciel de leurs places au sein du pouvoir.",
+              "LastEdited": "2022-01-18 17:44:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer sur quelque chose un mouvement de va et viens rapide, souvent de façon violente "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μέτρον καλὸν πεπιεσμένον σεσαλευμένον ὑπερεκχυννόμενον δώσουσιν",
+              "ILLLemma": "σαλεύω",
+              "ILLEntryCode": "16.7",
+              "ILLReferences": [
+                "04200603800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will give a full measure, pressed down, shaken together, and running over’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὗ ἡ φωνὴ τὴν γῆν ἐσάλευσεν τότε",
+              "ILLLemma": "σαλεύω",
+              "ILLEntryCode": "16.7",
+              "ILLReferences": [
+                "05801202600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his voice shook the earth at that time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004433001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039008",
+              "Domain": "Émeute",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701300048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mobiliser contre",
+                "ameuter",
+                "causer du tumulte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 09:53:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "ameuter les gens contre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σαλεύοντες ... τοὺς ὄχλους",
+              "ILLLemma": "σαλεύω",
+              "ILLEntryCode": "39.44",
+              "ILLReferences": [
+                "04401701300048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they incited ... the crowds’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004433001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025021",
+              "Domain": "Worry, Anxiety, Distress, Peace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400202500040",
+            "05300200200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "devenir perturbé, être profondement affligé, être dérangé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-04 14:14:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension au figurée du sens de {L:σαλεύω<SDBG:σαλεύω:000000>} \"secouer\" {D:16.7}) devenir émotionnellement perturbé et desamparé"
+            }
+          ],
+          "LEXForms": [
+            "σαλεύομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκ δεξιῶν μού ἐστιν ἵνα μὴ σαλευθῶ",
+              "ILLLemma": "σαλεύω",
+              "ILLEntryCode": "25.242",
+              "ILLReferences": [
+                "04400202500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is at my right side so that I will not be upset’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰς τὸ μὴ ταχέως σαλευθῆναι ὑμᾶς ἀπὸ τοῦ νοὸς",
+              "ILLLemma": "σαλεύω",
+              "ILLEntryCode": "25.242",
+              "ILLReferences": [
+                "05300200200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that you may not be completely upset in your thinking’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004433001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.242",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004433001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἅλλομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σαλεύω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σαλεύομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

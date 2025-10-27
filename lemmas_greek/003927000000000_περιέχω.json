@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4023"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003927000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "περιέσχον"
+          ],
+          "Form": "aor.",
+          "Lemma": "περιέχω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090006",
+              "Domain": "Content",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401502300008",
+            "06000200600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir, contenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve qu'en variante de lecture : γράψαντες ἐπιστολὴν διὰ χειρὸς αὐτῶν περιέχουσαν τάδε 'écrire une lettre à travers eux qui comporte ces (mots)' {S:04401502300008}. (appareil).<br>",
+              "LastEdited": "2021-12-17 11:27:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur de désignations de contenu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γράψαντες ἐπιστολὴν διὰ χειρὸς αὐτῶν περιέχουσαν τάδε",
+              "ILLLemma": "περιέχω",
+              "ILLEntryCode": "90.27",
+              "ILLReferences": [
+                "04401502300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘writing a letter through them having these (words)’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "003927001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200500900006{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "expérimenter, être saisi par, avoir arriver à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-11 13:26:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "un élargi figuratif du sens de περιέχω \"entourer\", sans occurrence dans le NT) expérimenter une émotion ou humeur d'une manière accablante."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θάμβος γὰρ περιέσχεν αὐτὸν",
+              "ILLLemma": "περιέχω",
+              "ILLEntryCode": "90.69",
+              "ILLReferences": [
+                "04200500900006{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for he was seized with amazement’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003927001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003927001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "περιέχω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

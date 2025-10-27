@@ -1,0 +1,330 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4105"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004012000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031002",
+              "Domain": "Hold a Wrong View, Be Mistaken",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002400400022",
+            "04002400500030",
+            "04002401100012",
+            "04002402400026",
+            "04101300500022",
+            "04101300600026",
+            "04300701200042",
+            "05500301300020",
+            "06200100800016",
+            "06200202600012",
+            "06200300700006",
+            "06600202000034",
+            "06601200900036",
+            "06601301400004",
+            "06601902000036",
+            "06602000300030",
+            "06602000800006",
+            "06602001000010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tromper",
+                "égarer",
+                "tromperie",
+                "égarement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le fait d'induire les gens en erreur quant aux opinions qu'ils devraient avoir peut souvent être exprimé de manière idiomatique, en disant par exemple \"déformer les pensées des gens\", \"faire en sorte que ce qui est faux paraisse vrai\", \"faire en sorte qu'un mensonge paraisse vrai\", \"déterrer la vérité\" ou \"couvrir les yeux de mensonges\".",
+              "LastEdited": "2021-12-24 10:25:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de πλανάω 'détourner du chemin', qui ne figure pas dans le NT) faire que quelqu'un adopte un mauvais point de vue et par conséquent s'égare{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Βλέπετε μή τις ὑμᾶς πλανήσῃ",
+              "ILLLemma": "πλανάω",
+              "ILLEntryCode": "31.8",
+              "ILLReferences": [
+                "04002400400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘watch out, and do not let anyone deceive you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πλανῶντες καὶ πλανώμενοι",
+              "ILLLemma": "πλανάω",
+              "ILLEntryCode": "31.8",
+              "ILLReferences": [
+                "05500301300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘deceiving others and being deceived themselves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004012001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015002",
+              "Domain": "Travel, Journey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001801200022",
+            "04001801200054",
+            "04001801300042",
+            "05801103800018",
+            "06000202500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'égarer, errer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:43:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer, sans destination précise ou sans raison particulière"
+            }
+          ],
+          "LEXForms": [
+            "πλανάομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπὶ ἐρημίαις πλανώμενοι καὶ ὄρεσιν",
+              "ILLLemma": "πλανάω",
+              "ILLEntryCode": "15.24",
+              "ILLReferences": [
+                "05801103800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they wandered in the deserts and hills’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004012001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002202900014",
+            "04101202400016",
+            "04101202700016",
+            "04202100800012",
+            "04300704700018",
+            "04600600900022",
+            "04601503300004",
+            "04800600700004",
+            "05500301300024",
+            "05600300300016",
+            "05800301000022",
+            "05800500200012",
+            "05900101600004",
+            "05900501900014",
+            "06100201500008",
+            "06601802300070"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'écarter de la vérité",
+                "s'éloigner de la vérité",
+                "s'égarer loin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans certaines langues, on puisse conserver le sens figuré de \"errer\" ou \"s'égarer\" en rapport avec la vérité, cela n'est pas possible dans de nombreuses langues, et il peut donc être nécessaire d'expliquer en détail ce dont il s'agit, et de dire par exemple : \"cesser de croire ce qui est vrai et commencer à croire ce qui est faux\".",
+              "LastEdited": "2021-12-24 10:26:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne plus croire en ce qui est vrai, mais se mettre à croire en ce qui est faux{N:002}"
+            }
+          ],
+          "LEXForms": [
+            "πλανάομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐάν τις ἐν ὑμῖν πλανηθῇ ἀπὸ τῆς ἀληθείας",
+              "ILLLemma": "πλανάω",
+              "ILLEntryCode": "31.67",
+              "ILLReferences": [
+                "05900501900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone among you should stray from the truth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004012001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.67",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004012001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πλάνη"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλανήτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πλάνος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλανάω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [
+    "πλανάομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

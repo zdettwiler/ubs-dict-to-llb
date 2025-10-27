@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0795"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000792000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400100600006",
+            "05400602100014",
+            "05500201800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "abandonner la vérité",
+                "perdre son chemin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-03 07:34:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'égarer du fait d'avoir délaissé la vérité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵτινες περὶ τὴν ἀλήθειαν ἠστόχησαν",
+              "ILLLemma": "ἀστοχέω",
+              "ILLEntryCode": "31.68",
+              "ILLReferences": [
+                "05500201800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some have lost their way with regard to the truth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000792001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000792001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "aim"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "目標"
+            }
+          ],
+          "Word": "στόχος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀστοχέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

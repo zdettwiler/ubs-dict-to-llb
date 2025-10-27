@@ -1,0 +1,200 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2345"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002350000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "θίγω"
+          ],
+          "Form": "aor.subj.",
+          "Lemma": "θιγγάνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024005",
+              "Domain": "Touch, Feel",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100202100012",
+            "05801102800032",
+            "05801202000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "toucher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible dans {S:05801102800032} que {L:θιγγάνω<SDBG:θιγγάνω:000000>} doive être compris dans le sens de 'tuer' (voir {D:20.75}).",
+              "LastEdited": "2021-08-12 10:11:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "venir en contact avec"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα μὴ ὁ ὀλοθρεύων τὰ πρωτότοκα θίγῃ αὐτῶν",
+              "ILLLemma": "θιγγάνω",
+              "ILLEntryCode": "24.74",
+              "ILLReferences": [
+                "05801102800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that he who destroyed the firstborn might not touch them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Κἂν θηρίον θίγῃ τοῦ ὄρους, λιθοβοληθήσεται",
+              "ILLLemma": "θιγγάνω",
+              "ILLEntryCode": "24.74",
+              "ILLReferences": [
+                "05801202000016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if even an animal touches the mountain, it must be stoned to death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002350001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801102800032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tuer",
+                "exécuter",
+                "causer la mort de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-27 08:01:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:θιγγάνω<SDBG:θιγγάνω:000000>}[a] \"toucher\", {D:24.74}) causer la mort de quelqu'un, suggérant peut-être un moyen surnaturel ou mystérieux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα μὴ ὁ ὀλοθρεύων τὰ πρωτότοκα θίγῃ αὐτῶν",
+              "ILLLemma": "θιγγάνω",
+              "ILLEntryCode": "20.75",
+              "ILLReferences": [
+                "05801102800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that the Destroyer might not cause the death of their firstborn’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002350001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.75",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002350001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θιγγάνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

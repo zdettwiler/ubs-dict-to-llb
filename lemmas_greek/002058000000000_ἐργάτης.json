@@ -1,0 +1,204 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2040"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002058000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἐργάτης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042004",
+              "Domain": "Travail, labeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000903700024",
+            "04000903800018",
+            "04001001000030",
+            "04002000100030",
+            "04002000200010",
+            "04002000800028",
+            "04201000200022",
+            "04201000200040",
+            "04201000700032",
+            "04401902500016",
+            "05400501800024",
+            "05500201500014",
+            "05900500400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "travailleur",
+                "ouvrier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-18 14:28:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé d'{L:ἐργάζομαι<SDBG:ἐργάζομαι:000000>}[a] \"travailler\", {D:42.41}) quelqu'un qui travaille"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ",
+              "ILLLemma": "ἐργάτης",
+              "ILLEntryCode": "42.43",
+              "ILLReferences": [
+                "04201000700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the workman is worthy of his pay’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002058001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041001",
+              "Domain": "Behavior, Conduct",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201302700028",
+            "04701101300010",
+            "05000300200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ouvrier",
+                "agent",
+                "faiseur",
+                "qui est engagé dans"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-18 14:32:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé d'{L:ἐργάζομαι<SDBG:ἐργάζομαι:000000>}[a] \"travailler\", {D:42.41}) quelqu'un qui s'engage de façon caractéristique dans une activité particulière\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάντες ἐργάται ἀδικίας",
+              "ILLLemma": "ἐργάτης",
+              "ILLEntryCode": "41.21",
+              "ILLReferences": [
+                "04201302700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all workers of wickedness’ or ‘all who engage in wickedness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002058001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002058001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐργάζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐργάτης",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

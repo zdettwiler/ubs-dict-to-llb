@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2183"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002195000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἐφημερία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100500028",
+            "04200100800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "groupe de travail",
+                "division"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire d'élargir quelque peu l'expression \"le groupe de travail d'Abija\" ({S:04200100500028}) pour lire \"un groupe de travail connu comme la division d'Abija\". Sinon, on pourrait avoir l'impression qu'il s'agissait d'un groupe de travail sous le commandement d'Abija ou d'un groupe de personnes qui appartenaient spécifiquement à la personne nommée Abija. S'il est difficile d'obtenir une expression satisfaisante pour 'groupe de travail', on peut bien sûr traduire la dernière phrase de {S:04200100500028} par simplement 'qui appartenait à un groupe de prêtres connu sous le nom de groupe d'Abija'.",
+              "LastEdited": "2021-08-04 08:08:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "une classe ou division de personnes qui accomplissent certaines tâches quotidiennes (dans l'unique occurrence du NT, une référence à un groupe de prêtres accomplissant certaines fonctions dans le Temple de Jérusalem)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἱερεύς τις ὀνόματι Ζαχαρίας ἐξ ἐφημερίας Ἀβιά",
+              "ILLLemma": "ἐφημερία",
+              "ILLEntryCode": "11.47",
+              "ILLReferences": [
+                "04200100500028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a priest named Zechariah who belonged to the work group of Abijah’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002195001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002195001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἡμέρα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐφημερία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

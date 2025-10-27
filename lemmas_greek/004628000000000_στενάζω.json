@@ -1,0 +1,200 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4727"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004628000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025012",
+              "Domain": "Laugh, Cry, Groan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100703400012",
+            "04500802300034",
+            "04700500200010",
+            "04700500400016",
+            "05801301700048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gémir, soupirer, gémissement, soupire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Gémir ou soupirer peut être le résultat de circonstances tout à fait différentes, et dans un certain nombre de langues, une distinction claire doit être faite entre les termes désignant les gémissements ou les soupirs, selon la raison ou la nature de cette émotion. Dans {S:04100703400012}, le soupir ou le gémissement semblerait être une expression de sympathie pour le sourd-muet, mais dans {S:04100703400012}, les gémissements seraient causés par une misère et une oppression profondes.",
+              "LastEdited": "2022-01-25 08:12:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "gémir ou soupirer comme résultat d'une profonde inquiétude ou stresse \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀναβλέψας εἰς τὸν οὐρανὸν ἐστέναξεν",
+              "ILLLemma": "στενάζω",
+              "ILLEntryCode": "25.143",
+              "ILLReferences": [
+                "04100703400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and looking up into heaven, he sighed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004628001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.143",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033041",
+              "Domain": "Complain",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900500900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se plaindre fortement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est même possible de conserver quelque chose du sens figuré de στενάζω dans {S:05900500900004} en traduisant \" ne vous plaignez pas en gémissant \" ou \" ne gémissez pas et ne vous plaignez pas à l'encontre de \".",
+              "LastEdited": "2022-01-25 08:13:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension au figurée du sens de {L:στενάζω<SDBG:στενάζω:000000>}[a] \"gémir, soupirer\", {D:25.143}) se plaindre de manière intense et excessive."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ στενάζετε, ἀδελφοί, κατ᾽ ἀλλήλων, ἵνα μὴ κριθῆτε",
+              "ILLLemma": "στενάζω",
+              "ILLEntryCode": "33.384",
+              "ILLReferences": [
+                "05900500900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not complain against one another, fellow believers, so that you will not be judged’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004628001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.384",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004628001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀναστενάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στεναγμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στενός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στενοχωρέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στενοχωρία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συστενάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "στενάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

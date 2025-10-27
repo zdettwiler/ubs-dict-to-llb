@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4823"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004727000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033027",
+              "Domain": "Conseiller",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301801400010",
+            "06600301800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conseiller, instruire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-01-23 10:59:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "dire à quelqu'un qu'il ou elle devraient planifier faire quelque chose. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἦν δὲ Καϊάφας ὁ συμβουλεύσας τοῖς Ἰουδαίοις ὅτι συμφέρει ἕνα ἄνθρωπον ἀποθανεῖν ὑπὲρ τοῦ λαοῦ",
+              "ILLLemma": "συμβουλεύω",
+              "ILLEntryCode": "33.294",
+              "ILLReferences": [
+                "04301801400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was Caiaphas who had advised the Jews that it was better that one man die for all the people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004727001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.294",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030004",
+              "Domain": "To Intend, To Purpose, To Plan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002600400004",
+            "04400902300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conférer, consulter, planifier un complot contre, faire des plans contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-01-23 11:03:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'engager envers un plan conjoint,  dans le but de concevoir une façon commune d'action, des fois ayant pour but de faire du mal ou porter préjudice. "
+            }
+          ],
+          "LEXForms": [
+            "συμβουλεύομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνεβουλεύσαντο ἵνα τὸν Ἰησοῦν δόλῳ κρατήσωσιν",
+              "ILLLemma": "συμβουλεύω",
+              "ILLEntryCode": "30.74",
+              "ILLReferences": [
+                "04002600400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they plotted together to arrest Jesus secretly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004727001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004727001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βουλεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμβουλεύω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "συμβουλεύομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

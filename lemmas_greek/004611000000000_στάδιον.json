@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4712"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004611000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "στάδιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007004",
+              "Domain": "Open Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600902400012"
+          ],
+          "LEXLinks": [
+            "realia:3.13.6"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "stade",
+                "arène"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04600902400012}, l'élément important n'est pas le stade en tant que construction, mais en tant que lieu où se déroulaient les courses. En conséquence, \"tous les coureurs dans le stade\" peut très bien être rendu par \"tous les coureurs qui font la course\". L'accent est mis ici sur la compétition plutôt que sur le type de lieu dans lequel la compétition a eu lieu.",
+              "LastEdited": "2022-01-24 14:02:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "un espace ovale en plein-air (contenant fréquemment une piste) autour duquel étaient construits des séries de gradins fermés pour ceux qui venaient voir les spectacles"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ ἐν σταδίῳ τρέχοντες πάντες μὲν τρέχουσιν, εἷς δὲ λαμβάνει τὸ βραβεῖον",
+              "ILLLemma": "στάδιον",
+              "ILLEntryCode": "7.55",
+              "ILLReferences": [
+                "04600902400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the runners in the stadium are trying to win, but only one gets the prize’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004611001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004611001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στάδιον",
+  "Notes": [],
+  "AlternateLemmas": [
+    "στάδιοι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

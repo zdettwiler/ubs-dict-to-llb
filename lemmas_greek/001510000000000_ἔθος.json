@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1485"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001510000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "ἔθος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041002",
+              "Domain": "Custom, Tradition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100900006",
+            "04200204200020",
+            "04202203900012",
+            "04301904000030",
+            "04400601400034",
+            "04401500100030",
+            "04401602100006",
+            "04402102100048",
+            "04402501600014",
+            "04402600300018",
+            "04402801700058",
+            "05801002500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coutume",
+                "habitude"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de substantif pour \"coutume\" ou \"habitude\", mais le même sens est communiqué par des expressions verbales ou adverbiales indiquant une action habituelle. Par exemple, dans le cas de {S:04301904000030}, on peut traduire dans certaines langues par \"comme c'est la façon dont les Juifs enterrent toujours les gens\", et dans le cas de {S:04601101600018}, on peut traduire par \"ce n'est pas ce que nous faisons constamment\".",
+              "LastEdited": "2021-07-15 07:57:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "schéma de conduite plus ou moins déterminé par la tradition et en général validé par la société"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὼς ἔθος ἐστὶν τοῖς Ἰουδαίοις ἐνταφιάζειν",
+              "ILLLemma": "ἔθος",
+              "ILLEntryCode": "41.25",
+              "ILLReferences": [
+                "04301904000030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as is the burial custom of the Jews’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001510001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001510001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐθίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔθος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

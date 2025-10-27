@@ -1,0 +1,196 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4301"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004200000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προέλαβον"
+          ],
+          "Form": "aor.",
+          "Lemma": "προλαμβάνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προλημφθῶ"
+          ],
+          "Form": "aor.pass.subj.",
+          "Lemma": "προλαμβάνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027003",
+              "Domain": "Learn Something Against Someone",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800600100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "détecter, surprendre, attrapper, être découvert"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que προλαμβάνω dans {S:04800600100008} se réfère à la saisie ou à l'arrestation réelle, mais il semble plus probable qu'il se réfère au fait que quelqu'un prenne conscience d'un acte répréhensible, et donc que le malfaiteur soit pris par surprise au moment où il est repéré ou découvert. Il est, bien sûr, également possible de rendre προλαμβάνω dans {S:04800600100008} par \" être impliqué dans \". Comparer avec le domaine 90K.",
+              "LastEdited": "2022-01-12 08:40:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "apprendre quelque chose par surprise "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν καὶ προλημφθῇ ἄνθρωπος ἔν τινι παραπτώματι",
+              "ILLLemma": "προλαμβάνω",
+              "ILLEntryCode": "27.33",
+              "ILLReferences": [
+                "04800600100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if someone is caught in any kind of wrongdoing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004200001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090011",
+              "Domain": "Agent d'un événement numérique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101400800008",
+            "04601102100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire en avance, faire avant, entreprendre avant le temps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-13 14:29:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur d'une relation d'agent avec plusieurs événements, avec l'implication d'un facteur de temps antérieur ou inattendu "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προέλαβεν μυρίσαι τὸ σῶμά μου",
+              "ILLLemma": "προλαμβάνω",
+              "ILLEntryCode": "90.49",
+              "ILLReferences": [
+                "04101400800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she anointed my body ahead of time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004200001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004200001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λαμβάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "προλαμβάνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

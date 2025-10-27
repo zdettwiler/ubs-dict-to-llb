@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002608000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015011",
+              "Domain": "Come/Go Down, Descend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001102300020",
+            "04201001500022",
+            "04401903300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire descendre",
+                "rabaisser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve que dans trois variantes de lecture : ἐκ δὲ τοῦ ὄχλου κατεβίβασαν Ἀλέξανδρονπροβαλόντων αὐτὸν τῶν Ἰουδαίων 'une partie de la foule fit descendre Alexandre, puisqu'il avait été mis en avant par les Juifs' {S:04401903300010}. (appareil) ; ἕως ᾅδου καταβιβασθήσω 'on te fera descendre en enfer' {S:04001102300020}. (appareil). Voir aussi {S:04201001500022} (appareil).",
+              "LastEdited": "2021-08-17 09:15:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire descendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἕως ᾅδου καταβιβασθήσῃ",
+              "ILLLemma": "καταβιβάζω",
+              "ILLEntryCode": "15.108",
+              "ILLReferences": [
+                "04001102300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you will be brought down to hell’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            },
+            {
+              "ILLSourceText": "ἐκ δὲ τοῦ ὄχλου κατεβίβασαν Ἀλέξανδρον προβαλόντων αὐτὸν τῶν Ἰουδαίων",
+              "ILLLemma": "καταβιβάζω",
+              "ILLEntryCode": "15.108",
+              "ILLReferences": [
+                "04401903300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some of the crowd brought Alexander down, since he had been put forward by the Jews’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "002608001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.108",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002608001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "make to go up"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "使上升"
+            }
+          ],
+          "Word": "βιβάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καταβιβάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2971"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002988000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ωπος"
+          ],
+          "Form": "",
+          "Lemma": "κώνωψ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004003",
+              "Domain": "Insects",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002302400012"
+          ],
+          "LEXLinks": [
+            "fauna:6.6"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "moustique",
+                "moucheron"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le filtrage des liquides dont il est question dans {S:04002302400012} est basé sur les règlements de Lévitique 11, dans lequel le moucheron est la plus petite des créatures impures et le chameau la plus grande.|Pour la seule occurrence de κώνωψ dans le NT, on peut utiliser un terme qui se réfère à un petit insecte volant qui pourrait tomber dans une boisson et doit donc être filtré.",
+              "LastEdited": "2022-03-09 07:58:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "petit insecte volant ; se nourrit de sang humain ou animal ; considéré comme un parasite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διϋλίζοντες τὸν κώνωπα, τὴν δὲ κάμηλον καταπίνοντες",
+              "ILLLemma": "κώνωψ",
+              "ILLEntryCode": "4.48",
+              "ILLReferences": [
+                "04002302400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘straining out a gnat but swallowing a camel’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002988001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002988001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κώνωψ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

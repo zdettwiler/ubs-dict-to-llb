@@ -1,0 +1,185 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4656"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004560000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014007",
+              "Domain": "Darkness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600900200036",
+            "06601601000036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "devenir sombre",
+                "s'assombrir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06600900200036}, il n'est pas difficile de parler de \"l'air qui s'obscurcit\", puisqu'il s'agit de l'espace au-dessus de la terre, mais il peut être difficile de parler de \"l'obscurcissement du soleil\". Dans ce dernier cas, pour {S:06600900200036} et {S:04002402900022}, on peut dire \"le soleil ne brillera plus\" ou \"le soleil ne donnera plus sa lumière\".|Au lieu de \"l'air s'obscurcit\", on peut aussi parler de \"le ciel s'obscurcit\".",
+              "LastEdited": "2022-01-20 16:26:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:σκότος<SDBG:σκότος:000000>}[a] \"obscurité\", {D:14.53}) passer d'un état qui est lumière à celui d'être obscur"
+            }
+          ],
+          "LEXForms": [
+            "σκοτόομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσκοτώθη ὁ ἥλιος καὶ ὁ ἀὴρ",
+              "ILLLemma": "σκοτόω",
+              "ILLEntryCode": "14.55",
+              "ILLReferences": [
+                "06600900200036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sun and the air became dark’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004560001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900401800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être incapable de discerner",
+                "être incapable de comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est rare que l'on puisse associer le concept de \"devenir sombre\" à l'incapacité de comprendre ou d'appréhender. Parfois, une figure de style parallèle peut être employée en utilisant l'expression \"ne pas être capable de voir\". Par exemple, dans {S:04500102100036}, il est parfois possible de traduire \"leurs esprits insensés sont devenus incapables de voir la vérité\", et dans {S:04900401800002}, il est parfois possible de traduire \"ils n'étaient pas capables de voir avec leurs esprits\".",
+              "LastEdited": "2022-01-20 16:27:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré {L:σκοτόω<SDBG:σκοτόω:000000>}[a] \"s'assombrir\", {D:14.55}) devenir incapable de discerner et donc incapable de comprendre"
+            }
+          ],
+          "LEXForms": [
+            "σκοτόομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσκοτωμένοι τῇ διανοίᾳ ὄντες",
+              "ILLLemma": "σκοτόω",
+              "ILLEntryCode": "32.44",
+              "ILLReferences": [
+                "04900401800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their minds were darkened’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004560001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004560001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκοτίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σκοτόω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σκοτόομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

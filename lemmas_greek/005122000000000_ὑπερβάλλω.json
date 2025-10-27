@@ -1,0 +1,113 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5235"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005122000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078002",
+              "Domain": "Plus que, moins que [degré comparatif]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700301000026",
+            "04700901400020",
+            "04900101900008",
+            "04900200700018",
+            "04900301900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "extraordinaire, extrême, suprême, plus grand, bien plus, à un dégré bien supérieur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il y a évidemment un certain nombre de problèmes liés à la tentative de rendre une expression d'un degré extraordinaire, mais il est parfois possible d'exprimer un tel degré en construisant une série de marqueurs intensifs. Par exemple, dans {S:04900200700018} on pourrait traduire τὸ ὑπερβάλλον πλοῦτος τῆς χάριτος αὐτοῦ par 'sa très, très grande grâce', et dans {S:04700400700022} on pourrait rendre ἡ ὑπερβολὴ τῆς δυνάμεως ᾖ τοῦ θεοῦ par 'Dieu a une très, très grande puissance. ' De telles expressions, cependant, peuvent ne pas rendre pleinement justice à l'intensité du degré exprimé dans ὑπερβάλλω et {L:ὑπερβολή<SDBG:ὑπερβολή:000000>}, puisque dans un certain nombre de langues, l'équivalent le plus proche pourrait être quelque chose impliquant des significations figuratives. Par exemple, τὸ ὑπερβάλλον πλοῦτος τῆς χάριτος αὐτοῦ dans {S:04900200700018} pourrait être rendu par \" il est bienveillant au-delà de tout ce que nous pouvons imaginer \", et dans {S:04700400700022} ἡ ὑπερβολὴ τῆς δυνάμεως ᾖ τοῦ θεοῦ peut être rendu par 'Dieu a un pouvoir qui dépasse tout ce que les mots peuvent décrire'.|Dans cette expression de {S:04900200700018}, ὑπερβάλλον et πλοῦτος ({D:78.15}) servent tous deux d'expressions de degré ; ὑπερβάλλον indique une comparaison implicite, tandis que πλοῦτος suggère non seulement un haut degré de quelque chose, mais aussi une valeur.",
+              "LastEdited": "2022-02-05 19:39:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "un degré qui excède de façon extraordinaire un point sur une échelle de mesure implicite ou manifeste{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ ὑπερβάλλον πλοῦτος τῆς χάριτος αὐτοῦ",
+              "ILLLemma": "ὑπερβάλλω",
+              "ILLEntryCode": "78.33",
+              "ILLReferences": [
+                "04900200700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the extraordinary greatness of his grace’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005122001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005122001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπερβάλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

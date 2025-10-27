@@ -1,0 +1,535 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1921"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001937000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιγνώσομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐπιγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπέγνων"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐπιγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιγνῶ"
+          ],
+          "Form": "subj.",
+          "Lemma": "ἐπιγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιγνούς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἐπιγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπέγνωκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἐπιγινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπεγνώσθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐπιγινώσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001102700020",
+            "04001102700042",
+            "04100503000010",
+            "04401903400002",
+            "04402501000044",
+            "04402703900016",
+            "04500103200012",
+            "04700600900008",
+            "05400400300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bien connaître",
+                "savoir parfaitement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-12 09:30:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "posséder des informations plus ou moins certaines sur, éventuellement avec un degré d'exhaustivité ou de compétence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς ἐπιγινώσκει τὸν υἱὸν εἰ μὴ ὁ πατήρ, οὐδὲ τὸν πατέρα τις ἐπιγινώσκει εἰ μὴ ὁ υἱὸς",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "28.2",
+              "ILLReferences": [
+                "04001102700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one knows the Son except the Father, and no one knows the Father except the Son’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἃ ὁ θεὸς ἔκτισεν εἰς μετάλημψιν μετὰ εὐχαριστίας τοῖς πιστοῖς καὶ ἐπεγνωκόσιν τὴν ἀλήθειαν",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "28.2",
+              "ILLReferences": [
+                "05400400300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which things God created to be received with thanksgiving by those who believe and know the truth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001937001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032002",
+              "Domain": "Venir à comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100200800006",
+            "04200100400004",
+            "04200102200016",
+            "04200502200002",
+            "04601301200038",
+            "04601301200044",
+            "04700101300024",
+            "04700101300036",
+            "04700101400006",
+            "04701300500024",
+            "05100100600048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arriver à comprendre",
+                "saisir",
+                "concevoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 07:53:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "parvenir à une compréhension grâce à la capacité d'expérimenter et d'apprendre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ ἄλλα γράφομεν ὑμῖν ἀλλ᾽ ἢ ἃ ἀναγινώσκετε ἢ καὶ ἐπιγινώσκετε",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "32.16",
+              "ILLReferences": [
+                "04700101300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we write to you only what you can read and understand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001937001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200703700022",
+            "04202300700004",
+            "04400903000002",
+            "04402202400028",
+            "04402202900030",
+            "04402302800006",
+            "04402400800018",
+            "04402401100006",
+            "04402800100008",
+            "06100202100012",
+            "06100202100024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "apprendre",
+                "découvrir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἐπιγινώσκω[c] apparaît également dans des contextes juridiques faisant référence à une enquête et un interrogatoire minutieux, comme dans {S:04402202400028} et {S:04402302800006}.{N:002}.",
+              "LastEdited": "2021-05-28 07:24:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "acquérir des informations, probablement dans une forme un peu plus exacte ou détaillée, et peut-être avec l'accent sur ce qui est appris (compare {D:27.2})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιγνοῦσα ὅτι κατάκειται ἐν τῇ οἰκίᾳ τοῦ Φαρισαίου",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "27.8",
+              "ILLReferences": [
+                "04200703700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she found out that he was eating in the Pharisees house’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "βουλόμενός τε ἐπιγνῶναι τὴν αἰτίαν δι᾽ ἣν ἐνεκάλουν αὐτῷ, κατήγαγον εἰς τὸ συνέδριον αὐτῶν",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "27.8",
+              "ILLReferences": [
+                "04402302800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I wanted to find out what they were accusing him of, so I took him down to their Council’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐπέγνωμεν ὅτι Μελίτη ἡ νῆσος καλεῖται",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "27.8",
+              "ILLReferences": [
+                "04402800100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then we learned that the island was called Malta’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001937001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027007",
+              "Domain": "Recognize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701600010",
+            "04000702000014",
+            "04001403500004",
+            "04100603300012",
+            "04100605400016",
+            "04202401600016",
+            "04202403100014",
+            "04400301000002",
+            "04400401300036",
+            "04401201400004",
+            "04601403700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-12 09:29:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "identifier des informations nouvellement acquises avec ce qui a été précédemment appris ou connu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ δὲ ὀφθαλμοὶ αὐτῶν ἐκρατοῦντο τοῦ μὴ ἐπιγνῶναι αὐτόν",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "27.61",
+              "ILLReferences": [
+                "04202401600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they saw him, but somehow did not recognize him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐπιγνοῦσα τὴν φωνὴν τοῦ Πέτρου",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "27.61",
+              "ILLReferences": [
+                "04401201400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she recognized Peters voice’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001937001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031004",
+              "Domain": "Reconnaissance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001701200020",
+            "04601601800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de formuler l'expression dans {S:04601601800018} comme \"vous devriez donner à ces personnes la reconnaissance qui leur est due\" dans le sens de \"faire reconnaître\" ou \"faire admettre\".",
+              "LastEdited": "2021-05-28 07:26:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "préciser que l'on est bien au fait de"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιγινώσκετε οὖν τοὺς τοιούτους",
+              "ILLLemma": "ἐπιγινώσκω",
+              "ILLEntryCode": "31.27",
+              "ILLReferences": [
+                "04601601800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore you should acknowledge these persons’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001937001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001937001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γινώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιγινώσκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

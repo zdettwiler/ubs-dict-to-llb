@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0894"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000892000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄψινθος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003003",
+              "Domain": "Plants That Are Not Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600801100016"
+          ],
+          "LEXLinks": [
+            "flora:5.2.7"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "absinthe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06600801100016}, il est peut-être préférable de parler de l'étoile comme d'une \" amertume \", par exemple, \" le nom de l'étoile est Amer \" ou \" ... Amertume \". Il est, bien sûr, également possible de parler de l'étoile comme d'une 'plante amère' ou d'une 'herbe amère'. Un rendu de ἄψινθος comme 'bois vermoulu' serait complètement trompeur et ne fournirait aucune base pour comprendre la deuxième partie du verset 11, pour laquelle voir {D:79.43}. ",
+              "LastEdited": "2021-03-29 15:05:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "une herbe particulièrement amère qui a des vertues médicinales"
+            }
+          ],
+          "LEXForms": [
+            "Ἄψινθος"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ ὄνομα τοῦ ἀστέρος λέγεται ὁ Ἄψινθος",
+              "ILLLemma": "ἄψινθος",
+              "ILLEntryCode": "3.21",
+              "ILLReferences": [
+                "06600801100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the name of the star is called Wormwood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000892001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079008",
+              "Domain": "Sweet, Bitter, Tasteless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600801100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "amer",
+                "amer comme l'absinthe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme nous l'avons déjà noté en {D:3.21}, le sens de {L:ἄψινθος<SDBG:ἄψινθος:000000>} dans {S:06600801100032} n'est pas que les eaux se sont transformées en une plante particulière mais que les eaux en sont venues à être aussi amères que la plante en question. ",
+              "LastEdited": "2021-03-29 15:07:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "le goût de l'absinthe, une herbe au goût amer utilisée pour traiter les vers intestinaux. Comparer {D:3.21}."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγένετο τὸ τρίτον τῶν ὑδάτων εἰς ἄψινθον",
+              "ILLLemma": "ἄψινθος",
+              "ILLEntryCode": "79.43",
+              "ILLReferences": [
+                "06600801100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a third of the waters turned bitter’ or ‘... became like wormwood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000892001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m./f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000892001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄψινθος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "Ἄψινθος"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

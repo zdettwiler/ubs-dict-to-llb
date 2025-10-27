@@ -1,0 +1,184 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1582"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001594000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201904800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prêter une attention particulière à",
+                "examieré avec soin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Pour une autre interprétation de ἐκκρέμαμαι en {S:04201904800022}, voir {D:68.15}.",
+              "LastEdited": "2019-06-14 07:45:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἐκκρέμαμαι \"être suspendu à\", qui ne figure pas dans le NT) prêter une attention toute particulière à ce qui a été dit"
+            }
+          ],
+          "LEXForms": [
+            "ἐκκρέμαμαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ λαὸς γὰρ ἅπας ἐξεκρέματο αὐτοῦ ἀκούων",
+              "ILLLemma": "ἐκκρεμάννυμι",
+              "ILLEntryCode": "30.34",
+              "ILLReferences": [
+                "04201904800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for all the people paid close attention as they listened to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001594001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201904800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être déterminé à continuer",
+                "persister"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Pour une autre interprétation de ἐκκρέμαμαι en {S:04201904800022}, voir {D:30.34}.",
+              "LastEdited": "2019-06-14 07:49:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἐκκρέμαμαι \"pendre de\", qui ne figure pas dans le NT) persister à faire une chose"
+            }
+          ],
+          "LEXForms": [
+            "ἐκκρέμαμαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ λαὸς γὰρ ἅπας ἐξεκρέματο αὐτοῦ ἀκούων",
+              "ILLLemma": "ἐκκρεμάννυμι",
+              "ILLEntryCode": "68.15",
+              "ILLReferences": [
+                "04201904800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for all the people kept listening eagerly to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001594001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001594001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρεμάννυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκκρεμάννυμι",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐκκρέμαμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

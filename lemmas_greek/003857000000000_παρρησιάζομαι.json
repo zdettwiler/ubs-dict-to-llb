@@ -1,0 +1,194 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3955"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003857000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400902700054",
+            "04400902800020",
+            "04401304600002",
+            "04401400300012",
+            "04401802600008",
+            "04401900800012",
+            "04402602600020",
+            "04900602000018",
+            "05200200200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parler audacieusement, parler ouvertement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, l'équivalent de \"parler avec audace\" est \"parler sans se soucier de qui écoute\" ou \"parler sans avoir peur\" ou \"parler sans s'inquiéter\".",
+              "LastEdited": "2021-12-01 17:00:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "(derivé de {L:παρρησία<SDBG:παρρησία:000000>} ‘audace,’ {D:25.158}) parler ouvertement sur quelque chose et avec pleine assurance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εἰσελθὼν δὲ εἰς τὴν συναγωγὴν ἐπαρρησιάζετο",
+              "ILLLemma": "παρρησιάζομαι",
+              "ILLEntryCode": "33.90",
+              "ILLReferences": [
+                "04401900800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he went into the synagogue and spoke boldly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003857001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025014",
+              "Domain": "Courage, Boldness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200200200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être audacieux, avoir du courage, avoir de l'assurance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-23 13:39:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir le courage ou de l'audace face au danger ou opposition "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπαρρησιασάμεθα ἐν τῷ θεῷ ἡμῶν λαλῆσαι πρὸς ὑμᾶς τὸ εὐαγγέλιον τοῦ θεοῦ ἐν πολλῷ ἀγῶνι",
+              "ILLLemma": "παρρησιάζομαι",
+              "ILLEntryCode": "25.159",
+              "ILLReferences": [
+                "05200200200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and even though there was much opposition, our God gave us the courage to tell you the good news of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003857001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.159",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "πᾶς"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ῥῆμα"
+            }
+          ],
+          "Lemma": "παρρησιάζομαι"
+        }
+      ],
+      "BaseFormID": "003857001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παρρησιάζομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

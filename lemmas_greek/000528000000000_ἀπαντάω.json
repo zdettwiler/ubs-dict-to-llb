@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0528"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000528000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015005",
+              "Domain": "Come Near, Approach",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101401300030",
+            "04201701200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'approcher",
+                "rencontrer",
+                "aller à la rencontre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire de préciser clairement par le choix des termes si la rencontre est amicale ou hostile.",
+              "LastEdited": "2021-06-23 13:49:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "se rapprocher et aller à la rencontre, aussi bien dans un sens amical qu'hostile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπήντησαν [αὐτῷ] δέκα λεπροὶ ἄνδρες",
+              "ILLLemma": "ἀπαντάω",
+              "ILLEntryCode": "15.78",
+              "ILLReferences": [
+                "04201701200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the ten lepers met him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000528001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.78",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000528001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "meet"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "遇見"
+            }
+          ],
+          "Word": "ἀντάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπαντάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

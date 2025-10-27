@@ -1,0 +1,216 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3696"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003603000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὅπλον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006001",
+              "Domain": "Artifacts [General Meaning]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500601300012",
+            "04500601300046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "outil",
+                "instrument",
+                "moyen"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04500601300046} ὅπλον est généralement interprété comme étant utilisé au sens figuré en référence aux parties du corps qui peuvent être des instruments pour faire le mal.",
+              "LastEdited": "2021-11-09 07:56:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte d'outil ou d'instrument"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μηδὲ παριστάνετε τὰ μέλη ὑμῶν ὅπλα ἀδικίας",
+              "ILLLemma": "ὅπλον",
+              "ILLEntryCode": "6.3",
+              "ILLReferences": [
+                "04500601300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not yield your members as instruments of unrighteousness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003603001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006007",
+              "Domain": "Weapons and Armor",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301800300046",
+            "04501301200034",
+            "04700600700018{N:001}",
+            "04701000400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le NT, ὅπλον[b] apparaît également au sens figuré de moyens de combat non matériels, par exemple {S:04700600700018}.<br>",
+              "LastEdited": "2021-11-09 07:56:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "instrument utilisé au combat, soit offensif, soit défensif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰούδας ... ἔρχεται ἐκεῖ μετὰ φανῶν καὶ λαμπάδων καὶ ὅπλων",
+              "ILLLemma": "ὅπλον",
+              "ILLEntryCode": "6.29",
+              "ILLReferences": [
+                "04301800300046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Judas ... came there with torches and lanterns and weapons’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διὰ τῶν ὅπλων τῆς δικαιοσύνης τῶν δεξιῶν καὶ ἀριστερῶν",
+              "ILLLemma": "ὅπλον",
+              "ILLEntryCode": "6.29",
+              "ILLReferences": [
+                "04700600700018{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we have righteousness as our weapon both to attack and to defend ourselves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003603001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003603001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁπλίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὅπλον",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

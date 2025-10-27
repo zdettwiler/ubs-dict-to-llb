@@ -1,0 +1,362 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0302"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000303000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071003",
+              "Domain": "Certain, incertain",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001102100042",
+            "04001102300046",
+            "04001200700024",
+            "04002303000024",
+            "04002404300036",
+            "04002502700028",
+            "04101302000018",
+            "04200203500020",
+            "04200703900034",
+            "04201001300042",
+            "04201203900030",
+            "04201502600016",
+            "04201700600024",
+            "04201700600048",
+            "04201902300030",
+            "04300401000044",
+            "04300401000054",
+            "04300504600012",
+            "04300801900050",
+            "04300804200024",
+            "04300904100018",
+            "04301102100026",
+            "04301103200046",
+            "04301302400016",
+            "04301400200028",
+            "04301402800030",
+            "04301501900016",
+            "04301803000024",
+            "04301803600056",
+            "04400302000004",
+            "04400502400038",
+            "04400803100012",
+            "04401501700004",
+            "04401801400052",
+            "04402602900010",
+            "04500300400030",
+            "04500902900028",
+            "04500902900038",
+            "04600200800026",
+            "04600400500016",
+            "04601103100012",
+            "04701000900010",
+            "04800101000038",
+            "04800302100042",
+            "05800400800014",
+            "05800800400016",
+            "05800800700018",
+            "05801000200006",
+            "05801101500020",
+            "06200201900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "[verbe au conditionnel]"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-31 13:32:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "(en association avec un verbe au passé, comme élément de l'apodose d'une subordonnée conditionnelle) relatif au fait d'être sûr, compte tenu des circonstances particulières d'une condition qui serait contraire aux faits{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὗτος εἰ ἦν προφήτης, ἐγίνωσκεν ἂν",
+              "ILLLemma": "ἄν",
+              "ILLEntryCode": "71.14",
+              "ILLReferences": [
+                "04200703900034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if this person were a prophet, he would know’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000303001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201300058",
+            "04000501800012",
+            "04000501800050",
+            "04000501900050",
+            "04000502100020",
+            "04000502200036",
+            "04000502200060",
+            "04000502600018",
+            "04000503100008",
+            "04001001100008",
+            "04001001100036",
+            "04001001400006",
+            "04001002300050",
+            "04001003300006",
+            "04001004200006",
+            "04001202000022",
+            "04001203200030",
+            "04001205000006",
+            "04001500500010",
+            "04001602500026",
+            "04001602800032",
+            "04001800600006",
+            "04001900900012",
+            "04002002700006",
+            "04002102200008",
+            "04002104400024",
+            "04002204400022",
+            "04002301600016",
+            "04002301600034",
+            "04002301800006",
+            "04002301800024",
+            "04002303900022",
+            "04002402200018",
+            "04002403400024",
+            "04002404300030",
+            "04002604800020",
+            "04100302900006",
+            "04100303500006",
+            "04100601000024",
+            "04100601100006",
+            "04100605600006",
+            "04100605600064",
+            "04100803500026",
+            "04100900100038",
+            "04100903700004",
+            "04100903700032",
+            "04100904100006",
+            "04100904200006",
+            "04101001100010",
+            "04101001500010",
+            "04101004300018",
+            "04101004400006",
+            "04101102300012",
+            "04101203600038",
+            "04101404400020",
+            "04200106200016",
+            "04200202600030",
+            "04200601100020",
+            "04200801800012",
+            "04200801800026",
+            "04200900400008",
+            "04200900500006",
+            "04200902400006",
+            "04200902400026",
+            "04200902600006",
+            "04200902700032",
+            "04200904600016",
+            "04200904800036",
+            "04201000500008",
+            "04201000800008",
+            "04201001000008",
+            "04201003500036",
+            "04201200800012",
+            "04201302500006",
+            "04201703300024",
+            "04201801700010",
+            "04202001800024",
+            "04202004300004",
+            "04202103200024",
+            "04300103300034",
+            "04300200500018",
+            "04300401400006",
+            "04300501900058",
+            "04301102200014",
+            "04301302000014",
+            "04301401300008",
+            "04301501600052",
+            "04301602300028",
+            "04302002300002",
+            "04302002300016",
+            "04400202100010",
+            "04400203500004",
+            "04400203900032",
+            "04400204500026",
+            "04400302200046",
+            "04400403500024",
+            "04400700300042",
+            "04401001700018",
+            "04401701800030",
+            "04500901500014",
+            "04500901500024",
+            "04501001300008",
+            "04501502400004",
+            "04501600200028",
+            "04600700500012",
+            "04601102700006",
+            "04601103400032",
+            "04601200200024",
+            "04700301500010",
+            "04701102100022",
+            "05000202300014",
+            "05800101300026",
+            "06200200500006",
+            "06200301700006",
+            "06600202500014",
+            "06601400400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "la fois (si",
+                "quand",
+                "lorsque",
+                "tant que...)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-07 08:31:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque l'éventualité d'un certain nombre d'occasion qu'un événement donné survienne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὃς ἂν ὀμόσῃ ἐν τῷ ναῷ",
+              "ILLLemma": "ἄν",
+              "ILLEntryCode": "71.8",
+              "ILLReferences": [
+                "04002301600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever swears by the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὅπου ἂν εἰσεπορεύετο εἰς κώμας ἢ εἰς πόλεις",
+              "ILLLemma": "ἄν",
+              "ILLEntryCode": "71.8",
+              "ILLReferences": [
+                "04100605600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘wherever he went into villages and towns’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000303001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "part."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000303001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄν",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Le sens de la certitude dans ce type de condamnation avec sursis ne peut être attribué uniquement à ἄν mais à la combinaison de ἄν avec certaines formes de tension. Il s'agit d'un cas typique de signification lexicale et syntaxique combinée. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

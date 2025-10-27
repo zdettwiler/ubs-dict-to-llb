@@ -1,0 +1,108 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1562"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001573000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002702800004",
+            "04002703100010",
+            "04101502000010",
+            "04201003000034",
+            "04700500300008",
+            "04700500400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enlever les vêtements",
+                "dépouiller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-12 12:02:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "enlever les vêtements du corps (en tant que processus inverse de {L:ἐνδύω<SDBG:ἐνδύω:000000>} \"mettre\", {D:49.1})\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκδύσαντες αὐτὸν χλαμύδα κοκκίνην περιέθηκαν αὐτῷ",
+              "ILLLemma": "ἐκδύω",
+              "ILLEntryCode": "49.18",
+              "ILLReferences": [
+                "04002702800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they stripped off his clothes and put a scarlet robe on him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001573001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "049",
+              "Domain": "Activities Involving Clothing and Adorning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "49.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001573001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δύνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκδύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

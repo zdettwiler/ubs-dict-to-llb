@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4967"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004871000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "σφαγή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400803200026",
+            "04500803600026",
+            "05900500500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "abattre",
+                "tuer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-31 07:13:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "abattre, tant animaux que personnes ; dans le cadre faisant référence aux personnes, violence et absence de pitié sont implicites{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐλογίσθημεν ὡς πρόβατα σφαγῆς",
+              "ILLLemma": "σφαγή",
+              "ILLEntryCode": "20.72",
+              "ILLReferences": [
+                "04500803600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we are reckoned to be like sheep that are to be slaughtered’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004871001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἡμέρα σφαγῆς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056005",
+              "Domain": "Judge, Condemn, Acquit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900500500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jour de condamnation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La référence de la phrase ἡμέρᾳ σφαγῆς dans {S:05900500500026} est le jugement destructeur de Dieu, mais il est possible que σφαγῆς doive être interprété dans un sens plus littéral de \" destruction \" plutôt que de simple condamnation.",
+              "LastEdited": "2022-01-28 16:02:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : jour du massacre) un temps de jugement dévastateur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐθρέψατε τὰς καρδίας ὑμῶν ἐν ἡμέρᾳ σφαγῆς",
+              "ILLLemma": "σφαγή",
+              "ILLEntryCode": "56.33",
+              "ILLReferences": [
+                "05900500500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have nourished your hearts for the day of condemnation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004871001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004871001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σφάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σφαγή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

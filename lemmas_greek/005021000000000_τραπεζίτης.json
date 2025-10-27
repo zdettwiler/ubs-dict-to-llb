@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5133"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005021000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τραπεζίτης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057017",
+              "Domain": "Lend, Loan, Interest, Borrow, Bank",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002502700018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "banquier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 13:11:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:τράπεζα<SDBG:τράπεζα:000002>}[c] \"banque\", {D:57.215}) personne qui gère ou travaille dans une banque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδει σε οὖν βαλεῖν τὰ ἀργύριά μου τοῖς τραπεζίταις",
+              "ILLLemma": "τραπεζίτης",
+              "ILLEntryCode": "57.216",
+              "ILLReferences": [
+                "04002502700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you should have deposited my money with the bankers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005021001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.216",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τέσσαρες"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πεζεύω"
+            }
+          ],
+          "Lemma": "τραπεζίτης"
+        }
+      ],
+      "BaseFormID": "005021001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τραπεζίτης",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

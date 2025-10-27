@@ -1,0 +1,215 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1992"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002012000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἐπιστολή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006010",
+              "Domain": "Instruments Used in Marking and Writing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400900200008",
+            "04401503000028",
+            "04402200500028",
+            "04402302500004",
+            "04402303300018",
+            "04501602200016",
+            "04601600300016",
+            "04700300100022",
+            "05200502700014",
+            "05300200200040",
+            "05300201500032",
+            "05300301400022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lettre (normalement écrite sur papyrus)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être nécessaire d'essayer de faire la distinction entre une lettre en tant qu'objet et une lettre en tant que contenu ou message. Dans {S:04402303300018}, l'accent semble être mis sur la lettre en tant qu'objet, et pas nécessairement sur le contenu du document. Dans la plupart des contextes, cependant, il est impossible de faire la distinction entre une lettre en tant qu'objet matériel et une lettre en tant que message (voir {D:33.48}).",
+              "LastEdited": "2021-06-03 08:47:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "objet qui porte des écrits destinés à une ou plusieurs personnes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναδόντες τὴν ἐπιστολὴν τῷ ἡγεμόνι παρέστησαν καὶ τὸν Παῦλον αὐτῷ",
+              "ILLLemma": "ἐπιστολή",
+              "ILLEntryCode": "6.63",
+              "ILLReferences": [
+                "04402303300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they delivered the letter to the governor and turned Paul over to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002012001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400900200008",
+            "04402302500004",
+            "04501602200016",
+            "04600500900010",
+            "04601600300016",
+            "04700300200004",
+            "04700300300008",
+            "04700700800016",
+            "04700700800036",
+            "04701000900020",
+            "04701001000006",
+            "04701001100022",
+            "05100401600014",
+            "05200502700014",
+            "05300200200040",
+            "05300201500032",
+            "05300301700024",
+            "06100300100014",
+            "06100301600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lettre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:ἐπιστολή<SDBG:ἐπιστολή:000000>} dans {S:04402302500004} non pas comme un contenu ou un message, mais comme un objet (voir {D:6.63}).",
+              "LastEdited": "2021-06-03 08:48:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "communication écrite, habituellement d'une personne à une ou plusieurs personnes{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γράψας ἐπιστολὴν ἔχουσαν τὸν τύπον τοῦτον",
+              "ILLLemma": "ἐπιστολή",
+              "ILLEntryCode": "33.48",
+              "ILLReferences": [
+                "04402302500004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then he wrote a letter that went like this’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002012001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002012001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στέλλομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιστολή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,213 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4884"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004789000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνήρπασα"
+          ],
+          "Form": "aor.",
+          "Lemma": "συναρπάζω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνηρπάκειν"
+          ],
+          "Form": "plpf.",
+          "Lemma": "συναρπάζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018001",
+              "Domain": "Grasp, Hold",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200802900028",
+            "04400601200026",
+            "04401902900026",
+            "04402701500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "saisir, retirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il faut distinguer soigneusement entre le fait d'être saisi par un être animé et le fait d'être saisi par une force telle que le vent.",
+              "LastEdited": "2022-01-27 13:55:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "saisir par force ou arracher et enlever "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιστάντες συνήρπασαν αὐτὸν καὶ ἤγαγον εἰς τὸ συνέδριον",
+              "ILLLemma": "συναρπάζω",
+              "ILLEntryCode": "18.5",
+              "ILLReferences": [
+                "04400601200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they came to him, seized him, and took him before the council’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "συναρπασθέντος δὲ τοῦ πλοίου",
+              "ILLLemma": "συναρπάζω",
+              "ILLEntryCode": "18.5",
+              "ILLReferences": [
+                "04402701500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the ship had been seized and carried off (by the wind)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004789001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015001",
+              "Domain": "Move, Come/Go",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402701500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "forcer une déviation, provoquer la sortie de la route"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-17 13:16:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la sortie de quelque chose de son cours normal "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συναρπασθέντος δὲ τοῦ πλοίου",
+              "ILLLemma": "συναρπάζω",
+              "ILLEntryCode": "15.6",
+              "ILLReferences": [
+                "04402701500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the ship having been forced off course’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004789001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004789001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁρπάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συναρπάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

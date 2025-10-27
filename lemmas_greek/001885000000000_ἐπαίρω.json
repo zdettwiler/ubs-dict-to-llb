@@ -1,0 +1,581 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1869"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001885000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπῆρα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐπαίρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπᾶραι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐπαίρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπάρας"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἐπαίρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπήρθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐπαίρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015010",
+              "Domain": "Come/Go Up, Ascend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200602000006",
+            "04202405000018",
+            "04400100900012",
+            "04402704000032",
+            "05400200800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "élever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on ne peut pas parler de \"lever les mains\", car cela impliquerait une chose détachée du corps. Il peut donc être nécessaire de dire \" élever les mains vers le haut \".",
+              "LastEdited": "2021-05-27 15:13:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire bouger vers le haut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπαίροντας ὁσίους χεῖρας",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "15.105",
+              "ILLReferences": [
+                "05400200800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘raising up holy hands’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.105",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐπαίρω τὴν κεφαλήν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025014",
+              "Domain": "Courage, Boldness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir du courage",
+                "relever la tête"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un rendu littéral de ἐπαίρω τὴν κεφαλήν \"lever la tête\" peut être trompeur dans certaines langues, car l'expression peut être un idiome signifiant \"être fier\" ou \"essayer de prendre le pas sur les autres\". Un équivalent plus satisfaisant dans certaines langues peut être \"relever la tête\".",
+              "LastEdited": "2021-05-27 15:23:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(idiomatique, littéralement: lever la tête) faire preuve de courage face au danger ou à l'adversité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπάρατε τὰς κεφαλὰς ὑμῶν",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "25.160",
+              "ILLReferences": [
+                "04202102800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘lift up your heads’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.160",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐπαίρω τὴν πτέρναν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301301800040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se tourner contre",
+                "s'opposer à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, une façon commode de rendre \"se retourner contre\" peut être \"devenir un ennemi de\".",
+              "LastEdited": "2021-05-27 15:23:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(idiomatique, littéralement: lever son talon contre) s'opposer à quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ τρώγων μου τὸν ἄρτον ἐπῆρεν ἐπ᾽ ἐμὲ τὴν πτέρναν αὐτοῦ",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "39.3",
+              "ILLReferences": [
+                "04301301800040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who ate my food turned against me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐπαίρω τοὺς ὀφθαλμούς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001700800002",
+            "04201602300010",
+            "04201801300022",
+            "04300403500030",
+            "04300600500002",
+            "04301700100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lever les yeux",
+                "observer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 13:19:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(idiomatique, littéralement: élever les yeux) diriger son attention à quelque chose en le regardant de près"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπάραντες δὲ τοὺς ὀφθαλμοὺς αὐτῶν οὐδένα εἶδον",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "24.34",
+              "ILLReferences": [
+                "04001700800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they looked up, they saw no one’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐπαίρω φωνήν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201102700016",
+            "04400201400016",
+            "04401401100016",
+            "04402202200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "élever la voix",
+                "crier",
+                "parler fort"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 13:21:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "(idiomatique, littéralement: lever la voix) augmenter le volume avec lequel on parle, afin de dominer le bruit existant ou le discours de quelqu'un d'autre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπάρασά τις φωνὴν γυνὴ",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "33.78",
+              "ILLReferences": [
+                "04201102700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a woman raised her voice’ or ‘... cried out’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.78",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039007",
+              "Domain": "Rebellion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701000500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'élever contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 13:23:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré d'ἐπαίρομαι \"se lever\", qui n'apparaît pas dans le NT) se lever en opposition contre"
+            }
+          ],
+          "LEXForms": [
+            "ἐπαίρομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθαιροῦντες καὶ πᾶν ὕψωμα ἐπαιρόμενον κατὰ τῆς γνώσεως τοῦ θεοῦ",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "39.38",
+              "ILLReferences": [
+                "04701000400000",
+                "04701000500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we pull down every proud obstacle that is raised up against the knowledge of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088027",
+              "Domain": "Arrogance, Haughtiness, Pride",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701102000030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être hautain",
+                "être arrogant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 13:24:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "devenir hautain dans son attitude envers les autres"
+            }
+          ],
+          "LEXForms": [
+            "ἐπαίρομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέχεσθε γὰρ εἴ τις ὑμᾶς ... λαμβάνει, εἴ τις ἐπαίρεται",
+              "ILLLemma": "ἐπαίρω",
+              "ILLEntryCode": "88.212",
+              "ILLReferences": [
+                "04701102000030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you will tolerate anyone who ... takes advantage of you’ or ‘who behaves haughtily toward you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001885001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.212",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001885001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἴρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπαίρω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐπαίρομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2062"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002078000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἑρπετόν",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004004",
+              "Domain": "Reptiles and Other 'Creeping Things'",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401001200016",
+            "04401100600032",
+            "04500102300036",
+            "05900300700016"
+          ],
+          "LEXLinks": [
+            "fauna:4.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bête rampante",
+                "reptile",
+                "serpent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que ἑρπετόν soit souvent interprété comme se référant uniquement aux serpents, il inclut également dans les contextes bibliques (en raison de l'influence des classifications basées sur la terminologie hébraïque, comme dans {S:00100102500000 00100102600000 00100103000000} un certain nombre de petits animaux à quatre pattes ainsi que les serpents, par exemple, les rats, les souris, les grenouilles, les crapauds, les salamandres et les lézards. Cependant, dans les divers contextes du NT (par exemple {S:04401001200016 04401100600032 04500102300036 05900300700016} où les \" créatures rampantes \" sont opposées aux oiseaux, aux animaux et aux poissons), il est probablement plus satisfaisant d'utiliser un terme qui désigne principalement les serpents. Dans un certain nombre de langues, une distinction très importante est faite entre les reptiles à quatre pattes (tels que les lézards) et les serpents. Si une telle distinction est faite, il est alors probablement préférable d'utiliser un terme qui désigne uniquement les serpents, car un terme désignant les \"animaux\" inclura probablement aussi les lézards.",
+              "LastEdited": "2021-06-03 16:21:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "mot global pour reptile, qui comprend les serpents et les lézards"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ᾧ ὑπῆρχεν πάντα τὰ τετράποδα καὶ ἑρπετὰ",
+              "ILLLemma": "ἑρπετόν",
+              "ILLEntryCode": "4.51",
+              "ILLReferences": [
+                "04401001200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in it were all kinds of quadrupeds and creeping things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002078001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002078001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἑρπετόν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

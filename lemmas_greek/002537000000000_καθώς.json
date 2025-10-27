@@ -1,0 +1,590 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2531"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002537000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078005",
+              "Domain": "Up To, As Much As, To the Degree That [Marked Extent of Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100403300018",
+            "04400200400022",
+            "04401102900008",
+            "04600100600002",
+            "04601201100028",
+            "04601201800028",
+            "05200200400004",
+            "05300100300018",
+            "06000401000004",
+            "06200200600014",
+            "06200300300024",
+            "06400100200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comme",
+                "selon que",
+                "dans la mesure où",
+                "en fonction de ce que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut y avoir un certain nombre de problèmes de réorganisation pour rendre la relation entre les propositions marquées par καθό[b], καθώς[a], et καθότι[b]. Par exemple, dans le cas de {S:06000401300004}, il peut être nécessaire de traduire \" la mesure dans laquelle vous partagez les souffrances du Christ est la mesure dans laquelle vous pouvez vous réjouir.\"",
+              "LastEdited": "2021-08-13 07:47:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "en accord avec un degré tel que spécifié par le contexte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὼς εὐπορεῖτό τις",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "78.53",
+              "ILLReferences": [
+                "04401102900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘each one to the degree that he was able’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002537001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301700200002",
+            "04500102800004",
+            "04600100600002",
+            "04700400100014",
+            "04900100400002",
+            "05200200200010",
+            "05200200500016",
+            "05200300400024",
+            "05800300700004",
+            "05800400300016",
+            "06000401000004",
+            "06100101400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comme",
+                "dans la mesure où"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:02:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque la cause ou la raison, souvent avec l'idée d'une comparaison implicite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὼς ἔδωκας αὐτῷ ἐξουσίαν πάσης σαρκός",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "89.34",
+              "ILLReferences": [
+                "04301700200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘inasmuch as you have given him authority over all mankind’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καθὼς οὐκ ἐδοκίμασαν τὸν θεὸν ἔχειν ἐν ἐπιγνώσει",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "89.34",
+              "ILLReferences": [
+                "04500102800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘inasmuch as they refused to keep God in their consciousness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002537001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002100600014",
+            "04002602400014",
+            "04002800600012",
+            "04100100200002",
+            "04100901300026",
+            "04101100600010",
+            "04101401600024",
+            "04101402100016",
+            "04101500800014",
+            "04101600700038",
+            "04200100200002",
+            "04200105500002",
+            "04200107000002",
+            "04200202000032",
+            "04200202300002",
+            "04200501400038",
+            "04200603100004",
+            "04200603600006",
+            "04201100100048",
+            "04201103000002",
+            "04201702600004",
+            "04201702800004",
+            "04201903200012",
+            "04202201300008",
+            "04202202900008",
+            "04202402400026",
+            "04202403900048",
+            "04300102300024",
+            "04300301400004",
+            "04300502300012",
+            "04300503000016",
+            "04300603100020",
+            "04300605700002",
+            "04300605800020",
+            "04300703800010",
+            "04300802800046",
+            "04301001500002",
+            "04301201400018",
+            "04301205000028",
+            "04301301500012",
+            "04301303300020",
+            "04301303400016",
+            "04301402700020",
+            "04301403100022",
+            "04301500400014",
+            "04301500900002",
+            "04301501000022",
+            "04301501200020",
+            "04301701100062",
+            "04301701400036",
+            "04301701600012",
+            "04301701800002",
+            "04301702100010",
+            "04301702200024",
+            "04301702300048",
+            "04301904000028",
+            "04302002100018",
+            "04400202200062",
+            "04400704200026",
+            "04400704400024",
+            "04400704800016",
+            "04401500800024",
+            "04401501500016",
+            "04402200300060",
+            "04500101300050",
+            "04500101700022",
+            "04500202400024",
+            "04500300400024",
+            "04500300800006",
+            "04500300800012",
+            "04500301000002",
+            "04500401700002",
+            "04500803600002",
+            "04500901300002",
+            "04500902900004",
+            "04500903300002",
+            "04501001500014",
+            "04501100800002",
+            "04501102600012",
+            "04501500300018",
+            "04501500700008",
+            "04501500900018",
+            "04501502100004",
+            "04600103100004",
+            "04600200900004",
+            "04600401700050",
+            "04600500700018",
+            "04600800200016",
+            "04601000600026",
+            "04601000700008",
+            "04601000800006",
+            "04601000900010",
+            "04601003300002",
+            "04601100100008",
+            "04601100200018",
+            "04601301200040",
+            "04601403400028",
+            "04601503800014",
+            "04601504900004",
+            "04700100500004",
+            "04700101400002",
+            "04700601600028",
+            "04700800500006",
+            "04700800600014",
+            "04700801500002",
+            "04700900300038",
+            "04700900700004",
+            "04700900900002",
+            "04701000700034",
+            "04701101200036",
+            "04800200700020",
+            "04800300600002",
+            "04800502100022",
+            "04900300300016",
+            "04900400400012",
+            "04900401700022",
+            "04900402100018",
+            "04900403200018",
+            "04900500200010",
+            "04900500300024",
+            "04900502500012",
+            "04900502900026",
+            "05000100700002",
+            "05000201200008",
+            "05000301700020",
+            "05100100600010",
+            "05100100600030",
+            "05100100700002",
+            "05100200700020",
+            "05100301300024",
+            "05200100500048",
+            "05200200400004",
+            "05200201300046",
+            "05200201400056",
+            "05200400100024",
+            "05200400100048",
+            "05200400600036",
+            "05200401100028",
+            "05200401300026",
+            "05200501100018",
+            "05300300100030",
+            "05400100300002",
+            "05800400300016",
+            "05800400700024",
+            "05800500300010",
+            "05800500600002",
+            "05800800500016",
+            "05801002500012",
+            "05801101200018",
+            "06100301500018",
+            "06200201800012",
+            "06200202700074",
+            "06200300200042",
+            "06200300300024",
+            "06200300700022",
+            "06200301200004",
+            "06200302300038",
+            "06200401700034",
+            "06300100400024",
+            "06300100600032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tout comme",
+                "selon que",
+                "de même que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:10:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque une similarité entre des événements et des états, avec l'idée possible d'être en accord avec autre chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθὼς γὰρ ἐγένετο Ἰωνᾶς τοῖς Νινευίταις σημεῖον",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "64.14",
+              "ILLReferences": [
+                "04201103000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for just as Jonah became a sign to the Ninevites’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καθὼς ἠγάπησέν με ὁ πατήρ",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "64.14",
+              "ILLReferences": [
+                "04301500900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the same way as the Father loved me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002537001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "064",
+              "Domain": "Comparaison",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "64.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400701700002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quand",
+                "au moment de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-06 12:08:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque un moment qui est simultané ou qui chevauche un autre moment{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Καθὼς δὲ ἤγγιζεν ὁ χρόνος τῆς ἐπαγγελίας",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "67.33",
+              "ILLReferences": [
+                "04400701700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the time (for fulfilling) of the promise drew near’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002537001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089014",
+              "Domain": "Manner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401501400006",
+            "06400100300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comment",
+                "de quelle façon"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:12:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque un événement indiquant comment quelque chose a eu lieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Συμεὼν ἐξηγήσατο καθὼς πρῶτον ὁ θεὸς ἐπεσκέψατο λαβεῖν ἐξ ἐθνῶν λαὸν τῷ ὀνόματι αὐτοῦ",
+              "ILLLemma": "καθώς",
+              "ILLEntryCode": "89.86",
+              "ILLReferences": [
+                "04401501400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Simon explained how God first showed his care for the Gentiles by taking from them a people to belong to him’ (literally ‘... for his name’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002537001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.86",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002537001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὡς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "καθώς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

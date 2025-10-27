@@ -1,0 +1,355 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2865"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002879000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κομίσομαι",
+            "κομιοῦμαι"
+          ],
+          "Form": "fut.midd.",
+          "Lemma": "κομίζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015024",
+              "Domain": "Porter, Soutenir, Supporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200703700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "porter à, amener à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-29 14:04:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "porter ou amener quelque chose à quelqu'un, normalement cela implique une transference "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κομίσασα ἀλάβαστρον μύρου",
+              "ILLLemma": "κομίζω",
+              "ILLEntryCode": "15.191",
+              "ILLReferences": [
+                "04200703700038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she brought an alabaster jar of perfume’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002879001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.191",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090014",
+              "Domain": "To Cause To Experience",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700501000026",
+            "05100302500008",
+            "05801103900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "provoquer l'expérience en retour",
+                "faire souffrir pour",
+                "provoquer l'expérience à la mesure de",
+                "être remboursé pour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-29 14:06:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire quelqu'un faire l'experience quelque chose sur la base de ce que cette personne a déjà fait "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα κομίσηται ἕκαστος τὰ διὰ τοῦ σώματος πρὸς ἃ ἔπραξεν",
+              "ILLLemma": "κομίζω",
+              "ILLEntryCode": "90.92",
+              "ILLReferences": [
+                "04700501000026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that each one may be repaid in proportion to those things which he has done in his bodily life’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ γὰρ ἀδικῶν κομίσεται ὃ ἠδίκησεν",
+              "ILLLemma": "κομίζω",
+              "ILLEntryCode": "90.92",
+              "ILLReferences": [
+                "05100302500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the one who has done wrong will be caused to suffer for what he has done’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002879001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.92",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801003600022",
+            "06000100900002",
+            "06000500400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "recevoir, obtenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-29 14:07:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "recevoir comme un type de compensation "
+            }
+          ],
+          "LEXForms": [
+            "κομίζομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φανερωθέντος τοῦ ἀρχιποίμενος κομιεῖσθε τὸν ἀμαράντινον τῆς δόξης στέφανον",
+              "ILLLemma": "κομίζω",
+              "ILLEntryCode": "57.126",
+              "ILLReferences": [
+                "06000500400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the Chief Shepherd appears, you will receive the glorious crown which will never lose its brightness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002879001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.126",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002502700026",
+            "04900600800018",
+            "05801101900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir de retour, recevoir de retour, être payé à nouveau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-07-29 14:08:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "recevoir de retour quelque chose que s'était possédé précedemment ou son équivalent "
+            }
+          ],
+          "LEXForms": [
+            "κομίζομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐλθὼν ἐγὼ ἐκομισάμην ἂν τὸ ἐμὸν σὺν τόκῳ",
+              "ILLLemma": "κομίζω",
+              "ILLEntryCode": "57.136",
+              "ILLReferences": [
+                "04002502700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I would have received it all back with interest when I returned’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002879001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.136",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002879001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐκκομίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συγκομίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κομίζω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "κομίζομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0806"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000803000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021003",
+              "Domain": "Safe, Free from Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101404400036",
+            "04401602300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sûr",
+                "sûrement",
+                "en sécurité",
+                "solidement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401602300024}, ἀσφαλῶς ne fait pas référence à la sécurité des prisonniers mais à la sécurité avec laquelle ils étaient gardés, éliminant ainsi tout danger d'évasion.",
+              "LastEdited": "2021-03-26 10:30:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un état de sécurité et de sûreté, et donc exempt de danger"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παραγγείλαντες τῷ δεσμοφύλακι ἀσφαλῶς τηρεῖν αὐτούς",
+              "ILLLemma": "ἀσφαλῶς",
+              "ILLEntryCode": "21.10",
+              "ILLReferences": [
+                "04401602300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘ordering the jailer to keep them securely’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000803001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400203600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "digne d'être cru",
+                "sûrement vrai",
+                "totalement crédible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-10 07:21:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être sûr et donc totalement crédible"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀσφαλῶς οὖν γινωσκέτω πᾶς οἶκος Ἰσραὴλ",
+              "ILLLemma": "ἀσφαλῶς",
+              "ILLEntryCode": "31.42",
+              "ILLReferences": [
+                "04400203600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the people of Israel, then, are to know with certainty’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000803001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἀσφαλίζω"
+            }
+          ],
+          "Lemma": "ἀσφαλῶς"
+        }
+      ],
+      "BaseFormID": "000803001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀσφαλῶς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

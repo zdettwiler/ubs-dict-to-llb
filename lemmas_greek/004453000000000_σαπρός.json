@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4550"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004453000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ά, -όν"
+          ],
+          "Form": "",
+          "Lemma": "σαπρός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065003",
+              "Domain": "Bon, Mauvais",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701700020",
+            "04000701800020",
+            "04001203300030",
+            "04001203300040",
+            "04001304800034",
+            "04200604300016",
+            "04200604300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mauvais, malade et peut-être semis"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains érudits ont suggéré que σαπρός dans {S:04000701800020} fait réellement référence à un semis, c'est-à-dire un arbre qui a grandi complètement à partir d'une graine plutôt que d'être bourgeonné ou greffé. Les arbres issus de semis produisent souvent des fruits insipides ou même amers. De par sa nature même, un tel arbre ne peut produire de bons fruits et est donc considéré comme sans valeur.",
+              "LastEdited": "2022-01-18 18:00:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est pauvre ou de mauvaise qualité et par conséquence de peu ou sans valeur (particulièrement en référence aux plantes, soit dans le sens de gravement malade ou de stock de semis, c'est-à-dire non greffé ou greffé)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδὲ δένδρον σαπρὸν καρποὺς καλοὺς ποιεῖν",
+              "ILLLemma": "σαπρός",
+              "ILLEntryCode": "65.28",
+              "ILLReferences": [
+                "04000701800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a bad tree cannot bear good fruit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004453001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020002",
+              "Domain": "Harm, Wound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900402900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nuisible, malsain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04900402900006}, σαπρός s'oppose à ce qui est ἀγαθός 'bon' pour construire ce qui est nécessaire. Dans un tel contexte, ἀγαθός peut être interprété comme ce qui est utile, et par contraste, σαπρός peut être compris comme 'nuisible'.'",
+              "LastEdited": "2022-01-18 18:01:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "appartenant à ce qui est nuisible en vue d'être malsain et corrompant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶς λόγος σαπρὸς ἐκ τοῦ στόματος ὑμῶν μὴ ἐκπορευέσθω",
+              "ILLLemma": "σαπρός",
+              "ILLEntryCode": "20.14",
+              "ILLReferences": [
+                "04900402900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let no harmful word go out of your mouth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004453001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004453001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σήπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σαπρός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

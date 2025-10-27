@@ -1,0 +1,214 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4654"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004558000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014007",
+              "Domain": "Darkness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402900022",
+            "04101302400024",
+            "06600801200046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "devenir sombre",
+                "s'assombrir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06600900200036}, il n'est pas difficile de parler de \"l'air qui s'obscurcit\", puisqu'il s'agit de l'espace au-dessus de la terre, mais il peut être difficile de parler de \"l'obscurcissement du soleil\". Dans ce dernier cas, pour {S:06600900200036} et {S:04002402900022}, on peut dire \"le soleil ne brillera plus\" ou \"le soleil ne donnera plus sa lumière\".|Au lieu de \"l'air s'obscurcit\", on peut aussi dire \"le ciel s'obscurcit\".",
+              "LastEdited": "2022-01-20 13:44:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:σκοτία<SDBG:σκοτία:000000>}[a] \"obscurité\", {D:14.53}) passer d'un état qui est lumière à celui d'être obscur"
+            }
+          ],
+          "LEXForms": [
+            "σκοτίζομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἥλιος σκοτισθήσεται",
+              "ILLLemma": "σκοτίζω",
+              "ILLEntryCode": "14.55",
+              "ILLReferences": [
+                "04002402900022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sun will become dark’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004558001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500102100036",
+            "04501101000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être incapable de discerner",
+                "être incapable de comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 11:44:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré {L:σκοτίζω<SDBG:σκοτίζω:000000>}[a] \"s'assombrir\", {D:14.55}) devenir incapable de discerner et donc incapable de comprendre"
+            }
+          ],
+          "LEXForms": [
+            "σκοτίζομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσκοτίσθη ἡ ἀσύνετος αὐτῶν καρδία",
+              "ILLLemma": "σκοτίζω",
+              "ILLEntryCode": "32.44",
+              "ILLReferences": [
+                "04500102100036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their foolish minds became unable to perceive the truth’ or ‘... were darkened’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σκοτισθήτωσαν οἱ ὀφθαλμοὶ αὐτῶν",
+              "ILLLemma": "σκοτίζω",
+              "ILLEntryCode": "32.44",
+              "ILLReferences": [
+                "04501101000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘may they become unable to perceive’ (literally ‘may their understanding become unable to understand’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004558001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004558001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκοτεινός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκοτία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκοτόομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκότος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σκοτίζω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σκοτίζομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

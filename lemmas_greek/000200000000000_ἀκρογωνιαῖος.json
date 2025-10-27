@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0204"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000200000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀκρογωνιαῖος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900202000020",
+            "06000200600020"
+          ],
+          "LEXLinks": [
+            "realia:3.1.1.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pierre d'angle",
+                "pierre importante"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains chercheurs ont supposé que ἀκρογωνιαῖος se référait à la pierre de couronnement se trouvant au point culminant d'un toit à pic, mais dans le NT, ἀκρογωνιαῖος se référait probablement au type de pierre qui aurait été utilisé dans le Temple de Jérusalem, et il est donc beaucoup plus probable de comprendre ἀκρογωνιαῖος comme une pierre d'angle plutôt que comme la pierre de couronnement d'un toit à pic. Il n'aurait pas fait référence à la clé de voûte d'une arche. Cependant, étant donné que dans de nombreuses sociétés, l'utilisation de la \"pierre angulaire\" n'est pas connue et que dans d'autres, elle peut avoir une fonction entièrement différente, il peut être plus satisfaisant d'utiliser une expression telle que \"la pierre la plus importante\" ou \"la pierre très importante\". Cette expression sert à décrire la fonction et l'importance de la pierre angulaire sans essayer d'indiquer précisément son emplacement ou sa forme.",
+              "LastEdited": "2020-12-17 17:12:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "la pierre d'angle ou principale d'un bâtiment, essentielle à sa construction (ce terme n'apparaît dans le NT qu'au figuré pour désigner le Christ)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐποικοδομηθέντες ἐπὶ τῷ θεμελίῳ τῶν ἀποστόλων καὶ προφητῶν, ὄντος ἀκρογωνιαίου αὐτοῦ Χριστοῦ Ἰησοῦ",
+              "ILLLemma": "ἀκρογωνιαῖος",
+              "ILLEntryCode": "7.44",
+              "ILLReferences": [
+                "04900202000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you, too, are built upon the foundation laid by the apostles and prophets, the cornerstone being Christ Jesus himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000200001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἄκρον"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γωνία"
+            }
+          ],
+          "Lemma": "ἀκρογωνιαῖος"
+        }
+      ],
+      "BaseFormID": "000200001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκρογωνιαῖος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1483"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001508000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800201400042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comme un gentil",
+                "pareil à un païen",
+                "semblable à un non-Juif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04800201400042}, on ne peut pas utiliser une expression telle que \"comme ceux qui ne croient pas en Dieu\" (voir τὰ ἔθνη, {D:11.37}), puisque le contraste est ici entre deux types de croyants, les Juifs et les non-Juifs. Il arrive fréquemment qu'il n'y ait pas de terme spécifique pour désigner les 'Gentils' par opposition aux Juifs, et il peut donc être important de parler des 'Gentils' comme de 'ceux qui ne sont pas Juifs'. {S:04800201400042} peut alors être traduit par \"tu es juif, mais tu as vécu comme ceux qui ne sont pas juifs\".",
+              "LastEdited": "2021-04-26 12:56:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἔθνος<SDBG:ἔθνος:000000>} \"nation\", {D:11.55}) relatif au fait d'être comme ou semblable à celui qui n'est pas Juif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εἰ σὺ Ἰουδαῖος ὑπάρχων ἐθνικῶς καὶ οὐχὶ Ἰουδαϊκῶς ζῇς",
+              "ILLLemma": "ἐθνικῶς",
+              "ILLEntryCode": "11.39",
+              "ILLReferences": [
+                "04800201400042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if you are a Jew and live like a Gentile and not like a Jew’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001508001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001508001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔθνος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐθνικῶς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

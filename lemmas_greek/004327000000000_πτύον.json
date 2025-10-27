@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4425"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004327000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "πτύον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006002",
+              "Domain": "Instruments Used in Agriculture and Husbandry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301200006",
+            "04200301700006"
+          ],
+          "LEXLinks": [
+            "realia:1.1.8.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pelle à vanner",
+                "van"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Lorsqu'il n'existe pas de terme dans la langue réceptrice pour désigner une pelle à vanner, on peut utiliser une expression descriptive, telle que \"un outil permettant de jeter en l'air le grain battu afin de laisser s'échapper la balle\".",
+              "LastEdited": "2022-01-17 11:18:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "pelle en forme de fourche pour projeter en l'air le céréales battues afin que le vent sépare la paille du grain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ πτύον ἐν τῇ χειρὶ αὐτοῦ",
+              "ILLLemma": "πτύον",
+              "ILLEntryCode": "6.6",
+              "ILLReferences": [
+                "04000301200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a winnowing shovel is in his hand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004327001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004327001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πτύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "πτύον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

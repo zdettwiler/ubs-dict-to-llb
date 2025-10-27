@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0942",
+    "G0943"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000939000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "βάτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003003",
+              "Domain": "Plants That Are Not Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101202600030",
+            "04200604400034",
+            "04202003700022",
+            "04400703000034",
+            "04400703500058"
+          ],
+          "LEXLinks": [
+            "flora:6.2.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "buisson d'épines",
+                "chardon",
+                "ronces"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La référence au passage de l'Écriture dans {S:04202003700000} est fournie par le contexte.|À l'exception de {S:04200604400034}, toutes les occurrences de βάτος dans le NT concernent le buisson ardent d'{S:00200300200000}, dans lequel la référence peut très bien être un \" buisson d'épines ardent \".",
+              "LastEdited": "2021-04-02 07:35:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte de plantes qui a des excroissances pointues sur ses tiges et/ou branches ; considérée comme inutile ; symbole de dureté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μωϋσῆς ἐμήνυσεν ἐπὶ τῆς βάτου",
+              "ILLLemma": "βάτος",
+              "ILLEntryCode": "3.16",
+              "ILLReferences": [
+                "04202003700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Moses proved it clearly in the passage about the bush’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000939001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081005",
+              "Domain": "Mesures spécifiques du volume",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201600600010"
+          ],
+          "LEXLinks": [
+            "realia:11.3.2.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bath"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En raison des valeurs numériques symboliques possibles utilisées dans la parabole de l'intendant malhonnête, il est important de conserver les chiffres, tout en procédant à un certain ajustement dans le cas du terme βάτος. Ainsi, on peut parler de \"cent barils d'huile d'olive\", de \"cent récipients d'huile d'olive\" ou de \"cent grandes jarres d'huile d'olive\".",
+              "LastEdited": "2021-04-02 07:37:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "mesure hébraïque de liquide équivalant approximativement à trente cinq litres"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἑκατὸν βάτους ἐλαίου",
+              "ILLLemma": "βάτος",
+              "ILLEntryCode": "81.20",
+              "ILLReferences": [
+                "04201600600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one hundred baths of olive oil’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000939001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000939001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βάτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

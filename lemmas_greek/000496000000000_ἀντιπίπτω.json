@@ -1,0 +1,109 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0496"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000496000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039003",
+              "Domain": "Resistance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400705100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "résister"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on peut traduire de manière appropriée \"résister\" dans un certain nombre de contextes par \"se défendre contre\" ou \"s'opposer en retour\". Dans certains contextes, cependant, comme dans {S:04400705100028}, le sens peut être mieux exprimé par une négation, par exemple, \"vous n'avez jamais été disposé à céder au Saint-Esprit\".",
+              "LastEdited": "2021-06-23 13:31:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "résister en opposant de façon active une pression ou une force"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑμεῖς ἀεὶ τῷ πνεύματι τῷ ἁγίῳ ἀντιπίπτετε",
+              "ILLLemma": "ἀντιπίπτω",
+              "ILLEntryCode": "39.18",
+              "ILLReferences": [
+                "04400705100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you always resist the Holy Spirit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000496001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000496001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντιπίπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

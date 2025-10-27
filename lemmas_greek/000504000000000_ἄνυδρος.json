@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0504"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000504000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄνυδρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "002004",
+              "Domain": "Water",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001204300024",
+            "04201102400022",
+            "06100201700008",
+            "06500101200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans eau",
+                "sec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir aussi {D:1.86} pour ἄνυδρος τόπος 'lieu isolé'.|Dans le NT, ἄνυδρος apparaît dans les expressions figuratives 'sources sans eau' ({S:06100201700008}) et 'nuages sans eau'. Une expression telle que \"les sources sans eau\" peut être rendue simplement par \" sources dans lesquelles il n'y a pas d'eau \", mais dans certaines langues, une telle expression semblerait être une contradiction totale, puisqu'un terme pour \" source \" impliquerait l'existence d'eau. Il peut donc être nécessaire de traduire \" sources sans eau \" par \" sources qui ont cessé de produire de l'eau \". Les \"nuages sans eau\" sont souvent mieux traduits par \"nuages qui ne produisent pas de pluie\" ou \"nuages d'où ne tombe pas de pluie\". Dans {S:06500101200028}, l'expression \"nuages sans eau\" décrit des personnes dont l'enseignement et le comportement n'ont aucune valeur pour l'édification de la foi des croyants. Une telle métaphore doit souvent être transformée en comparaison, telle que \"ils sont comme des nuages qui ne produisent pas de pluie\".",
+              "LastEdited": "2021-06-23 13:40:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au manque d'eau ou d'humidité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νεφέλαι ἄνυδροι ὑπὸ ἀνέμων παραφερόμεναι",
+              "ILLLemma": "ἄνυδρος",
+              "ILLEntryCode": "2.8",
+              "ILLReferences": [
+                "06500101200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they are clouds that give no rain, driven by the winds’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000504001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002",
+              "Domain": "Substances naturelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "2.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000504001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὕδωρ"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄνυδρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

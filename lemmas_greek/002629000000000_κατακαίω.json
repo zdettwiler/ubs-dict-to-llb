@@ -1,0 +1,159 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2618"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002629000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατακαύσω"
+          ],
+          "Form": "fut.",
+          "Lemma": "κατακαίω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατακαῦσαι"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "κατακαίω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατεκάην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "κατακαίω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατακαήσομαι",
+            "κατακαυθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "κατακαίω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014008",
+              "Domain": "Burning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301200048",
+            "04001303000052",
+            "04200301700046",
+            "04401901900020",
+            "04600301500010",
+            "05801301100036",
+            "06600800700046",
+            "06600800700058",
+            "06600800700068",
+            "06601701600054",
+            "06601800800036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "brûler",
+                "consumer",
+                "réduire en cendres"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir les commentaires sur les termes de combustion dans {D:14.63} et {D:14.65}.",
+              "LastEdited": "2021-08-17 09:20:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "détruire quelque chose en la brûlant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνενέγκαντες τὰς βίβλους κατέκαιον ἐνώπιον πάντων",
+              "ILLLemma": "κατακαίω",
+              "ILLEntryCode": "14.66",
+              "ILLReferences": [
+                "04401901900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they brought their books together and burned them in the presence of everyone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002629001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002629001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καίω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κατακαίω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

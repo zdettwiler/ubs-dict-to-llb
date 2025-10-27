@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2789"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002802000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006012",
+              "Domain": "Musical Instruments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601400700044",
+            "06601400200046"
+          ],
+          "LEXLinks": [
+            "realia:7.2.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jouer de la lyre",
+                "jouer de la harpe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:37:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:κιθάρα<SDBG:κιθάρα:000000>} \"lyre, harpe\", {D:6.83}) jouer de la lyre, petit instrument à corde en forme de harpe qu'on tient à la main pour pincer les cordes "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πῶς γνωσθήσεται τὸ αὐλούμενον ἢ τὸ κιθαριζόμενον;",
+              "ILLLemma": "κιθαρίζω",
+              "ILLEntryCode": "6.84",
+              "ILLReferences": [
+                "04601400700044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how will one know what is being played on the flute or on the lyre?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002802001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.84",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002802001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κιθάρα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κιθαρῳδός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κιθαρίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

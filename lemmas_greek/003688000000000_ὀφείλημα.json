@@ -1,0 +1,266 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3783"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003688000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "ὀφείλημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057018",
+              "Domain": "Owe, Debt, Cancel",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500400400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dette",
+                "somme due"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est aussi possible de comprendre ὀφείλημα dans {S:04500400400024} comme signifiant \"obligation\" (voir {D:71.26}).<br>",
+              "LastEdited": "2021-11-11 13:33:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὀφείλω<SDBG:ὀφείλω:000000>}[a] \"devoir\", {D:57.219}) 'ce qui est dû'"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῷ δὲ ἐργαζομένῳ ὁ μισθὸς οὐ λογίζεται κατὰ χάριν ἀλλὰ κατὰ ὀφείλημα",
+              "ILLLemma": "ὀφείλημα",
+              "ILLEntryCode": "57.221",
+              "ILLReferences": [
+                "04500400400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the wages of a man who works are not regarded as a gift but as what is owed to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003688001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.221",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071004",
+              "Domain": "Should, Ought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500400400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "obligation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ὀφείλημα<SDBG:ὀφείλημα:000000>} dans {S:04500400400024}, voir {D:57.221}.",
+              "LastEdited": "2021-11-11 13:34:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qu'on doit faire par sens du devoir ou à la suite d'un engagement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ μισθὸς οὐ λογίζεται κατὰ χάριν ἀλλὰ κατὰ ὀφείλημα",
+              "ILLLemma": "ὀφείλημα",
+              "ILLEntryCode": "71.26",
+              "ILLReferences": [
+                "04500400400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the wages are not reckoned as a gift but as an obligation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003688001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088038",
+              "Domain": "Péché, actes répréhensibles, culpabilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000601200010{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "offense",
+                "péché",
+                "torts",
+                "faute"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:32:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὀφείλω<SDBG:ὀφείλω:000003>}[d] \"pécher contre\", {D:88.298}) la dette morale contractée à la suite d'un péché"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄφες ἡμῖν τὰ ὀφειλήματα ἡμῶν",
+              "ILLLemma": "ὀφείλημα",
+              "ILLEntryCode": "88.299",
+              "ILLReferences": [
+                "04000601200010{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘forgive us our sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003688001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.299",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003688001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀφείλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀφείλημα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,899 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0071"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000071000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἤγαγον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἄγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀγαγεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἄγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἤχθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἄγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀχθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ἄγω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015023",
+              "Domain": "Diriger, Apporter, Prendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001001800014",
+            "04002100200040",
+            "04002100700002",
+            "04101301100006",
+            "04200400900002",
+            "04200402900018",
+            "04201804000014",
+            "04201902700026",
+            "04201903000044",
+            "04201903500004",
+            "04202205400008",
+            "04202300100014",
+            "04202303200002",
+            "04300104200002",
+            "04300704500034",
+            "04300800300002",
+            "04300901300002",
+            "04301001600030",
+            "04301801300004",
+            "04301802800002",
+            "04301900400022",
+            "04301901300016",
+            "04400502100070",
+            "04400502600016",
+            "04400502700002",
+            "04400601200032",
+            "04400803200028",
+            "04400900200044",
+            "04400902100056",
+            "04400902700010",
+            "04401102600006",
+            "04401302300018",
+            "04401701500012",
+            "04401701900016",
+            "04401801200028",
+            "04401903700002",
+            "04402001200002",
+            "04402101600020",
+            "04402103400040",
+            "04402200500044",
+            "04402301000046",
+            "04402301800012",
+            "04402301800042",
+            "04402303100024",
+            "04402500600046",
+            "04402501700030",
+            "04402502300064",
+            "04601200200026",
+            "05200401400036",
+            "05500401100016",
+            "05800201000034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conduire",
+                "amener"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'Esprit de Dieu est également considéré comme un agent qui dirige ou oriente le mouvement d'une personne, par exemple, ἤγετο ἐν τῷ πνεύματι ἐν τῇ ἐρήμῳ il a été conduit par l'Esprit dans le désert ({S:04200400100000}).|ἄγω[a] se produit également dans des contextes où la conduite implique la force : ὅταν ἄγωσιν ὑμᾶς παραδιδόντες chaque fois que vous êtes mis en détention et remis aux tribunaux ({S:04101301100006}) ; Ἤγοντο δὲ καὶ ἕτεροι κακοῦργοι δύο αὐτῷ ἀναιρεθῆναι ils ont également conduit deux autres personnes, toutes deux des criminels, à être mis à mort avec lui ({S:04202303200002}).",
+              "LastEdited": "2020-10-16 08:12:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "diriger ou guider le déplacement d'une chose, sans attention particulière sur le point de départ ou d'arrivée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἤγαγον τὴν ὄνον καὶ τὸν πῶλον",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "15.165",
+              "ILLReferences": [
+                "04002100700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they led the donkey and the colt’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἤγοντο δὲ καὶ ἕτεροι κακοῦργοι δύο σὺν αὐτῷ ἀναιρεθῆναι",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "15.165",
+              "ILLReferences": [
+                "04202303200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they led two others off also, both of them criminals, to be put to death with him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Μᾶρκον ἀναλαβὼν ἄγε μετὰ σεαυτοῦ",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "15.165",
+              "ILLReferences": [
+                "05500401100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘get Mark and bring him with you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.165",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015024",
+              "Domain": "Porter, Soutenir, Supporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200404000022",
+            "04201003400036",
+            "05500300600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "entraîner, amener"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-19 13:05:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "transporter ou amener, en particulier des êtres animés{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἅπαντες ὅσοι εἶχον ἀσθενοῦντας νόσοις ποικίλαις ἤγαγον αὐτοὺς πρὸς αὐτόν",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "15.210",
+              "ILLReferences": [
+                "04200404000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all who had friends who were sick with various diseases brought them to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.210",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002604600004",
+            "04100103800008",
+            "04101404200004",
+            "04301100700014",
+            "04301101500024",
+            "04301101600018",
+            "04301403100038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'en aller",
+                "partir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il serait également possible de traduire ἄγωμεν dans {S:04301100700014} par partons pour.",
+              "LastEdited": "2020-10-16 08:17:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'éloigner d'un point de repère"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἄγωμεν εἰς τὴν Ἰουδαίαν πάλιν",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "15.34",
+              "ILLReferences": [
+                "04301100700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us go to Judea again’ or ‘let us go off to Judea again’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036001",
+              "Domain": "Guider, Diriger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200400100022",
+            "04500200400046",
+            "04500801400010",
+            "04800501800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "guider",
+                "diriger",
+                "conduire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est difficile de distinguer facilement les expressions \"diriger\" et celles qui se réfèrent à \"gouverner\" ou \"gouverner\", mais il est important d'essayer de distinguer clairement ces deux ensembles différents de relations interpersonnelles. Dans certaines langues, le concept de \"diriger\" peut être exprimé par \"montrer comment\" ou \"démontrer comment on devrait le faire\". Dans d'autres langues, il est possible de parler de \"diriger\" en disant simplement \"aller de l'avant\", mais cette expression peut trop souvent désigner uniquement \"un éclaireur\" qui va de l'avant pour voir si les choses sont sûres, ou elle peut se référer uniquement à une personne qui insiste sur sa prérogative de personne la plus distinguée d'un groupe.",
+              "LastEdited": "2020-10-16 08:24:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir une telle influence sur les autres qu'ils se mettent à suivre la ligne de conduite conseillée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σοι γὰρ πνεύματι θεοῦ ἄγονται",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "36.1",
+              "ILLReferences": [
+                "04500801400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for as many as are led by the Spirit of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042001",
+              "Domain": "Function",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401903800030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "continuer",
+                "fonctionner",
+                "être opérationnel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, l'équivalent de \"les tribunaux fonctionnent\" est \"les tribunaux sont ouverts\" ou \"les juges sont de service\" ou \"les fonctionnaires écoutent les plaintes\".",
+              "LastEdited": "2020-10-16 08:26:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "réaliser effectivement une fonction donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ἔχουσιν πρός τινα λόγον, ἀγοραῖοι ἄγονται",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "42.1",
+              "ILLReferences": [
+                "04401903800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if ... they have an accusation against anyone, the courts are functioning’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202402100042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir lieu",
+                "se passer",
+                "se produire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἄγω dans {S:04202402100042}, voir {D:67.79}.",
+              "LastEdited": "2020-10-16 08:33:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "se produire à un moment particulier ou prévu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τρίτην ταύτην ἡμέραν ἄγει ἀφ᾽ οὗ ταῦτα ἐγένετο",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "67.64",
+              "ILLReferences": [
+                "04202402100042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is now the third day since these things happened’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202402100042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer du temps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἄγω dans {S:04202402100042}, voir {D:67.64}..",
+              "LastEdited": "2020-10-16 08:30:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre une période de temps"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τρίτην ταύτην ἡμέραν ἄγει ἀφ᾽ οὗ ταῦτα ἐγένετο",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "67.79",
+              "ILLReferences": [
+                "04202402100042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(Jesus) is spending the third day since these things happened’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.79",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "091003",
+              "Domain": "Prompters of Attention",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900401300002",
+            "05900500100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "regarde",
+                "écoute",
+                "fais attention",
+                "venons en",
+                "alors"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-20 10:06:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "capteur d'attention, qui sert aussi à mettre en valeur la déclaration qui va suivre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἄγε νῦν οἱ λέγοντες",
+              "ILLLemma": "ἄγω",
+              "ILLEntryCode": "91.13",
+              "ILLReferences": [
+                "05900401300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘now, pay attention, you who say’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000071001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "091",
+              "Domain": "Marqueurs de discours",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "91.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000071001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγωγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνεκδιήγητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀπάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀποσυνάγωγος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀρχηγός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀρχισυνάγωγος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διηγέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διήγησις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "δουλαγωγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εἰσάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκδιηγέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξηγέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπανάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπεισαγωγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπισυνάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπισυναγωγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἡγεμονεύω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἡγεμονία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἡγεμών"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἡγέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθηγητής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὁδηγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παιδαγωγός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παράγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παρεισάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παρείσακτος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περιάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προηγέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσαγωγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συλαγωγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συναγωγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συναπάγομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπάγω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χαλιναγωγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χειραγωγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χειραγωγός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χορηγέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄγω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

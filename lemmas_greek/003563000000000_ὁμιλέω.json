@@ -1,0 +1,146 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3656"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003563000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033011",
+              "Domain": "Converser, Discuter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202401400006{N:001}",
+            "04202401500010",
+            "04402001100024",
+            "04402402600032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "discuter (avec), parler (à), parler (avec)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-20 10:40:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "parler à quelqu'un, avec l'implication d'un renversement des rôles dans la communication "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτοὶ ὡμίλουν πρὸς ἀλλήλους περὶ πάντων τῶν συμβεβηκότων τούτων",
+              "ILLLemma": "ὁμιλέω",
+              "ILLEntryCode": "33.156",
+              "ILLReferences": [
+                "04202401400006{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they were talking to each other about all the things that had happened’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πυκνότερον αὐτὸν μεταπεμπόμενος ὡμίλει αὐτῷ",
+              "ILLLemma": "ὁμιλέω",
+              "ILLEntryCode": "33.156",
+              "ILLReferences": [
+                "04402402600032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘frequently he sent for him and talked with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003563001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.156",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὁμοιόω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "roll up, wrap around"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "捲起，纏裹"
+                }
+              ],
+              "Word": "εἴλω"
+            }
+          ],
+          "Lemma": "ὁμιλέω"
+        }
+      ],
+      "BaseFormID": "003563001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὁμιλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

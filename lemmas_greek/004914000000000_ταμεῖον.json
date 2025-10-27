@@ -1,0 +1,202 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5009"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004914000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ταμεῖον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600600016",
+            "04002402600030",
+            "04201200300040"
+          ],
+          "LEXLinks": [
+            "realia:3.1.6.6"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pièce intérieure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201200300040}, l'accent est mis sur l'emplacement strictement privé de la pièce intérieure. Dans un tel contexte, on peut traduire \" une pièce strictement privée \" ou \" une petite pièce au centre de la maison \".",
+              "LastEdited": "2022-02-02 10:48:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "une pièce à l'intérieur d'une maison, normalement sans fenêtre donnant sur l'extérieur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃ πρὸς τὸ οὖς ἐλαλήσατε ἐν τοῖς ταμείοις κηρυχθήσεται ἐπὶ τῶν δωμάτων",
+              "ILLLemma": "ταμεῖον",
+              "ILLEntryCode": "7.28",
+              "ILLReferences": [
+                "04201200300040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whatever you whispered in (people's) ears in the inner room will be shouted in public’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004914001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201202400024"
+          ],
+          "LEXLinks": [
+            "realia:3.12"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "entrepôt",
+                "salle du trésor"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ταμεῖον[b] et θησαυρός[a] peuvent souvent être traduits par des expressions descriptives, telles que \" une pièce où l'on garde des objets de valeur \" ou \" un endroit où l'on stocke des objets de valeur \".|Dans {S:04001203500014} θησαυρός[a] est employé au sens figuré (ὁ ἀγαθὸς ἄνθρωπος ἐκ τοῦ ἀγαθοῦ θησαυροῦ ἐκβάλλει ἀγαθά 'un homme bon tire de bonnes choses de son bon entrepôt', ce qui revient à dire \".... entrepôt de bonnes choses') pour décrire le cœur comme une sorte d'entrepôt ou de trésor.",
+              "LastEdited": "2022-02-02 10:50:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "pièce pour entreposer les objets de valeur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἷς οὐκ ἔστιν ταμεῖον οὐδὲ ἀποθήκη",
+              "ILLLemma": "ταμεῖον",
+              "ILLEntryCode": "7.32",
+              "ILLReferences": [
+                "04201202400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they don't have a storeroom or barn’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004914001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004914001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "be a manager or steward"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "作管理者或管家"
+            }
+          ],
+          "Word": "ταμιεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ταμεῖον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

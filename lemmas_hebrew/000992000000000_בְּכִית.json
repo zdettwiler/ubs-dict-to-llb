@@ -1,0 +1,143 @@
+{
+  "AlphaPos": "ב",
+  "StrongCodes": [
+    "H1068"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000992000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00105000400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "195",
+              "Domain": "Weeping",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "093",
+              "Domain": "Joy and Grief",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "109",
+              "Domain": "Mourning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "099",
+              "Domain": "Life and Death",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "00105000400008"
+              ],
+              "CONValencies": null,
+              "CONID": "000992001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "יְמֵי בְכִית"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pleurs",
+                "deuil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-06-30 08:26:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "= la manifestation conventionnelle de chagrin entourant la mort d'une personne, y compris les rituels et gestes qui l'expriment ou l'accompagnent, ainsi que la période ou l'intervalle pendant lequel cela a lieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000992001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002013",
+              "Domain": "Chagrin/Deuil",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000992001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "בכה"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "בְּכִית",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

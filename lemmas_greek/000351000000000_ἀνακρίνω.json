@@ -1,0 +1,383 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0350"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000351000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνεκρίθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἀνακρίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027004",
+              "Domain": "Try To Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701100034",
+            "04600201400042",
+            "04601002500016",
+            "04601002700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "examiner attentivement",
+                "enquêter",
+                "étudier soigneusement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:11:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "essayer de découvrir la nature ou la réalité d'une chose par une étude, un examen et un évaluation approfondis"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθ᾽ ἡμέραν ἀνακρίνοντες τὰς γραφὰς εἰ ἔχοι ταῦτα οὕτως",
+              "ILLLemma": "ἀνακρίνω",
+              "ILLEntryCode": "27.44",
+              "ILLReferences": [
+                "04401701100034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every day they carefully examined the Scriptures to see if what he said was really true’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000351001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056004",
+              "Domain": "Judicial Hearing, Inquiry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202301400036",
+            "04400400900008",
+            "04401201900016",
+            "04402400800010",
+            "04402801800004",
+            "04600400300018",
+            "04600400400024",
+            "04600900300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "examiner au tribunal",
+                "entendre une affaire",
+                "interroger",
+                "questionner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'utilisation de ἀνακρίνω dans {S:04600900300012} n'implique pas nécessairement les procédures strictement légales d'une salle d'audience. Il est également possible d'interpréter ἀνακρίνω dans {S:04600900300012} comme signifiant 'critiquer' ou 'juger' (voir {D:33.412}).",
+              "LastEdited": "2021-06-17 14:37:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "mener une enquête judiciaire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδοὺ ἐγὼ ἐνώπιον ὑμῶν ἀνακρίνας οὐθὲν εὗρον ἐν τῷ ἀνθρώπῳ τούτῳ αἴτιον",
+              "ILLLemma": "ἀνακρίνω",
+              "ILLEntryCode": "56.12",
+              "ILLReferences": [
+                "04202301400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘now, I conducted a judicial inquiry in your presence and I found nothing that this man is guilty of’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἡρῴδης δὲ ἐπιζητήσας αὐτὸν καὶ μὴ εὑρών, ἀνακρίνας τοὺς φύλακας ἐκέλευσεν ἀπαχθῆναι",
+              "ILLLemma": "ἀνακρίνω",
+              "ILLEntryCode": "56.12",
+              "ILLReferences": [
+                "04401201900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Herod looked for him and when he did not find him, he interrogated (or he questioned) the guards and commanded them to be led away to punishment’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἡ ἐμὴ ἀπολογία τοῖς ἐμὲ ἀνακρίνουσίν ἐστιν αὕτη",
+              "ILLLemma": "ἀνακρίνω",
+              "ILLEntryCode": "56.12",
+              "ILLReferences": [
+                "04600900300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is my defense to those who hear my case’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000351001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033045",
+              "Domain": "Criticize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600400300018",
+            "04600400400024",
+            "04600900300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "critiquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἀνακρίνω dans {S:04600900300012}, voir {D:56.12}.",
+              "LastEdited": "2021-06-17 14:37:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "exprimer de la désapprobation pour ce qu'a fait quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἡ ἐμὴ ἀπολογία τοῖς ἐμὲ ἀνακρίνουσίν ἐστιν αὕτη",
+              "ILLLemma": "ἀνακρίνω",
+              "ILLEntryCode": "33.412",
+              "ILLReferences": [
+                "04600900300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is my defense to those who criticize me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000351001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.412",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030007",
+              "Domain": "Distinguer, Évaluer, Juger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600201400042",
+            "04600201500008",
+            "04600201500022",
+            "04600400300034",
+            "04601002500016",
+            "04601002700032",
+            "04601402400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "juger attentivement",
+                "évaluer avec soin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-10 09:23:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "porter un jugement sur la base d'une information minutieuse et détaillée{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ πνευματικὸς ἀνακρίνει [τὰ] πάντα",
+              "ILLLemma": "ἀνακρίνω",
+              "ILLEntryCode": "30.109",
+              "ILLReferences": [
+                "04600201500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the spiritual person makes careful judgments about all things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000351001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.109",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000351001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνακρίνω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les significations de κρίνω[c] ({D:30.108}), ἀνακρίνω[d] et διακρίνω[a] ({D:30.109}) sont toutes étroitement liées au processus d'apprentissage et de compréhension, et dans certains contextes, les significations se confondent. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

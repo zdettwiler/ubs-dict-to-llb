@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5250"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005139000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059006",
+              "Domain": "Abundance, Excess, Sparing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400101400002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être plus que, être plus abondant que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être difficile d'indiquer la surabondance de la grâce en {S:05400101400002}, car il n'y a rien dans le contexte pour fournir une base de comparaison. Par conséquent, l'équivalent le plus proche peut être \"mais la grâce de notre Seigneur était très, très grande\".",
+              "LastEdited": "2022-02-05 19:52:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "être plus abondant qu'une autre quantité donnée \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑπερεπλεόνασεν δὲ ἡ χάρις τοῦ κυρίου ἡμῶν",
+              "ILLLemma": "ὑπερπλεονάζω",
+              "ILLEntryCode": "59.49",
+              "ILLReferences": [
+                "05400101400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the grace of our Lord was more abundant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005139001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005139001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "be more than enough"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "充足有餘"
+            }
+          ],
+          "Word": "πλεονάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπερπλεονάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1019"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001026000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400301500006",
+            "06100300900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être lent",
+                "retarder"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-09 07:48:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:βραδύς<SDBG:βραδύς:000000>} \"lent\", {D:67.123}) prolonger un laps de temps, impliquant une lenteur et/ou un retard"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐλπίζων ἐλθεῖν πρὸς σὲ ἐν τάχει· ἐὰν δὲ βραδύνω",
+              "ILLLemma": "βραδύνω",
+              "ILLEntryCode": "67.124",
+              "ILLReferences": [
+                "05400301400000",
+                "05400301500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I hope to come and see you soon, but if I delay’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001026001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.124",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001026001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βραδύς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "βραδύτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "βραδυπλοέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βραδύνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

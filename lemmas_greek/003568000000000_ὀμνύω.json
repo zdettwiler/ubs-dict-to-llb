@@ -1,0 +1,168 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3660"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003568000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὀμνύναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ὀμνύω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὤμοσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ὀμνύω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὀμόσαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ὀμνύω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000503400012",
+            "04000503600012",
+            "04002301600018",
+            "04002301600036",
+            "04002301800008",
+            "04002301800026",
+            "04002302000006",
+            "04002302000014",
+            "04002302100006",
+            "04002302100014",
+            "04002302200006",
+            "04002302200014",
+            "04002607400010",
+            "04100602300004",
+            "04101407100012",
+            "04200107300006",
+            "04400203000016",
+            "05800301100004",
+            "05800301800006",
+            "05800400300022",
+            "05800601300024",
+            "05800601300026",
+            "05800601600012",
+            "05800702100020",
+            "05900501200014",
+            "06601000600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jurer",
+                "faire un serment",
+                "serment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire d'être très précis lorsqu'on se réfère à la formulation d'un serment, en disant, par exemple, \"dire quelque chose en demandant à Dieu d'écouter\" ou \"déclarer que quelque chose est vrai et demander à Dieu de punir si ce n'est pas vrai\" ou \"rendre Dieu responsable de ce que l'on a dit...\" |Pour {S:04101407100012} voir {D:33.472}.",
+              "LastEdited": "2021-10-11 14:25:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "confirmer la véracité d'une déclaration en invoquant une divinité à prendre des mesures à l'encontre d'une personne si ladite déclaration n'est pas vraie (dans le cas d'une divinité prêtant serment, on considère que sa nature divine valide la déclaration)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τότε ἤρξατο καταθεματίζειν καὶ ὀμνύειν ὅτι Οὐκ οἶδα τὸν ἄνθρωπον",
+              "ILLLemma": "ὀμνύω",
+              "ILLEntryCode": "33.463",
+              "ILLReferences": [
+                "04002607400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then he began to curse and to swear, I do not know the man’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003568001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.463",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003568001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁρκωμοσία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνωμοσία"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀμνύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

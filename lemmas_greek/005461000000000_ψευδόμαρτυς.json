@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5575a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005461000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-υρος"
+          ],
+          "Form": "",
+          "Lemma": "ψευδόμαρτυς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033020",
+              "Domain": "Witness, Testify",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002606000012",
+            "04601501500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faux témoin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'élément central de la preuve fournie par un \"faux témoin\" est le fait que ce qui est dit n'est pas vrai.|Il est également possible qu'une telle personne ait prétendu avoir été présente et donc témoin oculaire d'un événement, mais ce n'est pas le point central du sens. En fait, un faux témoin peut avoir été présent mais en même temps fournir plus tard une fausse preuve de ce qui s'est passé. Il est possible de rendre ψευδόμαρτυς dans certaines langues par \" celui qui prétend savoir quelque chose mais qui ment réellement dans ce qu'il dit \" ou \" celui qui ment sur ce qu'il prétend avoir vu.\"",
+              "LastEdited": "2022-02-14 15:45:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ψευδομαρτυρέω<SDBG:ψευδομαρτυρέω:000000>} \"témoigner faussement\", {D:33.271}) celui qui donne un faux témoignage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐχ εὗρον πολλῶν προσελθόντων ψευδομαρτύρων",
+              "ILLLemma": "ψευδόμαρτυς",
+              "ILLEntryCode": "33.273",
+              "ILLReferences": [
+                "04002606000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they found nothing, even though many false witnesses came up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005461001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.273",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005461001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ψευδομαρτυρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ψευδόμαρτυς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

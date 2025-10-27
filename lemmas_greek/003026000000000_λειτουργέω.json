@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3008"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003026000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035002",
+              "Domain": "Serve",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401300200002",
+            "04501502700040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "servir, service"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-02 12:58:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "servir, avec l'implication de plus formal ou service regulier "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀφείλουσιν καὶ ἐν τοῖς σαρκικοῖς λειτουργῆσαι αὐτοῖς",
+              "ILLLemma": "λειτουργέω",
+              "ILLEntryCode": "35.22",
+              "ILLReferences": [
+                "04501502700040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so they ought to serve them with their material things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003026001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053001",
+              "Domain": "Religious Practice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801001100016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "performer des obligations religieuses, efféctuer des rites religieux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-02 13:02:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "performer des rites religieux comme faisant partie des obligations religieuses ou comme résultat du rôle qui s'exèrce{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶς μὲν ἱερεὺς ἕστηκεν καθ᾽ ἡμέραν λειτουργῶν",
+              "ILLLemma": "λειτουργέω",
+              "ILLEntryCode": "53.13",
+              "ILLReferences": [
+                "05801001100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every priest stands day by day performing his religious rites’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003026001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "λαός"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἐργάζομαι"
+            }
+          ],
+          "Lemma": "λειτουργέω"
+        }
+      ],
+      "BaseFormID": "003026001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λειτουργέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,158 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4097"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004003000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πέπρακα"
+          ],
+          "Form": "pf.",
+          "Lemma": "πιπράσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πέπραμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "πιπράσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπράθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "πιπράσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πραθῆναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "πιπράσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πραθέν"
+          ],
+          "Form": "ptc.neut.",
+          "Lemma": "πιπράσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057015",
+              "Domain": "Sell, Buy, Price",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001304600014",
+            "04001802500020",
+            "04002600900008",
+            "04101400500012",
+            "04301200500014",
+            "04400204500014",
+            "04400403400040",
+            "04400500400012",
+            "04500701400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "πιπράσκω et ἀποδίδομαι ({L:ἀποδίδωμι<SDBG:ἀποδίδωμι:000004>}[e]) peuvent également être utilisés pour désigner la vente d'une personne comme esclave. Notons, par exemple, πιπράσκω dans {S:04001802500020} (ἐκέλευσεν αὐτὸν ὁ κύριος πραθῆναι 'son maître ordonna qu'il soit vendu comme esclave') et ἀποδίδομαι dans {S:04400700900014} (οἱ πατριάρχαι ζηλώσαντες τὸν Ἰωσὴφ ἀπέδοντο εἰς Αἴγυπτον 'les patriarches furent jaloux de Joseph et le vendirent comme esclave en Égypte'). |Dans un certain nombre de langues, cependant, il peut être important d'utiliser un terme distinctif pour désigner la vente d'une personne comme esclave. En fait, il peut être nécessaire de décrire l'événement de manière assez explicite, en disant par exemple : \" recevoir de l'argent pour livrer une personne à quelqu'un d'autre comme esclave \". '|En {S:04500701400024} πιπράσκω est utilisé au sens figuré dans la phrase πεπραμένος ὑπὸ τὴν ἁμαρτίαν 'vendu comme esclave au péché', dans le sens où le péché est personnifié comme le maître.",
+              "LastEdited": "2021-12-21 11:33:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "se défaire d'un bien ou proposer ses services en échange d'argent ou d'autres contreparties qui ont de la valeur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Διὰ τί τοῦτο τὸ μύρον οὐκ ἐπράθη τριακοσίων δηναρίων καὶ ἐδόθη πτωχοῖς;",
+              "ILLLemma": "πιπράσκω",
+              "ILLEntryCode": "57.186",
+              "ILLReferences": [
+                "04301200500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why wasn't this perfume sold for three hundred denarii to be given to the poor?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004003001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.186",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004003001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πιπράσκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

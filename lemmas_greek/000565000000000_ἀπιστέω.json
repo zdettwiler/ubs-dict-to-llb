@@ -1,0 +1,285 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0569"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000565000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101601100018",
+            "04202401100022",
+            "04202404100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas croire",
+                "être incrédule",
+                "ne pas croire que c'est vrai"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-24 08:37:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "croire que quelque chose n'est pas vrai"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀκούσαντες ὅτι ζῇ καὶ ἐθεάθη ὑπ᾽ αὐτῆς ἠπίστησαν",
+              "ILLLemma": "ἀπιστέω",
+              "ILLEntryCode": "31.39",
+              "ILLReferences": [
+                "04101601100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they heard her say that he was alive and that she had seen him, they did not believe her’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000565001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101601600016",
+            "05500201300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas croire (en)",
+                "refuser de croire",
+                "ne pas faire confiance à",
+                "incrédulité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'un des problèmes sérieux que pose la traduction de \"croire\" ou \"refuser de croire\" est que, très souvent, le texte du NT n'indique pas précisément le but ou l'objet d'une telle croyance.| Dans un certain nombre de langues, cependant, les exigences syntaxiques sont telles qu'un but clair doit se trouver dans le contexte immédiat. Par exemple, dans {S:04101601600016}, il peut être possible de traduire \"quiconque refuse de croire à la bonne nouvelle sera condamné\".",
+              "LastEdited": "2021-06-23 14:06:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de faire confiance ou de dépendre de quelque chose ou quelqu'un{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ ἀπιστήσας κατακριθήσεται",
+              "ILLLemma": "ἀπιστέω",
+              "ILLEntryCode": "31.97",
+              "ILLReferences": [
+                "04101601600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever refuses to believe shall be condemned’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000565001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.97",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031010",
+              "Domain": "Etre croyant, la foi chrétienne",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402802400018",
+            "04500300300008",
+            "05500201300004",
+            "06000200700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas être croyant",
+                "être un non-chrétien",
+                "être infidèle",
+                "ne pas croire",
+                "être païen"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-24 08:40:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas croire à la bonne nouvelle à propos de Jésus-Christ et donc ne pas devenir disciple{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπιστοῦσιν δὲ",
+              "ILLLemma": "ἀπιστέω",
+              "ILLEntryCode": "31.105",
+              "ILLReferences": [
+                "06000200700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but for those who are unbelievers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000565001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.105",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πιστεύω"
+            }
+          ],
+          "Lemma": "ἀπιστέω"
+        }
+      ],
+      "BaseFormID": "000565001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπιστέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Contrairement à ἀπιστέω[a] ({D:31.39}) qui signifie ne pas croire que quelque chose est vrai, ἀπιστέω[b] (et ἀπιστία[b] ) implique un refus d'accorder sa confiance, sa fiabilité ou sa croyance à quelque chose ou à quelqu'un. ἀπιστέω[b] possède donc un certain nombre de composantes de sens significatives en plus."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Les mêmes facteurs s'appliquent à la classification de ἀπιστέω[c] et ἀπιστία[c] que ceux qui s'appliquent à la classification de πιστεύω[c] et πίστις[d] ({D:31.102}), étant donné qu'un ensemble de croyances ou de relations spécifiques est clairement impliqué."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1956"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001974000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100403400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "expliquer, signification, explication"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-23 15:15:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "expliquer la signification de quelque chose, avec l'implication que le texte en question est difficile ou complèxe"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατ᾽ ἰδίαν δὲ τοῖς ἰδίοις μαθηταῖς ἐπέλυεν πάντα",
+              "ILLLemma": "ἐπιλύω",
+              "ILLEntryCode": "33.141",
+              "ILLReferences": [
+                "04100403400026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but when he was alone with his disciples, he would explain everything’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001974001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.141",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030005",
+              "Domain": "To Decide, To Conclude",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401903900020{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "résoudre",
+                "régler",
+                "décider"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 13:22:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré d'ἐπιλύω \"dénouer, délier\", qui n'apparaît pas dans le NT) venir à une conclusion concernant une affaire présumée difficile ou complexe"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν τῇ ἐννόμῳ ἐκκλησίᾳ ἐπιλυθήσεται",
+              "ILLLemma": "ἐπιλύω",
+              "ILLEntryCode": "30.81",
+              "ILLReferences": [
+                "04401903900020{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it will have to be settled in a legal meeting of the citizens’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001974001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001974001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιλύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

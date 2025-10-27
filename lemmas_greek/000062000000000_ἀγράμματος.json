@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0062"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000062000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀγράμματος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400401300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans instruction",
+                "inculte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines personnes ont supposé que ἀγράμματος dans {S:04400401300026} signifie \"analphabète\" dans le sens où il ne sait ni lire ni écrire, mais c'est très peu probable étant donné l'alphabétisation presque universelle à l'époque du NT, et surtout grâce aux nombreuses écoles de synagogues. Il est évident que ἀγράμματος dans {S:04400401300026} fait référence à un manque de formation rabbinique formelle.",
+              "LastEdited": "2020-10-09 16:28:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à celui qui n'a pas acquis une éducation officielle (fait principalement référence à une formation officielle)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Θεωροῦντες δὲ τὴν τοῦ Πέτρου παρρησίαν καὶ Ἰωάννου καὶ καταλαβόμενοι ὅτι ἄνθρωποι ἀγράμματοί εἰσιν καὶ ἰδιῶται",
+              "ILLLemma": "ἀγράμματος",
+              "ILLEntryCode": "27.23",
+              "ILLReferences": [
+                "04400401300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(the members of the Council) were amazed to see how bold Peter and John were, and to realize that they were ordinary men with no education’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000062001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γράφω"
+            }
+          ],
+          "Lemma": "ἀγράμματος"
+        }
+      ],
+      "BaseFormID": "000062001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγράμματος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,644 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2309"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002315000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἤθελον"
+          ],
+          "Form": "impf.",
+          "Lemma": "θέλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030004",
+              "Domain": "To Intend, To Purpose, To Plan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201800032",
+            "04000800200020",
+            "04000800300016",
+            "04001101400006",
+            "04001503200058",
+            "04001803000008",
+            "04002001400012",
+            "04002102900012",
+            "04002200300028",
+            "04002303700028",
+            "04002303700062",
+            "04002601500006",
+            "04100604800054",
+            "04200501200056",
+            "04200501300016",
+            "04201002900006",
+            "04201303100032",
+            "04201303400028",
+            "04201303400060",
+            "04201402800010",
+            "04201502800010",
+            "04201800400006",
+            "04202302000014",
+            "04300502100030",
+            "04300503500022",
+            "04300701700006",
+            "04400702800010",
+            "04401401300042",
+            "04401802100022",
+            "04500901600010",
+            "04500901800008",
+            "04500901800016",
+            "04500902200006",
+            "04600401900018",
+            "04601503800016",
+            "05100102700004",
+            "05200201800004",
+            "05500301200010",
+            "05900401500016",
+            "06601100500010",
+            "06601100500042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir l'intention"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible que {L:θέλω<SDBG:θέλω:000000>} dans {S:05100102700004} se concentre davantage sur le 'désir' (voir {D:25.1}).",
+              "LastEdited": "2021-08-12 09:09:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir l'intention, généralement en se fondant sur une préférence et un désir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἠθέλησεν ὁ θεὸς γνωρίσαι τί τὸ πλοῦτος τῆς δόξης τοῦ μυστηρίου τούτου ἐν τοῖς ἔθνεσιν",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "30.58",
+              "ILLReferences": [
+                "05100102700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘God purposed to make known among the Gentiles the glorious riches of this mystery’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002315001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.58",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031001",
+              "Domain": "Have an Opinion, Hold a View",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100300500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir une opinion",
+                "penser qu'une chose est ainsi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque θέλω dans {S:06100300500010} est la seule occurrence du NT avec cette signification, un certain nombre de chercheurs préfèrent interpréter θέλω dans ce contexte comme faisant référence à l'intention ou au but évident, auquel cas le sens serait lié à θέλω[a] ({D:30.58}).",
+              "LastEdited": "2021-08-12 09:09:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir une vue ou une opinion à propos de quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λανθάνει γὰρ αὐτοὺς τοῦτο θέλοντας",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "31.4",
+              "ILLReferences": [
+                "06100300500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for it has escaped the notice of those who hold this view’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002315001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025001",
+              "Domain": "Desire, Want, Wish",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000101900020",
+            "04000504000006",
+            "04000504200014",
+            "04000701200010",
+            "04001203800022",
+            "04001302800028",
+            "04001400500004",
+            "04001502800032",
+            "04001602400020",
+            "04001602500008",
+            "04001700400030",
+            "04001701200034",
+            "04001802300022",
+            "04001901700034",
+            "04001902100012",
+            "04002001500012",
+            "04002002100012",
+            "04002002600018",
+            "04002002700008",
+            "04002003200020",
+            "04002300400040",
+            "04002601700026",
+            "04002603900052",
+            "04002701500026",
+            "04002701700018",
+            "04002702100016",
+            "04002703400022",
+            "04100104000030",
+            "04100104100022",
+            "04100301300018",
+            "04100601900014",
+            "04100602200048",
+            "04100602500022",
+            "04100602600026",
+            "04100702400028",
+            "04100803400026",
+            "04100803500008",
+            "04100901300024",
+            "04100903000018",
+            "04100903500022",
+            "04101003500026",
+            "04101003600012",
+            "04101004300020",
+            "04101004400008",
+            "04101005100018",
+            "04101400700020",
+            "04101401200034",
+            "04101403600038",
+            "04101500900014",
+            "04101501200020",
+            "04200106200018",
+            "04200400600044",
+            "04200503900010",
+            "04200603100006",
+            "04200802000028",
+            "04200902300014",
+            "04200902400008",
+            "04200905400020",
+            "04201002400018",
+            "04201204900018",
+            "04201602600028",
+            "04201801300014",
+            "04201804100006",
+            "04201901400028",
+            "04201902700016",
+            "04202200900012",
+            "04202300800028",
+            "04300104300006",
+            "04300300800008",
+            "04300500600030",
+            "04300504000006",
+            "04300601100036",
+            "04300602100002",
+            "04300606700020",
+            "04300700100024",
+            "04300704400006",
+            "04300804400028",
+            "04300902700022",
+            "04300902700032",
+            "04301202100030",
+            "04301500700028",
+            "04301601900010",
+            "04301702400010",
+            "04302101800026",
+            "04302101800058",
+            "04302102200014",
+            "04302102300054",
+            "04400702800010",
+            "04400703900006",
+            "04401001000010",
+            "04401600300004",
+            "04401701800032",
+            "04401903300034",
+            "04402402700020",
+            "04402500900008",
+            "04402500900026",
+            "04402600500010",
+            "04500101300004",
+            "04500701500018",
+            "04500701600010",
+            "04500701800034",
+            "04500701900008",
+            "04500701900020",
+            "04500702000010",
+            "04500702100012",
+            "04500901600010",
+            "04500901800008",
+            "04500901800016",
+            "04500902200006",
+            "04501102500006",
+            "04501300300026",
+            "04501601900024",
+            "04600402100004",
+            "04600700700002",
+            "04600703200002",
+            "04600703600036",
+            "04600703900036",
+            "04601000100004",
+            "04601002000022",
+            "04601002700016",
+            "04601100300002",
+            "04601200100014",
+            "04601201800030",
+            "04601400500002",
+            "04601401900008",
+            "04601403500010",
+            "04601503800016",
+            "04601600700004",
+            "04700100800006",
+            "04700500400026",
+            "04700801000036",
+            "04700801100024",
+            "04701101200022",
+            "04701200600006",
+            "04701202000016",
+            "04701202000032",
+            "04800100700026",
+            "04800300200006",
+            "04800400900046",
+            "04800401700016",
+            "04800402000002",
+            "04800402100012",
+            "04800501700044",
+            "04800601200004",
+            "04800601300018",
+            "05000201300020",
+            "05100200100002",
+            "05200201800004",
+            "05200401300004",
+            "05300301000028",
+            "05400100700002",
+            "05400200400008",
+            "05400501100022",
+            "05500301200010",
+            "05700101400014",
+            "05801000500022",
+            "05801000800026",
+            "05801201700012",
+            "05801301800026",
+            "05900202000002",
+            "05900401500016",
+            "06000301000006",
+            "06000301700010",
+            "06400101300014",
+            "06600202100018",
+            "06601100600072",
+            "06602201700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "désirer",
+                "vouloir",
+                "souhaiter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme on peut le noter, en traduisant {L:θέλησις<SDBG:θέλησις:000000>}[a] ({D:25.2}), {L:βούλημα<SDBG:βούλημα:000000>}[a] ({D:25.4}), et {L:εὐδοκία<SDBG:εὐδοκία:000001>}[b] ({D:25.8}), on constate une tendance à employer des verbes plutôt que des noms. Cela est vrai surtout dans les langues qui ne font pas partie de la famille des langues indo-européennes. Vouloir, désirer et souhaiter sont des événements ou des états essentiellement psychologiques et, par conséquent, sont le plus souvent exprimés dans les langues par des verbes.",
+              "LastEdited": "2021-08-12 09:10:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "désirer avoir ou ressentir quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τί θέλεις;",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "25.1",
+              "ILLReferences": [
+                "04002002100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what do you want?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ θεὸς ἔθετο τὰ μέλη ... ἐν τῷ σώματι καθὼς ἠθέλησεν",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "25.1",
+              "ILLReferences": [
+                "04601201800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘God has arranged the parts ... of the body just as he wanted them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οἷς πάλιν ἄνωθεν δουλεύειν θέλετε;",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "25.1",
+              "ILLReferences": [
+                "04800400900046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do you wish to be enslaved by them all over again?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002315001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025010",
+              "Domain": "Enjoy, Take Pleasure In, Be Fond of Doing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000901300014",
+            "04001200700014",
+            "04002704300016",
+            "04101203800024",
+            "04202004600012",
+            "05100201800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aimer",
+                "apprécier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-22 09:26:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre du plaisir à quelque chose au vu de son caractère désirable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῶν γραμματέων τῶν θελόντων ἐν στολαῖς περιπατεῖν",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "25.102",
+              "ILLReferences": [
+                "04101203800024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the teachers of the Law who like to walk around in long robes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002315001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.102",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "θέλει εἶναι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400201200022",
+            "04401702000026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cela veut dire",
+                "cela peut bien être"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La question dans {S:04400201200022} ne se réfère pas au sens immédiat de l'expression en question, mais plutôt à ses implications plus larges, de sorte que la question peut très bien être rendue par \"que dit cette expression\" ou \"qu'est-ce que cela implique\" ?",
+              "LastEdited": "2021-08-12 09:11:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "(idiomatique, littéralement: il veut être) quelque chose qui doit signifier ou être compris d'une manière particulière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διηπόρουν, ἄλλος πρὸς ἄλλον λέγοντες, Τί θέλει τοῦτο εἶναι;",
+              "ILLLemma": "θέλω",
+              "ILLEntryCode": "33.136",
+              "ILLReferences": [
+                "04400201200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they were confused and kept asking each other, What does this mean?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002315001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.136",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002315001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐθελοθρησκία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θέλημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θέλησις"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θέλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

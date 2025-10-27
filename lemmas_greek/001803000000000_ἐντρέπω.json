@@ -1,0 +1,223 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1788"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001803000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνετράπην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐντρέπω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐντραπήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ἐντρέπω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025018",
+              "Domain": "Shame, Disgrace, Humiliation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600401400004",
+            "05300301400036",
+            "05600200800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire honte",
+                "embarrasser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-06 07:46:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre quelqu'un dans l'embarras ou la gêne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἐντρέπων ὑμᾶς γράφω ταῦτα",
+              "ILLLemma": "ἐντρέπω",
+              "ILLEntryCode": "25.196",
+              "ILLReferences": [
+                "04600401400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I do not write this to embarrass you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μὴ συναναμίγνυσθαι αὐτῷ, ἵνα ἐντραπῇ",
+              "ILLLemma": "ἐντρέπω",
+              "ILLEntryCode": "25.196",
+              "ILLReferences": [
+                "05300301400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have nothing to do with him, so that he will be ashamed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001803001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.196",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087002",
+              "Domain": "Honor or Respect in Relation to Status",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002103700020",
+            "04101200600026",
+            "04201800200030",
+            "04201800400040",
+            "04202001300034",
+            "05801200900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "respecter",
+                "avoir du respect"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, la manifestation du respect est désignée par un certain nombre d'expressions figuratives, par exemple, \"s'incliner devant\", \"s'agenouiller devant\", \"s'accroupir devant\" ou \"rester debout en présence de\".",
+              "LastEdited": "2021-05-14 10:36:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "montrer du respect à une personne à cause de sa position élevée"
+            }
+          ],
+          "LEXForms": [
+            "ἐντρέπομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πέμψω τὸν υἱόν μου τὸν ἀγαπητόν· ἴσως τοῦτον ἐντραπήσονται",
+              "ILLLemma": "ἐντρέπω",
+              "ILLEntryCode": "87.11",
+              "ILLReferences": [
+                "04202001300034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will send my own dear son; surely they will respect him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001803001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001803001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τροπή"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐντρέπω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐντρέπομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,351 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4014"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003917000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "περιελεῖν"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "περιαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "περιελών"
+          ],
+          "Form": "ptc.",
+          "Lemma": "περιαιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "περιῃρεῖτο"
+          ],
+          "Form": "impf.pass.3sg.",
+          "Lemma": "περιαιρέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015024",
+              "Domain": "Porter, Soutenir, Supporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402704000008",
+            "04700301600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enlever, retirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-11 12:11:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "retirer quelque chose qui est autour de quelque chose d'autre "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰς ἀγκύρας περιελόντες",
+              "ILLLemma": "περιαιρέω",
+              "ILLEntryCode": "15.204",
+              "ILLReferences": [
+                "04402704000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘removing the anchors’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "περιαιρεῖται τὸ κάλυμμα",
+              "ILLLemma": "περιαιρέω",
+              "ILLEntryCode": "15.204",
+              "ILLReferences": [
+                "04700301600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the veil is removed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003917001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.204",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04402801300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lever l'ancre, s'en aller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-11 12:15:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "(un terme technique nautique) soulever l'ancre dans la préparation pour le départ"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅθεν περιελόντες κατηντήσαμεν εἰς Ῥήγιον",
+              "ILLLemma": "περιαιρέω",
+              "ILLEntryCode": "54.24",
+              "ILLReferences": [
+                "04402801300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘from there we lifted anchor and arrived at Rhegium’ or ‘from there we sailed off ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003917001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801001100036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en finir avec",
+                "enlever",
+                "éliminer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-15 10:38:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la cessation d'une situation{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αἵτινες οὐδέποτε δύνανται περιελεῖν ἁμαρτίας",
+              "ILLLemma": "περιαιρέω",
+              "ILLEntryCode": "13.38",
+              "ILLReferences": [
+                "05801001100036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which are not ever able to take away sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003917001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402702000032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "délaisser",
+                "arrêter",
+                "abandonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:05:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "arrêter de faire quelque chose, impliquant un abandon total"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λοιπὸν περιῃρεῖτο ἐλπὶς πᾶσα τοῦ σῴζεσθαι ἡμᾶς",
+              "ILLLemma": "περιαιρέω",
+              "ILLEntryCode": "68.43",
+              "ILLReferences": [
+                "04402702000032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we finally stopped hoping at all that we would be saved’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003917001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003917001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἱρέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "περιαιρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

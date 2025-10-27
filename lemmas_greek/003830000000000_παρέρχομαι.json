@@ -1,0 +1,469 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3928"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003830000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρελεύσομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "παρέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "παρέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρελθεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "παρέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρεληλυθέναι"
+          ],
+          "Form": "pf.inf.",
+          "Lemma": "παρέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρεληλυθώς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "παρέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015003",
+              "Domain": "Passer, traverser, contourner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802800052",
+            "04100604800056",
+            "04201803700016",
+            "04401600800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dépasser",
+                "passer par"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-04 12:22:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer au-delà d'un point de repère{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰησοῦς ὁ Ναζωραῖος παρέρχεται",
+              "ILLLemma": "παρέρχομαι",
+              "ILLEntryCode": "15.28",
+              "ILLReferences": [
+                "04201803700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus of Nazareth is passing by’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003830001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015006",
+              "Domain": "Come, Come To, Arrive",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201203700040",
+            "04201700700036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venir",
+                "arriver",
+                "se présenter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-04 12:30:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "être présent à un endroit précis"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρελθὼν διακονήσει αὐτοῖς",
+              "ILLLemma": "παρέρχομαι",
+              "ILLEntryCode": "15.86",
+              "ILLReferences": [
+                "04201203700040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when he arrives, he will serve them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003830001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.86",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036003",
+              "Domain": "Obey, Disobey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201104200034",
+            "04201502900034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "désobéir",
+                "enfeindre la loi",
+                "transgresser",
+                "désobéissance",
+                "transgression"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les langues diffèrent sensiblement dans la façon dont elles parlent de la désobéissance ou de la transgression d'une loi. Il est rarement possible de parler de \" briser une loi \", puisque rien n'est fait à la loi dans le processus de transgression, mais les langues emploient des expressions telles que \" piétiner une loi \", \" ridiculiser une loi \" et \" rire d'une loi \". Voir aussi la discussion à {D:36.29}.<br>",
+              "LastEdited": "2021-12-01 13:22:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "agir de façon contraire aux lois ou coutumes établies, impliquant une intention"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρέρχεσθε τὴν κρίσιν καὶ τὴν ἀγάπην τοῦ θεοῦ",
+              "ILLLemma": "παρέρχομαι",
+              "ILLEntryCode": "36.28",
+              "ILLReferences": [
+                "04201104200034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you transgress the judgment and love of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003830001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000501800014",
+            "04000501800040",
+            "04002403500012",
+            "04002403500026",
+            "04002603900032",
+            "04002604200026",
+            "04101303000014",
+            "04101303100012",
+            "04101303100026",
+            "04101403500028",
+            "04201601700018",
+            "04202103200014",
+            "04202103300012",
+            "04202103300026",
+            "04700501700020",
+            "05900101000024",
+            "06100301000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cesser d'exister",
+                "disparaître",
+                "passer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:28:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "passer au-delà de ce qui est existant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ οὐρανὸς καὶ ἡ γῆ παρελεύσεται, οἱ δὲ λόγοι μου οὐ μὴ παρέλθωσιν",
+              "ILLLemma": "παρέρχομαι",
+              "ILLEntryCode": "13.93",
+              "ILLReferences": [
+                "04002403500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘heaven and earth will pass away, but my words will not pass away’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003830001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001401500034",
+            "04002403400014",
+            "04101303000014",
+            "04202103200014",
+            "04402700900034",
+            "06000400300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer",
+                "être écoulé",
+                "passé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04002403400014}, il peut être important de distinguer soigneusement entre {L:γενεά<SDBG:γενεά:000000>}[a] qui signifie 'personnes' ({D:11.4}) et {L:γενεά<SDBG:γενεά:000003>}[d] qui signifie 'temps' ({D:67.144}), car cela influencera sans doute la manière dont est représentée la référence temporelle de παρέρχομαι[e]. Si l'on comprend génération au sens de 'personnes', on peut traduire 'ces personnes qui vivent maintenant ne mourront pas avant que toutes ces choses ne se produisent.'",
+              "LastEdited": "2021-12-01 13:23:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "signaler l'écoulement du temps, en mettant l'accent sur l'expiration"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ μὴ παρέλθῃ ἡ γενεὰ αὕτη ἕως ἂν πάντα ταῦτα γένηται",
+              "ILLLemma": "παρέρχομαι",
+              "ILLEntryCode": "67.85",
+              "ILLReferences": [
+                "04002403400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this generation will not pass until all these things happen’ or ‘this age will not pass ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003830001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.85",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003830001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παρέρχομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

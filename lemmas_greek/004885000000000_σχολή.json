@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4981"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004885000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "σχολή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007002",
+              "Domain": "Bâtiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401900900048"
+          ],
+          "LEXLinks": [
+            "realia:3.13.7"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "salle de cours",
+                "école"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401900900048}, il est préférable d'utiliser une traduction telle que \"amphithéâtre\" plutôt que \"école\", car on ne souhaite pas suggérer la situation de classe typique des écoles actuelles. On peut traduire le contexte correspondant à {S:04401900900048} par \"Paul discutait chaque jour avec des gens dans la salle de conférence qui appartenait à Tyrannus\" ou \"... dans une salle où Tyrannus enseignait souvent\" ou \"... faisait des conférences\".",
+              "LastEdited": "2022-01-28 16:14:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "bâtiment où professeurs et étudiants se rencontrent pour étudier et débattre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθ᾽ ἡμέραν διαλεγόμενος ἐν τῇ σχολῇ Τυράννου",
+              "ILLLemma": "σχολή",
+              "ILLEntryCode": "7.14",
+              "ILLReferences": [
+                "04401900900048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every day he held discussions in the lecture hall of Tyrannus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004885001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004885001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σχολάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σχολή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

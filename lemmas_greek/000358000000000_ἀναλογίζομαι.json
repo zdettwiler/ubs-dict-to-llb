@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0357"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000358000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801200300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "penser avec sérieux",
+                "raisonner attentivement",
+                "considérer avec attention",
+                "se demander, raisonnement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-05 11:37:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "penser ou raisonner de façon rigueuse et exhaustive{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναλογίσασθε γὰρ τὸν τοιαύτην ὑπομεμενηκότα ὑπὸ τῶν ἁμαρτωλῶν εἰς ἑαυτὸν ἀντιλογίαν",
+              "ILLLemma": "ἀναλογίζομαι",
+              "ILLEntryCode": "30.10",
+              "ILLReferences": [
+                "05801200300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘consider carefully the one who endured such opposition from sinners against himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000358001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000358001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναλογίζομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "διαλογίζομαι[a] et διαλογισμός[a] semblent différer de λογίζομαι[a] et λογισμός[a] ({D:30.9}) en reflétant un plus grand degré de minutie ou d'exhaustivité, mais ce contraste n'est pas évident dans tous les contextes. Il est possible que ἀναλογίζομαι diffère quelque peu de διαλογίζομαι[a], mais ce contraste n'est pas évident dans les contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

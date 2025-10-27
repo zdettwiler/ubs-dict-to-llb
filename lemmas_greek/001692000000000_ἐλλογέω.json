@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1677"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001692000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500501300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enregistrer",
+                "comptabiliser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut y avoir des difficultés à changer la voix passive de l'expression \"aucune comptabilisation n'est tenue des péchés\" dans {S:04500501300022} par \"Dieu ne conserve pas le compte des péchés\" car cela peut impliquer que Dieu ne se sentait pas concerné par le péché. Il est parfois possible de contourner cette difficulté en traduisant \"aucune comptabilisation n'est tenue des péchés\" par \"un péché n'est pas listé comme péché\".",
+              "LastEdited": "2021-05-06 07:58:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "garder un registre de quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἁμαρτία δὲ οὐκ ἐλλογεῖται μὴ ὄντος νόμου",
+              "ILLLemma": "ἐλλογέω",
+              "ILLEntryCode": "33.45",
+              "ILLReferences": [
+                "04500501300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but where there is no law, no account is kept of sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001692001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057020",
+              "Domain": "Keep Records",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05700101800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comptabiliser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 12:34:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "imputer sur un compte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει, τοῦτο ἐμοὶ ἐλλόγα",
+              "ILLLemma": "ἐλλογέω",
+              "ILLEntryCode": "57.226",
+              "ILLReferences": [
+                "05700101800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if he has done you any wrong or owes you anything, charge it to my account’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001692001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.226",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἐν"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "ἐλλογέω"
+        }
+      ],
+      "BaseFormID": "001692001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐλλογέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐλλογάω"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

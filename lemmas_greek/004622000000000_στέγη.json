@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4721"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004622000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "στέγη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000800800028",
+            "04100200400022",
+            "04200700600064"
+          ],
+          "LEXLinks": [
+            "realia:3.1.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "toit en terrasse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En général, les types de toits mentionnés dans le NT sont des toits plats, faits de terre battue, parfois mélangée à de la chaux ou à de la pierre, et soutenus par de lourdes poutres. Compte tenu des différents types d'activités décrites comme se déroulant sur le toit, il peut être important dans certaines langues d'indiquer, soit dans le texte, soit dans une note annexe, le fait que ces toits sont plats et qu'il est généralement facile d'y accéder.",
+              "LastEdited": "2022-01-25 08:08:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'espace qui se trouve au-dessus d'une maison à toit plat"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπεστέγασαν τὴν στέγην ὅπου ἦν",
+              "ILLLemma": "στέγη",
+              "ILLEntryCode": "7.50",
+              "ILLReferences": [
+                "04100200400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they made a hole in the roof above the place where he was’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004622001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004622001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "στέγη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

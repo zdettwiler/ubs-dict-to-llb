@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5340"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005231000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059006",
+              "Domain": "Abundance, Excess, Sparing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700900600010",
+            "04700900600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "occasionnellement, de manière limitée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04700900600012} {L:φειδομένως<SDBG:φειδομένως:000000>} s'oppose évidemment à l'expression ἐπ᾽ εὐλογίαις 'abondamment' ({D:59.56}). Il peut cependant être nécessaire d'indiquer clairement la nature de ce qui est semé ou récolté avec parcimonie, en disant par exemple : 'celui qui ne plante qu'une petite quantité de graines n'aura qu'une très petite récolte.'",
+              "LastEdited": "2022-02-08 13:38:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est fait d'une manière occasionnelle et limitée et de quantité ou extension négligeable "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ σπείρων φειδομένως φειδομένως καὶ θερίσει",
+              "ILLLemma": "φειδομένως",
+              "ILLEntryCode": "59.61",
+              "ILLReferences": [
+                "04700900600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who sows sparingly will reap sparingly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005231001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005231001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φείδομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φειδομένως",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

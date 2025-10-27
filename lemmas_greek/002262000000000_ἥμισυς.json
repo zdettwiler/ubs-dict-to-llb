@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "η",
+  "StrongCodes": [
+    "G2255"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002262000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εια, -υ"
+          ],
+          "Form": "",
+          "Lemma": "ἥμισυς",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἡμίσους"
+          ],
+          "Form": "gen.",
+          "Lemma": "ἥμισυς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060004",
+              "Domain": "Half, Third, Fourth [Fractional Part]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100602300026",
+            "04201900800020",
+            "06601100900036",
+            "06601101100014",
+            "06601201400056"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "moitié",
+                "demi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-25 14:56:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "la moitié d'un objet, d'une série ou d'une masse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰδοὺ τὰ ἡμίσιά μου τῶν ὑπαρχόντων, κύριε, τοῖς πτωχοῖς δίδωμι",
+              "ILLLemma": "ἥμισυς",
+              "ILLEntryCode": "60.62",
+              "ILLReferences": [
+                "04201900800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘behold, Lord, I will give to the poor half of my possessions’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002262001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.62",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002262001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἡμιθανής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἡμίωρον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἥμισυς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,230 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0102"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000102000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀδύνατος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04401400800008",
+            "04501500100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "incapable",
+                "ne pas pouvoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04501500100018}, οἱ δυνατοί fait référence à la capacité en matière de foi et τῶν ἀδυνάτων fait référence, à l'inverse, à ceux qui sont incapables en matière de foi. Dans certaines langues, il peut donc être possible d'utiliser une expression biblique similaire, faible dans la foi.| Dans de nombreuses langues, l'équivalent approprié de {S:04401400800008} serait \"mais à Lystre, il y avait un homme qui était infirme\".",
+              "LastEdited": "2022-03-12 17:28:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas être capable de faire ou ressentir quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τις ἀνὴρ ἀδύνατος ἐν Λύστροις τοῖς ποσὶν ἐκάθητο",
+              "ILLLemma": "ἀδύνατος",
+              "ILLEntryCode": "74.22",
+              "ILLReferences": [
+                "04401400800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in Lystra there was a man who was unable to use his feet’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ὀφείλομεν δὲ ἡμεῖς οἱ δυνατοὶ τὰ ἀσθενήματα τῶν ἀδυνάτων βαστάζειν",
+              "ILLLemma": "ἀδύνατος",
+              "ILLEntryCode": "74.22",
+              "ILLReferences": [
+                "04501500100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but we who are capable ought to bear the weaknesses of those who are not capable’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000102001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001902600020",
+            "04101002700016",
+            "04201802700010",
+            "04500800300006",
+            "05800600400002",
+            "05800601800016{N:001}",
+            "05801000400002",
+            "05801100600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "impossible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05800600400002}, l'utilisation de ἀδύνατον semble être un exemple d'hyperbole compte tenu des mises en garde contre l'apostasie (voir {S:05800501100000-05800601200000}). Par conséquent, on peut traduire ἀδύνατον dans {S:05800600400002} par \"il est extrêmement difficile de\". TEV introduit une question rhétorique pour exprimer un fort doute, \"car comment peut-on ramener à la repentance ceux qui abandonnent leur foi ?\"",
+              "LastEdited": "2020-10-16 14:32:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est irréalisable, sans doute par manque de capacité à changer ou maîtriser les circonstances"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀδύνατον γὰρ τοὺς ... παραπεσόντας, πάλιν ἀνακαινίζειν εἰς μετάνοιαν",
+              "ILLLemma": "ἀδύνατος",
+              "ILLEntryCode": "71.3",
+              "ILLReferences": [
+                "05800600400002",
+                "05800600500000",
+                "05800600600000"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for it is impossible ... to bring back to repent those who have abandoned their faith’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀδύνατον ψεύσασθαι [τὸν] θεόν",
+              "ILLLemma": "ἀδύνατος",
+              "ILLEntryCode": "71.3",
+              "ILLReferences": [
+                "05800601800016{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is impossible for God to lie’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000102001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δύναμαι"
+            }
+          ],
+          "Lemma": "ἀδύνατος"
+        }
+      ],
+      "BaseFormID": "000102001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀδύνατος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

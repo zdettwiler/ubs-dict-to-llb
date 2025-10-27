@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "מ",
+  "StrongCodes": [
+    "H4281",
+    "H4282"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003910000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00901302000022",
+            "00901302000040{N:001}",
+            "00901302100016"
+          ],
+          "LEXLinks": [
+            "Realia:1.1.9"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Crafts",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "008",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "soc"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "",
+              "Comments": "",
+              "LastEdited": "2019-01-01 00:00:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "= lame triangulaire ◄ en métal, élément d'un engin plus grand ► sert à fendre la terre pour la préparer à être cultivée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "003910001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001004001017",
+              "Domain": "Outils",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "אֵת",
+            "קַרְדֹּם"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003910001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "חרשׁ"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [
+    "SAHD@http://www.sahd.div.ed.ac.uk/_media/lexeme:pdf:guo-machresha_machreshet-sanders_p-ams-2017.pdf"
+  ],
+  "HasAramaic": false,
+  "Lemma": "מַחֲרֵשָׁה",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [
+    "מַחֲרֶשֶׁת"
+  ],
+  "Authors": [
+    "Paul Sanders"
+  ],
+  "Version": "5",
+  "ContributorNote": "In relation to \"bronze or iron\" and \"plough(-point)\": 6. Exegesis 6.1 Literal use, A.2, pp. 6-7; 6.4 Archeology A.1, pp. 10-11; 7. Conclusion, p. 11. ",
+  "Contributors": []
+}

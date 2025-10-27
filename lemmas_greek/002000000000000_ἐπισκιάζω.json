@@ -1,0 +1,141 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1982"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002000000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014007",
+              "Domain": "Darkness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001700500014",
+            "04100900700008",
+            "04200103500030",
+            "04200903400016",
+            "04400501500042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "couvrir d'une ombre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04400501500042}, il y a un dédoublement sémantique de l'élément 'ombre' compte tenu du nom {L:σκιά<SDBG:σκιά:000000>} et du verbe ἐπισκιάζω. Dans {S:04001700500014}, le nuage brillant ne produirait pas le même type d'ombre que dans le cas de {S:04400501500042}, mais il serait interposé entre (1) le soleil et (2) Jésus et ses disciples. Dans {S:04001700500014}, la nuée brillante pourrait donc être davantage une couverture qu'une ombre. La référence à cette nuée brillante dans {S:04001700500014} comme étant la Shekinah de Dieu est discutée dans {D:14.49} et {D:14.50}.|Dans {S:04200103500030} ἐπισκιάζω est utilisé au sens figuré pour parler de l'action du Saint-Esprit qui a amené Marie à concevoir : πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σέκαὶ δύναμις ὑψίστου ἐπισκιάσει σοι l'Esprit Saint viendra sur toi et la puissance du Très-Haut te couvrira de son ombre. |Dans un certain nombre de langues, il n'est cependant pas possible de traduire ἐπισκιάζω littéralement par \"couvrir de son ombre\". Il peut donc être nécessaire d'utiliser une expression telle que la puissance du Très-Haut viendra à vous ou la puissance de Dieu viendra sur vous. Un rendu strictement littéral de ἐπισκιάζω dans {S:04200103500030} pourrait être interprété dans certaines langues comme étant une référence assez grossière aux rapports sexuels, et cette interprétation devrait être évitée.",
+              "LastEdited": "2021-05-28 17:23:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "produire une ombre en intercalant quelque chose entre un objet et une source de lumière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νεφέλη φωτεινὴ ἐπεσκίασεν αὐτούς",
+              "ILLLemma": "ἐπισκιάζω",
+              "ILLEntryCode": "14.62",
+              "ILLReferences": [
+                "04001700500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a shining cloud overshadowed them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "κἂν ἡ σκιὰ ἐπισκιάσῃ τινὶ αὐτῶν",
+              "ILLLemma": "ἐπισκιάζω",
+              "ILLEntryCode": "14.62",
+              "ILLReferences": [
+                "04400501500042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at least his shadow might fall on one of them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002000001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.62",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002000001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "shade, overshadow"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "陰，遮蓋"
+            }
+          ],
+          "Word": "σκιάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σκιά"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπισκιάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

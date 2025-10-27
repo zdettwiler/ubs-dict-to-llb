@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5551"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005435000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402001600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer du temps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, χρονοτριβέω peut être mieux rendu par \" rester un certain temps \" ou idiomatiquement par \" s'asseoir un certain temps \".",
+              "LastEdited": "2022-02-14 15:14:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre une période de temps"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπως μὴ γένηται αὐτῷ χρονοτριβῆσαι ἐν τῇ Ἀσίᾳ",
+              "ILLLemma": "χρονοτριβέω",
+              "ILLEntryCode": "67.79",
+              "ILLReferences": [
+                "04402001600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so as not to spend any time in the province of Asia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005435001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.79",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "χρονίζω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "rub, spend [time]"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "擦，花［時間］"
+                }
+              ],
+              "Word": "τρίβω"
+            }
+          ],
+          "Lemma": "χρονοτριβέω"
+        }
+      ],
+      "BaseFormID": "005435001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρίβος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χρονοτριβέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

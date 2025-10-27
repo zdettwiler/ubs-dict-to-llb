@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3380"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003293000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500901100002",
+            "05800900800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pas encore, toujours pas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-08 15:01:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "la négation de la prolongation du temps jusqu'à et au-delà d'un point attendu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μήπω πεφανερῶσθαι τὴν τῶν ἁγίων ὁδὸν",
+              "ILLLemma": "μήπω",
+              "ILLEntryCode": "67.129",
+              "ILLReferences": [
+                "05800900800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the way into the Most Holy Place has not yet been opened’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003293001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "μή"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "yet, up to this time"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "迄今，到目前為止"
+                }
+              ],
+              "Word": "-πω"
+            }
+          ],
+          "Lemma": "μήπω"
+        }
+      ],
+      "BaseFormID": "003293001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μήπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3771"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003676000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001002",
+              "Domain": "Régions au-dessus de la Terre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401401700014",
+            "04402601300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dès le ciel, depuis le ciel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:οὐρανόθεν<SDBG:οὐρανόθεν:000001>}[b] ciel ({D:1.11}) plutôt que {L:οὐρανός<SDBG:οὐρανός:000000>}[a] ciel ({D:1.5}). Dans {S:04401401700014} on pourrait très bien traduire 'il donne la pluie du ciel', puisque manifestement l'agent est Dieu. De même, dans {S:04402601300016} la lumière pourrait venir du ciel, puisque la lumière est vraisemblablement considérée comme un phénomène surnaturel.",
+              "LastEdited": "2021-11-11 13:15:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "le ciel en tant que source ou en tant que lieu à partir duquel un mouvement implicite a lieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐρανόθεν ὑμῖν ὑετοὺς διδοὺς καὶ καιροὺς καρποφόρους",
+              "ILLLemma": "οὐρανόθεν",
+              "ILLEntryCode": "1.9",
+              "ILLReferences": [
+                "04401401700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he gives you rain from the sky and crops at the right time’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐρανόθεν ὑπὲρ τὴν λαμπρότητα τοῦ ἡλίου περιλάμψαν με φῶς",
+              "ILLLemma": "οὐρανόθεν",
+              "ILLEntryCode": "1.9",
+              "ILLReferences": [
+                "04402601300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a light from the sky brighter than the sun shone around me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003676001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003676001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "οὐρανός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οὐρανόθεν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

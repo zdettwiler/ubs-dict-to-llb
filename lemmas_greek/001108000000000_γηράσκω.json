@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1095"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001108000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302101800032{N:001}",
+            "05800801300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vieillir",
+                "devenir vieux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 14:43:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "être d'un âge avancé (à propos des êtres vivants)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν δὲ γηράσῃς ... ἄλλος σε ... οἴσει ὅπου οὐ θέλεις",
+              "ILLLemma": "γηράσκω",
+              "ILLEntryCode": "67.105",
+              "ILLReferences": [
+                "04302101800032{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when you become old ... someone else will take you where you do not want to go’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001108001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.105",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001108001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γέρων"
+        },
+        {
+          "WordSenses": [],
+          "Word": "γερουσία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "γῆρας"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γηράσκω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04302101800032"
+      ],
+      "Content": "Il est également possible de traiter γηράσκω dans le domaine 23 Processus et états physiologiques, mais l'accent dans {S:04302101800032} semble être davantage mis sur la durée dans le temps plutôt que sur un état physiologique."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,633 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2564"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002570000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κέκληκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "καλέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκλήθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "καλέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κληθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "καλέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033009",
+              "Domain": "Name",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102100010",
+            "04000102500020",
+            "04000202300034",
+            "04002700800004",
+            "04200101300048",
+            "04200103100020",
+            "04200105900026",
+            "04200106000018",
+            "04200106100026",
+            "04200106200020",
+            "04200200400036",
+            "04200202100020",
+            "04200202100032",
+            "04200701100018",
+            "04200800200028",
+            "04200901000034",
+            "04201003900010",
+            "04201900200010",
+            "04202200300014",
+            "04400101200016",
+            "04400101900018",
+            "04400102300012",
+            "04400301100038",
+            "04400705800036",
+            "04400901100024",
+            "04401000100024",
+            "04401300100036",
+            "04401401200002",
+            "04401502200052",
+            "04401503700018",
+            "04402700800018",
+            "04402701400022",
+            "04402701600010",
+            "04402800100018",
+            "05801101800014",
+            "06600100900044",
+            "06601601600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appeler",
+                "nommer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-03 11:58:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "mentionner une  personne ou une chose au moyen d'un nom propre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς πόλιν Δαυὶδ ἥτις καλεῖται Βηθλέεμ",
+              "ILLLemma": "καλέω",
+              "ILLEntryCode": "33.129",
+              "ILLReferences": [
+                "04200200400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to the town of David, which is called Bethlehem’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002570001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033009",
+              "Domain": "Name",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102300022",
+            "04000500900016",
+            "04000501900034",
+            "04000501900062",
+            "04002101300020",
+            "04002204300016",
+            "04002204500008",
+            "04002300700016",
+            "04002300800008",
+            "04002300900008",
+            "04002301000004",
+            "04101101700028",
+            "04200103200014",
+            "04200103500044",
+            "04200103600042",
+            "04200107600014",
+            "04200202300028",
+            "04200601500022",
+            "04200604600008",
+            "04201501900008",
+            "04201502100034",
+            "04201902900026",
+            "04202004400010",
+            "04202103700036",
+            "04202202500032",
+            "04202303300016",
+            "04300104200036",
+            "04400801000032",
+            "04500900700022",
+            "04500902500014",
+            "04500902600028",
+            "04601500900024",
+            "05800201100036",
+            "05800301300022",
+            "05801101800014",
+            "05900202300040",
+            "06000300600016",
+            "06200300100022",
+            "06601100800026",
+            "06601200900024",
+            "06601901100030",
+            "06601901300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appeler",
+                "nommer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Il n'est pas toujours possible de déterminer à partir du contexte si l'acte en cause est une désignation initiale d'une personne ou simplement en l'appelant par un nom particulier. De même, en ce qui concerne les attributions ou les titres, il n’est pas toujours possible de déterminer s’il s’agit de donner une attribution ou un titre à une personne ou simplement de parler ou de parler à une personne au moyen d’une telle attribution ou d'un tel titre. Dans certains cas, l'attribution d'un titre peut être indirecte. Par exemple, dans {S:04000102300022}, la déclaration «et ils appelleront son nom Emmanuel» suggère de donner un titre, mais le processus est indiqué en termes de comment les gens parleront de cette personne.",
+              "LastEdited": "2019-07-08 14:29:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "se servir d'un attribut pour parler d'une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καλέσουσιν τὸ ὄνομα αὐτοῦ Ἐμμανουήλ",
+              "ILLLemma": "καλέω",
+              "ILLEntryCode": "33.131",
+              "ILLReferences": [
+                "04000102300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will call his name Emmanuel’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "φίλος θεοῦ ἐκλήθη",
+              "ILLLemma": "καλέω",
+              "ILLEntryCode": "33.131",
+              "ILLReferences": [
+                "05900202300040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was called the friend of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002570001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.131",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033029",
+              "Domain": "Call",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200700008",
+            "04000201500040",
+            "04000901300028",
+            "04002000800024",
+            "04002200300012",
+            "04002501400010",
+            "04100201700040",
+            "04100303100032",
+            "04200503200006",
+            "04201901300002",
+            "04400401800004",
+            "04402400200002",
+            "05800901500046",
+            "06000200900040",
+            "06000501000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appeler",
+                "convoquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-03 12:10:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "communiquer directement ou indirectement avec quelqu'un qui est vraisemblablement au loin, afin de dire à cette personne de venir{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄνθρωπος ἀποδημῶν ἐκάλεσεν τοὺς ἰδίους δούλους",
+              "ILLLemma": "καλέω",
+              "ILLEntryCode": "33.307",
+              "ILLReferences": [
+                "04002501400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a man who was about to leave home on a trip called his servants’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002570001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.307",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033029",
+              "Domain": "Call",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000402100060",
+            "04100102000006",
+            "04500401700036",
+            "04500803000012",
+            "04500803000018",
+            "04500901200014",
+            "04500902400006",
+            "04600100900012",
+            "04600701500040",
+            "04600701700020",
+            "04600701800006",
+            "04600701800016",
+            "04600702000012",
+            "04600702100004",
+            "04600702200010",
+            "04600702200026",
+            "04600702400008",
+            "04800100600016",
+            "04800101500028",
+            "04800500800012",
+            "04800501300010",
+            "04900400100028",
+            "04900400400016",
+            "05100301500028",
+            "05200201200030",
+            "05200400700006",
+            "05200502400006",
+            "05300201400008",
+            "05400601200026",
+            "05500100900010",
+            "05800500400018",
+            "05801100800004",
+            "06000101500008",
+            "06000202100008",
+            "06000300900032",
+            "06100100300036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appeler",
+                "faire appel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Il est rare qu'on puisse traduire καλέω[d], κλῆσις[a], et προσκαλέω[b] simplesment comme \" appeler \" dans le sens de parler à quelqu'un de loin et lui dire de venir. Par exemple, en {S:05300201400008} il peut être nécessaire de traduire la clause ci-dessus comme \"par la bonne nouvelle que nous avons prêchée et qui vous a appelé à le faire\". De même, dans {S:04401601000026}, on peut traduire \"parce que Dieu nous a instamment priés de prêcher la bonne nouvelle à les gens là-bas.",
+              "LastEdited": "2019-07-08 14:34:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "convier instamment quelqu'un à accepter les charges d'une tâche particulière, impliquant une nouvelle relation avec celui qui lance l'appel{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς ὃ [καὶ] ἐκάλεσεν ὑμᾶς διὰ τοῦ εὐαγγελίου ἡμῶν",
+              "ILLLemma": "καλέω",
+              "ILLEntryCode": "33.312",
+              "ILLReferences": [
+                "05300201400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(God) called you to this through the good news we preached to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002570001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.312",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033030",
+              "Domain": "Invite",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002200300016",
+            "04002200400016",
+            "04002200800026",
+            "04002200900024",
+            "04200703900012",
+            "04201400700010",
+            "04201400800004",
+            "04201400800032",
+            "04201400900014",
+            "04201401000006",
+            "04201401000028",
+            "04201401200010",
+            "04201401300010",
+            "04201401600022",
+            "04201401700024",
+            "04201402400020",
+            "04300200200002",
+            "04600100900012",
+            "04601002700006",
+            "06601900900028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inviter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-03 12:30:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "demander à une personne d'accepter l'hospitalité proposée{N:003}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὅταν κληθῇς ὑπό τινος εἰς γάμους",
+              "ILLLemma": "καλέω",
+              "ILLEntryCode": "33.315",
+              "ILLReferences": [
+                "04201400800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when someone invites you to a wedding feast’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002570001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.315",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002570001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνέγκλητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀντικαλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐγκαλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔγκλημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εἰσκαλέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκκλησία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπικαλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κλῆσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κλητός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετακαλέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παρακαλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παράκλησις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παράκλητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προκαλέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσκαλέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συγκαλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συμπαρακαλέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "καλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3523"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003426000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ιος, -ιδος"
+          ],
+          "Form": "",
+          "Lemma": "νῆστις",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "νήστεις"
+          ],
+          "Form": "acc.pl.",
+          "Lemma": "νῆστις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001503200054",
+            "04100800300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mourir de faim",
+                "être très affamé",
+                "manque de nourriture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les termes faisant référence à la faim distinguent souvent les différents degrés de la faim et précisent si la faim est subie ou choisie.",
+              "LastEdited": "2021-09-16 14:13:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait d'être vraiment affamé, vraisemblablement pour une période conséquente, à la suite de contraintes plutôt que de choix (comparer {L:νηστεία<SDBG:νηστεία:000000>}[a] jeûner, {D:53.65})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπολῦσαι αὐτοὺς νήστεις οὐ θέλω",
+              "ILLLemma": "νῆστις",
+              "ILLEntryCode": "23.31",
+              "ILLReferences": [
+                "04001503200054"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I do not want to send them away really hungry’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003426001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003426001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νηστεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "νῆστις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

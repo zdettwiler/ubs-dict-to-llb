@@ -1,0 +1,220 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1435"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001456000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δῶρον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201100050",
+            "04000502300010",
+            "04000502400008",
+            "04000502400042",
+            "04000800400036",
+            "04001500500024",
+            "04002301800032",
+            "04002301900012",
+            "04002301900026",
+            "04100701100030",
+            "04202100100020",
+            "04202100400022",
+            "04900200800030",
+            "05800500100032",
+            "05800800300014",
+            "05800800400034",
+            "05800900900020",
+            "05801100400036",
+            "06601101000026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "don",
+                "présent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque le δῶρον dans {S:04000502400042} fait spécifiquement référence au sacrifice, il peut être utile de traduire cette phrase par \" laisse là ton sacrifice devant l'autel \".",
+              "LastEdited": "2021-04-23 15:54:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:δωρέομαι<SDBG:δωρέομαι:000000>} \"donner, accorder\", {D:57.83}) ce qui est donné ou accordé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄφες ἐκεῖ τὸ δῶρόν σου ἔμπροσθεν τοῦ θυσιαστηρίου",
+              "ILLLemma": "δῶρον",
+              "ILLEntryCode": "57.84",
+              "ILLReferences": [
+                "04000502400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘leave there your gift before the altar of sacrifice’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "δῶρα πέμψουσιν ἀλλήλοις",
+              "ILLLemma": "δῶρον",
+              "ILLEntryCode": "57.84",
+              "ILLReferences": [
+                "06601101000026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will send presents to one another’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001456001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.84",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006016",
+              "Domain": "Containers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202100400022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "boîte à offrande"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Selon la tradition, il y avait treize de ces boîtes à offrandes dans le Temple et les réceptacles qui descendaient vers les boîtes étaient faits en forme de trompettes. |Dans {S:04202100400022}, il est possible d'interpréter εἰς τὰ δῶρα non pas comme \"dans les boîtes d'offrandes\" mais comme \"pour leurs dons\", reflétant ainsi un sens plus commun de {L:δῶρον<SDBG:δῶρον:000000>}[un] don ({D:57.84}).",
+              "LastEdited": "2021-04-23 15:55:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "un endroit où faire des dons ou des offrandes (voir {L:γαζοφυλάκιον<SDBG:γαζοφυλάκιον:000001>}[b] {D:6.141})."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάντες γὰρ οὗτοι ἐκ τοῦ περισσεύοντος αὐτοῖς ἔβαλον εἰς τὰ δῶρα",
+              "ILLLemma": "δῶρον",
+              "ILLEntryCode": "6.142",
+              "ILLReferences": [
+                "04202100400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for all of these put some of their abundance into the offering boxes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001456001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.142",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001456001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δωρέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δῶρον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

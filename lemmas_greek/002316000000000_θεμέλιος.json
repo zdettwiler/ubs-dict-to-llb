@@ -1,0 +1,305 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2310"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002316000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "θεμέλιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200604800024",
+            "04200604900032",
+            "04201402900010",
+            "04401602600018",
+            "04501502000026",
+            "04600301000024",
+            "04600301200014",
+            "04900202000008",
+            "05801101000010"
+          ],
+          "LEXLinks": [
+            "realia:3.1.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fondation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est possible de décrire une construction typique des temps anciens comme \"de grosses pierres sous les murs\". Dans d'autres langues, cependant, cette expression peut sembler dénuée de sens, puisque les fondations ne sont sécurisées qu'en enfonçant des pieux dans le sol. Par conséquent, il est peut-être préférable de décrire la fonction d'une fondation par \"ce qui maintient les murs fermes\" ou \"comment les murs sont faits pour ne pas bouger\" ou \"ce qui se trouve sous les murs\".",
+              "LastEdited": "2021-08-12 09:12:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce sur quoi est bâtie une construction{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅμοιός ἐστιν ἀνθρώπῳ οἰκοδομήσαντι οἰκίαν ἐπὶ τὴν γῆν χωρὶς θεμελίου",
+              "ILLLemma": "θεμέλιος",
+              "ILLEntryCode": "7.41",
+              "ILLReferences": [
+                "04200604900032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is like a man who built a house on the ground without laying a foundation’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σεισμὸς ἐγένετο μέγας ὥστε σαλευθῆναι τὰ θεμέλια τοῦ δεσμωτηρίου",
+              "ILLLemma": "θεμέλιος",
+              "ILLEntryCode": "7.41",
+              "ILLReferences": [
+                "04401602600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a violent earthquake which shook the foundations of the prison’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002316001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06602101400014",
+            "06602101900004",
+            "06602101900024"
+          ],
+          "LEXLinks": [
+            "realia:3.1.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pierre de fondation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ces pierres de fondation peuvent être décrites comme des \"pierres sous les murs\" ou des \"pierres sous les murs pour rendre les murs solides\".",
+              "LastEdited": "2021-08-12 09:12:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "pierre qui est utilisée pour les travaux de fondation{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ τεῖχος τῆς πόλεως ἔχων θεμελίους δώδεκα",
+              "ILLLemma": "θεμέλιος",
+              "ILLEntryCode": "7.43",
+              "ILLReferences": [
+                "06602101400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the city's wall was built on twelve foundation stones’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002316001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089006",
+              "Domain": "Basis",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600301000024",
+            "04600301100002",
+            "04600301200014",
+            "05400601900006",
+            "05500201900008",
+            "05800600100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fondation",
+                "fondement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:21:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:θεμέλιος<SDBG:θεμέλιος:000000>}[a] \"fondation\", {D:7.41}) le fondement d'une action ou manifestation donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποθησαυρίζοντας ἑαυτοῖς θεμέλιον καλὸν εἰς τὸ μέλλον",
+              "ILLLemma": "θεμέλιος",
+              "ILLEntryCode": "89.12",
+              "ILLReferences": [
+                "05400601900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘treasuring up for themselves a fine basis for the future’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μὴ πάλιν θεμέλιον καταβαλλόμενοι μετανοίας ἀπὸ νεκρῶν ἔργων",
+              "ILLLemma": "θεμέλιος",
+              "ILLEntryCode": "89.12",
+              "ILLReferences": [
+                "05800600100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not again establishing a basis for repentance from dead works’ or ‘... useless works’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002316001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002316001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίθημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θεμέλιος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "θεμέλιον"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

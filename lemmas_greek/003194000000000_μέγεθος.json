@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3174"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003194000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "μέγεθος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078001",
+              "Domain": "Much, Little [Positive-Negative Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900101900010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "grand, très, grandeur, dans une grande mesure, intense, terrible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04900101900010}, il y a deux expressions de degré, ὑπερβάλλον (traité dans {D:78.33}) et {L:μέγεθος<SDBG:μέγεθος:000001>}[b] 'pouvoir' ({D:76.1}).",
+              "LastEdited": "2021-08-27 14:31:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "une rangée supérieure d'une échelle d'extension, avec la possible implication de importance dans des contextes relevants "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ ὑπερβάλλον μέγεθος τῆς δυνάμεως αὐτοῦ",
+              "ILLLemma": "μέγεθος",
+              "ILLEntryCode": "78.2",
+              "ILLReferences": [
+                "04900101900010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his exceedingly great power’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003194001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003194001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μεγαλύνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μέγεθος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0953"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000949000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053004",
+              "Domain": "Defile, Unclean, Common",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001200500034",
+            "04402400600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre impur",
+                "souiller",
+                "profaner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est tout à fait impossible de traduire littéralement le concept d'\"impur\", car la propreté physique et l'acceptabilité rituelle n'ont aucun rapport. Dans certaines langues, il est nécessaire de traduire κοινόω[a] ou βεβηλόω par \"enlever sa sainteté\" ou \"rendre quelque chose inacceptable pour Dieu\". Dans de nombreuses cultures, on doit exprimer ce concept comme impliquant ce qu'on appelle un tabou négatif.",
+              "LastEdited": "2021-04-02 09:27:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre quelque chose impur, profané ou rituellement impropre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς καὶ τὸ ἱερὸν ἐπείρασεν βεβηλῶσαι",
+              "ILLLemma": "βεβηλόω",
+              "ILLEntryCode": "53.33",
+              "ILLReferences": [
+                "04402400600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he also tried to defile the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000949001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "βεβαιόω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "threshold"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "門檻"
+                }
+              ],
+              "Word": "βηλός"
+            }
+          ],
+          "Lemma": "βεβηλόω"
+        }
+      ],
+      "BaseFormID": "000949001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βεβηλόω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "βεβηλόω peut différer significativement de κοινόω[a] en dénotant un degré de souillure plus grave, mais cela ne peut être facilement déterminé à partir des contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

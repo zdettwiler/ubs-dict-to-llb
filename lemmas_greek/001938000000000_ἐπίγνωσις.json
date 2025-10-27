@@ -1,0 +1,380 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1922"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001938000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἐπίγνωσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500102800018",
+            "04900101700040",
+            "04900401300024",
+            "05100100900038",
+            "05100101000032",
+            "05100200200036",
+            "05100301000016",
+            "05500202500026",
+            "05600100100026",
+            "05700100600020",
+            "05801002600018",
+            "06100100200014",
+            "06100100300032",
+            "06100100800038",
+            "06100202000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être au courant de",
+                "être certain de",
+                "connaissance à propos de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de rendre {L:ἐπίγνωσις<SDBG:ἐπίγνωσις:000000>} dans {S:04500102800018} par \" vraie connaissance \". Pour une autre interprétation de {L:ἐπίγνωσις<SDBG:ἐπίγνωσις:000000>} comme faisant partie d'un idiome dans {S:04500102800018}, voir {D:31.28}.",
+              "LastEdited": "2021-05-28 07:31:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "détenir des informations variées plus ou moins catégoriques, avec éventuellement une certaine rigueur ou compétence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ καθὼς οὐκ ἐδοκίμασαν τὸν θεὸν ἔχειν ἐν ἐπιγνώσει",
+              "ILLLemma": "ἐπίγνωσις",
+              "ILLEntryCode": "28.2",
+              "ILLReferences": [
+                "04500102800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and because they refused to keep in mind knowledge about God’ or ‘... to think about God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "αἰτούμενοι, ἵνα πληρωθῆτε τὴν ἐπίγνωσιν τοῦ θελήματος αὐτοῦ",
+              "ILLLemma": "ἐπίγνωσις",
+              "ILLEntryCode": "28.2",
+              "ILLReferences": [
+                "05100100900038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we are asking (God) to fill you by letting you know what he wants’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν",
+              "ILLLemma": "ἐπίγνωσις",
+              "ILLEntryCode": "28.2",
+              "ILLReferences": [
+                "05700100600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that you will know every blessing that we receive in Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001938001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028002",
+              "Domain": "Known [the content of knowledge]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500302000028",
+            "04501000200022",
+            "05000100900028",
+            "05500202500026",
+            "05801002600018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qui est connu",
+                "connaissance certaine",
+                "pleine connaissance",
+                "connaissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-09 09:10:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "la teneur de ce qui est vraiment connu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μαρτυρῶ γὰρ αὐτοῖς ὅτι ζῆλον θεοῦ ἔχουσιν ἀλλ᾽ οὐ κατ᾽ ἐπίγνωσιν",
+              "ILLLemma": "ἐπίγνωσις",
+              "ILLEntryCode": "28.18",
+              "ILLReferences": [
+                "04501000200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I can testify about them that they are zealous for God, but (their zeal is) not based on knowledge’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001938001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰς ἐπίγνωσιν ἔρχομαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400200400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "apprendre",
+                "découvrir",
+                "parvenir à savoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traiter la phrase εἰς ἐπίγνωσιν ἔρχομαι comme signifiant \"venir à connaître\" au sens de \"en venir à comprendre\" (voir {D:32.17}).",
+              "LastEdited": "2021-05-28 07:33:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : venir à la connaissance) obtenir une information à propos de quelque chose, en insistant sur le processus concerné"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς πάντας ἀνθρώπους θέλει σωθῆναι καὶ εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν",
+              "ILLLemma": "ἐπίγνωσις",
+              "ILLEntryCode": "27.4",
+              "ILLReferences": [
+                "05400200400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who wants all people to be saved and to learn the truth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001938001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰς ἐπίγνωσιν ἔρχομαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032002",
+              "Domain": "Venir à comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500300700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parvenir à comprendre",
+                "parvenir à savoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On peut aussi interpréter εἰς ἐπίγνωσιν ἔρχομαι comme signifiant \"arriver à avoir connaissance de, arriver à savoir\" (voir {D:27.4}).",
+              "LastEdited": "2021-05-28 07:33:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : parvenir à la connaissance) parvenir à comprendre le sens d'une chose, en insistant particulièrement sur le processus"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάντοτε μανθάνοντα καὶ μηδέποτε εἰς ἐπίγνωσιν ἀληθείας ἐλθεῖν δυνάμενα",
+              "ILLLemma": "ἐπίγνωσις",
+              "ILLEntryCode": "32.17",
+              "ILLReferences": [
+                "05500300700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they are always learning but never able to (really) come to understand the truth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001938001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001938001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γινώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπίγνωσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

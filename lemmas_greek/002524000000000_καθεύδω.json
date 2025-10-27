@@ -1,0 +1,207 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2518"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002524000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802400036",
+            "04000902400018",
+            "04001302500008",
+            "04002500500016",
+            "04002604000018",
+            "04002604300012",
+            "04002604500018",
+            "04100402700004",
+            "04100403800020",
+            "04100503900028",
+            "04101303600012",
+            "04101403700012",
+            "04101403700024",
+            "04101404000012",
+            "04101404100016",
+            "04200805200032",
+            "04202204600010",
+            "05200500600008",
+            "05200500700006",
+            "05200500700010",
+            "05200501000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dormir",
+                "être endormi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, le sommeil est exprimé par une expression idiomatique, comme par exemple \"son âme s'était égarée\" ou \"ses yeux avaient disparu\". Bien qu'une expression telle que \"son âme s'était égarée\" semble, dans certaines langues, avoir des implications théologiques trompeuses, elle ne signifie en réalité que \"dormir\".",
+              "LastEdited": "2021-08-13 07:18:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait d'être endormi"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ παιδίον οὐκ ἀπέθανεν ἀλλὰ καθεύδει",
+              "ILLLemma": "καθεύδω",
+              "ILLEntryCode": "23.66",
+              "ILLReferences": [
+                "04100503900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the child is not dead; she sleeps’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002524001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900501400022",
+            "05200501000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être mort"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "Certains traducteurs ont tenté de préserver la figure de style en καθεύδω[b] et {L:κοιμάομαι<SDBG:κοιμάομαι:000001>}[b] en traduisant dormir plutôt qu'être mort. Une telle pratique, cependant, a induit un malentendu dans un certain nombre de cas, et a parfois mené à la doctrine dite du sommeil des âmes.",
+              "LastEdited": "2019-09-12 14:02:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:καθεύδω<SDBG:καθεύδω:000000>}[a] \"dormir\", {D:23.66}) dormir, en tant qu'euphémisme pour le fait d'être mort"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴτε γρηγορῶμεν εἴτε καθεύδωμεν",
+              "ILLLemma": "καθεύδω",
+              "ILLEntryCode": "23.104",
+              "ILLReferences": [
+                "05200501000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whether we are alive or dead’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002524001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002524001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "sleep"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "睡"
+            }
+          ],
+          "Word": "εὔδω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καθεύδω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

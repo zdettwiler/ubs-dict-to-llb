@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3047"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003067000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "λιβός"
+          ],
+          "Form": "",
+          "Lemma": "λίψ",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "λίβα"
+          ],
+          "Form": "acc.",
+          "Lemma": "λίψ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "082001",
+              "Domain": "North, South, East, West",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402701200052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sud-ouest"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans le cas de la direction intermédiaire \"nord-ouest\" ({D:82.5}), on peut également exprimer \"sud-ouest\" dans certaines langues comme \"un peu au sud de l'ouest\" ou \"vers le sud, mais en fait un peu à l'ouest\" ou \"virant à droite du sud\".",
+              "LastEdited": "2021-08-26 07:12:45",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λιμένα τῆς Κρήτης βλέποντα κατὰ λίβα καὶ κατὰ χῶρον",
+              "ILLLemma": "λίψ",
+              "ILLEntryCode": "82.6",
+              "ILLReferences": [
+                "04402701200052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a harbor in Crete that faces southwest and northwest’ or perhaps ‘... northeast and southeast’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003067001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "082",
+              "Domain": "Spacial Orientations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "82.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003067001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λίψ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,126 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4703"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004605000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σπόρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003004",
+              "Domain": "Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100402600026",
+            "04100402700020",
+            "04200800500014",
+            "04200801100014",
+            "04700901000008",
+            "04700901000030"
+          ],
+          "LEXLinks": [
+            "flora:3.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "graine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un certain nombre de langues font la distinction entre deux types de graines très différents : (1) celles produites par les graminées (c'est-à-dire les céréales) et (2) celles produites par d'autres types de plantes, par exemple les haricots, les courges, les pommes, etc. Dans tous les passages employant les termes grecs de ce sous-domaine ({L:κόκος<SDBG:κόκκος:000000>}, {L:σπέρμα<SDBG:σπέρμα:000000>}, σπόρος), il est préférable d'utiliser une expression faisant référence au \" grain \".|Voir également {D:10.23} pour {L:σπορά<SDBG:σπορά:000000>}. 'graine' utilisé au sens figuré de descendance.",
+              "LastEdited": "2022-01-24 13:54:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "le noyau d'un fruit, habituellement une graine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ὁ σπόρος βλαστᾷ",
+              "ILLLemma": "σπόρος",
+              "ILLEntryCode": "3.35",
+              "ILLReferences": [
+                "04100402700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the seed sprouts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004605001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004605001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σπείρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σπόρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

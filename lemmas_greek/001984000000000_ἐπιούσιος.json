@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1967"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001984000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἐπιούσιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000601100010",
+            "04201100300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quotidien",
+                "journalier",
+                "substantiel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:ἐπιούσιος<SDBG:ἐπιούσιος:000000>} dans {S:04000601100010} comme signifiant \" nécessaire à l'existence \" ou \" ce qui est nécessaire pour chaque jour \" ou \" ce qui est nécessaire pour le jour suivant \" ou \" ... pour le futur \". L'une des raisons des difficultés rencontrées pour déterminer le sens de {L:ἐπιούσιος<SDBG:ἐπιούσιος:000000>} est le fait que, comme Origène l'a déclaré, il pourrait très bien avoir été inventé par les auteurs des Évangiles. |Pour une autre interprétation de {L:ἐπιούσιος<SDBG:ἐπιούσιος:000000>} dans {S:04000601100010}, voir {D:67.206}.",
+              "LastEdited": "2021-05-28 16:54:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "récurrent sur une base quotidienne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον",
+              "ILLLemma": "ἐπιούσιος",
+              "ILLEntryCode": "67.183",
+              "ILLReferences": [
+                "04000601100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘give us each day our daily bread’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001984001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.183",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067010",
+              "Domain": "Units of Time with Reference to Other Units or Points of Time: Yesterday, Today, Next Day",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000601100010",
+            "04201100300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "d'aujourd'hui",
+                "pour aujourd'hui"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour plusieurs autres significations de {L:ἐπιούσιος<SDBG:ἐπιούσιος:000000>}, voir {D:67.183}.",
+              "LastEdited": "2021-05-28 16:55:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un jour qui est le même que le jour du discours"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον",
+              "ILLLemma": "ἐπιούσιος",
+              "ILLEntryCode": "67.206",
+              "ILLReferences": [
+                "04000601100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘give us today the food we need for today’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001984001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.206",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001984001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "εἰμί"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιούσιος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

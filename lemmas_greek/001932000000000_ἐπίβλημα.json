@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1915"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001932000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "ἐπίβλημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006017",
+              "Domain": "Cloth, Leather, and Objects Made of Such Materials",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000901600008",
+            "04100202100004",
+            "04200503600018",
+            "04200503600064"
+          ],
+          "LEXLinks": [
+            "realia:1.5.3.12"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pièce"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'affirmation de {S:04000901600008} selon laquelle \" personne ne pose une pièce de tissu neuf sur un vieux vêtement \" semble presque absurde ou incroyable dans certaines sociétés, puisque les gens ont l'habitude de réparer les vieux vêtements en posant des pièces de tissu neuf, parfois au point qu'il est difficile de déterminer quel était le tissu d'origine. En {S:04000901600008}, l'expression ῥάκους ἀγνάφου, souvent traduite par \" tissu neuf \", est littéralement \" tissu non rétréci \", c'est-à-dire un tissu qui n'a pas été lavé une ou plusieurs fois et qui a donc été rétréci au cours du processus. Aux temps bibliques, il n'existait pas de technique de pré-rétrécissement du tissu.",
+              "LastEdited": "2021-05-28 07:23:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "pièce de tissu cousue sur un vêtement afin de réparer un trou ou une déchirure"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς δὲ ἐπιβάλλει ἐπίβλημα ῥάκους ἀγνάφου ἐπὶ ἱματίῳ παλαιῷ",
+              "ILLLemma": "ἐπίβλημα",
+              "ILLEntryCode": "6.157",
+              "ILLReferences": [
+                "04000901600008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one puts a patch of new cloth on an old garment’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001932001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.157",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001932001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπίβλημα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

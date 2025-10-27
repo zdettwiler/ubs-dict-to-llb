@@ -1,0 +1,152 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1524"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001538000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰσιέναι"
+          ],
+          "Form": "‏inf.",
+          "Lemma": "εἴσειμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰσίασιν"
+          ],
+          "Form": "pres.3pl.",
+          "Lemma": "εἴσειμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰσῄει"
+          ],
+          "Form": "impf.3sg.",
+          "Lemma": "εἴσειμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015008",
+              "Domain": "Come/Go Into",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400300300014",
+            "04402101800008",
+            "04402102600026",
+            "05800900600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se déplacer dans",
+                "aller dans",
+                "entrer",
+                "pénétrer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le NT, εἰσέρχομαι[a] est utilisé, également, pour parler de l'entrée des démons ou de Satan dans les êtres vivants. Par exemple, λέγοντες, Πέμψον ἡμᾶς εἰς τοὺς χοίρους, ἵνα εἰς αὐτοὺς εἰσέλθωμεν, \"disant : Envoie-nous dans les porcs, afin que nous entrions en eux\" (Mc 5,12). Dans de nombreuses langues, on ne peut pas parler d'êtres surnaturels qui \"entrent\" dans un objet. Il peut être nécessaire de dire quelque chose comme \"prendre en charge\", \"prendre possession de\", \"avoir le contrôle de\".",
+              "LastEdited": "2021-04-28 16:24:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer sur une surface ou dans un volume"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἰδὼν Πέτρον καὶ Ἰωάννην μέλλοντας εἰσιέναι εἰς τὸ ἱερόν",
+              "ILLLemma": "εἴσειμι",
+              "ILLEntryCode": "15.93",
+              "ILLReferences": [
+                "04400300300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he saw Peter and John about to enter the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001538001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001538001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, come"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "來，去"
+            }
+          ],
+          "Word": "εἶμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἴσειμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

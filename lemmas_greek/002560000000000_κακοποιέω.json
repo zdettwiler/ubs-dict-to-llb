@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2554"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002560000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088015",
+              "Domain": "Bad, Evil, Harmful, Damaging",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100300400020",
+            "04200600900030",
+            "06000301700024",
+            "06400101100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire le mal",
+                "mal agir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Pour une autre interprétation de κακοποιέω en {S:04100300400020}, voir {D:20.12}.<br>",
+              "LastEdited": "2019-07-08 12:54:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire ce qui est mal et injuste"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔξεστιν τοῖς σάββασιν ἀγαθὸν ποιῆσαι ἢ κακοποιῆσαι",
+              "ILLLemma": "κακοποιέω",
+              "ILLEntryCode": "88.112",
+              "ILLReferences": [
+                "04100300400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what is one allowed to do on the Sabbath? To do good or to do evil?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002560001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.112",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020002",
+              "Domain": "Harm, Wound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100300400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire du mal",
+                "faire souffrir",
+                "blesser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "En traduisant les termes \" blesser \" ou \" injurier \" il peut être nécessaire de spécifier la souffrance, par exemple, \" faire souffrir quelqu'un\" ou \"faire quelqu'un avoir mal \".|Pour une autre interprétation de κακοποιέω en {S:04100300400020}, voir {D:88.112}.<br>",
+              "LastEdited": "2019-07-08 13:01:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "causer des dommages ou des lésions à quelqu'un ou quelque chose (un sens très général incluant une large gamme de dommage et de lésion)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔξεστιν τοῖς σάββασιν ἀγαθὸν ποιῆσαι ἢ κακοποιῆσαι",
+              "ILLLemma": "κακοποιέω",
+              "ILLEntryCode": "20.12",
+              "ILLReferences": [
+                "04100300400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what is permissible for us to do on the Sabbath? To help (literally ‘to do good’) or to harm?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002560001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κακόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιέω"
+            }
+          ],
+          "Lemma": "κακοποιέω"
+        }
+      ],
+      "BaseFormID": "002560001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κακοποιέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

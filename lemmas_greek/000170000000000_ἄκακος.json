@@ -1,0 +1,199 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0172"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000170000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄκακος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088001",
+              "Domain": "Goodness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800702600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans défaut",
+                "sincère",
+                "innocent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05800702600016}, ἄκακος  a un sens beaucoup plus positif que le simple fait de ne pas être mauvais. En d'autres termes, la négation de {L:κακός<SDBG:κακός:000000>}[a] mauvais ({D:88.106}) ne produit pas simplement un terme moralement neutre, mais elle désigne quelque chose qui a un caractère clairement positif.{N:001}",
+              "LastEdited": "2020-12-10 16:37:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui n'a pas de défaut et donc sans détour"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅσιος ἄκακος ἀμίαντος, κεχωρισμένος ἀπὸ τῶν ἁμαρτωλῶν",
+              "ILLLemma": "ἄκακος",
+              "ILLEntryCode": "88.2",
+              "ILLReferences": [
+                "05800702600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘holy, guileless, undefiled, set apart from sinners’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000170001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031005",
+              "Domain": "Suppose, Think Possible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501601800048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "peu méfiant",
+                "naïf"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est peut-être possible d'expliquer les implications de ἄκακος dans la {S:04501601800048} en traduisant \"l'esprit des gens qui ne soupçonnent pas les mensonges\". ",
+              "LastEdited": "2020-12-10 16:38:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne se douter de rien ou d'être naïf en ce qui concerne une éventuelle tromperie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ τῆς χρηστολογίας καὶ εὐλογίας ἐξαπατῶσιν τὰς καρδίας τῶν ἀκάκων",
+              "ILLLemma": "ἄκακος",
+              "ILLEntryCode": "31.34",
+              "ILLReferences": [
+                "04501601800048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by their fine words and flattering speech they deceive the minds of naive people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000170001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "κακόω"
+            }
+          ],
+          "Lemma": "ἄκακος"
+        }
+      ],
+      "BaseFormID": "000170001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄκακος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0048"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000048000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053003",
+              "Domain": "Purify, Cleanse",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301105500040",
+            "04402102400006",
+            "04402102600024",
+            "04402401800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "purifier",
+                "purification"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-04-23 07:39:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "purifier et nettoyer rituellement et obtenir ainsi un état de recevabilité rituelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέβησαν πολλοὶ εἰς Ἱεροσόλυμα ἐκ τῆς χώρας πρὸ τοῦ πάσχα ἵνα ἁγνίσωσιν ἑαυτούς",
+              "ILLLemma": "ἁγνίζω",
+              "ILLEntryCode": "53.30",
+              "ILLReferences": [
+                "04301105500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘many people went up from the country to Jerusalem before the Passover to purify themselves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000048001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088003",
+              "Domain": "Holy, Pure",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900400800022",
+            "06000102200008",
+            "06200300300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "purifier",
+                "rendre pur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, cette phrase de {S:05900400800022} peut être exprimée de façon idiomatique comme \"débarrassez-vous de tous vos mauvais désirs\". ",
+              "LastEdited": "2020-10-09 15:52:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "occasionner un état de pureté morale"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἁγνίσατε καρδίας",
+              "ILLLemma": "ἁγνίζω",
+              "ILLEntryCode": "88.30",
+              "ILLReferences": [
+                "05900400800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘purify your hearts’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἁγνίζει ἑαυτόν, καθὼς ἐκεῖνος ἁγνός ἐστιν",
+              "ILLLemma": "ἁγνίζω",
+              "ILLEntryCode": "88.30",
+              "ILLReferences": [
+                "06200300300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he purifies himself even as that one is pure’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000048001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000048001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁγιάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἁγνίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

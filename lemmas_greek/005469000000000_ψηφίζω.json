@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5585"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005469000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060001",
+              "Domain": "Number, Countless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201402800022",
+            "06601301800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "compter, calculer, ajouter, se rendre compte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce processus d'\"addition du nombre de la bête\" impliquait de calculer le total sur la base des valeurs numériques de chacune des lettres du nom. Pour une autre interprétation de {L:ψηφίζω<SDBG:ψηφίζω:000000>} dans {S:06601301800016}, voir {D:32.15}.",
+              "LastEdited": "2022-02-14 16:00:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "compter ou calculer un montant "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ψηφίζει τὴν δαπάνην",
+              "ILLLemma": "ψηφίζω",
+              "ILLEntryCode": "60.4",
+              "ILLReferences": [
+                "04201402800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he calculates the cost’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ψηφισάτω τὸν ἀριθμὸν τοῦ θηρίου",
+              "ILLLemma": "ψηφίζω",
+              "ILLEntryCode": "60.4",
+              "ILLReferences": [
+                "06601301800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let him add up the number of the beast’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005469001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032002",
+              "Domain": "Venir à comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601301800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parvenir à comprendre, interpréter, comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La forme impérative de la troisième personne ψηφισάτω dans {S:06601301800016} est extrêmement difficile à rendre dans certaines langues, et même en français l'expression : \" laissez-le comprendre \" est assez trompeuse, car elle pourrait impliquer une permission plutôt qu'un ordre poli. Dans certaines langues, l'équivalent de cet impératif de la troisième personne est une expression telle que \"devrait comprendre\" ou \"devrait être capable de comprendre\". Pour une autre interprétation de {L:ψηφίζω<SDBG:ψηφίζω:000000>} dans {S:06601301800016}, voir {D:60.4}.",
+              "LastEdited": "2022-02-14 16:07:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "parvenir à comprendre le sens de quelque chose en le découvrant  "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἔχων νοῦν ψηφισάτω τὸν ἀριθμὸν τοῦ θηρίου",
+              "ILLLemma": "ψηφίζω",
+              "ILLEntryCode": "32.15",
+              "ILLReferences": [
+                "06601301800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever is intelligent, let him understand the meaning of the number of the beast’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005469001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005469001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ψώχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ψηφίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

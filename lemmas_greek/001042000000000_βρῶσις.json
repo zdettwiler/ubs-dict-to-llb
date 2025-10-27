@@ -1,0 +1,426 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1035"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001042000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "βρῶσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501401700016",
+            "04600800400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger",
+                "nourriture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 07:07:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "consommer de la nourriture solide"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Περὶ τῆς βρώσεως οὖν τῶν εἰδωλοθύτων",
+              "ILLLemma": "βρῶσις",
+              "ILLEntryCode": "23.3",
+              "ILLReferences": [
+                "04600800400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘concerning the eating of meat sacrificed to idols’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001042001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801201600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "un repas",
+                "un banquet",
+                "un festin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que ἄριστον[a], δεῖπνον[a] et βρῶσις[b] soient très génériques dans cet usage, il n'est pas nécessaire de traduire ces termes par un terme générique correspondant dans une autre langue, car un terme plus spécifique peut s'adapter au contexte de manière plus satisfaisante. En fait, un terme générique pourrait être tout à fait inapproprié dans la mesure où il suggérerait dans le cas de {S:04100602100020} qu'Hérode était très avare en fournissant simplement un repas ordinaire à ses fonctionnaires.",
+              "LastEdited": "2021-04-06 15:32:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "un repas, soit simple, soit élaboré"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἀντὶ βρώσεως μιᾶς ἀπέδετο τὰ πρωτοτόκια ἑαυτοῦ",
+              "ILLLemma": "βρῶσις",
+              "ILLEntryCode": "23.22",
+              "ILLReferences": [
+                "05801201600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who for the sake of one meal gave up his rights as the older son’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001042001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300403200012",
+            "04300602700008",
+            "04300602700018",
+            "04300605500014",
+            "04700901000020",
+            "05100201600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nourriture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Presque toutes les langues ont au moins quelques termes généraux pour désigner les aliments, bien que ceux-ci puissent être dérivés d'expressions verbales signifiant essentiellement \"ce qui est mangé\". Dans certains cas, une distinction peut être faite entre \"ce qui est mâché\" et \"ce qui est bu\", et il peut donc être important dans certains contextes de parler de la nourriture en général par une expression signifiant \"ce qui est soit mâché, soit bu\". Si l'on omet d'inclure les deux types d'aliments, le lecteur pourrait interpréter un passage tel que {S:04000601100004} comme ne demandant que des aliments solides.| Au lieu d'un terme ou d'une expression générale comme \" ce qui est mangé \" ou \" ce qui est consommé \", certaines langues généralisent le sens d'un terme particulier. Par exemple, dans certaines parties de l'Orient, le terme signifiant spécifiquement \"riz\" fait également référence à \"nourriture\" en général. En fait, certaines personnes déclarent : \"Je n'ai pas mangé !\" si elles n'ont pas mangé de riz au cours d'un repas. Un type de signification similaire s'est développé en français en ce qui concerne le \"pain\". Par exemple, pour rendre {S:04200400400022} (οὐκ ἐπ' ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος \"l'homme ne vivra pas de pain seulement\", il serait erroné d'employer un rendu strictement littéral, car cela pourrait signifier simplement que les gens ne doivent pas vivre d'un régime composé uniquement de pain. Le sens de {S:04200400400022} est, bien sûr, \"vivre signifie plus que simplement manger\".",
+              "LastEdited": "2021-04-06 15:36:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte d'aliments ou de nourriture{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐργάζεσθε μὴ τὴν βρῶσιν τὴν ἀπολλυμένην",
+              "ILLLemma": "βρῶσις",
+              "ILLEntryCode": "5.1",
+              "ILLReferences": [
+                "04300602700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not work for food that spoils’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001042001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501401700016{N:002}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nourriture solide",
+                "viande",
+                "chair"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-12 14:27:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte d'aliment solide, la viande en particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γάρ ἐστιν ἡ βασιλεία τοῦ θεοῦ βρῶσις καὶ πόσις",
+              "ILLLemma": "βρῶσις",
+              "ILLEntryCode": "5.7",
+              "ILLReferences": [
+                "04501401700016{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the kingdom of God is not a matter of food and drink’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001042001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "002007",
+              "Domain": "Metals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000601900022",
+            "04000602000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rouille",
+                "ternissement",
+                "corrosion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans {S:04000601900022}, βρῶσις ait été généralement compris comme signifiant \" corrosion \", il pourrait en fait se référer à un type d'insecte, comme c'est le cas dans Malachie {D:3.11} dans la Septante.",
+              "LastEdited": "2021-04-06 15:38:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "le processus de production de rouille ou ternir par oxydation{N:003}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μὴ θησαυρίζετε ὑμῖν θησαυροὺς ἐπὶ τῆς γῆς, ὅπου σὴς καὶ βρῶσις ἀφανίζει",
+              "ILLLemma": "βρῶσις",
+              "ILLEntryCode": "2.62",
+              "ILLReferences": [
+                "04000601900022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘don't lay up treasures for yourselves on earth where moths and corrosion destroy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001042001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002",
+              "Domain": "Substances naturelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "2.62",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001042001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βιβρώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βρῶσις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il y a sans aucun doute certaines différences subtiles de sens dans les divers termes énumérés ici et signifiant \" nourriture \", mais il est impossible de déterminer de telles distinctions de signification à partir des contextes du NT. Peut-être que τροφή et διατροφή ont un sens un peu plus générique et peuvent suggérer une plus grande importance accordée à la nourriture. En même temps, βρῶσις[c] et βρῶμα[a] peuvent impliquer une nourriture solide et substantielle, mais il est difficile, voire impossible, d'argumenter pour des distinctions connotatives aussi subtiles dans des significations qui sont essentiellement génériques."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": " Il serait également possible de classer βρῶσις καὶ πόσις dans {S:04501401700016} comme faisant référence aux événements du manger et du boire. Les sens de βρῶσις et πόσις ({D:5.6}) seraient alors classés dans le Domaine 23 Processus et états physiologiques, Sous-domaine A Manger, boire."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 3,
+      "References": [],
+      "Content": "Le terme βρῶσις est repris à ce stade car il est essentiellement de même signification que κατιόομαι ({D:2.61}) et doit probablement être compris comme une extension figurative de la signification de βρῶσις \"manger\" ({D:23.3}). "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

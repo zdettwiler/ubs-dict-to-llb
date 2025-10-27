@@ -1,0 +1,109 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0879"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000877000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200802300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'endormir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce serait évidemment une erreur d'essayer d'imiter l'expression anglaise \"to fall asleep\", car elle pourrait être comprise comme \"s'endormir et s'écrouler\" ou même \"s'écrouler et rester inconscient\". ",
+              "LastEdited": "2021-03-29 14:56:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "commencer à dormir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πλεόντων δὲ αὐτῶν ἀφύπνωσεν",
+              "ILLLemma": "ἀφυπνόω",
+              "ILLEntryCode": "23.70",
+              "ILLReferences": [
+                "04200802300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as they were sailing, he fell asleep’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000877001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000877001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὕπνος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀφυπνόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

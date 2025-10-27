@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "ω",
+  "StrongCodes": [
+    "G5611"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005493000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "ὡραῖος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079004",
+              "Domain": "Beautiful, Ugly",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002302700030",
+            "04400300200044",
+            "04400301000028",
+            "04501001500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "beau, adorable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-04-01 14:59:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à être beau, souvent avec l'implication de convenance "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τάφοις κεκονιαμένοις, οἵτινες ἔξωθεν μὲν φαίνονται ὡραῖοι",
+              "ILLLemma": "ὡραῖος",
+              "ILLEntryCode": "79.10",
+              "ILLReferences": [
+                "04002302700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whitewashed tombs, which look beautiful on the outside’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005493001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067001",
+              "Domain": "Un point de temps sans référence à d'autres points de temps : le temps, l'occasion, Toujours, Souvent",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501001500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "opportun",
+                "qui arrive au bon moment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:ὡραῖος<SDBG:ὡραῖος:000000>} dans {S:04501001500020} comme impliquant quelque chose qui est bien (voir {D:79.10}).",
+              "LastEdited": "2022-02-14 17:03:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un point dans le temps qui est particulièrement approprié "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὡς ὡραῖοι οἱ πόδες τῶν εὐαγγελιζομένων [τὰ] ἀγαθά",
+              "ILLLemma": "ὡραῖος",
+              "ILLEntryCode": "67.3",
+              "ILLReferences": [
+                "04501001500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how timely is the coming of messengers who bring good news’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005493001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005493001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὥρα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὡραῖος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

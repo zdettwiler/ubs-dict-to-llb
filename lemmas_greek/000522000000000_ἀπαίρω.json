@@ -1,0 +1,142 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0522"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000522000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπήρθη"
+          ],
+          "Form": "aor.pass.3sg.",
+          "Lemma": "ἀπαίρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπαρθῶ"
+          ],
+          "Form": "subj.",
+          "Lemma": "ἀπαίρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015023",
+              "Domain": "Diriger, Apporter, Prendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000901500048",
+            "04100202000010",
+            "04200503500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mener hors",
+                "emmener",
+                "emporter",
+                "prendre à part"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:21:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "emmener ou emporter depuis un endroit donné{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐλεύσονται δὲ ἡμέραι ὅταν ἀπαρθῇ ἀπ᾽ αὐτῶν ὁ νυμφίος",
+              "ILLLemma": "ἀπαίρω",
+              "ILLEntryCode": "15.177",
+              "ILLReferences": [
+                "04000901500048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the time will come when the bridegroom will be taken away from them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000522001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.177",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000522001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἴρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπαίρω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il peut y avoir une implication de la force dans ἀπαίρω dans certains contextes, mais ce n'est pas une caractéristique distinctive de ἀπαίρω."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

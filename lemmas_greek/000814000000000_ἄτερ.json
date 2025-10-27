@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0817"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000814000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089021",
+              "Domain": "Dissociation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202200600018",
+            "04202203500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans",
+                "pas sans",
+                "sans lien avec",
+                "à part",
+                "indépendamment de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression ἄτερ ὄχλου peut être interprétée comme signifiant \" sans que le peuple en ait connaissance \" ou \" en l'absence de la multitude \".",
+              "LastEdited": "2021-03-26 10:34:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque de corrélation négative entre des éléments{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐζήτει εὐκαιρίαν τοῦ παραδοῦναι αὐτὸν ἄτερ ὄχλου αὐτοῖς",
+              "ILLLemma": "ἄτερ",
+              "ILLEntryCode": "89.120",
+              "ILLReferences": [
+                "04202200600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he looked for a favorable opportunity to betray him to them without the people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000814001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.120",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "prep. (with gen.)"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000814001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄτερ",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il semble impossible de trouver une distinction significative entre ἄνευ et ἄτερ. Il se peut que χωρίς[a] diffère de ἄνευ et de ἄτερ en se concentrant sur un plus grand degré de séparation ou d'absence d'implication."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

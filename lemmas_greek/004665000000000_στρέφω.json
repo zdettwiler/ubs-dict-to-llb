@@ -1,0 +1,770 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4762"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004665000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐστράφην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "στρέφω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "στραφείς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "στρέφω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000503900036",
+            "04000700600046",
+            "04001602300006",
+            "04300103800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 07:28:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire tourner une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "στρέψον αὐτῷ καὶ τὴν ἄλλην",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "16.14",
+              "ILLReferences": [
+                "04000503900036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘turn to him the other (cheek)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013002",
+              "Domain": "Change of State",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601100600046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "changer",
+                "transformer",
+                "retirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 07:32:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose devienne ou se transforme en autre chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξουσίαν ἔχουσιν ἐπὶ τῶν ὑδάτων στρέφειν αὐτὰ εἰς αἷμα",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "13.63",
+              "ILLReferences": [
+                "06601100600046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they have authority over the waters to turn them into blood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015024",
+              "Domain": "Porter, Soutenir, Supporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002700300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rapporter",
+                "remettre",
+                "retourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter στρέφω dans {S:04002700300020} comme 'rembourser' ou 'rendre de l'argent' (voir {D:57.157}).",
+              "LastEdited": "2022-01-25 12:31:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "retourner une chose à l'endroit où elle se trouvait auparavant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μεταμεληθεὶς ἔστρεψεν τὰ τριάκοντα ἀργύρια τοῖς ἀρχιερεῦσιν καὶ πρεσβυτέροις",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "15.195",
+              "ILLReferences": [
+                "04002700300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he repented and took back the thirty silver coins to the chief priests and the elders’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.195",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057012",
+              "Domain": "Pay, Price, Cost",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002700300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre",
+                "retourner un réglement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible d'interpréter στρέφω dans {S:04002700300020} comme signifiant simplement \" ramener \" ou \" reprendre \" (voir {D:15.195}).",
+              "LastEdited": "2022-01-25 12:31:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre une rémunération"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μεταμεληθεὶς ἔστρεψεν τὰ τριάκοντα ἀργύρια",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "57.157",
+              "ILLReferences": [
+                "04002700300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he repented and paid back the thirty silver coins’ or ‘... returned the thirty silver coins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.157",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034002",
+              "Domain": "Join, Begin To Associate",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400704200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rejeter",
+                "se détourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 07:40:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "rejeter un lien d'association existant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔστρεψεν δὲ ὁ θεὸς καὶ παρέδωκεν αὐτοὺς λατρεύειν τῇ στρατιᾷ τοῦ οὐρανοῦ",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "34.28",
+              "ILLReferences": [
+                "04400704200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and God rejected them and handed them over to worship the host of heaven’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000902200008",
+            "04200700900018",
+            "04200704400004",
+            "04200905500002",
+            "04201002300004",
+            "04201402500014",
+            "04202206100004",
+            "04202302800002",
+            "04302001400006",
+            "04302001600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se retourner",
+                "se tourner vers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-10 09:03:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "se retourner ou se tourner vers"
+            }
+          ],
+          "LEXForms": [
+            "στρέφομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ Ἰησοῦς στραφεὶς καὶ ἰδὼν αὐτὴν",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "16.13",
+              "ILLReferences": [
+                "04000902200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus turned and saw her’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001800300016",
+            "04301204000040",
+            "04400703900024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se tourner",
+                "en venir à croire",
+                "finir par accepter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En analysant le sens de {L:στρέφω<SDBG:στρέφω:000006>}[g], {L:ἐπιστρέφω<SDBG:ἐπιστρέφω:000001>}[b], et {L:ἐπιστροφή<SDBG:ἐπιστροφή :000000>}[a] dans des passages tels que {S:04001800300016}, {S:04301204000040} et {S:04400703900024}, il est difficile de déterminer dans quelle mesure la croyance ou le comportement est principalement visé. Dans le cas de {S:06000202500014}, on pourrait certainement soutenir que l'accent est mis sur la relation interpersonnelle. Il est donc essentiel, en restituant ces termes, de ne pas trop restreindre le sens, car on ferait ainsi sans doute violence à certains traits sémantiques cruciaux.|Pour une autre interprétation de στρέφομαι dans {S:04001800300016}, voir {D:41.50}.",
+              "LastEdited": "2022-01-25 12:32:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "changer de convictions, en mettant l'accent sur ce vers quoi on se tourne"
+            }
+          ],
+          "LEXForms": [
+            "στρέφομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν μὴ στραφῆτε καὶ γένησθε ὡς τὰ παιδία",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "31.60",
+              "ILLReferences": [
+                "04001800300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘unless you change and become like children’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μὴ ... στραφῶσιν, καὶ ἰάσομαι αὐτούς",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "31.60",
+              "ILLReferences": [
+                "04301204000040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they would not turn to me for me to heal them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐστράφησαν ἐν ταῖς καρδίαις αὐτῶν εἰς Αἴγυπτον",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "31.60",
+              "ILLReferences": [
+                "04400703900024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they turned back to Egypt in their hearts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041005",
+              "Domain": "Change Behavior",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001800300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "changer ses manières",
+                "se tourner vers Dieu",
+                "se repentir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de στρέφομαι dans {S:04001800300016}, voir {D:31.60}.",
+              "LastEdited": "2022-01-25 12:33:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "changer sa façon de vivre, implicitement en se tournant vers Dieu"
+            }
+          ],
+          "LEXForms": [
+            "στρέφομαι[c]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν μὴ στραφῆτε καὶ γένησθε ὡς τὰ παιδία, οὐ μὴ εἰσέλθητε εἰς τὴν βασιλείαν τῶν οὐρανῶν",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "41.50",
+              "ILLReferences": [
+                "04001800300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘unless you change your ways and become like children, you will never enter the kingdom of heaven’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034002",
+              "Domain": "Join, Begin To Associate",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401304600060"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se tourner vers",
+                "quitter et aller vers",
+                "transférer",
+                "instaurer une relation avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 07:49:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "transférer son lien d'association à quelqu'un d'autre "
+            }
+          ],
+          "LEXForms": [
+            "στρέφομαι[d]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "στρεφόμεθα εἰς τὰ ἔθνη",
+              "ILLLemma": "στρέφω",
+              "ILLEntryCode": "34.25",
+              "ILLReferences": [
+                "04401304600060"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we turn to the Gentiles’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004665001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004665001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀναστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀναστροφή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀποστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκστρέφοραι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιστροφή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καταστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καταστροφή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μεταστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρεβλόω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συστρέφω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συστροφή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑποστρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στρέφω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "στρέφομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

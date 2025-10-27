@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3467"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003370000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100100900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas parvenir à la compréhension, être limité dans la compréhension, être myope"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-09 10:08:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension figurative de la signification de μυωπάζω \"être myope\", sans occurrence dans le NT) être extremement limité dans sa propre compréhension "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τυφλός ἐστιν μυωπάζων",
+              "ILLLemma": "μυωπάζω",
+              "ILLEntryCode": "32.48",
+              "ILLReferences": [
+                "06100100900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘being so limited in understanding as to not realize’ or ‘... as to not comprehend’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003370001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "shut one's eyes"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "閉上眼睛"
+                }
+              ],
+              "Word": "μύω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "eyes, face"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "眼睛，臉"
+                }
+              ],
+              "Word": "ὤψ [ὁράω]"
+            }
+          ],
+          "Lemma": "μυωπάζω"
+        }
+      ],
+      "BaseFormID": "003370001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μυωπάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

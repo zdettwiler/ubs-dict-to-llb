@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3726"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003632000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100500700032",
+            "04401901300046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre sous serment, insister à ce que un sermet soit prêté, demander un jurement."
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est extrêmement difficile de traduire littéralement ὁρκίζω, ἐνορκίζω, et ἐξορκίζω, bien que dans certains contextes, on puisse dire \"je vous ai prêté serment\", mais dans un certain nombre de passages la personne qui parle est implorante et pas nécessairement en mesure de commander ou insister. Par conséquent, dans un passage tel que {S:04100500700032}, on peut donner le sens idiomatiquement comme \"pour l'amour de Dieu, je vous demande, ne me punissez pas\". Dans {S:05200502700002}, vous pouvez traduire \"au nom du Seigneur, je vous demande de lire cette lettre à tous les frères chrétiens. 'Et dans {S:04002606300020} on peut traduire' au nom du Dieu vivant, je vous en prie, dites-nous qui vous êtes. '|Dans la plupart des langues, on peut traduire ὁρκίζω, ἐνορκίζω, et ἐξορκίζωen ajoutant simplement une composante causative aux termes signifiant «jurer» ou «prêter serment». En d'autres termes, , ὁρκίζω, ἐνορκίζω, et ἐξορκίζω peuvent être rendus ainsi: \"faire parler une personne sous serment\".",
+              "LastEdited": "2021-11-10 17:42:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "demander à une personne de prêter serment quant à la vérité de ce qui se dit ou à la certitude de donner suite à la demande ou à l'ordre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁρκίζω σε τὸν θεόν, μή με βασανίσῃς",
+              "ILLLemma": "ὁρκίζω",
+              "ILLEntryCode": "33.467",
+              "ILLReferences": [
+                "04100500700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I ask you to swear by the name of God that you will not punish me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003632001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.467",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003632001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐνορκίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξορκίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξορκιστής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιορκέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπίορκος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὅρκος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὁρκωμοσία"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὁρκίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

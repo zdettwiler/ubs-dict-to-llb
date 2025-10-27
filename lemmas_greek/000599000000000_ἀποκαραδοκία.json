@@ -1,0 +1,141 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0603"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000599000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἀποκαραδοκία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025004",
+              "Domain": "Espérer, Avoir hâte de",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500801900006",
+            "05000102000006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qu'on attend avec impatience",
+                "vive espérance",
+                "envie ardente"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04500801900006} (voir {D:25.63}), ἀποκαραδοκία sert à certains égards à renforcer le sens de {L:ἀπεκδέχομαι<SDBG:ἀπεκδέχομαι:000000>}, mais il semble ajouter une composante importante de désir.",
+              "LastEdited": "2021-03-12 08:55:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qu'on attend avec une grande impatience et envie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατὰ τὴν ἀποκαραδοκίαν καὶ ἐλπίδα μου, ὅτι ἐν οὐδενὶ αἰσχυνθήσομαι",
+              "ILLLemma": "ἀποκαραδοκία",
+              "ILLEntryCode": "25.64",
+              "ILLReferences": [
+                "05000102000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my eager desire and hope is that I shall be ashamed in nothing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000599001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "head"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "頭"
+                }
+              ],
+              "Word": "κάρα"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δοκέω"
+            }
+          ],
+          "Lemma": "ἀποκαραδοκία"
+        }
+      ],
+      "BaseFormID": "000599001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποκαραδοκία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

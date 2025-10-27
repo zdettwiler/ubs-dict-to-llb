@@ -1,0 +1,205 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5221"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005108000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015005",
+              "Domain": "Come Near, Approach",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802800024",
+            "04002800900008",
+            "04100500200016",
+            "04200802700014",
+            "04300405100016",
+            "04301102000018",
+            "04301103000032",
+            "04301201800008",
+            "04401601600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'approcher",
+                "rencontrer",
+                "aller à la rencontre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire de préciser clairement par le choix des termes si la rencontre est amicale ou hostile.",
+              "LastEdited": "2022-02-05 18:55:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "se rapprocher et aller à la rencontre, aussi bien dans un sens amical qu'hostile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑπήντησαν αὐτῷ δύο δαιμονιζόμενοι",
+              "ILLLemma": "ὑπαντάω",
+              "ILLEntryCode": "15.78",
+              "ILLReferences": [
+                "04000802800024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘two demon-possessed persons met him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005108001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.78",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055002",
+              "Domain": "To Fight",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201403100040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'affronter dans une bataille"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-03 11:49:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'opposer dans une baitaille"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρῶτον βουλεύσεται εἰ δυνατός ἐστιν ἐν δέκα χιλιάσιν ὑπαντῆσαι τῷ μετὰ εἴκοσι χιλιάδων ἐρχομένῳ ἐπ᾽ αὐτόν",
+              "ILLLemma": "ὑπαντάω",
+              "ILLEntryCode": "55.3",
+              "ILLReferences": [
+                "04201403100040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will first decide if he is strong enough with ten thousand men to face in battle the one who comes against him with twenty thousand men’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005108001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὑπό"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "meet"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "遇見"
+                }
+              ],
+              "Word": "ἀντάω"
+            }
+          ],
+          "Lemma": "ὑπαντάω"
+        }
+      ],
+      "BaseFormID": "005108001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπαντάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

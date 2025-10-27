@@ -1,0 +1,227 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4754"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004657000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055002",
+              "Domain": "To Fight",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701000300016",
+            "05400101800030",
+            "05900400100030",
+            "06000201100024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "combattre",
+                "lutter",
+                "faire la guerre",
+                "conflit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "στρατεύω[a] et στρατεία dans {S:05400101800040} et {S:04701000400010} sont utilisés au sens figuré, et il peut être essentiel de marquer cet usage figuré comme étant une sorte de comparaison. Par exemple, dans {S:05400101800040}, στρατεύομαι peut être rendu par \" vous pouvez, pour ainsi dire, mener la bonne bataille \" ou \" c'est comme si vous vous battiez \". De même, dans {S:04701000400010} στρατεία peut être rendu par 'dans ce qui est comme une bataille pour nous.'",
+              "LastEdited": "2022-01-25 12:20:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "participer à une guerre ou un combat en tant que soldat"
+            }
+          ],
+          "LEXForms": [
+            "στρατεύομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ταύτην τὴν παραγγελίαν παρατίθεμαί σοι ... ἵνα στρατεύῃ ἐν αὐταῖς τὴν καλὴν στρατείαν",
+              "ILLLemma": "στρατεύω",
+              "ILLEntryCode": "55.4",
+              "ILLReferences": [
+                "05400101800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this command I entrust to you ... that by these (weapons) you may wage the good battle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004657001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055004",
+              "Domain": "Soldiers, Officers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200301400010",
+            "04600900700004",
+            "05500200400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "servir en tant que soldat",
+                "être un soldat"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 11:49:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:στρατιώτης<SDBG:στρατιώτης:000000>} \"soldat\", {D:55.17}) participer à des actions militaires en tant que soldat"
+            }
+          ],
+          "LEXForms": [
+            "στρατεύομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπηρώτων δὲ αὐτὸν καὶ στρατευόμενοι λέγοντες, Τί ποιήσωμεν καὶ ἡμεῖς;",
+              "ILLLemma": "στρατεύω",
+              "ILLEntryCode": "55.18",
+              "ILLReferences": [
+                "04200301400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some soldiers also asked him, What shall we do?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004657001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004657001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀντιστρατεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατεία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στράτευμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατηγός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατιά"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατιώτης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατολογέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατοπεδάρχης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στρατόπεδον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συστρατιώτης"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στρατεύω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "στρατεύομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

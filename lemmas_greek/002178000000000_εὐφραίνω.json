@@ -1,0 +1,320 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2165"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002178000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ηὐφράνθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "εὐφραίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εὐφρανθῆναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "εὐφραίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025011",
+              "Domain": "Happy, Glad, Joyful",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700200200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre heureux",
+                "réconforter",
+                "donner de la joie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-16 12:39:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un soit ou devienne heureux et content"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ γὰρ ἐγὼ λυπῶ ὑμᾶς, καὶ τίς ὁ εὐφραίνων με",
+              "ILLLemma": "εὐφραίνω",
+              "ILLEntryCode": "25.131",
+              "ILLReferences": [
+                "04700200200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for if I were to make you sad, who would be left to cheer me up?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002178001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.131",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025011",
+              "Domain": "Happy, Glad, Joyful",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400202600006",
+            "04400704100026",
+            "04501501000008",
+            "04800402700006",
+            "06601201200006",
+            "06601802000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réjouir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être nécessaire de traduire εὐφραίνομαι dans {S:04400202600006} de manière idiomatique, par exemple : \" mon cœur chante \" ou \" mon cœur crie parce qu'il est heureux \". Pour une autre interprétation de εὐφραίνομαι dans {S:04400704100026}, voir {D:51.3}.",
+              "LastEdited": "2021-06-04 09:29:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "se réjouir comme manifestation de bonheur"
+            }
+          ],
+          "LEXForms": [
+            "εὐφραίνομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ τοῦτο ηὐφράνθη ἡ καρδία μου",
+              "ILLLemma": "εὐφραίνω",
+              "ILLEntryCode": "25.122",
+              "ILLReferences": [
+                "04400202600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore, my heart rejoices’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εὐφραίνοντο ἐν τοῖς ἔργοις τῶν χειρῶν αὐτῶν",
+              "ILLLemma": "εὐφραίνω",
+              "ILLEntryCode": "25.122",
+              "ILLReferences": [
+                "04400704100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they rejoiced because of what they had made’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Εὐφράνθητε, ἔθνη, μετὰ τοῦ λαοῦ αὐτοῦ",
+              "ILLLemma": "εὐφραίνω",
+              "ILLEntryCode": "25.122",
+              "ILLReferences": [
+                "04501501000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘rejoice, Gentiles, together with his people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002178001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.122",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201201900034",
+            "04201502300020",
+            "04201502400032",
+            "04201502900056",
+            "04201503200002",
+            "04201601900022",
+            "04400704100026",
+            "06601101000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "célébrer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de εὐφραίνομαι dans {S:04400704100026}, voir {D:25.122}.",
+              "LastEdited": "2021-06-04 09:29:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "célébrer un événement, impliquant bonheur et joie"
+            }
+          ],
+          "LEXForms": [
+            "εὐφραίνομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐφρανθῆναι δὲ καὶ χαρῆναι ἔδει",
+              "ILLLemma": "εὐφραίνω",
+              "ILLEntryCode": "51.3",
+              "ILLReferences": [
+                "04201503200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was necessary to celebrate and be glad’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εὐφραίνοντο ἐν τοῖς ἔργοις τῶν χειρῶν αὐτῶν",
+              "ILLLemma": "εὐφραίνω",
+              "ILLEntryCode": "51.3",
+              "ILLReferences": [
+                "04400704100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they celebrated because of what their hands had performed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002178001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "051",
+              "Domain": "Festivals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "51.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002178001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φρονέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐφραίνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "εὐφραίνομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0501"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000501000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἠντληκώς"
+          ],
+          "Form": "pf.ptc.",
+          "Lemma": "ἀντλέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "047001",
+              "Domain": "Movement of Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300200800008",
+            "04300200900040",
+            "04300400700012",
+            "04300401500036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puiser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-20 08:27:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre un liquide, normalement de l'eau, depuis un récipient ou un puits"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει αὐτοῖς, Ἀντλήσατε νῦν",
+              "ILLLemma": "ἀντλέω",
+              "ILLEntryCode": "47.1",
+              "ILLReferences": [
+                "04300200800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said to them, “Draw it out now”’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000501001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "047",
+              "Domain": "Activities Involving Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "47.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000501001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄντλημα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

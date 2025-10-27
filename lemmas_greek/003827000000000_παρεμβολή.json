@@ -1,0 +1,213 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3925"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003827000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "παρεμβολή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001014",
+              "Domain": "Population Centers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801103400028",
+            "05801301100042",
+            "05801301300014",
+            "06602000900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "camp"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'équivalent de \"camp\" dans le contexte de {S:05801301100042} est souvent \"une ville de tentes\" ou \"où les gens ne vivent que pour une courte période\".",
+              "LastEdited": "2021-12-01 13:19:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "regroupement temporaire de population composé de campements{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τούτων τὰ σώματα κατακαίεται ἔξω τῆς παρεμβολῆς",
+              "ILLLemma": "παρεμβολή",
+              "ILLEntryCode": "1.94",
+              "ILLReferences": [
+                "05801301100042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the bodies of the animals are burned outside the camp’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003827001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.94",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007002",
+              "Domain": "Bâtiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402103400048",
+            "04402103700012",
+            "04402202400016",
+            "04402301000054",
+            "04402301600030",
+            "04402303200026",
+            "05801103400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quartier militaire",
+                "caserne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans le NT παρεμβολή[b] est utilisé pour faire référence à un lieu où les troupes romaines étaient hébérgées à Jérusalem et à Rome, là où les soldats qui accompagnaient Paul étaient en quartiers. Bien que plusieurs langues ont un ensemble de phrases ou expressions techniques pour les casernes de soldats, il peut être nécessaire dans certains cas d’utiliser une phrase descriptive, par exemple \"où vivaient les soldats ou où les soldats vivaient ensemble\".",
+              "LastEdited": "2019-09-20 10:36:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "camp ou barraquement pour soldats{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκέλευσεν ὁ χιλίαρχος εἰσάγεσθαι αὐτὸν εἰς τὴν παρεμβολήν",
+              "ILLLemma": "παρεμβολή",
+              "ILLEntryCode": "7.22",
+              "ILLReferences": [
+                "04402202400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the chiliarch ordered his men to take him into the soldiers quarters’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003827001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003827001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παρεμβολή",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

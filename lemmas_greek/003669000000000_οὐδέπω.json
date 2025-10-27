@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3764"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003669000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300703900040",
+            "04301904100034",
+            "04302000900002",
+            "04400801600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pas encore, toujours pas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 14:12:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "la négation d'étendre le temps jusqu'à et au-delà d'un point attendu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδέπω γὰρ ᾔδεισαν τὴν γραφὴν",
+              "ILLLemma": "οὐδέπω",
+              "ILLEntryCode": "67.129",
+              "ILLReferences": [
+                "04302000900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they still did not understand the scripture’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003669001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οὐ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δέ"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "yet, up to this time"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "迄今，到目前為止"
+                }
+              ],
+              "Word": "-πω"
+            }
+          ],
+          "Lemma": "οὐδέπω"
+        }
+      ],
+      "BaseFormID": "003669001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οὐδέπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

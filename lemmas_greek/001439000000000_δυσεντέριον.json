@@ -1,0 +1,147 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1420"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001439000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δυσεντέριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402800800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dysenterie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut parler de dysenterie comme d'un \"écoulement aqueux\" ou d'une \"douleur et écoulement\".",
+              "LastEdited": "2021-04-23 15:48:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "maladie infectieuse de l'appareil digestif, entraînant généralement d'intenses douleurs et une diarrhée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πυρετοῖς καὶ δυσεντερίῳ συνεχόμενον κατακεῖσθαι",
+              "ILLLemma": "δυσεντέριον",
+              "ILLEntryCode": "23.160",
+              "ILLReferences": [
+                "04402800800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was in bed with fever and dysentery’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001439001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.160",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "hard, difficult"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "艱難的，困難的"
+                }
+              ],
+              "Word": "δῦσ-"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "intestines"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "內臟"
+                }
+              ],
+              "Word": "ἔντερον"
+            }
+          ],
+          "Lemma": "δυσεντέριον"
+        }
+      ],
+      "BaseFormID": "001439001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δυσεντέριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,277 @@
+{
+  "AlphaPos": "η",
+  "StrongCodes": [
+    "G2244"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002255000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἡλικία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602700020",
+            "04201202500018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "durée de la vie",
+                "existence, âge"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04000602700020} {L:ἡλικία<SDBG:ἡλικία:000000>} peut également désigner la hauteur (voir {D:81.4}). Si l'on comprend {L:ἡλικία<SDBG:ἡλικία:000000>} dans {S:04000602700020} comme le temps, alors il faut évidemment ajuster le sens de {L:πῆχυς<SDBG:πῆχυς:000000>}. \"coudée\" ({D:81.25}). Pour de nombreuses langues, le terme le plus approprié est celui qui signifie 'jour', mais il serait également possible d'utiliser une autre unité de longueur si cela suppose clairement une impossibilité.",
+              "LastEdited": "2021-08-06 08:24:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "la durée de temps pendant laquelle vit une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τίς δὲ ἐξ ὑμῶν μεριμνῶν δύναται προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ πῆχυν ἕνα;",
+              "ILLLemma": "ἡλικία",
+              "ILLEntryCode": "67.151",
+              "ILLReferences": [
+                "04000602700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which one of you by worrying can add a single day to his lifetime?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002255001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.151",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300902100036",
+            "04300902300016",
+            "04900401300044",
+            "05801101100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "grand",
+                "âgé, adulte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Normalement, l'expression παρὰ καιρὸν ἡλικίας ({S:05801101100028}) désigne une femme ayant dépassé la ménopause.",
+              "LastEdited": "2021-08-06 08:24:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "période de la vie où on est à la fleur de l'âge adulte{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸν ἐρωτήσατε, ἡλικίαν ἔχει",
+              "ILLLemma": "ἡλικία",
+              "ILLEntryCode": "67.156",
+              "ILLReferences": [
+                "04300902100036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘ask him; he is of age’ or ‘... he is an adult’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ παρὰ καιρὸν ἡλικίας",
+              "ILLLemma": "ἡλικία",
+              "ILLEntryCode": "67.156",
+              "ILLReferences": [
+                "05801101100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘though she was past her prime’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002255001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.156",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081002",
+              "Domain": "High, Low, Deep",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602700020",
+            "04200205200016",
+            "04201202500018",
+            "04201900300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hauteur: taille"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-19 14:30:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "hauteur comme dimension de la taille d'une chose inanimée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι τῇ ἡλικίᾳ μικρὸς ἦν",
+              "ILLLemma": "ἡλικία",
+              "ILLEntryCode": "81.4",
+              "ILLReferences": [
+                "04201900300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because he was short in stature’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002255001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002255001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἡλίκος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἡλικία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

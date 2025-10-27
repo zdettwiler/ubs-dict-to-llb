@@ -1,0 +1,183 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4737"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004638000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500200500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner un prix",
+                "fournir une récompense"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 11:47:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:στέφανος<SDBG:στέφανος:000001>}[b] \"prix, récompense\", {D:57.121}) faire que quelqu'un reçoive un prix ou une récompense à la suite de sa prédominance en compétition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ στεφανοῦται ἐὰν μὴ νομίμως ἀθλήσῃ",
+              "ILLLemma": "στεφανόω",
+              "ILLEntryCode": "57.122",
+              "ILLReferences": [
+                "05500200500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will not receive the prize unless he competes according to the rules’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004638001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.122",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087002",
+              "Domain": "Honor or Respect in Relation to Status",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800200700020",
+            "05800200900036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "honorer",
+                "exalter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 11:48:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de στεφανόω \"couronner\" ou \"mettre une couronne de victoire sur\", qui ne figure pas dans le NT avec cette signification) faire honneur à une personne suite à une victoire d'un certain genre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βλέπομεν Ἰησοῦν διὰ τὸ πάθημα τοῦ θανάτου δόξῃ καὶ τιμῇ ἐστεφανωμένον",
+              "ILLLemma": "στεφανόω",
+              "ILLEntryCode": "87.13",
+              "ILLReferences": [
+                "05800200900036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we see Jesus exalted with glory and honor because of the death he suffered’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004638001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004638001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στέμμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στέφανος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στεφανόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

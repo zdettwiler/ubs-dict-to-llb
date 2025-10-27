@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1368"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001386000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002302400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "filtrer",
+                "égoutter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-20 07:20:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "passer au filtre ou égoutter des substances hors d'un liquide"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ διϋλίζοντες τὸν κώνωπα, τὴν δὲ κάμηλον καταπίνοντες",
+              "ILLLemma": "διϋλίζω",
+              "ILLEntryCode": "46.17",
+              "ILLReferences": [
+                "04002302400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those who filter out a gnat but swallow a camel’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001386001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001386001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "strain, filter"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "濾去，過濾"
+            }
+          ],
+          "Word": "ὑλίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὕλη"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διϋλίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

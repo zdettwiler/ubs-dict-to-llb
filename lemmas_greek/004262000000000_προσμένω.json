@@ -1,0 +1,208 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4357"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004262000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προσμεῖναι"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "προσμένω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085003",
+              "Domain": "Remain, Stay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001503200034",
+            "04100800200018",
+            "04401801800010",
+            "05400100300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rester, demeurer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-21 15:50:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "rester ou demeurer dans un lieu au delà d'un certain moment précis"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ δὲ Παῦλος ἔτι προσμείνας",
+              "ILLLemma": "προσμένω",
+              "ILLEntryCode": "85.59",
+              "ILLReferences": [
+                "04401801800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Paul stayed on there’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "παρεκάλεσά σε προσμεῖναι ἐν Ἐφέσῳ",
+              "ILLLemma": "προσμένω",
+              "ILLEntryCode": "85.59",
+              "ILLReferences": [
+                "05400100300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I want you to stay on in Ephesus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004262001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401102300036",
+            "04401304300046",
+            "05400500500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "persister",
+                "demeurer",
+                "maintenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que προσμένω[b] diffère de ἐπιμένω[b] en se concentrant sur la continuité ou l'étendue du temps impliqué.",
+              "LastEdited": "2022-01-14 10:16:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "persister dans une occupation ou une situation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσμένει ταῖς δεήσεσιν καὶ ταῖς προσευχαῖς νυκτὸς καὶ ἡμέρας",
+              "ILLLemma": "προσμένω",
+              "ILLEntryCode": "68.11",
+              "ILLReferences": [
+                "05400500500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she continues in prayer and supplications day and night’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004262001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004262001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μένω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "προσμένω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

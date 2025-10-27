@@ -1,0 +1,363 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2910"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002925000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κρέμαμαι"
+          ],
+          "Form": "midd.",
+          "Lemma": "κρεμάννυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κρεμάσας"
+          ],
+          "Form": "aor.ptc.",
+          "Lemma": "κρεμάννυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κρεμασθείς"
+          ],
+          "Form": "aor.pass.ptc.",
+          "Lemma": "κρεμάννυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018002",
+              "Domain": "Fasten, Stick To",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001800600032",
+            "04002204000018",
+            "04202303900008",
+            "04402800400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "suspendre",
+                "être accroché à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-14 07:46:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire pendre de"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συμφέρει αὐτῷ ἵνα κρεμασθῇ μύλος ὀνικὸς περὶ τὸν τράχηλον αὐτοῦ",
+              "ILLLemma": "κρεμάννυμι",
+              "ILLEntryCode": "18.23",
+              "ILLReferences": [
+                "04001800600032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it would be better for him to have a large millstone hung around his neck’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002925001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "κρεμάννυμι ἐπὶ ξύλου"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400503000022",
+            "04401003900038",
+            "04800301300036"
+          ],
+          "LEXLinks": [
+            "realia:3.21.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "crucifier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre λου dans {S:04400503000022} comme {L:ξύλον<SDBG:ξύλον:000005>}[f] 'croix' ({D:6.28}) et d'interpréter l'expression littéralement comme \"… vous l'avez saisi et tué en le suspendant à une croix.\"",
+              "LastEdited": "2022-03-08 17:06:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : suspendre à un arbre) exécuter une personne en la clouant sur une croix"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰησοῦν ὃν ὑμεῖς διεχειρίσασθε κρεμάσαντες ἐπὶ ξύλου",
+              "ILLLemma": "κρεμάννυμι",
+              "ILLEntryCode": "20.76",
+              "ILLReferences": [
+                "04400503000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus, whom you seized and killed by crucifying’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002925001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.76",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018002",
+              "Domain": "Fasten, Stick To",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402800400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pendre",
+                "accrocher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-20 07:12:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "pendre depuis un endroit"
+            }
+          ],
+          "LEXForms": [
+            "κρέμαμαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς δὲ εἶδον οἱ βάρβαροι κρεμάμενον τὸ θηρίον ἐκ τῆς χειρὸς αὐτοῦ",
+              "ILLLemma": "κρεμάννυμι",
+              "ILLEntryCode": "18.22",
+              "ILLReferences": [
+                "04402800400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the natives saw the serpent hanging from his hand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002925001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089002",
+              "Domain": "Dependency",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002204000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dépendre de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans un certain nombre de langues, la dépendance, comme dans {S:04002204000018}, peut être exprimée comme suit: \"se raccrocher\", \"être lié par\" ou \"n'avoir un sens qu'en raison de.\"",
+              "LastEdited": "2019-07-30 12:32:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "être dans un rapport de dépendance avec quelque chose"
+            }
+          ],
+          "LEXForms": [
+            "κρέμαμαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος κρέμαται καὶ οἱ προφῆται",
+              "ILLLemma": "κρεμάννυμι",
+              "ILLEntryCode": "89.2",
+              "ILLReferences": [
+                "04002204000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the entire Law and the Prophets depend on these two commandments’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002925001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002925001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐκκρέμαμαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατακρημνίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κρημνός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κρεμάννυμι",
+  "Notes": [],
+  "AlternateLemmas": [
+    "κρέμαμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0635"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000630000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031002",
+              "Domain": "Hold a Wrong View, Be Mistaken",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101302200026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tromper",
+                "égarer",
+                "fausser complétement l'opinion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 11:47:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire en sorte que quelqu'un s'écarte vraiment de ses croyances ou opinions{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δώσουσιν σημεῖα καὶ τέρατα πρὸς τὸ ἀποπλανᾶν, εἰ δυνατόν, τοὺς ἐκλεκτούς",
+              "ILLLemma": "ἀποπλανάω",
+              "ILLEntryCode": "31.11",
+              "ILLReferences": [
+                "04101302200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will perform signs and miracles in order to mislead the elect, if possible’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000630001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400601000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'écarter de la vérité",
+                "s'éloigner de la vérité",
+                "s'égarer loin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans certaines langues, on puisse conserver le sens figuré de \"errer\" ou \"s'égarer\" en rapport avec la vérité, il n'est pas possible de le faire dans de nombreuses langues, et il peut donc être nécessaire d'expliquer en détail ce dont il s'agit, par exemple, \"cesser de croire ce qui est vrai et commencer à croire ce qui est faux\".",
+              "LastEdited": "2021-03-12 17:06:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne plus croire en ce qui est vrai, mais se mettre à croire en ce qui est faux{N:002}"
+            }
+          ],
+          "LEXForms": [
+            "ἀποπλανάομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπεπλανήθησαν ἀπὸ τῆς πίστεως",
+              "ILLLemma": "ἀποπλανάω",
+              "ILLEntryCode": "31.67",
+              "ILLReferences": [
+                "05400601000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they have wandered from the faith’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000630001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.67",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000630001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πλανάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποπλανάω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les significations de πλανάω et πλάνη[a] ({D:31.8}), πλάνος ({D:31.9}), πλάνη[b] ({D:31.10}), et ἀποπλανάω ({D:31.11}) se concentrent principalement sur les opinions trompeuses ou mensongères que les gens sont amenés à avoir, mais ces mêmes termes peuvent se référer à plus que de simples idées ou opinions erronées. Ils peuvent impliquer une tromperie de nature comportementale et, par conséquent, ces mêmes sens pourraient être dans le Domaine 88 Qualités morales et éthiques et comportements associés, Sous-domaine U Tromper, égarer, tromper."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Il est possible que l'ἀποπλανάομαι diffère légèrement de la πλανάομαι[b] en soulignant l'écart par rapport à la vérité."
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀποπλανάομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

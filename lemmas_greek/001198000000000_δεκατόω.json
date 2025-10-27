@@ -1,0 +1,175 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1183"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001198000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800700600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prélever la dîme",
+                "exiger la dîme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est difficile de parler de \" dixième \" et, par conséquent, de formuler des expressions sur la \" dîme \". Dans certaines langues, on peut parler d'un dixième comme \"une partie de dix parties\" ou \"une partie avec neuf parties\". La \" dîme \" peut être rendue par \" de dix parties, payer une partie \" ou \" payer une partie et garder neuf parties \".",
+              "LastEdited": "2021-04-21 15:40:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un paye le dixième"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δεδεκάτωκεν Ἀβραὰμ",
+              "ILLLemma": "δεκατόω",
+              "ILLEntryCode": "57.115",
+              "ILLReferences": [
+                "05800700600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he collected one tenth from Abraham’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001198001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.115",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800700900024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner le dixième",
+                "payer la dîme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05800700900024}, il peut être important d'indiquer clairement que ce n'est pas Lévi lui-même qui a reçu le dixième mais ses descendants. Par conséquent, on peut rendre la dernière partie de {S:05800700900024} par \"Lévi, dont les descendants perçoivent le dixième, l'a aussi payé\".",
+              "LastEdited": "2021-04-21 15:41:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner le dixième de ses revenus"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Λευὶ ὁ δεκάτας λαμβάνων δεδεκάτωται",
+              "ILLLemma": "δεκατόω",
+              "ILLEntryCode": "57.114",
+              "ILLReferences": [
+                "05800700900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Levi, who receives the tenth, paid the tenth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001198001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.114",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001198001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δεκατόω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "δεκατόομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

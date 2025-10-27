@@ -1,0 +1,196 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5536"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005420000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "χρῆμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057003",
+              "Domain": "Etre riche, être prospère",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101002300026",
+            "04201802400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "richesse",
+                "biens",
+                "prospérité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-16 14:16:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "moyens économiques, habituellement impliquant une abondance de ces ressources"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πῶς δυσκόλως οἱ τὰ χρήματα ἔχοντες εἰς τὴν βασιλείαν τοῦ θεοῦ εἰσελεύσονται",
+              "ILLLemma": "χρῆμα",
+              "ILLEntryCode": "57.31",
+              "ILLReferences": [
+                "04101002300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how hard it will be for those who are rich to enter the kingdom of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005420001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006011",
+              "Domain": "Money and Monetary Units",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400403700014",
+            "04400801800036",
+            "04400802000042",
+            "04402402600010"
+          ],
+          "LEXLinks": [
+            "realia:1.6.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "argent (renvoie normalement aux pièces actuelles)",
+                "pièces",
+                "monnaie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il serait également possible de traduire ἤνεγκεν τὸ χρῆμα dans {S:04400403700014} par \"il a apporté le produit de la vente\".|Dans {S:04400801800036} (προσήνεγκεν αὐτοῖς χρήματα 'il leur a offert de l'argent') la référence de χρήματα semblerait être de l'argent liquide.",
+              "LastEdited": "2022-02-14 13:11:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "terme générique pour la monnaie, se rencontre surtout au pluriel"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑπάρχοντος αὐτῷ ἀγροῦ πωλήσας ἤνεγκεν τὸ χρῆμα",
+              "ILLLemma": "χρῆμα",
+              "ILLEntryCode": "6.68",
+              "ILLReferences": [
+                "04400403700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he sold a field he owned and brought the money’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005420001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005420001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "χράομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χρῆμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

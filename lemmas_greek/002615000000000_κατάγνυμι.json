@@ -1,0 +1,173 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2608"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002615000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατεάξω"
+          ],
+          "Form": "fut.",
+          "Lemma": "κατάγνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατέαξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "κατάγνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατεάγην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "κατάγνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατεαγῶσιν"
+          ],
+          "Form": "subj.3pl.",
+          "Lemma": "κατάγνυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019004",
+              "Domain": "Break, Break Through",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001202000008",
+            "04301903100060",
+            "04301903200018",
+            "04301903300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "briser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-26 14:41:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "casser ou briser un objet rigide"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κάλαμον συντετριμμένον οὐ κατεάξει",
+              "ILLLemma": "κατάγνυμι",
+              "ILLEntryCode": "19.35",
+              "ILLReferences": [
+                "04001202000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will not break a crushed reed’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἠρώτησαν τὸν Πιλᾶτον ἵνα κατεαγῶσιν αὐτῶν τὰ σκέλη",
+              "ILLLemma": "κατάγνυμι",
+              "ILLEntryCode": "19.35",
+              "ILLReferences": [
+                "04301903100060"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they asked Pilate to allow them to break the legs of the men’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002615001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002615001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "break"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "打破"
+            }
+          ],
+          "Word": "ἀξίνη [ἄγνυμι]"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατάγνυμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

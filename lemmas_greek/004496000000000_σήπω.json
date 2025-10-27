@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4595"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004496000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "σέσηπα"
+          ],
+          "Form": "pf.",
+          "Lemma": "σήπω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023013",
+              "Domain": "Rot, Decay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900500200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pourrir",
+                "se décomposer",
+                "pourriture",
+                "décomposition"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction littérale de {S:05900500200008} peut poser des problèmes, car il peut sembler étrange de parler de \" richesses qui pourrissent \", étant donné qu'un terme pour \" richesses \" est susceptible de se référer principalement à l'argent. Il peut donc être nécessaire de traduire \"les choses qui vous rendent riche\" ou \"toutes les choses que vous avez en tant que personne riche\".",
+              "LastEdited": "2022-01-19 07:55:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "pourrir ou se décomposer, en référence aux matières organiques"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ πλοῦτος ὑμῶν σέσηπεν",
+              "ILLLemma": "σήπω",
+              "ILLEntryCode": "23.205",
+              "ILLReferences": [
+                "05900500200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your riches have rotted away’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004496001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.205",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004496001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σαπρός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σήπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,506 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2641"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002652000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατέλιπον",
+            "κατέλειψα"
+          ],
+          "Form": "aor.",
+          "Lemma": "καταλείπω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "καταλέλειμμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "καταλείπω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000401300004",
+            "04201500400028",
+            "05801102700004",
+            "06100201500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quitter",
+                "laisser",
+                "abandonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-09 07:41:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "quitter ou partir, avec une insistance sur le caractère définitif de l'action"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καταλιπὼν τὴν Ναζαρὰ ἐλθὼν κατῴκησεν εἰς Καφαρναοὺμ",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "15.57",
+              "ILLReferences": [
+                "04000401300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘leaving Nazareth, he came to live in Capernaum’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Πίστει κατέλιπεν Αἴγυπτον",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "15.57",
+              "ILLReferences": [
+                "05801102700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by faith he left Egypt’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002652001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085004",
+              "Domain": "Laisser dans un lieu",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001600400036",
+            "04001900500010",
+            "04101201900022",
+            "04101202100018",
+            "04101405200006",
+            "04200502800004",
+            "04202003100024",
+            "04300800900026",
+            "04401801900012",
+            "04402100300012",
+            "04402501400040",
+            "05200300100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laisser",
+                "délaisser",
+                "abandonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-12 13:18:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire ou permettre qu'une chose reste à un endroit et s'en éloigner (avec ou sans intention explicite)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ καταλιπὼν τὴν σινδόνα γυμνὸς ἔφυγεν",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "85.65",
+              "ILLReferences": [
+                "04101405200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he ran away naked, leaving the linen cloth behind’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002652001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501100400014",
+            "05800400100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laisser rester",
+                "laisser subsister"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-09 07:43:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire persister l'existence, normalement par référence à une petite partie d'un tout"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καταλειπομένης ἐπαγγελίας",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "13.92",
+              "ILLReferences": [
+                "05800400100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a promise having been left (with us by God)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002652001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.92",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030002",
+              "Domain": "Réfléchir, avec le but implicite de répondre de façon appropriée",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400600200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "délaisser",
+                "négliger",
+                "abandonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-09 07:49:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "renoncer à ou négliger son souci pour quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἀρεστόν ἐστιν ἡμᾶς καταλείψαντας τὸν λόγον τοῦ θεοῦ διακονεῖν τραπέζαις",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "30.51",
+              "ILLReferences": [
+                "04400600200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is not right for us to neglect preaching God's word in order to take care of finances’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002652001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034004",
+              "Domain": "Limit or Avoid Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002101700004",
+            "04101000700006",
+            "04402402700036",
+            "04900503100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laisser",
+                "se détacher de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant {S:04900503100006}, il est important d'éviter une expression qui suggère l'abandon ou la désertion. Il s'agit de la délimitation d'une relation particulière.",
+              "LastEdited": "2021-08-17 09:32:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire cesser une relation particulière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀντὶ τούτου καταλείψει ἄνθρωπος [τὸν] πατέρα καὶ [τὴν] μητέρα",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "34.40",
+              "ILLReferences": [
+                "04900503100006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘on account of this, a man will leave his father and mother’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002652001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035001",
+              "Domain": "Help",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201004000042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laisser sans aide",
+                "quitter le service"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-09 08:14:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "laisser quelqu'un sans aide (possiblement dans le sens de \"cesser d'aider\")"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Κύριε, οὐ μέλει σοι ὅτι ἡ ἀδελφή μου μόνην με κατέλιπεν διακονεῖν;",
+              "ILLLemma": "καταλείπω",
+              "ILLEntryCode": "35.17",
+              "ILLReferences": [
+                "04201004000042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Lord, aren't you concerned that my sister has left me alone without help to serve?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002652001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002652001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λείπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καταλείπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

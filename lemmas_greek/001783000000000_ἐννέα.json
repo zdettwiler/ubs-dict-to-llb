@@ -1,0 +1,113 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1767"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001783000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060002",
+              "Domain": "One, Two, Three, Etc. [Cardinals]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001801200038",
+            "04001801300036",
+            "04201500400034",
+            "04201500700034",
+            "04201701700024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "neuf"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201701700024} il y a une ellipse significative, et donc dans certaines langues on peut souhaiter traduire \"où sont les neuf autres personnes ?\" ou \"... neuf hommes ?\".",
+              "LastEdited": "2021-05-14 10:12:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "nombre cardinal, où il y a neuf instances d'une entité dénombrable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ δὲ ἐννέα ποῦ;",
+              "ILLLemma": "ἐννέα",
+              "ILLEntryCode": "60.18",
+              "ILLReferences": [
+                "04201701700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but where are the nine?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001783001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001783001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔνατος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐννέα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

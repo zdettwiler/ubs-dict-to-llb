@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1087"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001099000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "γερουσία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011003",
+              "Domain": "Socio-Political",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400502100052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Sanhédrin",
+                "haut conseil des Juifs"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 13:19:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "conseil suprême des Juifs (voir aussi {L:συνέδριον<SDBG:συνέδριον:000001>}[b] \"Sanhédrin, le conseil des Juifs\", {D:11.80}) impliquant cependant une maturité et un âge relativement avancé de ceux qui sont membres d'un tel conseil{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἀρχιερεὺς καὶ οἱ σὺν αὐτῷ συνεκάλεσαν τὸ συνέδριον καὶ πᾶσαν τὴν γερουσίαν τῶν υἱῶν Ἰσραὴλ",
+              "ILLLemma": "γερουσία",
+              "ILLEntryCode": "11.83",
+              "ILLReferences": [
+                "04400502100052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the High Priest and his companions called together the Sanhedrin, that is, the whole council of elders of the Jewish people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001099001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001099001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γηράσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γερουσία",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Bien que γερουσία et πρεσβυτέριον[a] fassent référence au même conseil des Juifs que le terme συνέδριον[b] ({D:11.80}), cela ne signifie pas que les trois termes soient complètement identiques en ce qui concerne leur signification. L'accent mis sur la maturité de l'âge et du jugement ainsi que la position sociale présumée sont des facteurs plus significatifs dans γερουσία et πρεσβυτέριον[a] que dans συνέδριον[b]."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

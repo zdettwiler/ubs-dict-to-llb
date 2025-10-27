@@ -1,0 +1,126 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1895"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001911000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parce que",
+                "puisque",
+                "car",
+                "dans la mesure où"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 14:29:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de cause ou de raison, souvent avec l'idée d'un élément temporel pertinent{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐπειδήπερ πολλοὶ ἐπεχείρησαν ἀνατάξασθαι διήγησιν",
+              "ILLLemma": "ἐπειδήπερ",
+              "ILLEntryCode": "89.32",
+              "ILLReferences": [
+                "04200100100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘inasmuch as many have undertaken to prepare an account’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001911001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἐπί"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δή"
+            },
+            {
+              "WordSenses": [],
+              "Word": "-πέρ"
+            }
+          ],
+          "Lemma": "ἐπειδήπερ"
+        }
+      ],
+      "BaseFormID": "001911001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπειδήπερ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

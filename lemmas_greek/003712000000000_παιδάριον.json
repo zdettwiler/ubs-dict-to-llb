@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3808"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003712000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "παιδάριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009004",
+              "Domain": "Children",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300600900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enfant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Notons que παιδάριον dans {S:04300600900004} désigne simplement un enfant ; c'est le pronom référentiel ὅς qui indique le genre masculin, et on peut donc traduire \" garçon \". |Il est également possible que dans ce contexte le diminutif παιδάριον porte une certaine connotation d'affection.",
+              "LastEdited": "2021-11-15 13:47:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(diminutif de {L:παῖς<SDBG:παῖς:000000>}[a] \"enfant\", {D:9.41}, mais dans le NT παιδάριον semble avoir perdu une bonne part de sa force diminutive, bien qu'il ait pu garder certaines connotations de souci affectueux ou d'attention) un enfant, généralement sous l'âge pubère"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔστιν παιδάριον ὧδε ὃς ἔχει πέντε ἄρτους κριθίνους",
+              "ILLLemma": "παιδάριον",
+              "ILLEntryCode": "9.42",
+              "ILLReferences": [
+                "04300600900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there is a little boy here who has five loaves of barley bread’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003712001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003712001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "παίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παιδάριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

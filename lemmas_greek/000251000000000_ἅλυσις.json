@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0254"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000251000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἅλυσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006004",
+              "Domain": "Instruments Used in Binding and Fastening",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100500300020",
+            "04100500400014",
+            "04100500400028",
+            "04200802900036",
+            "04401200600038",
+            "04401200700056",
+            "04402103300020",
+            "04402802000036",
+            "04900602000010",
+            "05500101600028",
+            "06602000100028"
+          ],
+          "LEXLinks": [
+            "realia:3.21.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chaîne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, une distinction est faite entre les termes désignant une chaîne utilisée pour attacher une personne et une chaîne employée dans le cadre d'un travail agricole ou industriel.",
+              "LastEdited": "2021-03-05 09:35:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "un ensemble de maillons métalliques reliés ; utilisé pour attacher ensemble des objets ou entraver les prisonniers"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκέλευσεν δεθῆναι ἁλύσεσιν δυσίν",
+              "ILLLemma": "ἅλυσις",
+              "ILLEntryCode": "6.16",
+              "ILLReferences": [
+                "04402103300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he ordered them to be tied up with two chains’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000251001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037008",
+              "Domain": "Imprison",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900602000010",
+            "05500101600028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être en prison",
+                "emprisonnement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'état de prisonnier est souvent exprimé de manière quelque peu idiomatique, par exemple \"être pieds et poings liés\", \"être enchaîné comme un chien\" ou \"regarder à travers des barreaux de fer\". ",
+              "LastEdited": "2021-03-05 09:36:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἅλυσις<SDBG:ἅλυσις:000000>}[a] \"chaîne\", {D:6.16}) le fait d'être en prison"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ εὐαγγελίου, ὑπὲρ οὗ πρεσβεύω ἐν ἁλύσει",
+              "ILLLemma": "ἅλυσις",
+              "ILLEntryCode": "37.115",
+              "ILLReferences": [
+                "04900601900000",
+                "04900602000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the sake of the gospel for which I am an ambassador in prison’ or ‘... though now I am in prison’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000251001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.115",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000251001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἅλυσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

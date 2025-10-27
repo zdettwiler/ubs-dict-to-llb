@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4939"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004844000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σύντροφος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010003",
+              "Domain": "Kinship Relations of the Same Generation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401300100058"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nourri ou élévé avec, frère ou soeur adotive"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est toutefois possible que σύντροφος dans {S:04401300100058} ait le sens de \"ami de jeunesse\" (voir {D:34.15}).|Dans certaines langues, \"un frère adoptif\" peut être désigné comme \"une personne qui devient un frère en étant adoptée\" ou \"une personne qui grandit comme si elle était un frère\".",
+              "LastEdited": "2022-01-28 13:42:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "une personne qui a été confié aux soins de quelqu'un et/ou qui a été adopté avec la personne de référence, bien que n'ayant aucun lien sanguin. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μαναήν τε Ἡρῴδου τοῦ τετραάρχου σύντροφος",
+              "ILLLemma": "σύντροφος",
+              "ILLEntryCode": "10.51",
+              "ILLReferences": [
+                "04401300100058"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Manaen who was a foster brother of Governor Herod’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004844001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034001",
+              "Domain": "Associé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401300100058"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ami proche, ami intime, ami d'enfance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains chercheurs, cependant, comprennent {L:σύντροφος<SDBG:σύντροφος:000000>} dans {S:04401300100058} comme étant une occurrence de {L:σύντροφος<SDBG:σύντροφος:000000>} [un] frère adoptif (voir {D:10.51}).",
+              "LastEdited": "2022-01-28 13:44:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "un ami proche, impliquant le fait d'avoir été élévé ensemble. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μαναήν τε Ἡρῴδου τοῦ τετραάρχου σύντροφος",
+              "ILLLemma": "σύντροφος",
+              "ILLEntryCode": "34.15",
+              "ILLReferences": [
+                "04401300100058"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Manaen, a close friend of Herod the tetrarch since childhood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004844001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004844001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σύντροφος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

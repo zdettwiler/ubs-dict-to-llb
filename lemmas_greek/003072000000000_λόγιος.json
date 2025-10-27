@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3052"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003072000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "λόγιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033004",
+              "Domain": "Language Levels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401802400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "éloquent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:λόγιος<SDBG:λόγιος:000000>} dans {S:04401802400020} comme signifiant 'appris' (voir {D:27.20}).<br>",
+              "LastEdited": "2021-08-26 07:16:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un discours attractif et convaincant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνὴρ λόγιος ... δυνατὸς ὢν ἐν ταῖς γραφαῖς",
+              "ILLLemma": "λόγιος",
+              "ILLEntryCode": "33.32",
+              "ILLReferences": [
+                "04401802400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was an eloquent speaker ... and had a thorough knowledge of the Scriptures’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003072001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401802400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appris, cultivé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est aussi possible de comprendre {L:λόγιος<SDBG:λόγιος:000000>}  dans {S:04401802400020} comme signifiant \"éloquent\" (voir {D:33.32}). ",
+              "LastEdited": "2022-03-09 08:52:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à quelqu'un qui a beaucoup appris de l'héritage intellectuel d'une culture"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰουδαῖος δέ τις Ἀπολλῶς ὀνόματι, Ἀλεξανδρεὺς τῷ γένει, ἀνὴρ λόγιος",
+              "ILLLemma": "λόγιος",
+              "ILLEntryCode": "27.20",
+              "ILLReferences": [
+                "04401802400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘now a certain Jew by the name of Apollos, born in Alexandria, who was a learned man’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003072001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003072001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λόγιος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

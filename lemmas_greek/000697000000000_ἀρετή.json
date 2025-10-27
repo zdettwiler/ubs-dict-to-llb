@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0703"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000697000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἀρετή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088001",
+              "Domain": "Goodness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000400800038",
+            "06000200900028",
+            "06100100300046",
+            "06100100500028",
+            "06100100500036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bonté remarquable",
+                "vertu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible, cependant, que ἀρετή dans {S:06100100300046} désigne la manifestation de la puissance (divine) (voir {D:76.14}).",
+              "LastEdited": "2021-03-26 08:59:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "la grandeur morale comme qualité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴ τις ἀρετὴ καὶ εἴ τις ἔπαινος",
+              "ILLLemma": "ἀρετή",
+              "ILLEntryCode": "88.11",
+              "ILLReferences": [
+                "05000400800038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if there is any moral excellence and if there is (reason for) praise’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τοῦ καλέσαντος ἡμᾶς ἰδίᾳ δόξῃ καὶ ἀρετῇ",
+              "ILLLemma": "ἀρετή",
+              "ILLEntryCode": "88.11",
+              "ILLReferences": [
+                "06100100300046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one who has called us to (share in) his own glory and moral excellence’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000697001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "06000200900028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "haut-fait",
+                "action puissante",
+                "œuvre magnifique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-01 12:39:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "une expression de puissance marquée par sa grandeur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπως τὰς ἀρετὰς ἐξαγγείλητε",
+              "ILLLemma": "ἀρετή",
+              "ILLEntryCode": "76.14",
+              "ILLReferences": [
+                "06000200900028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that you may proclaim the wonderful deeds (of God)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000697001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "076",
+              "Domain": "Power, Force",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "76.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000697001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀρέσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρετή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

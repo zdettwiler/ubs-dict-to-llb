@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "η",
+  "StrongCodes": [
+    "G2273"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002280000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "ἤτοι … ἤ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089024",
+              "Domain": "Alternative Relation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500601600028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "soit ... soit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-21 14:56:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque une alternative, un double choix"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δοῦλοί ἐστε ᾧ ὑπακούετε, ἤτοι ἁμαρτίας εἰς θάνατον ἢ ὑπακοῆς εἰς δικαιοσύνην;",
+              "ILLLemma": "ἤτοι",
+              "ILLEntryCode": "89.140",
+              "ILLReferences": [
+                "04500601600028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you are slaves of what you obey, either of sin which leads to death or obedience which leads to righteousness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002280001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.140",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἤ"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "therefore, accordingly"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "因此，於是"
+                }
+              ],
+              "Word": "-τοί"
+            }
+          ],
+          "Lemma": "ἤτοι"
+        }
+      ],
+      "BaseFormID": "002280001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἤτοι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

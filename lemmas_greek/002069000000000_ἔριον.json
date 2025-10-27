@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2053"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002069000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἔριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800901900048",
+            "06600101400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἔριον dans {S:06600101400020} et {S:05800901900048} peut également signifier de la laine non filée ; par conséquent, ἔριον comme 'laine traitée' a été classé comme un artefact ({D:6.171}).",
+              "LastEdited": "2021-06-03 16:04:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "fibre animale bouclée qui forment la toison du mouton"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ δὲ κεφαλὴ αὐτοῦ καὶ αἱ τρίχες λευκαὶ ὡς ἔριον λευκὸν",
+              "ILLLemma": "ἔριον",
+              "ILLEntryCode": "8.15",
+              "ILLReferences": [
+                "06600101400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his head and his hair were as white as white wool’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002069001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006017",
+              "Domain": "Cloth, Leather, and Objects Made of Such Materials",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800901900048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir aussi {L:ἔριον<SDBG:ἔριον:000000>}[a] dans {D:8.15}.",
+              "LastEdited": "2021-06-03 16:04:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "fibre du mouton traitée "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μετὰ ὕδατος καὶ ἐρίου κοκκίνου καὶ ὑσσώπου",
+              "ILLLemma": "ἔριον",
+              "ILLEntryCode": "6.171",
+              "ILLReferences": [
+                "05800901900048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘with water and red wool and hyssop’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002069001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.171",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002069001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἔριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

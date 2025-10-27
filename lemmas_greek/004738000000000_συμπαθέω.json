@@ -1,0 +1,177 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4834"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004738000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801003400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "souffrir avec, prend part aux souffrances de quelqu'un"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est toutefois possible d'interpréter συμπαθέω dans {S:05801003400010} comme faisant principalement référence à la sympathie plutôt qu'au partage ou à la souffrance réelle.",
+              "LastEdited": "2022-01-26 14:03:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "compatir avec quelqu'un "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ γὰρ τοῖς δεσμίοις συνεπαθήσατε",
+              "ILLLemma": "συμπαθέω",
+              "ILLEntryCode": "24.80",
+              "ILLReferences": [
+                "05801003400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for you also shared the sufferings of prisoners’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004738001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.80",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025003",
+              "Domain": "Love, Affection, Compassion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800401500014",
+            "05801003400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être compatissant envers, avoir de la compassion pour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent le plus proche de \"avoir de la sympathie\" peut être \"comprendre complètement ce que l'on ressent\" ou \"ressentir dans son cœur ce que quelqu'un d'autre ressent\".",
+              "LastEdited": "2022-01-26 14:04:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "prend part aux sentiments de quelqu'un dans le sens d'être compatissant avec quelqu'un "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ ἔχομεν ἀρχιερέα μὴ δυνάμενον συμπαθῆσαι ταῖς ἀσθενείαις ἡμῶν",
+              "ILLLemma": "συμπαθέω",
+              "ILLEntryCode": "25.57",
+              "ILLReferences": [
+                "05800401500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘our high priest is not one who cannot feel sympathy for our weaknesses’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004738001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004738001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πάσχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμπαθέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

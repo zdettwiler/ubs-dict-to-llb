@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0547"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000546000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἀπειλή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033026",
+              "Domain": "Threaten",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400402900016",
+            "04400900100012",
+            "04900600900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "menacer",
+                "menace"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En raison de la réciprocité implicite dans ἀπειλέω et ἀπειλή, on peut traduire {S:06000202300014} par \"lorsqu'il a souffert, il n'a pas dit qu'il les ferait souffrir\".",
+              "LastEdited": "2021-06-23 13:58:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "annoncer qu'on va causer du tord à quelqu'un, en particulier si certaines conditions ne sont pas remplies"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔπιδε ἐπὶ τὰς ἀπειλὰς αὐτῶν",
+              "ILLLemma": "ἀπειλή",
+              "ILLEntryCode": "33.291",
+              "ILLReferences": [
+                "04400402900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘take notice of the threats they made’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀνιέντες τὴν ἀπειλήν",
+              "ILLLemma": "ἀπειλή",
+              "ILLEntryCode": "33.291",
+              "ILLReferences": [
+                "04900600900022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and stop threatening’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000546001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.291",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000546001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπειλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπειλή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

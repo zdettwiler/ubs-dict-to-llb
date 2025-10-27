@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ξ",
+  "StrongCodes": [
+    "G3580"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003483000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034008",
+              "Domain": "Show Hospitality",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400501000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire preuve d'hospitalité",
+                "recevoir un étranger en tant qu'invité",
+                "hospitalité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Accueillir un étranger en tant qu’invité s’exprime parfois de façon idiomatique : \"laisser un étranger s'asseoir à sa table\", \"offrir un lit à un étranger\" ou \"laisser un étranger entrer dans sa maison\".",
+              "LastEdited": "2021-10-04 17:07:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "recevoir et montrer l'hospitalité à un étranger, c'est-à-dire quelqu'un qui n'est pas considéré comme un membre de la famille élargie ou un ami proche"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ἐξενοδόχησεν",
+              "ILLLemma": "ξενοδοχέω",
+              "ILLEntryCode": "34.57",
+              "ILLReferences": [
+                "05400501000016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if she receives guests’ or ‘if she is hospitable’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003483001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ξενίζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δέχομαι"
+            }
+          ],
+          "Lemma": "ξενοδοχέω"
+        }
+      ],
+      "BaseFormID": "003483001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ξενοδοχέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

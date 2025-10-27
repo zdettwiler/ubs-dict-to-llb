@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1765"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001782000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079013",
+              "Domain": "Strong, Weak",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202204300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fortifier",
+                "revigorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-02 14:11:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire regagner de la force à quelqu'un après une perte temporaire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὤφθη δὲ αὐτῷ ἄγγελος ἀπ᾽ οὐρανοῦ ἐνισχύων αὐτόν",
+              "ILLLemma": "ἐνισχύω",
+              "ILLEntryCode": "79.66",
+              "ILLReferences": [
+                "04202204300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an angel from heaven appeared to him to strengthen him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001782001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079013",
+              "Domain": "Strong, Weak",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400901900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se fortifier",
+                "se revigorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut cependant être impossible de dire dans certaines langues \"sa force est revenue\", car cela semblerait impliquer une sorte de personnification de la \"force\". Par conséquent, il peut être nécessaire de traduire cette phrase dans {S:04400901900008} par \"après avoir mangé, il reprit des forces\" ou \"... il n'était plus faible\".",
+              "LastEdited": "2021-05-14 10:12:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "regagner sa force physique après une perte temporaire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαβὼν τροφὴν ἐνίσχυσεν",
+              "ILLLemma": "ἐνισχύω",
+              "ILLEntryCode": "79.65",
+              "ILLReferences": [
+                "04400901900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after he had eaten, his strength came back’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001782001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001782001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἰσχύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐνισχύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

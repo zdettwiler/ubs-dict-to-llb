@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3343"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003259000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401000500016",
+            "04401002200048",
+            "04401002900010",
+            "04401002900020",
+            "04401101300038",
+            "04402000100014",
+            "04402402400030",
+            "04402402600030",
+            "04402500300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "envoyer pour, convoquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être important de rendre un peu plus explicites certains des événements ou relations implicites dans cette phrase de {S:04401000500016}, en disant par exemple \"demander à un certain Simon appelé Pierre de venir\" ou \"délivrer un message à un certain Simon appelé Pierre lui demandant de venir\". ",
+              "LastEdited": "2021-09-03 08:46:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "envoyer quelqu'un obtenir quelque chose ou quelqu'un "
+            }
+          ],
+          "LEXForms": [
+            "μεταπέμπομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μετάπεμψαι Σίμωνά τινα ὃς ἐπικαλεῖται Πέτρος",
+              "ILLLemma": "μεταπέμπω",
+              "ILLEntryCode": "15.73",
+              "ILLReferences": [
+                "04401000500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘summon a certain Simon who is called Peter’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003259001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003259001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πέμπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μεταπέμπω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "μεταπέμπομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0246"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000242000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀλλόφυλος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401002800030{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "étranger",
+                "gentil",
+                "païen"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-25 08:19:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "personne qui n'appartient pas au groupe ethnique en question (du point de vue particulier juif, celui qui n'est pas juif, mais mécréant)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀθέμιτόν ἐστιν ἀνδρὶ Ἰουδαίῳ κολλᾶσθαι ἢ προσέρχεσθαι ἀλλοφύλῳ",
+              "ILLLemma": "ἀλλόφυλος",
+              "ILLEntryCode": "11.43",
+              "ILLReferences": [
+                "04401002800030{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a Jew is not allowed to visit or associate with a Gentile’ or ‘... with a person who is not a Jew’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000242001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀλλάσσω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φύω"
+            }
+          ],
+          "Lemma": "ἀλλόφυλος"
+        }
+      ],
+      "BaseFormID": "000242001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀλλόφυλος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "ACT 10:28 <REF04401002800030>Bien que ἀλλόφυλος, dans son sens plus général, appartienne à une classe de termes socio-politiques, son usage spécifique dans le NT justifie la classification de sa signification comme socio-religieuse."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0257"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000255000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ος"
+          ],
+          "Form": "",
+          "Lemma": "ἅλων",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007007",
+              "Domain": "Miscellaneous Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301200022",
+            "04200301700020"
+          ],
+          "LEXLinks": [
+            "realia:1.1.8.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aire de battage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La signification de ἅλων comme \"aire de battage\" constitue la base de l'extension figurative de la signification (une métonymie) faisant référence au grain battu qui se trouve encore sur l'aire de battage (voir {D:3.43}). La signification peut être précisée en indiquant que l'aire de battage doit être entièrement dépouillée du grain. D'autre part, il est possible d'interpréter ἅλων dans {S:04000301200022} dans un sens littéral et de traduire \"il nettoiera son aire de battage\", c'est-à-dire en ramassant le grain et en se débarrassant de la paille et de la balle.",
+              "LastEdited": "2021-03-05 09:40:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "une surface d'un sol dur ou pierre sur laquelle les céréales étaient foulées, soit en étant battues, soit en étant piétinées par les bêtes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διακαθαριεῖ τὴν ἅλωνα αὐτοῦ",
+              "ILLLemma": "ἅλων",
+              "ILLEntryCode": "7.65",
+              "ILLReferences": [
+                "04000301200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will clean up his threshing floor’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000255001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003004",
+              "Domain": "Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301200022",
+            "04200301700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "céréale battue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:ἅλων<SDBG:ἅλων:000000>} dans {S:04000301200022} peut également être interprété comme une aire de battage (voir {D:7.65}). ",
+              "LastEdited": "2021-03-05 09:41:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἅλων<SDBG:ἅλων:000000>}[a] \"air de battage\", {D:7.65}) céréale qui est en cours de battage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗ τὸ πτύον ἐν τῇ χειρὶ αὐτοῦ καὶ διακαθαριεῖ τὴν ἅλωνα αὐτοῦ",
+              "ILLLemma": "ἅλων",
+              "ILLEntryCode": "3.43",
+              "ILLReferences": [
+                "04000301200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he has his winnowing shovel with him, and will clean his threshed grain’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000255001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000255001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀλοάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἅλων",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

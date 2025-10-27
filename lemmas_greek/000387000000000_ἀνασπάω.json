@@ -1,0 +1,126 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0385"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000387000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015025",
+              "Domain": "Tirer, Extraire, Traîner/Glisser",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201400500032",
+            "04401101000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "remonter",
+                "tirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, des distinctions claires sont faites sur la base des moyens par lesquels quelque chose est tiré ou tracté. Par exemple, tirer quelque chose au moyen d'une corde peut être totalement différent d'un terme indiquant que l'objet lui-même a été saisi et est tiré ou traîné.",
+              "LastEdited": "2021-06-17 14:53:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "tirer ou extraire une chose vers le haut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ εὐθέως ἀνασπάσει αὐτὸν ἐν ἡμέρᾳ τοῦ σαββάτου;",
+              "ILLLemma": "ἀνασπάω",
+              "ILLEntryCode": "15.213",
+              "ILLReferences": [
+                "04201400500032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘would you not immediately pull him up (out of the well) on the Sabbath itself?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀνεσπάσθη πάλιν ἅπαντα εἰς τὸν οὐρανόν",
+              "ILLLemma": "ἀνασπάω",
+              "ILLEntryCode": "15.213",
+              "ILLReferences": [
+                "04401101000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘finally the whole thing was drawn back up into heaven’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000387001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.213",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000387001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σπάομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνασπάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

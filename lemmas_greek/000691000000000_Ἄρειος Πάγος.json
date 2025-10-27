@@ -1,0 +1,171 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0697"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000691000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "Ἀρείου Πάγου"
+          ],
+          "Form": "",
+          "Lemma": "Ἄρειος Πάγος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "093002",
+              "Domain": "Places",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701900012",
+            "04401701900014",
+            "04401702200016",
+            "04401702200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Aréopage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:Ἄρειος Πάγος<SDBG:Ἄρειος Πάγος:000001>} dans {S:04401701900014 04401702200016}, voir Ἄρειος Πάγος[b] {D:11.81}.",
+              "LastEdited": "2021-03-26 08:48:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "(littéralement : colline d'Arès) emplacement de la cour athénienne, traditionnellement associé à une colline rocheuse proche de l'Acropole, quoique probablement situé dans le marché qui était au pied de la colline"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000691001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "093",
+              "Domain": "Noms des personnes et des lieux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "93.412",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011003",
+              "Domain": "Socio-Political",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701900012",
+            "04401701900014",
+            "04401702200016",
+            "04401702200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conseil de l'Aréopage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre τοῦ Αρείου Πάγου comme faisant référence au lieu plutôt qu'au conseil (voir [a]).|Il est probablement sage, en traduisant Αρειος Πάγος[b], de simplement translittérer l'expression, puisqu'elle a le statut de nom propre. D'autre part, il est extrêmement important d'employer une note de bas de page afin d'expliquer la signification de ce conseil consultatif d'Athènes.",
+              "LastEdited": "2021-03-26 08:49:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "un conseil consultatif d'Athènes traitant des questions morales, culturelles et religieuses"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Σταθεὶς δὲ [ὁ] Παῦλος ἐν μέσῳ τοῦ Ἀρείου Πάγου",
+              "ILLLemma": "Ἄρειος Πάγος",
+              "ILLEntryCode": "11.81",
+              "ILLReferences": [
+                "04401702200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Paul stood up in the midst of the council of the Areopagus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000691001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun-name, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000691001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "Ἄρειος Πάγος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

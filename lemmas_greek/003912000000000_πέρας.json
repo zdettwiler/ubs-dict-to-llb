@@ -1,0 +1,181 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4009"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003912000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ατος"
+          ],
+          "Form": "",
+          "Lemma": "πέρας",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "080002",
+              "Domain": "Limits, Boundaries of Space",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001204200036",
+            "04201103100040",
+            "04501001800036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fin, limite"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-10-09 12:50:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "limite comme la distance finale ou frontière d'un espace. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς τὰ πέρατα τῆς οἰκουμένης τὰ ῥήματα αὐτῶν",
+              "ILLLemma": "πέρας",
+              "ILLEntryCode": "80.6",
+              "ILLReferences": [
+                "04501001800036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their words reached to the ends of the earth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003912001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "080",
+              "Domain": "Space",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "80.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05800601600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fin, conclusion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être nécessaire de restructurer cette déclaration en {S:05800601600022}, en disant par exemple : \"lorsque des personnes se contredisent, un serment sert à confirmer ce qui a été dit et à mettre fin à la dispute\".",
+              "LastEdited": "2021-12-10 15:02:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "le point final d'un procès, impliquant une conclusion d'un problème"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ πάσης αὐτοῖς ἀντιλογίας πέρας εἰς βεβαίωσιν ὁ ὅρκος",
+              "ILLLemma": "πέρας",
+              "ILLEntryCode": "61.15",
+              "ILLReferences": [
+                "05800601600022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and in all their disputes, an oath constitutes the conclusion for establishing (evidence)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003912001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "061",
+              "Domain": "Séquence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "61.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003912001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πέραν"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "πέρας",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

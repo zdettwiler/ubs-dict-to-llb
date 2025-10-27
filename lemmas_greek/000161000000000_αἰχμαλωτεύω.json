@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0162"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000161000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055005",
+              "Domain": "Prisoners of War",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900400800012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire prisonnier",
+                "prendre captif",
+                "capturer quelqu'un à la guerre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04900400800012} {L:αἰχμαλωσία<SDBG:αἰχμαλωσία:000000>}, \"captivité\" ({D:55.23}) est ajouté en redondance à αἰχμαλωτεύω en raison d'une utilisation sémantique. La combinaison de mots signifie simplement \"prendre beaucoup de captifs\".",
+              "LastEdited": "2020-11-20 08:51:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire de quelqu'un un prisonnier de guerre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀναβὰς εἰς ὕψος ᾐχμαλώτευσεν αἰχμαλωσίαν",
+              "ILLLemma": "αἰχμαλωτεύω",
+              "ILLEntryCode": "55.24",
+              "ILLReferences": [
+                "04900400800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when he went up to the very heights, he took many captives with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000161001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "spear"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "矛槍"
+                }
+              ],
+              "Word": "αἰχμή"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἅλωσις"
+            }
+          ],
+          "Lemma": "αἰχμαλωτεύω"
+        }
+      ],
+      "BaseFormID": "000161001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἰχμαλωτεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

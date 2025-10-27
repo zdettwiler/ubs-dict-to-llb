@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1763"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001780000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἐνιαυτός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301104900020",
+            "04301105100022",
+            "04301801300030",
+            "04401102600020",
+            "04401801100006",
+            "04800401000016",
+            "05800900700014",
+            "05800902500028",
+            "05801000100032",
+            "05801000300014",
+            "05900401300032",
+            "05900501700036",
+            "06600901500032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "durée d'une année",
+                "une année"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:03:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "une période d'une année entière (sens similaire à {L:ἔτος<SDBG:ἔτος:000000>} \"année\", {D:67.167}, mais en mettant l'accent sur la durée)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πορευσόμεθα εἰς τήνδε τὴν πόλιν καὶ ποιήσομεν ἐκεῖ ἐνιαυτὸν",
+              "ILLLemma": "ἐνιαυτός",
+              "ILLEntryCode": "67.168",
+              "ILLReferences": [
+                "05900401300032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we will travel to a certain city where we will spend a year’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001780001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.168",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200401900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "âge",
+                "ère",
+                "époque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:03:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "unité de temps de durée indéfinie, probablement quelque peu plus courte que {L:αἰών<SDBG:αἰών:000000>}[a] \"âge\" ({D:67.143}) mais d'une indication assez incertaine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κηρύξαι ἐνιαυτὸν κυρίου δεκτόν",
+              "ILLLemma": "ἐνιαυτός",
+              "ILLEntryCode": "67.146",
+              "ILLReferences": [
+                "04200401900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to announce the favorable time of the Lord (that is to say, an era in which the Lord bestows his favor)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001780001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.146",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001780001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αὐτός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐνιαυτός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

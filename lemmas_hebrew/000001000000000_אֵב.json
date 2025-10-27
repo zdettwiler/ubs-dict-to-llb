@@ -1,0 +1,202 @@
+{
+  "AlphaPos": "א",
+  "StrongCodes": [
+    "H0003",
+    "A0004"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000001000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02200601100016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "125",
+              "Domain": "Plant",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-06-08 12:04:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "= partie d'une plante ou d'un arbre qui est habituellement entourée de pétales de couleurs vives, et se développera finalement en fruit"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000001001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001003",
+              "Domain": "Végétation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "בְּאֵב"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01800801200006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "125",
+              "Domain": "Plant",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pousse, bourgeon, bouton"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-06-08 12:03:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "= plante qui n'est pas encore mûre ; encore verte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000001001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001056",
+              "Domain": "Etape/Phase",
+              "DomainSource": "Végétation",
+              "DomainSourceCode": "001003"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02700400900008",
+            "02700401100032",
+            "02700401800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "125",
+              "Domain": "Plant",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fruit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-06-08 12:03:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "= partie d'une plante ou d'un arbre qui porte les graines, et qui est souvent comestible"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "000001001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001004003004",
+              "Domain": "Fruits",
+              "DomainSource": "Végétation",
+              "DomainSourceCode": "001003"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000001001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": ""
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": true,
+  "Lemma": "אֵב",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

@@ -1,0 +1,206 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3354"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003271000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081001",
+              "Domain": "Measure, To Measure",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701001200034",
+            "06601100100020",
+            "06601100200026",
+            "06602101500022",
+            "06602101600030",
+            "06602101700004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mesurer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut traduire cette expression dans {S:06602101600030} par \"l'ange a appris la taille de la ville\" ou, comme dans d'autres langues, \"l'ange a parcouru la distance de la ville\".",
+              "LastEdited": "2021-09-03 09:05:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "établir les dimensions de quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐμέτρησεν τὴν πόλιν",
+              "ILLLemma": "μετρέω",
+              "ILLEntryCode": "81.2",
+              "ILLReferences": [
+                "06602101600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he measured the city’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003271001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000700200022",
+            "04000700200024",
+            "04100402400020",
+            "04100402400022",
+            "04200603800036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner",
+                "répartir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible d'interpréter cette expression dans {S:04100402400022} (et aussi dans {S:04000700200024}) comme utilisée dans un sens plus figuré, en disant par exemple : \"il te traitera de la manière dont tu traites les autres\".",
+              "LastEdited": "2021-09-03 09:06:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner une quantité mesurée à quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ᾧ μέτρῳ μετρεῖτε μετρηθήσεται ὑμῖν",
+              "ILLLemma": "μετρέω",
+              "ILLEntryCode": "57.92",
+              "ILLReferences": [
+                "04100402400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the measure you give will be the measure you get’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003271001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.92",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003271001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄμετρος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀντιμετρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετρητής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετριοπαθέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετρίως"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μέτρον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μετρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

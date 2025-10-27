@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3470"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003373000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "μῶμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079012",
+              "Domain": "Blemished, Unblemished",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100201300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "défaut",
+                "tache",
+                "tare"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le contexte de {S:06100201300024}  est hautement figuratif, et l'occurrence μῶμος peut être perçue comme un exemple d'usage figuratif. ",
+              "LastEdited": "2021-09-15 12:56:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui constitue un défaut ou une tare, aussi bien au sens physique que moral"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σπίλοι καὶ μῶμοι ἐντρυφῶντες ἐν ταῖς ἀπάταις αὐτῶν συνευωχούμενοι ὑμῖν",
+              "ILLLemma": "μῶμος",
+              "ILLEntryCode": "79.60",
+              "ILLReferences": [
+                "06100201300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘while enjoying their deceitful ways, they are spots and blemishes as they join you in your meals’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003373001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003373001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μέμφομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μῶμος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

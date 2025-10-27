@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0604"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000600000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀποκατηλλάγην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἀποκαταλλάσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "040001",
+              "Domain": "Reconciliation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900201600004",
+            "05100102000008",
+            "05100102200006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se réconcilier",
+                "arranger les choses",
+                "réconciliation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En raison de la variété et de la complexité des éléments impliqués dans la réconciliation, il est souvent nécessaire d'utiliser une phrase entière afin de communiquer de manière satisfaisante la signification des termes de ce sous-domaine. Dans certaines langues, cependant, on parle souvent de la réconciliation en termes idiomatiques, par exemple, \"faire en sorte que l'on redevienne amis\", \"faire en sorte que l'on claque des doigts\" (un symbole de relations interpersonnelles amicales dans de nombreuses régions d'Afrique), \"faire en sorte que l'on ne fasse plus qu'un\" ou \"faire disparaître la séparation\". Un élément particulièrement crucial dans les termes de réconciliation est l'attribution de la responsabilité de la culpabilité originelle dans la cause de l'éloignement. Certains termes, par exemple, impliquent que la personne qui prend l'initiative de la réconciliation admet par là même sa culpabilité dans la cause de l'éloignement.|Dans un certain nombre de langues, la base contextuelle d'une expression de réconciliation se trouve souvent dans des termes relatifs à la réconciliation des maris et des femmes. De telles expressions s'adaptent bien à de nombreux contextes dans les Écritures, en particulier lorsqu'il s'agit de réconcilier les gens avec Dieu, puisque Dieu est souvent désigné comme l'époux et les croyants comme l'épouse.",
+              "LastEdited": "2021-03-12 08:57:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "renouer de bons rapports relationnels amicaux après que ceux-ci ont été perturbés ou rompus (les éléments constitutifs de cette suite de significations nécessitent (1) la perturbation des rapports amicaux à cause d'une (2) provocation supposée ou réelle, (3) un comportement explicite destiné à supprimer l'hostilité et (4) la restauration des rapports amicaux initiaux){N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δι᾽ αὐτοῦ ἀποκαταλλάξαι τὰ πάντα εἰς αὐτόν",
+              "ILLLemma": "ἀποκαταλλάσσω",
+              "ILLEntryCode": "40.1",
+              "ILLReferences": [
+                "05100102000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘through him, (God) reconciled the whole world to himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000600001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "040",
+              "Domain": "Réconciliation, pardon",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "40.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000600001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀλλάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποκαταλλάσσω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il se peut qu'il y ait certaines distinctions subtiles de sens dans la série en {D:40.1}, mais il ne semble pas y avoir d'indication contextuelle justifiant l'établissement de sens complètement différents."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

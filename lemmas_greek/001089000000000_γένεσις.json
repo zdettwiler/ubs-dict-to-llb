@@ -1,0 +1,349 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1078"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001089000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "γένεσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000101800012",
+            "04200101400022",
+            "05900102300034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être né",
+                "naissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction littérale de {S:04000101800012} par \"voici comment Jésus-Christ est né\" pourrait être trompeuse, car elle impliquerait une description du processus réel de sa naissance plutôt qu'un compte rendu des circonstances et des événements qui ont eu lieu en rapport avec sa naissance. Il serait donc préférable de traduire {S:04000101800012} par \"voici ce qui s'est passé lorsque Jésus-Christ est né\" ou \"ces choses se sont passées au moment de la naissance de Jésus-Christ\".",
+              "LastEdited": "2021-04-15 15:20:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "voir le jour en naissant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τοῦ δὲ Ἰησοῦ Χριστοῦ ἡ γένεσις οὕτως ἦν",
+              "ILLLemma": "γένεσις",
+              "ILLEntryCode": "23.46",
+              "ILLReferences": [
+                "04000101800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is the way that Jesus Christ was born’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001089001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000100100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lignage",
+                "lignée familiale"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "À l'époque biblique, le dénombrement d'un lignage était quelque peu complexe compte tenu de certaines distinctions entre les relations juridiques et biologiques. Le cœur du sens des mots γένεσις[b], {L:οἶκος<SDBG:οἶκος:000002>}[c] et {L:πατριά<SDBG:πατριά:000000>}[a] n'est cependant pas la liste des ancêtres, mais la lignée successive des personnes apparentées en lien avec la personne de référence. Certains chercheurs, cependant, interprètent γένεσις dans {S:04000100100004} comme faisant partie de ce qui est essentiellement un titre pour le livre de Matthieu et rendraient donc la phrase d'introduction comme \"le livre de l'histoire de Jésus-Christ\" (voir γένεσις[c] 'histoire', {D:33.19}).|Dans certaines langues, une série successive d'ancêtres est appelée \"les ancêtres\" ou \"ceux vers qui on regarde en arrière\" ou \"ceux qui sont partis avant\". Dans d'autres langues, une lignée est appelée \"la racine d'une personne\" ou \"le tronc d'un homme\" (en référence au tronc d'un arbre).",
+              "LastEdited": "2021-04-15 15:59:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "personnes de générations successives apparentées par la naissance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Βίβλος γενέσεως Ἰησοῦ Χριστοῦ υἱοῦ Δαυὶδ υἱοῦ Ἀβραάμ",
+              "ILLLemma": "γένεσις",
+              "ILLEntryCode": "10.24",
+              "ILLReferences": [
+                "04000100100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the book of the lineage of Jesus Christ, David's son, who was Abraham's son’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001089001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033003",
+              "Domain": "Discourse Types",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000100100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "historique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La plupart des spécialistes comprennent la phrase βίβλος γενέσεως dans {S:04000100100004} comme faisant référence à la liste des ancêtres qui suit immédiatement. Par conséquent, βίβλος γενέσεως est plus souvent interprété comme \" le registre des ancêtres \" ou \" l'acte de naissance de ... \" (voir {D:10.24}).{N:001}",
+              "LastEdited": "2021-04-15 16:01:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "description des origines et de la vie de quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Βίβλος γενέσεως Ἰησοῦ Χριστοῦ υἱοῦ Δαυὶδ υἱοῦ Ἀβραάμ",
+              "ILLLemma": "γένεσις",
+              "ILLEntryCode": "33.19",
+              "ILLReferences": [
+                "04000100100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘book of the history of Jesus Christ, the son of David, the son of Abraham’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001089001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900102300034",
+            "05900300600052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "existence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05900102300034}, le terme γένεσις est largement redondant, car la référence ne pouvait concerner que le propre visage d'une personne.",
+              "LastEdited": "2021-04-15 16:02:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait d'exister"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗτος ἔοικεν ἀνδρὶ κατανοοῦντι τὸ πρόσωπον τῆς γενέσεως αὐτοῦ ἐν ἐσόπτρῳ",
+              "ILLLemma": "γένεσις",
+              "ILLEntryCode": "13.71",
+              "ILLReferences": [
+                "05900102300034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this one is like a man who sees the face of his existence in a mirror’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "φλογίζουσα τὸν τροχὸν τῆς γενέσεως",
+              "ILLLemma": "γένεσις",
+              "ILLEntryCode": "13.71",
+              "ILLReferences": [
+                "05900300600052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘set on fire the course of existence’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001089001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.71",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001089001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "γένεσις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Voir {D:33.38}, où {S:04000100100004} est l'exemple illustratif pour βίβλος[c] 'déclaration écrite,' 'enregistrement.' Voir {D:23.46} pour γένεσις[a] \" naissance \"."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

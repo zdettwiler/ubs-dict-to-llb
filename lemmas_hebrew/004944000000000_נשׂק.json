@@ -1,0 +1,208 @@
+{
+  "AlphaPos": "נ",
+  "StrongCodes": [
+    "H5400"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004944000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02304401500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Fire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire du feu",
+                "allumer un feu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2023-04-21 09:48:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "= le fait que l'homme provoque la combustion d'un combustible tel que le bois de chauffage."
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004944001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001010",
+              "Domain": "Brûlure",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02603900900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Fire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre le feu",
+                "incendier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2023-04-21 09:48:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causale par laquelle l'homme fait en sorte qu'un objet commence à brûler"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004944001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001010",
+              "Domain": "Brûlure",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01907802100016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "177",
+              "Domain": "Temper",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "la colère monte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2023-04-21 09:49:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "littéralement : le feu est allumé ; d'où : = processus par lequel une divinité éprouve un mécontentement extrême, ◄ comme un feu qui s'enflamme"
+            }
+          ],
+          "LEXForms": [
+            "verb nif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004944001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002002",
+              "Domain": "Colère",
+              "DomainSource": "Brûlure",
+              "DomainSourceCode": "002001001010"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "אֵשׁ נשׂק"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004944001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "נשׂק",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "4",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,208 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2806"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002820000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019004",
+              "Domain": "Break, Break Through",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001401900046",
+            "04001503600020",
+            "04002602600020",
+            "04100800600030",
+            "04100801900010",
+            "04101402200014",
+            "04202201900010",
+            "04202403000028",
+            "04402703500026",
+            "04601001600034",
+            "04601102400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rompre",
+                "partager le pain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans certaines langues, des distinctions importantes sont établies pour les termes signifiant «rompre» en fonction de la substance impliquée. Par exemple, la rupture d'un bâton ou d'un os nécessiterait un terme assez différent de celui utilisé pour parler de la rupture du pain. En outre, le fait de casser du pain impliquerait probablement de rompre en plusieurs morceaux plutôt que de faire une seule pause. Une telle distinction peut également nécessiter un terme spécial.",
+              "LastEdited": "2019-07-26 13:08:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "briser une chose en deux ou en plusieurs morceaux (dans le NT κλάω et κλάσις sont exclusivement utilisés pour le partage du pain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κλάσας ἔδωκεν τοῖς μαθηταῖς τοὺς ἄρτους",
+              "ILLLemma": "κλάω",
+              "ILLEntryCode": "19.34",
+              "ILLReferences": [
+                "04001401900046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he broke the loaves and gave them to the disciples’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002820001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἄρτον κλάω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400204600018",
+            "04402000700018",
+            "04402001100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger un repas",
+                "prendre un repas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans certaines langues, il est impossible de parler de «prendre un repas» sans indiquer l’heure du jour ou la nature de la nourriture consommée.|L’implication de «manger ensemble» vient de l’ensemble du contexte. Le premier jour de la semaine, nous nous sommes rassemblés pour un repas » ({S:04402000700018}). Nul doute que la référence dans {S:04402000700018} se réfère au \"repas de la fraternité\", appelé \"agape\", qui constituait la forme paléochrétienne de la \"Cène du Seigneur\". Voir {D:23.28}.",
+              "LastEdited": "2019-07-26 13:09:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : rompre le pain) prendre un repas, sans référence à un moment particulier de la journée ou au genre de nourriture concernée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κλῶντές τε κατ᾽ οἶκον ἄρτον",
+              "ILLLemma": "κλάω",
+              "ILLEntryCode": "23.20",
+              "ILLReferences": [
+                "04400204600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘eating (together) in their homes’ or ‘having meals (together) in their homes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002820001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002820001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐκκλάω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατακλάω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κλάσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κλάσμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κλῆμα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κλάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

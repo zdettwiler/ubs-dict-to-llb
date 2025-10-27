@@ -1,0 +1,180 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2095"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002105000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088001",
+              "Domain": "Goodness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101400700026",
+            "04401502900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bon",
+                "bien",
+                "bénéfique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-22 08:37:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui est bon dans le sens de bénéfique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν θέλητε δύνασθε αὐτοῖς εὖ ποιῆσαι",
+              "ILLLemma": "εὖ",
+              "ILLEntryCode": "88.6",
+              "ILLReferences": [
+                "04101400700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whenever you want to, you can do good to them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002105001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065003",
+              "Domain": "Bon, Mauvais",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002502100012",
+            "04002502300012",
+            "04900600300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bien",
+                "beau",
+                "bon",
+                "excellent",
+                "bien fait"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Dans les cas {D:65.23}, {L:βελτίων<SDBG:βελτίων:000001>}[b], εὖ[b], et {L:εὖγε<SDBG:εὖγε:000000>} apparaissent dans des constructions fortement elliptiques.",
+              "LastEdited": "2019-04-24 09:29:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à des événements qui sont à la mesure du but visé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εὖ, δοῦλε ἀγαθὲ καὶ πιστέ",
+              "ILLLemma": "εὖ",
+              "ILLEntryCode": "65.23",
+              "ILLReferences": [
+                "04002502100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘well done, good and faithful servant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002105001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002105001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὖ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

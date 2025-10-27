@@ -1,0 +1,183 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1522"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001536000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600700030",
+            "04200101300022",
+            "04401003100008",
+            "04601402100038",
+            "05800500700052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "écouter",
+                "tenir compte de",
+                "être attentif à ce qui est dit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-03 13:26:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "écouter quelqu'un, impliquant d'être attentif et d'apporter une réponse à ce qui a été dit"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰσηκούσθη σου ἡ προσευχὴ",
+              "ILLLemma": "εἰσακούω",
+              "ILLEntryCode": "24.60",
+              "ILLReferences": [
+                "04401003100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he has listened to your prayer’ (literally ‘your prayer has been listened to’ or ‘... has been heard’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001536001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036003",
+              "Domain": "Obey, Disobey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601402100038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "obéir",
+                "obéissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les termes qui formulent le concept d'\"obéissance\" peuvent souvent être traduits dans certaines langues par \"faire ce que l'on dit\" ou \"exécuter les ordres de quelqu'un\".",
+              "LastEdited": "2021-04-28 15:53:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "obéir du fait d'avoir été à l'écoute{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδ᾽ οὕτως εἰσακούσονταί μου",
+              "ILLLemma": "εἰσακούω",
+              "ILLEntryCode": "36.15",
+              "ILLReferences": [
+                "04601402100038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even then they will not obey me, (says the Lord)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001536001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001536001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀκούω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἰσακούω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

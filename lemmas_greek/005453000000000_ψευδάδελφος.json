@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5569"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005453000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ψευδάδελφος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701102600048",
+            "04800200400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faux frère",
+                "celui qui prétend être un membre croyant en Christ"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est souvent nécessaire d'expliciter toutes les implications de \" faux frère \" en traduisant \" celui qui prétend être un coreligionnaire en Christ mais qui ne l'est pas \".",
+              "LastEdited": "2022-02-14 15:40:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "individu qui prétend être un membre proche d'un groupe socioreligieux, mais qui ne l'est pas (voir {D:11.22}, {D:11.23}, et {D:11.24})\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁδοιπορίαις πολλάκις, κινδύνοις ποταμῶν ... λῃστῶν ... ἐν ψευδαδέλφοις",
+              "ILLLemma": "ψευδάδελφος",
+              "ILLEntryCode": "11.36",
+              "ILLReferences": [
+                "04701102600048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in my many travels I have been in danger from floods ... robbers ... and false brothers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005453001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ψεύδομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἀδελφός"
+            }
+          ],
+          "Lemma": "ψευδάδελφος"
+        }
+      ],
+      "BaseFormID": "005453001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ψευδάδελφος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

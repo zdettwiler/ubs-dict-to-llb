@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0136"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000137000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "αἶνος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033037",
+              "Domain": "Praise",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002101600046",
+            "04201804300032{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "louer",
+                "louange"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, les louanges ne peuvent être exprimées que par un discours direct, ce qui nécessite un contenu qui constitue la base des louanges. Par exemple, dans {S:04200201300020}, au lieu d'une formulation littérale de \"louange à Dieu\", il peut être nécessaire d'avoir \"ils ont dit, Dieu est merveilleux\", et dans {S:04201600800004}, il peut être nécessaire de traduire \"le maître de cet intendant malhonnête a dit, Vous êtes remarquable pour avoir fait une chose aussi intelligente\".",
+              "LastEdited": "2020-10-16 15:40:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "évoquer la grandeur d'une personne, d'une chose ou d'un événement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶς ὁ λαὸς ἰδὼν ἔδωκεν αἶνον τῷ θεῷ",
+              "ILLLemma": "αἶνος",
+              "ILLEntryCode": "33.354",
+              "ILLReferences": [
+                "04201804300032{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the crowd saw it, they all praised God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000137001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.354",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000137001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἰνέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἶνος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

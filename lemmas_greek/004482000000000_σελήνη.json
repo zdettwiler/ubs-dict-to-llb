@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4582"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004482000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "σελήνη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001004",
+              "Domain": "Heavenly Bodies",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402900028",
+            "04101302400030",
+            "04202102500014",
+            "04400202000016",
+            "04601504100014",
+            "06600601200046",
+            "06600801200032",
+            "06601200100028",
+            "06602102300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lune"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans le cas de {L:ἥλιος<SDBG:ἥλιος:000000>} le soleil ({D:1.28}), il y a relativement peu de difficultés à obtenir un mot satisfaisant pour {L:σελήνη<SDBG:σελήνη:000000>} \" la lune \", bien qu'il puisse aussi y avoir une tendance à ajouter un titre honorifique ou un titre quelconque, tel que \" mère lune \". Par ailleurs, certaines difficultés peuvent survenir dans certains passages. Par exemple, dans {S:04202102500014}, il peut être trompeur de parler de signes se produisant \"dans la lune\", car cela pourrait signifier \"à l'intérieur de la lune\". Le TEV a quelque peu résolu le problème en traduisant \"il y aura des choses étranges qui arriveront au soleil, à la lune et aux étoiles\". On peut aussi traduire \" le soleil, la lune et les étoiles provoqueront des signes dans les cieux \" ou \" ... des présages dans le ciel \".",
+              "LastEdited": "2022-01-19 07:50:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "corps céleste plus petit que le soleil, qui éclaire la terre pendant la nuit ; l'aspect de la lune change au cours de chaque mois en fonction du changement d'angle où l'on voit la partie illuminée de la lune"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσονται σημεῖα ἐν ἡλίῳ καὶ σελήνῃ καὶ ἄστροις",
+              "ILLLemma": "σελήνη",
+              "ILLEntryCode": "1.29",
+              "ILLReferences": [
+                "04202102500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there will be signs in the sun and moon and stars’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004482001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004482001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σεληνιάζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σελήνη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

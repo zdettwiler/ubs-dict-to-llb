@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4649"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004553000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "σκοπός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "084002",
+              "Domain": "Extension To a Goal",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000301400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "but"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le contexte de {L:σκοπός<SDBG:σκοπός:000000>} dans {S:05000301400004} est très figuratif, et dans certaines langues, il peut être mieux rendu par \" ce que je cherche à atteindre \" ou \" ce que je souhaite accomplir \". Pour {L:σκοπός<SDBG:σκοπός:000000>} dans l'idiome κατὰ σκοπὸν διώκω, voir {D:89.56}.",
+              "LastEdited": "2022-01-20 13:29:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce vers quoi le mouvement ou l'activité est dirigée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατὰ σκοπὸν διώκω εἰς τὸ βραβεῖον",
+              "ILLLemma": "σκοπός",
+              "ILLEntryCode": "84.28",
+              "ILLReferences": [
+                "05000301400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I press toward the goal for the prize’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004553001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "084",
+              "Domain": "Extensions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "84.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004553001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκοπέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σκοπός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

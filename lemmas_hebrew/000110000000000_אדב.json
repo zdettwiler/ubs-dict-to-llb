@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "א",
+  "StrongCodes": [
+    "H0109"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000110000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00900203300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "093",
+              "Domain": "Joy and Grief",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "00900203300030"
+              ],
+              "CONValencies": [
+                "v X"
+              ],
+              "CONID": "000110001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": [
+                "verb hif"
+              ],
+              "CONCollocations": null,
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "VAL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "attrister"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-03 08:21:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "= faire que quelqu'un d'autre ressente de la tristesse"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "000110001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002013",
+              "Domain": "Chagrin/Deuil",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000110001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "אַדְבְּאֵל"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "אדב",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "5",
+  "ContributorNote": ""
+}

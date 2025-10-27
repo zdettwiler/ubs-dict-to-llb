@@ -1,0 +1,995 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4561"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004463000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "σαρκός"
+          ],
+          "Form": "",
+          "Lemma": "σάρξ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202403900038",
+            "04300605100062",
+            "04300605200028",
+            "04300605300028",
+            "04300605400010",
+            "04300605500006",
+            "04300605600010",
+            "04400202600032",
+            "04400203100030",
+            "04500202800030",
+            "04600500500018",
+            "04601001800010",
+            "04601503900006",
+            "04601503900012",
+            "04601503900026",
+            "04601503900034",
+            "04800601300032",
+            "04900201100036",
+            "05100102200016",
+            "05800201400016",
+            "05800901300036",
+            "05801002000028",
+            "05900500300038",
+            "06601701600044",
+            "06601901800006",
+            "06601901800012",
+            "06601901800018",
+            "06601901800024",
+            "06601901800040",
+            "06601902100052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chair"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines langues font une distinction importante entre la chair d'une personne vivante et la chair de quelqu'un qui a été tué ou qui est mort. C'est ce dernier sens qui devrait être reflété dans {S:06601901800040}. Dans {S:04500202800030}, la référence à la \" circoncision dans la chair \" (ἐν σαρκὶ περιτομή) exigerait cependant le premier sens, à savoir la chair d'une personne vivante.",
+              "LastEdited": "2022-01-18 18:14:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "la chair aussi bien des animaux que des êtres humains"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Δεῦτε ... ἵνα φάγητε σάρκας βασιλέων ... καὶ σάρκας ἵππων",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "8.63",
+              "ILLReferences": [
+                "06601901700000",
+                "06601901800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘come ... and eat the flesh of kings ... and the flesh of horses’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008001",
+              "Domain": "Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001900500044",
+            "04001900600012",
+            "04101000800012",
+            "04101000800028",
+            "04300605100062",
+            "04600601600036",
+            "04700401100042",
+            "04700700100024",
+            "04700700500022",
+            "04701000300004",
+            "04800202000030",
+            "04800401300014",
+            "04800401400014",
+            "04900201400044",
+            "04900502900012",
+            "04900503100042",
+            "05000102200012",
+            "05000102400012",
+            "05100102400036",
+            "05100200100044",
+            "05100200500010",
+            "05400301600024",
+            "05800901000020",
+            "05801002000028",
+            "05801200900010",
+            "06000301800036",
+            "06000302100018",
+            "06000400100008",
+            "06000400100028",
+            "06000400600024",
+            "06100201000010",
+            "06100201800016",
+            "06200400200030",
+            "06500100700036",
+            "06500100800012",
+            "06500102300034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "corps",
+                "être physique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que la référence de σάρξ dans {S:05400301600024} concerne le corps physique, il peut être nécessaire dans certains cas de le traduire par \" un être humain \" ou \" une personne \", c'est-à-dire \" le Christ est apparu comme un être humain \" ou \" le Christ est devenu une personne \". Sinon, le lecteur pourrait supposer que le Christ a pris le corps de quelqu'un d'autre ou qu'il s'est contenté d'habiter une forme humaine miraculeuse plutôt que de devenir un être humain.",
+              "LastEdited": "2022-01-18 18:15:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "organisme vivant{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὃς ἐφανερώθη ἐν σαρκί",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "8.4",
+              "ILLReferences": [
+                "05400301600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who appeared in a physical body’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402200024",
+            "04101302000024",
+            "04200300600008",
+            "04300101400008",
+            "04301700200012",
+            "04400201700034",
+            "04500302000016",
+            "04600102900010",
+            "04800201600078",
+            "06000102400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gens",
+                "être humain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 10:09:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:σάρξ<SDBG:σάρξ:000000>}[a] \"chair\", {D:8.63}) les humains en tant qu'êtres physiques"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ λόγος σὰρξ ἐγένετο",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "9.11",
+              "ILLReferences": [
+                "04300101400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Word became a human being’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πᾶσα σὰρξ ὡς χόρτος",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "9.11",
+              "ILLReferences": [
+                "06000102400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all people are like grass’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900600500012",
+            "05000300300036",
+            "05000300400014",
+            "05000300400028",
+            "05801200900010",
+            "06300100700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nature physique",
+                "humain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il serait étrange, voire totalement redondant, de parler de \"pères biologiques\" ou de \"pères naturels\" ({S:05801200900010}), puisque le terme \"pères\" suffirait et que tout ajout serait trompeur. Dans certains cas, cependant, on peut utiliser une expression telle que \"nos propres pères\", afin de créer un contraste implicite avec le Père céleste. Lorsqu'il est nécessaire de qualifier le terme \"pères\", on peut utiliser une expression telle que \"les pères qui nous ont conçus\".",
+              "LastEdited": "2022-01-18 18:17:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:σάρξ<SDBG:σάρξ:000000>}[a] \"chair\", {D:8.63}) nature humaine, en mettant l'accent sur les aspects physiques"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶτα τοὺς μὲν τῆς σαρκὸς ἡμῶν πατέρας",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "9.12",
+              "ILLReferences": [
+                "05801200900010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the case of our human fathers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010001",
+              "Domain": "Groups and Members of Groups of Persons Regarded as Related by Blood but without Special Reference to Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501101400012",
+            "04900201100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "race",
+                "groupe ethnique",
+                "nation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être difficile de distinguer clairement la culture de la race, comme dans {S:04100702600016}. On peut parfois indiquer cette différence en disant \"la femme vivait comme un Grec, mais elle était syrophénicienne\" ou \"... ses parents étaient de Syrophénicie\". En traduisant 'les gens de ma propre race' dans {S:04501101400012}, il peut être nécessaire de dire 'tous mes compatriotes juifs' ou 'tous ces gens dont je fais partie' ou 'ces gens qui sont mes racines' ou '... mon tronc', en se basant sur l'analogie du tronc d'un arbre et de ses branches.",
+              "LastEdited": "2022-01-18 18:17:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "assez grand groupe de personnes considérées comme étant biologiquement apparentées{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴ πως παραζηλώσω μου τὴν σάρκα",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "10.1",
+              "ILLReferences": [
+                "04501101400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘perhaps I can make the people of my own race jealous’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002604100030",
+            "04101403800030",
+            "04300606300014",
+            "04300801500008",
+            "04500601900014",
+            "04500700500012",
+            "04500701800024",
+            "04500702500046",
+            "04500800300022",
+            "04500800300040",
+            "04500800400024",
+            "04500800500008",
+            "04500800500016",
+            "04500800600010",
+            "04500800700010",
+            "04500800800008",
+            "04500800900012",
+            "04500801200016",
+            "04500801200022",
+            "04500801300008",
+            "04501301400018",
+            "04600102600024",
+            "04700101700026",
+            "04700501600018",
+            "04700501600028",
+            "04701000200038",
+            "04701000300014",
+            "04701101800010",
+            "04800300300014",
+            "04800501300028",
+            "04800501600014",
+            "04800501700006",
+            "04800501700026",
+            "04800501900014",
+            "04800502400014",
+            "04800600800012",
+            "04800600800020",
+            "04800601200010",
+            "04900200300024",
+            "04900200300036",
+            "05100201100026",
+            "05100201300024",
+            "05100201800040",
+            "05100202300042",
+            "05700101600034",
+            "06200201600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nature humaine",
+                "aspects humains",
+                "naturel",
+                "humain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains chercheurs comprennent le sens de σάρξ[f] comme étant la nature inférieure d'une personne plutôt que simplement la nature humaine, mais la distinction entre la nature inférieure et la nature supérieure semble être principalement issue de la pensée grecque typique plutôt que de l'arrière-plan sémitique qui semble être si omniprésent dans l'utilisation du terme σάρξ dans des contextes du NT tels que {S:04600102600024}. Il y a, bien sûr, des contextes dans lesquels σάρξ fait référence à ce facteur psychologique dans l'homme qui sert d'instrument volontaire au péché et qui est sujet au péché.",
+              "LastEdited": "2022-01-18 18:19:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "dimension psychologique de la nature humaine qui diffère du caractère spirituel ; autrement dit, cette dimension de la nature humaine définie par ou reflètant les réflexions et les désirs humains habituels différant de ces aspects de la pensée et de la conduite humaine qui se rapportent à Dieu et à la vie spirituelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ πολλοὶ σοφοὶ κατὰ σάρκα",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "26.7",
+              "ILLReferences": [
+                "04600102600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘few of you were wise from a human point of view’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "26.7",
+              "ILLReferences": [
+                "04800501900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what human nature does is quite plain’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ σπείρων εἰς τὴν σάρκα ἑαυτοῦ",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "26.7",
+              "ILLReferences": [
+                "04800600800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he who plants in the area of his human, natural desire’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "026",
+              "Domain": "Psychological Faculties",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "26.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058001",
+              "Domain": "Nature, Character",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300300600010",
+            "04300300600012",
+            "04500100300022",
+            "04500400100020",
+            "04500800300060",
+            "04500900300036",
+            "04500900500022",
+            "04500900800014",
+            "04600702800034",
+            "04601001800010",
+            "04800402300016",
+            "04800402900012",
+            "05100302200016",
+            "06000301800036",
+            "06200400200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nature humaine",
+                "nature physique des gens"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut traduire cette phrase de {S:04800402300016} de manière plus appropriée par \"est né comme n'importe quelle personne\" ou \"est né comme les gens naissent normalement\".",
+              "LastEdited": "2022-01-18 18:19:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "nature humaine, particulièrement en rapport avec les aspects matériels de la vie humaine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατὰ σάρκα γεγέννηται",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "58.10",
+              "ILLReferences": [
+                "04800402300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘was born in accordance with the physical aspect of human nature’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800500700012",
+            "06000400200024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 10:10:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:σάρξ<SDBG:σάρξ:000000>}[a] \"chair\", {D:8.63}) vie matérielle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἐν ταῖς ἡμέραις τῆς σαρκὸς αὐτοῦ",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "23.90",
+              "ILLReferences": [
+                "05800500700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘during his life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "σαρκὸς θέλημα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025002",
+              "Domain": "Désirer fortement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300101300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "désir sexuel",
+                "désir physique"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-27 10:24:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : désir de la chair) désir de satisfaction sexuelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἳ οὐκ ἐξ αἱμάτων οὐδὲ ἐκ θελήματος σαρκὸς οὐδὲ ἐκ θελήματος ἀνδρὸς ἀλλ᾽ ἐκ θεοῦ ἐγεννήθησαν",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "25.29",
+              "ILLReferences": [
+                "04300101300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who were born not from a human father or because of sexual desire or by a man's will but of God himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "σὰρξ καὶ αἷμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001601700024",
+            "04601505000012",
+            "04800101600032",
+            "04900601200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "personne",
+                "être humain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-17 13:13:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : chair et sang) un être humain par contraste avec un être divin{N:003}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σὰρξ καὶ αἷμα οὐκ ἀπεκάλυψέν σοι",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "9.14",
+              "ILLReferences": [
+                "04001601700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was not revealed to you by any human being’ or ‘no person ever revealed it to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "σκόλοψ τῇ σαρκί"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "022002",
+              "Domain": "Vivre des difficultés, des épreuves",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701200700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "problème",
+                "malheur",
+                "souffrance",
+                "grave gêne",
+                "écharde dans la chair"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il existe plusieurs interprétations différentes de σκόλοψ τῇ σαρκί dans {S:04701200700028}. (voir la discussion à {D:20.27}).",
+              "LastEdited": "2022-01-18 18:20:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : écharde dans la chair) chose qui cause de sérieux problème et difficulté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδόθη μοι σκόλοψ τῇ σαρκί",
+              "ILLLemma": "σάρξ",
+              "ILLEntryCode": "22.20",
+              "ILLReferences": [
+                "04701200700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was given me a thorn in the flesh’ or ‘there was given to me serious trouble’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004463001011000",
+          "LEXDomains": [
+            {
+              "DomainCode": "022",
+              "Domain": "Trouble, Hardship, Relief, Favorable Circumstances",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "22.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004463001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σαρκικός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σάρκινος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σάρξ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

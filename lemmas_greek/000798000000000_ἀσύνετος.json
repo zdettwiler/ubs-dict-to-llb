@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0801"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000798000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀσύνετος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001501600014",
+            "04100701800014",
+            "04500102100040",
+            "04500103100002",
+            "04501001900036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans intelligence",
+                "insensé",
+                "stupide"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il faut être prudent dans le rendu de ἀσύνετος dans {S:04001501600014} et {S:04500102100040}, car un manque de capacité de compréhension peut résulter de déficiences mentales ou d'un manque d'utilisation appropriée de la capacité mentale. C'est, bien entendu, ce dernier sens qui est impliqué dans l'utilisation de ἀσύνετος dans ces contextes. ",
+              "LastEdited": "2021-03-26 10:26:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au manque de faculté de perspicacité et de compréhension"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀκμὴν καὶ ὑμεῖς ἀσύνετοί ἐστε;",
+              "ILLLemma": "ἀσύνετος",
+              "ILLEntryCode": "32.49",
+              "ILLReferences": [
+                "04001501600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘are you still without understanding?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐσκοτίσθη ἡ ἀσύνετος αὐτῶν καρδία",
+              "ILLLemma": "ἀσύνετος",
+              "ILLEntryCode": "32.49",
+              "ILLReferences": [
+                "04500102100040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their foolish hearts are filled with darkness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000798001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "send, set in motion"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "發送，調動"
+                }
+              ],
+              "Word": "ἵημι"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "without reason"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "沒有理由"
+                }
+              ],
+              "Word": "ἐτός"
+            }
+          ],
+          "Lemma": "ἀσύνετος"
+        }
+      ],
+      "BaseFormID": "000798001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "understanding, intelligent"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "聰明的，智慧的"
+            }
+          ],
+          "Word": "συνετός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀσύνετος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

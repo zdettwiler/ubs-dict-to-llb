@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0226"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000221000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033018",
+              "Domain": "Speak Truth, Speak Falsehood",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800401600010",
+            "04900401500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dire la vérité",
+                "dire vrai"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être difficile d'employer un terme très abstrait tel que \"vérité\". Par conséquent, il peut s'avérer nécessaire de relier la \"vérité\" dans {S:04800401600010} au contexte immédiat, par exemple, \"... en vous disant ce qu'ils veulent vraiment faire\" ou \"... ce que tout cela signifie vraiment\". ",
+              "LastEdited": "2021-03-05 08:20:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "communiquer ce qui est vrai"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥστε ἐχθρὸς ὑμῶν γέγονα ἀληθεύων ὑμῖν;",
+              "ILLLemma": "ἀληθεύω",
+              "ILLEntryCode": "33.251",
+              "ILLReferences": [
+                "04800401600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have I now become your enemy by telling you the truth?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000221001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.251",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λήθω"
+            }
+          ],
+          "Lemma": "ἀληθεύω"
+        }
+      ],
+      "BaseFormID": "000221001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀληθεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

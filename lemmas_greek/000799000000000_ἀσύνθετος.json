@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0802"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000799000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀσύνθετος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034005",
+              "Domain": "Establish or Confirm a Relation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500103100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas tenir parole",
+                "ne pas respecter un accord"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire ἀσύνθετος dans {S:04500103100004} par \"ils ne se sentent pas obligés de respecter leurs accords\" ou \"ils ne se sentent pas tenus de faire ce qu'ils ont promis de faire\".",
+              "LastEdited": "2021-03-26 10:27:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas être tenu ou se sentir tenu par quelqu'engagement ou accord"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀσυνέτους ἀσυνθέτους ἀστόργους",
+              "ILLLemma": "ἀσύνθετος",
+              "ILLEntryCode": "34.45",
+              "ILLReferences": [
+                "04500103100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they have no conscience, they do not keep their promises, and they show no kindness to others’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000799001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τίθημι"
+            }
+          ],
+          "Lemma": "ἀσύνθετος"
+        }
+      ],
+      "BaseFormID": "000799001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀσύνθετος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

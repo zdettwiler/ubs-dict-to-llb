@@ -1,0 +1,185 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2116"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002128000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079017",
+              "Domain": "Straight, Crooked",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300102300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre droit",
+                "redresser",
+                "rectifier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on fait la distinction entre rendre un objet droit et redresser une route. Le premier sens peut être équivalent à \"courber quelque chose en ligne droite\", tandis que le second sens peut être littéralement \"éviter les détours\".",
+              "LastEdited": "2021-06-04 08:16:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre une chose droite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εὐθύνατε τὴν ὁδὸν κυρίου",
+              "ILLLemma": "εὐθύνω",
+              "ILLEntryCode": "79.89",
+              "ILLReferences": [
+                "04300102300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘make a straight path for the Lord (to travel)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002128001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05900300400040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "piloter un bateau",
+                "tenir le cap"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de \"piloter un navire\" est \"tenir le gouvernail\" ou \"tenir la roue\" (en référence à la roue qui contrôle la position du gouvernail).",
+              "LastEdited": "2021-06-04 08:17:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "tenir le gouvernail d'un bateau sur son cap"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπου ἡ ὁρμὴ τοῦ εὐθύνοντος βούλεται",
+              "ILLLemma": "εὐθύνω",
+              "ILLEntryCode": "54.21",
+              "ILLReferences": [
+                "05900300400040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘wherever the will of the person who pilots it wants (it to go)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002128001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002128001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "rush along"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "快速移動"
+            }
+          ],
+          "Word": "θύνω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐθύς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐθύνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

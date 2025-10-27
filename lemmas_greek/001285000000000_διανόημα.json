@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1270"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001285000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "διανόημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201101700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pensée",
+                "ce qu'on pense",
+                "opinion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'est tout simplement pas possible de trouver des mots nominaux pour désigner la pensée ou le raisonnement, et il peut donc être nécessaire d'utiliser l'équivalent d'un verbe. Par exemple, dans {S:04201101700012}, on peut traduire par \"mais Jésus savait ce qu'ils pensaient\".",
+              "LastEdited": "2021-04-23 08:00:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "la teneur d'une réflexion ou d'un raisonnement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς δὲ εἰδὼς αὐτῶν τὰ διανοήματα",
+              "ILLLemma": "διανόημα",
+              "ILLEntryCode": "30.15",
+              "ILLReferences": [
+                "04201101700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but he knew their thoughts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001285001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001285001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νοέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διανόημα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0613"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000609000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028005",
+              "Domain": "Not Able To Be Known, Secret",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201002100046",
+            "04600200700016",
+            "04900300900020",
+            "05100102600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garder secret",
+                "cacher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression passive \" caché \" peut être rendue par une forme active comme \" Dieu a empêché les gens de connaître cette sagesse \".",
+              "LastEdited": "2021-03-12 09:08:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose reste inconnue, impliquant de cacher et mettre hors de portée{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαλοῦμεν θεοῦ σοφίαν ἐν μυστηρίῳ τὴν ἀποκεκρυμμένην",
+              "ILLLemma": "ἀποκρύπτω",
+              "ILLEntryCode": "28.80",
+              "ILLReferences": [
+                "04600200700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we speak of God's secret wisdom which has been concealed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000609001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.80",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000609001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρύπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποκρύπτω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il n'est pas facile de distinguer clairement entre ἀποκρύπτω ({D:28.80}) et συγκαλύπτω ({D:28.81}), mais ἀποκρύπτω, en particulier dans les formes passives, peut impliquer la dissimulation sur la base de la nature de l'objet lui-même, tandis que συγκαλύπτω semblerait, au moins dans certains contextes, impliquer une plus grande mesure d'intention ou de but."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

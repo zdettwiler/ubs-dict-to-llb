@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0629"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000624000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἀπολύτρωσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037010",
+              "Domain": "Release, Set Free",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102800028",
+            "04500302400016",
+            "04500802300042",
+            "04600103000040",
+            "04900100700010",
+            "04900101400016",
+            "04900403000030",
+            "05100101400010",
+            "05800901500024",
+            "05801103500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "relâcher",
+                "libérer",
+                "délivrer",
+                "libération, délivrance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on ne peut pas parler de \"libération\" sans préciser la manière ou les circonstances particulières. Dans le cas de {S:04202402100018}, par exemple, il peut être nécessaire de traduire \" libérer Israël \" par \" faire en sorte qu'Israël soit libéré de la domination étrangère \" ou \" ... du pouvoir de Rome \". Un type de traduction similaire peut être requis dans{S:04200203800032} , mais dans le cas d'{S:04900100700010}, il peut être nécessaire de préciser \"nous sommes libérés du péché\" ou \"nous sommes libérés de nos mauvais désirs\".",
+              "LastEdited": "2021-03-12 16:51:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "relâcher ou libérer, avec l'analogie implicite de l'affranchissement d'un esclave{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ᾧ ἔχομεν τὴν ἀπολύτρωσιν διὰ τοῦ αἵματος αὐτοῦ",
+              "ILLLemma": "ἀπολύτρωσις",
+              "ILLEntryCode": "37.128",
+              "ILLReferences": [
+                "04900100700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by his death we are set free’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000624001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.128",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000624001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπολύτρωσις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que ἀπολύω[c] ait un sens un peu plus emphatique que λύω[b] compte tenu du préfixe prépositionnel ἀπο, mais les contextes du NT ne suffisent pas pour indiquer un degré précis de distinction. La même distinction est possible pour les significations en {D:37.128}."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

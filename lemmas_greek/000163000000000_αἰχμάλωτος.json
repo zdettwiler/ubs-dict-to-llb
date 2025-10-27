@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0164"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000163000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "αἰχμάλωτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055005",
+              "Domain": "Prisoners of War",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200401800028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "captif",
+                "prisonnier de guerre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200401800028}, αἰχμάλωτος se situe à deux niveaux : (1) au sens littéral de \"être captif de la guerre\" et (2) au sens plus large de se référer à tous ceux qui sont opprimés par une domination étrangère.",
+              "LastEdited": "2020-11-20 08:52:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui a été fait prisonnier à la guerre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπέσταλκέν με, κηρύξαι αἰχμαλώτοις ἄφεσιν",
+              "ILLLemma": "αἰχμάλωτος",
+              "ILLEntryCode": "55.25",
+              "ILLReferences": [
+                "04200401800028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he has sent me to proclaim liberty to the captives’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000163001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "spear"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "矛槍"
+                }
+              ],
+              "Word": "αἰχμή"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἅλωσις"
+            }
+          ],
+          "Lemma": "αἰχμάλωτος"
+        }
+      ],
+      "BaseFormID": "000163001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἰχμάλωτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

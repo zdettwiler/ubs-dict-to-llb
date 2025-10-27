@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1480"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001505000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἴθισμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "ἐθίζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041002",
+              "Domain": "Custom, Tradition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200202700046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir l'habitude de",
+                "accomplir une tradition",
+                "maintenir une tradition"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-06 07:44:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "réaliser une coutume ou une tradition\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ ποιῆσαι αὐτοὺς κατὰ τὸ εἰθισμένον τοῦ νόμου",
+              "ILLLemma": "ἐθίζω",
+              "ILLEntryCode": "41.26",
+              "ILLReferences": [
+                "04200202700046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that they may carry out the custom of the Law’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001505001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001505001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔθος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἦθος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κακοήθεια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνήθεια"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐθίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

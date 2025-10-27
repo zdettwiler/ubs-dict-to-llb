@@ -1,0 +1,280 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4165"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004068000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ποιμανῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ποιμαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ποιμάνατε"
+          ],
+          "Form": "aor.impv.2pl.",
+          "Lemma": "ποιμαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201700700018",
+            "04302101600040",
+            "04600900700034",
+            "06000500200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conduire",
+                "prendre soin",
+                "garder",
+                "faire paître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de cultures, les moutons ne sont pas gardés ou soignés ; ils servent principalement à éliminer les mauvaises herbes, et il peut donc être nécessaire d'introduire un certain nombre de notes annexes, en particulier dans les passages qui ont une signification figurative.",
+              "LastEdited": "2021-12-27 14:02:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "rassembler et garder des troupeaux de moutons ou chèvres"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει αὐτῷ, Ποίμαινε τὰ πρόβατά μου",
+              "ILLLemma": "ποιμαίνω",
+              "ILLEntryCode": "44.3",
+              "ILLReferences": [
+                "04302101600040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said to him, Shepherd my sheep’ or ‘... Take care of my sheep’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004068001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "044",
+              "Domain": "Animal Husbandry, Fishing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "44.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036001",
+              "Domain": "Guider, Diriger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200600038",
+            "04402002800032",
+            "06500101200024",
+            "06600701700018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "guider et aider",
+                "guider et prendre soin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:52:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ποιμαίνω<SDBG:ποιμαίνω:000000>}[a] \"faire paître\", {D:44.3}) mener, impliquant de pourvoir aux besoins"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκ σοῦ γὰρ ἐξελεύσεται ἡγούμενος, ὅστις ποιμανεῖ τὸν λαόν μου τὸν Ἰσραήλ",
+              "ILLLemma": "ποιμαίνω",
+              "ILLEntryCode": "36.2",
+              "ILLReferences": [
+                "04000200600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘from you will come a leader who will guide and help my people Israel’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004068001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600202700004",
+            "06601200500014",
+            "06601901500034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "diriger",
+                "gouverner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-11 14:25:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "diriger, avec une franche participation personnelle implicite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ",
+              "ILLLemma": "ποιμαίνω",
+              "ILLEntryCode": "37.57",
+              "ILLReferences": [
+                "06600202700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will rule them with an iron rod’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004068001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004068001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀρχιποίμην"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ποιμήν"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ποίμνη"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ποίμνιον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ποιμαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

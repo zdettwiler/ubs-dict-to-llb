@@ -1,0 +1,288 @@
+{
+  "AlphaPos": "ט",
+  "StrongCodes": [
+    "H2940"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002707000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00201603100030",
+            "00401100800054",
+            "00401100800058",
+            "01800600600018",
+            "02404801100052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "154",
+              "Domain": "Senses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "069",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "goût"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-12-09 15:11:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "= la saveur caractéristique de types déterminés de nourriture"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "002707001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002004001008",
+              "Domain": "Goût",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00902503300006",
+            "01801202000012",
+            "01911906600004",
+            "02001102200020",
+            "02002601600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "200",
+              "Domain": "Wisdom",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bon sens",
+                "discernement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-12-09 15:11:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "= la \"saveur\" caractéristique d'expressions de tact et sagesse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "002707001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002029",
+              "Domain": "Sage",
+              "DomainSource": "Goût",
+              "DomainSourceCode": "002004001008"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "דַּעַת"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "שׁנה טַעַם"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00902101400008",
+            "01903400100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "200",
+              "Domain": "Wisdom",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "agir de manière insensée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2023-07-27 15:01:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "littéralement : changer son bon sens ; d'où : = action par laquelle les hommes agissent comme s'ils manquaient de jugement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "002707001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002010",
+              "Domain": "Folie",
+              "DomainSource": "Sage",
+              "DomainSourceCode": "002001002029"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 1
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002707001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "טעם"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "03200300700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "098",
+              "Domain": "Law",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordre, décret"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-12-09 15:13:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "= déclaration officielle qui oblige les gens à se comporter selon ses règles ou directives"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "002707002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003003015",
+              "Domain": "Lois/Législation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002707002000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "טַעַם",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Timothy L. Wilt; Enio R. Mueller"
+  ],
+  "Version": "4",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,262 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4579"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004479000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002705100034",
+            "05801202600030",
+            "06600601300038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "secouer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il existe des termes très différents pour désigner les secousses, selon la vigueur du mouvement et/ou les objets qui sont secoués. Par conséquent, il faut faire preuve de prudence dans le choix des termes qui représentent de manière précise et adéquate la nature du tremblement dans les différents contextes. Par exemple, dans {S:05801202600030}, le tremblement impliquerait vraisemblablement une sorte de réverbération, mais dans {S:06600601300038}, l'action du vent suggère de secouer quelque chose d'avant en arrière.",
+              "LastEdited": "2022-01-18 18:48:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer sur quelque chose un mouvement de va et viens rapide, souvent de façon violente \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔτι ἅπαξ ἐγὼ σείσω οὐ μόνον τὴν γῆν ἀλλὰ καὶ τὸν οὐρανόν",
+              "ILLLemma": "σείω",
+              "ILLEntryCode": "16.7",
+              "ILLReferences": [
+                "05801202600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘yet once more I will shake not only the earth but also the sky’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὡς συκῆ βάλλει τοὺς ὀλύνθους αὐτῆς ὑπὸ ἀνέμου μεγάλου σειομένη",
+              "ILLLemma": "σείω",
+              "ILLEntryCode": "16.7",
+              "ILLReferences": [
+                "06600601300038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘like unripe figs falling from the tree when it is shaken by a strong wind’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004479001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025021",
+              "Domain": "Worry, Anxiety, Distress, Peace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002101000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "remuer, provoquer un tumulte, causer une grande anxiété"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-04 15:41:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension au figurée du sens de {L:σείω<SDBG:σείω:000000>}[a] \"secouer\", {D:16.7}) provoquer une extrême anxiété et appréhension, impliquant un mouvement qui accompagne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ εἰσελθόντος αὐτοῦ εἰς Ἱεροσόλυμα ἐσείσθη πᾶσα ἡ πόλις",
+              "ILLLemma": "σείω",
+              "ILLEntryCode": "25.233",
+              "ILLReferences": [
+                "04002101000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when he came into Jerusalem, the whole city was thrown into an uproar’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004479001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.233",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002800400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "trembler, tremblement, frissoner, secouer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il existe deux termes distincts pour désigner le tremblement, l'un lié à la maladie (comme dans le cas des crises d'épilepsie ou des frissons et de la fièvre associés à la malaria) et l'autre associé à la peur.",
+              "LastEdited": "2022-01-18 18:48:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "secouer ou trembler, souvent avec l'implication de peur et/ou consternation "
+            }
+          ],
+          "LEXForms": [
+            "σείομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπὸ δὲ τοῦ φόβου αὐτοῦ ἐσείσθησαν οἱ τηροῦντες καὶ ἐγενήθησαν ὡς νεκροί",
+              "ILLLemma": "σείω",
+              "ILLEntryCode": "16.6",
+              "ILLReferences": [
+                "04002800400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the guards were so afraid that they trembled and became like dead men’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004479001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004479001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνασείω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διασείω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατασείω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σεισμός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σείω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σείομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

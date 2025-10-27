@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5576"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005459000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033020",
+              "Domain": "Witness, Testify",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001901800032",
+            "04101001900022",
+            "04101405600006",
+            "04101405700008",
+            "04201802000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner un faux témoignage",
+                "témoigner faussement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une personne qui fait un faux témoignage peut tromper sous deux aspects, (1) en prétendant avoir été le témoin oculaire d'un événement et (2) en disant ce qui n'est pas vrai, mais l'élément central de ψευδομαρτυρέω est le fait que ce qui est dit n'est pas vrai.",
+              "LastEdited": "2022-02-14 15:44:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "fournir un témoignage qui est faux ou erroné"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πολλοὶ γὰρ ἐψευδομαρτύρουν κατ᾽ αὐτοῦ, καὶ ἴσαι αἱ μαρτυρίαι οὐκ ἦσαν",
+              "ILLLemma": "ψευδομαρτυρέω",
+              "ILLEntryCode": "33.271",
+              "ILLReferences": [
+                "04101405600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘many gave false witness against him, but their testimonies did not agree’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005459001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.271",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ψεύδομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μαρτυρέω"
+            }
+          ],
+          "Lemma": "ψευδομαρτυρέω"
+        }
+      ],
+      "BaseFormID": "005459001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ψευδομαρτυρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

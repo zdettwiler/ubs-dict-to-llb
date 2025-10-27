@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3554"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003457000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "νόσος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000402300042",
+            "04000402400036",
+            "04000801700034",
+            "04000903500050",
+            "04001000100036",
+            "04100103400014",
+            "04200404000018",
+            "04200601800018",
+            "04200702100016",
+            "04200900100030",
+            "04401901200038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "malade",
+                "maladie",
+                "affection"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 08:39:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "être dans un état de maladie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσήνεγκαν αὐτῷ πάντας τοὺς κακῶς ἔχοντας ποικίλαις νόσοις",
+              "ILLLemma": "νόσος",
+              "ILLEntryCode": "23.155",
+              "ILLReferences": [
+                "04000402400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they brought to him all those who were sick with all kinds of diseases’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003457001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.155",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003457001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νοσέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νόσος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

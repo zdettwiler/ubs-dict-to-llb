@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0656"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000650000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀποσυνάγωγος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300902200042",
+            "04301204200038",
+            "04301600200002"
+          ],
+          "LEXLinks": [
+            "realia:3.17"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "exclu de la synagogue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant {S:04300902200042}, il est important d'indiquer clairement qu'il ne s'agit pas simplement de forcer un individu à sortir d'un bâtiment synagogal, mais de l'exclure de la communauté et donc du culte dans la synagogue. Dans certaines langues, cela est rendu explicite en disant \"son nom sera effacé de la liste des membres de la synagogue\" ou \"il ne pourra plus entrer dans une synagogue\" ou \"il sera rejeté comme membre de la synagogue\".",
+              "LastEdited": "2021-03-17 13:17:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait d'avoir été excommunié de l'affiliation à une synagogue"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐάν τις αὐτὸν ὁμολογήσῃ χριστόν, ἀποσυνάγωγος γένηται",
+              "ILLLemma": "ἀποσυνάγωγος",
+              "ILLEntryCode": "11.46",
+              "ILLReferences": [
+                "04300902200042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone professed him to be the Messiah, he would be put out of the synagogue’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000650001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000650001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποσυνάγωγος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

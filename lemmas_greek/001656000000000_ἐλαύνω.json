@@ -1,0 +1,154 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1643"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001656000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐλήλακα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἐλαύνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015022",
+              "Domain": "Rouler, Transporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100604800014{N:001}",
+            "04200802900052",
+            "04300601900002",
+            "05900300400022",
+            "06100201700018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pousser",
+                "emporter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200802900052} ἐλαύνω apparaît dans l'énoncé ἠλαύνετο ὑπὸ τοῦ δαιμονίου εἰς τὰς ἐρήμους 'il fut poussé dans le désert par le démon'. Dans ce contexte, il semblerait que le démon était considéré comme un type de force, parallèle peut-être au vent.",
+              "LastEdited": "2021-05-04 08:37:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "déplacer une chose en utilisant une grande force ou par une action énergique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδὼν αὐτοὺς βασανιζομένους ἐν τῷ ἐλαύνειν",
+              "ILLLemma": "ἐλαύνω",
+              "ILLEntryCode": "15.161",
+              "ILLReferences": [
+                "04100604800014{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he saw that they were having great difficulty in rowing’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὑπὸ ἀνέμων σκληρῶν ἐλαυνόμενα",
+              "ILLLemma": "ἐλαύνω",
+              "ILLEntryCode": "15.161",
+              "ILLReferences": [
+                "05900300400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(the ships) can be driven by strong winds’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁμίχλαι ὑπὸ λαίλαπος ἐλαυνόμεναι",
+              "ILLLemma": "ἐλαύνω",
+              "ILLEntryCode": "15.161",
+              "ILLReferences": [
+                "06100201700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘like mists driven by a storm’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001656001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.161",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001656001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπελαύνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐλαύνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,298 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3544"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003447000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, όν"
+          ],
+          "Form": "",
+          "Lemma": "νομικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033033",
+              "Domain": "Law, Regulation, Ordinance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05600300900020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "relatif à la loi",
+                "au sujet des lois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre νομικός dans {S:05600300900020} comme étant spécifiquement la Loi juive (voir {L:νόμος<SDBG:νόμος:000000>}[b], {D:33.55}).",
+              "LastEdited": "2021-09-16 14:41:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:νόμος<SDBG:νόμος:000000>}[a] \"loi, règlement\", {D:33.333}) relatif à la loi"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μάχας νομικὰς περιΐστασο",
+              "ILLLemma": "νομικός",
+              "ILLEntryCode": "33.337",
+              "ILLReferences": [
+                "05600300900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘avoid fights about laws’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003447001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.337",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003447001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νομίζω"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 2,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "νομικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033033",
+              "Domain": "Law, Regulation, Ordinance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002203500012",
+            "04200703000012",
+            "04201002500006",
+            "04201104500010",
+            "04201104600014",
+            "04201105200008",
+            "04201400300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "interprète de la Loi",
+                "spécialiste de la Loi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 08:19:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui est spécialisé dans l'interprétation des lois religieuses (à l'exception éventuelle de {S:05600301300006} (see {D:56.37}), renvoie toujours à la loi juive)"
+            }
+          ],
+          "LEXForms": [
+            "(οῦ m)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νομικός τις ἀνέστη ἐκπειράζων αὐτὸν",
+              "ILLLemma": "νομικός",
+              "ILLEntryCode": "33.338",
+              "ILLReferences": [
+                "04201002500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an expert in the Law came up and tried to test him’ or ‘... trap him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003447002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.338",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056007",
+              "Domain": "Attorney, Lawyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05600301300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "légiste"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Il est possible que νομικός de {S:05600301300006} ait désigné un expert en interprétation du droit religieux (voir {D:33.338}) plutôt qu'un praticien du droit général.",
+              "LastEdited": "2019-08-14 14:29:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "un spécialiste des lois civiles"
+            }
+          ],
+          "LEXForms": [
+            "(οῦ m)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ζηνᾶν τὸν νομικὸν καὶ Ἀπολλῶν σπουδαίως πρόπεμψον",
+              "ILLLemma": "νομικός",
+              "ILLEntryCode": "56.37",
+              "ILLReferences": [
+                "05600301300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do all you can to send Zenas the lawyer and Apollos on their way’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003447002002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003447002000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νομίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "νομικός",
+  "Notes": [],
+  "AlternateLemmas": [
+    ""
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,310 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1311"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001325000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διεφθάρην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "διαφθείρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διέφθαρμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "διαφθείρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201203300048",
+            "06600800900038",
+            "06601101800080",
+            "06601101800084"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "détruire totalement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06601101800084}, il y a un jeu sur les deux significations de διαφθείρω. Dans le premier cas, le sens est détruire, mais dans le second cas, le sens est \" dépraver \" (voir {D:88.266}).",
+              "LastEdited": "2021-04-23 08:32:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la destruction complète de quelqu'un ou quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ τρίτον τῶν πλοίων διεφθάρησαν",
+              "ILLLemma": "διαφθείρω",
+              "ILLEntryCode": "20.40",
+              "ILLReferences": [
+                "06600800900038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a third of the ships were completely destroyed’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν",
+              "ILLLemma": "διαφθείρω",
+              "ILLEntryCode": "20.40",
+              "ILLReferences": [
+                "06601101800080"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to destroy those who deprave the earth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001325001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088035",
+              "Domain": "Licentiousness, Perversion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400600500004",
+            "06601101800080",
+            "06601101800084"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "corrompre",
+                "pervertir",
+                "ruiner",
+                "provoquer la ruine morale de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 08:44:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une personne se pervertisse ou devienne dépravée, comme forme d'anéantissement moral{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διαπαρατριβαὶ διεφθαρμένων ἀνθρώπων τὸν νοῦν",
+              "ILLLemma": "διαφθείρω",
+              "ILLEntryCode": "88.266",
+              "ILLReferences": [
+                "05400600500004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘constant arguments from those whose minds are depraved’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν",
+              "ILLLemma": "διαφθείρω",
+              "ILLEntryCode": "88.266",
+              "ILLReferences": [
+                "06601101800080"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to destroy those who ruin the earth’ or ‘... cause the earth to be depraved’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001325001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.266",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700401600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "perdre sa force",
+                "dépérir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 08:51:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "être progressivement en incapacité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ καὶ ὁ ἔξω ἡμῶν ἄνθρωπος διαφθείρεται",
+              "ILLLemma": "διαφθείρω",
+              "ILLEntryCode": "23.146",
+              "ILLReferences": [
+                "04700401600022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even if our physical being is gradually wasting away’ or ‘... becoming weak’ or ‘... is gradually being destroyed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001325001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.146",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001325001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φθείρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαφθείρω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "\nIl est possible que διαφθείρω[b] et καταφθείρω aient un sens un peu plus emphatique que φθείρω[c]. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

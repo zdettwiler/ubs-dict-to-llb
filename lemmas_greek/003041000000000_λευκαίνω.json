@@ -1,0 +1,144 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3021"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003041000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐλεύκανα"
+          ],
+          "Form": "aor.",
+          "Lemma": "λευκαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "λευκᾶναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "λευκαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079007",
+              "Domain": "Color",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100900300034",
+            "06600701400052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre blan, blanchir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette déclaration dans {S:06600701400052} peut soulever de nombreuses difficultés pour les lecteurs, car le sang ne peut être considéré comme un moyen de rendre quelque chose blanc. Il peut donc s'avérer nécessaire d'introduire une note annexe expliquant le langage figuré et suggérant la traduction \"pour les rendre purs\".",
+              "LastEdited": "2021-08-23 11:11:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire quelque chose devenir blanc "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λευκὰ λίαν, οἷα γναφεὺς ἐπὶ τῆς γῆς οὐ δύναται οὕτως λευκᾶναι",
+              "ILLLemma": "λευκαίνω",
+              "ILLEntryCode": "79.28",
+              "ILLReferences": [
+                "04100900300034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whiter than any bleacher on earth could make (them) white’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔπλυναν τὰς στολὰς αὐτῶν καὶ ἐλεύκαναν αὐτὰς ἐν τῷ αἵματι τοῦ ἀρνίου",
+              "ILLLemma": "λευκαίνω",
+              "ILLEntryCode": "79.28",
+              "ILLReferences": [
+                "06600701400052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘washed their robes and made them white in the blood of the Lamb’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003041001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003041001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λευκός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λευκαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004662000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "στρατοπέδαρχος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055004",
+              "Domain": "Soldiers, Officers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402801600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commandant d'un camp"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve que comme variante de lecture : παρέδωκε τοὺς δεσμίους τῷ στρατοπεδάρχῳ 'il remit les prisonniers au commandant du camp' {S:04402801600016}. (appareil).",
+              "LastEdited": "2022-01-25 12:30:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui est en charge d'un camp militaire "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρέδωκε τοὺς δεσμίους τῷ στρατοπεδάρχῳ",
+              "ILLLemma": "στρατοπέδαρχος",
+              "ILLEntryCode": "55.14",
+              "ILLReferences": [
+                "04402801600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he turned the prisoners over to the camp commander’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "004662001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "στρατεύομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πούς"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἄρχω"
+            }
+          ],
+          "Lemma": "στρατοπέδαρχος"
+        }
+      ],
+      "BaseFormID": "004662001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στρατοπέδαρχος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "στρατοπεδάρχης"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

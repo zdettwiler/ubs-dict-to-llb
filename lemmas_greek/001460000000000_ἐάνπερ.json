@@ -1,0 +1,141 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1437a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001460000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089010",
+              "Domain": "Condition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800300600026",
+            "05800301400012",
+            "05800600300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "si en effet",
+                "si vraiment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 09:13:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque plus catégoriquement la condition, impliquant une réduction des probabilités"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐάνπερ τὴν ἀρχὴν τῆς ὑποστάσεως μέχρι τέλους βεβαίαν κατάσχωμεν",
+              "ILLLemma": "ἐάνπερ",
+              "ILLEntryCode": "89.68",
+              "ILLReferences": [
+                "05800301400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if indeed we hold firmly to the end the confidence (we had) at the beginning’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ τοῦτο ποιήσομεν, ἐάνπερ ἐπιτρέπῃ ὁ θεός",
+              "ILLLemma": "ἐάνπερ",
+              "ILLEntryCode": "89.68",
+              "ILLReferences": [
+                "05800600300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and we will do this if indeed God permits’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001460001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "εἰ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἄν"
+            },
+            {
+              "WordSenses": [],
+              "Word": "-πέρ"
+            }
+          ],
+          "Lemma": "ἐάνπερ"
+        }
+      ],
+      "BaseFormID": "001460001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐάνπερ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

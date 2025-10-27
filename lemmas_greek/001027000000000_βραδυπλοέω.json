@@ -1,0 +1,112 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1020"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001027000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04402700700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "naviguer lentement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-26 08:19:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer lentement en bateau"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ἱκαναῖς δὲ ἡμέραις βραδυπλοοῦντες",
+              "ILLLemma": "βραδυπλοέω",
+              "ILLEntryCode": "54.2",
+              "ILLReferences": [
+                "04402700700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we sailed slowly for several days’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001027001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "βραδύνω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πλέω"
+            }
+          ],
+          "Lemma": "βραδυπλοέω"
+        }
+      ],
+      "BaseFormID": "001027001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βραδυπλοέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

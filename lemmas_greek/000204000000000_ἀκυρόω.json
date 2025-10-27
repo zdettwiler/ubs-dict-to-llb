@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0208"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000204000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04001500600016",
+            "04100701300002",
+            "04800301700036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "infirmer l'autorité de",
+                "rejeter",
+                "ignorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04001500600016} et {S:04100701300002}, l'accent est mis sur le fait que les gens ont considéré les traditions comme ayant une plus grande autorité que la parole de Dieu.",
+              "LastEdited": "2020-12-17 17:15:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de reconnaître la force ou la puissance de quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἠκυρώσατε τὸν λόγον τοῦ θεοῦ διὰ τὴν παράδοσιν ὑμῶν",
+              "ILLLemma": "ἀκυρόω",
+              "ILLEntryCode": "76.25",
+              "ILLReferences": [
+                "04001500600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have disregarded the command of God for the sake of your traditions’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀκυροῦντες τὸν λόγον τοῦ θεοῦ τῇ παραδόσει ὑμῶν ᾗ παρεδώκατε",
+              "ILLLemma": "ἀκυρόω",
+              "ILLEntryCode": "76.25",
+              "ILLReferences": [
+                "04100701300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘disregarding what God has said (or ‘... the command of God’) by means of your tradition which you pass on (to others)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000204001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "076",
+              "Domain": "Power, Force",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "76.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "κυριεύω"
+            }
+          ],
+          "Lemma": "ἀκυρόω"
+        }
+      ],
+      "BaseFormID": "000204001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκυρόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

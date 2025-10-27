@@ -1,0 +1,145 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0058"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000058000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ᾶς"
+          ],
+          "Form": "",
+          "Lemma": "ἀγορά",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057016",
+              "Domain": "Earn, Gain, Do Business",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101600026",
+            "04002000300022",
+            "04002300700012",
+            "04100605600030",
+            "04100700400006",
+            "04101203800040",
+            "04200703200012",
+            "04201104300034",
+            "04202004600030",
+            "04401601900044",
+            "04401701700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "marché",
+                "centre d'affaires"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἀγορά diffère de {L:ἐμπόριον<SDBG:ἐμπόριον:000000>} ({D:57.206}) dans sa signification en ce sens que l'accent est mis sur un centre commercial comprenant un certain nombre de lieux pour faire des affaires. Le terme {L:ἐμπόριον<SDBG:ἐμπόριον:000000>} peut être utilisé pour désigner le même type de lieu géographique, mais l'accent est mis sur l'activité et non sur le lieu.",
+              "LastEdited": "2020-10-09 16:10:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "pôle commercial ayant un certain nombre d'emplacements pour faire du commerce"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπ᾽ ἀγορᾶς ἐὰν μὴ βαπτίσωνται οὐκ ἐσθίουσιν",
+              "ILLLemma": "ἀγορά",
+              "ILLEntryCode": "57.207",
+              "ILLReferences": [
+                "04100700400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they do not eat anything that comes from the market unless they wash it’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διελέγετο μὲν ... ἐν τῇ ἀγορᾷ κατὰ πᾶσαν ἡμέραν",
+              "ILLLemma": "ἀγορά",
+              "ILLEntryCode": "57.207",
+              "ILLReferences": [
+                "04401701700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he had discussions ... every day in the marketplace’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000058001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.207",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000058001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγοράζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγορά",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

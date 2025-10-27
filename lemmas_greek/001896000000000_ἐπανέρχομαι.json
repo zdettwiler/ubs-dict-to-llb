@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1880"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001896000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπανελθεῖν"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "ἐπανέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015007",
+              "Domain": "Return",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201003500046",
+            "04201901500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "retourner à",
+                "revenir à",
+                "venir une fois de plus à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 13:57:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "revenir vers un point ou une zone (peut-être un peu plus emphatique que la série en {D:15.89}, au regard du préfix prépositionnel ἐπ)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ ἐν τῷ ἐπανέρχεσθαί με ἀποδώσω σοι",
+              "ILLLemma": "ἐπανέρχομαι",
+              "ILLEntryCode": "15.91",
+              "ILLReferences": [
+                "04201003500046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when I return to you, I will give you ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001896001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001896001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπανέρχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

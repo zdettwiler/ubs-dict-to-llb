@@ -1,0 +1,193 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5109"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005008000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τοῖχος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402300300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "A literal translation of the phrase ‘whitewashed wall’ is rarely meaningful. Sometimes one can use a descriptive phrase such as ‘a dirty wall which is made to look white’ or ‘… to look clean.’ In other instances one may wish to focus upon the function suggested by the idiom ‘whitewashed wall’ and employ a phrase such as ‘one who has been made to look good but really isn’t.’",
+              "LastEdited": "2022-02-03 13:35:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "mur de maison ou d'enceinte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῖχε κεκονιαμένε",
+              "ILLLemma": "τοῖχος",
+              "ILLEntryCode": "7.46",
+              "ILLReferences": [
+                "04402300300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whitewashed wall’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005008001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τοῖχος κεκονιαμένος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088029",
+              "Domain": "Hypocrisy, Pretense",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402300300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hypocrite",
+                "imposteur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-13 13:14:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : mur blanchi) celui qui prétend être une chose, alors qu'en réalité il en est une tout autre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τύπτειν σε μέλλει ὁ θεός, τοῖχε κεκονιαμένε",
+              "ILLLemma": "τοῖχος",
+              "ILLEntryCode": "88.234",
+              "ILLReferences": [
+                "04402300300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘God will strike you, you impostor’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005008001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.234",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005008001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μεσότοιχον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τεῖχος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τοῖχος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

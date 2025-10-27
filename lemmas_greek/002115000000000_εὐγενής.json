@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2104"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002115000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ές"
+          ],
+          "Form": "",
+          "Lemma": "εὐγενής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087003",
+              "Domain": "High Status or Rank [including persons of high status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201901200010",
+            "04600102600036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "haute naissance",
+                "notable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le cas de {S:04600102600036}, il est assez peu probable, mais pas impossible, que le statut héréditaire soit impliqué.",
+              "LastEdited": "2021-06-04 08:02:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui a un statut élevé, impliquant peut-être des relations de familles particulières qui ont contribué à un tel statut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ πολλοὶ σοφοὶ κατὰ σάρκα, οὐ πολλοὶ δυνατοί, οὐ πολλοὶ εὐγενεῖς",
+              "ILLLemma": "εὐγενής",
+              "ILLEntryCode": "87.27",
+              "ILLReferences": [
+                "04600102600036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘few of you were wise by nature or powerful or of high status’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002115001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027005",
+              "Domain": "Be Willing To Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de bonne volonté pour apprendre",
+                "être ouvert d'esprit",
+                "avoir une belle âme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-13 12:55:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "bonne volonté pour apprendre et apprécier correctement les choses"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗτοι δὲ ἦσαν εὐγενέστεροι τῶν ἐν Θεσσαλονίκῃ",
+              "ILLLemma": "εὐγενής",
+              "ILLEntryCode": "27.48",
+              "ILLReferences": [
+                "04401701100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the people there were more open-minded than the people in Thessalonica’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002115001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002115001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐγενής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

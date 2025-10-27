@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3454"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003357000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "μῦθος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033003",
+              "Domain": "Discourse Types",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400100400006",
+            "05400400700012",
+            "05500400400024",
+            "05600101400008",
+            "06100101600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "légende",
+                "mythe",
+                "conte",
+                "fable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le terme μῦθος peut souvent être traduit simplement par \" histoires fausses \" ou \" récits mensongers \".",
+              "LastEdited": "2021-09-15 11:43:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "histoire ou récit légendaires, habituellement au sujet de créatures, d'événements surnaturels ou de héros culturels et dans le NT toujours avec une connotations défavorable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐ γὰρ σεσοφισμένοις μύθοις ἐξακολουθήσαντες ἐγνωρίσαμεν ὑμῖν τὴν τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ δύναμιν καὶ παρουσίαν",
+              "ILLLemma": "μῦθος",
+              "ILLEntryCode": "33.13",
+              "ILLReferences": [
+                "06100101600008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we have not depended on cleverly contrived myths in making known to you the mighty coming of our Lord Jesus Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003357001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003357001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "παραμυθέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παραμυθία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παραμύθιον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μῦθος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3599"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003502000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὀδόντος"
+          ],
+          "Form": "",
+          "Lemma": "ὀδούς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000503800016",
+            "04000503800020",
+            "04000801200040",
+            "04001304200034",
+            "04001305000034",
+            "04002201300054",
+            "04002405100040",
+            "04002503000038",
+            "04100901800026",
+            "04201302800018",
+            "04400705400022",
+            "06600900800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'interprétation de {L:ὀδούς<SDBG:ὀδούς:000000>} pose plusieurs problèmes. Même dans le cas de {S:06600900800018}, il peut être nécessaire d'utiliser deux termes différents pour désigner les dents, car les dents humaines peuvent être désignées par des expressions très différentes de celles utilisées pour désigner les dents des animaux. Dans {S:04400705400022}, l'idiome \"grincer des dents\" dénote la colère ({D:88.184}), mais une traduction littérale de \"grincer des dents\" peut signifier dans certaines langues simplement \"être nerveux\". L'expression βρυγμὸς τῶν ὀδόντων 'grincer des dents' est utilisée en relation avec les tortures de l'enfer ({S:04201302800018}), mais un rendu littéral d'une telle phrase peut être tout à fait trompeur, car elle peut se référer simplement à la consommation d'une substance dure. Voir {D:23.41}.",
+              "LastEdited": "2021-10-04 17:28:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "élément d'un ensemble de structures organiques dures et osseuses situées dans la bouche des humains et de beaucoup d'animaux ; utilisé pour mâcher et mordre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ ὀδόντες αὐτῶν ὡς λεόντων ἦσαν",
+              "ILLLemma": "ὀδούς",
+              "ILLEntryCode": "8.20",
+              "ILLReferences": [
+                "06600900800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their teeth were as the teeth of lions’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003502001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003502001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀδούς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

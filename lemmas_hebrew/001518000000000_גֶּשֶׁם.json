@@ -1,0 +1,206 @@
+{
+  "AlphaPos": "ג",
+  "StrongCodes": [
+    "H1653"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001518000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00100701200008",
+            "00100800200024",
+            "00302600400006",
+            "01101700700026",
+            "01101701400046",
+            "01101804100028",
+            "01101804400060",
+            "01101804500034",
+            "01200301700022",
+            "01501000900078",
+            "01501001300016",
+            "01803700600018",
+            "01803700600024",
+            "01906801000002",
+            "01910503200004",
+            "02002501400010",
+            "02002502300008",
+            "02101100300010",
+            "02101200200044",
+            "02200201100018",
+            "02304401400038",
+            "02305501000012",
+            "02400502400026",
+            "02401400400018",
+            "02600102800026",
+            "02601301100016",
+            "02601301300026",
+            "02603402600022",
+            "02603402600028",
+            "02603802200020",
+            "02800600300032",
+            "02900202300042",
+            "03000400700016",
+            "03801000100026",
+            "03801401700048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "194",
+              "Domain": "Weather",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pluie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-17 13:15:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "= eau qui est tombée en pluie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "Rain",
+            "Rain2"
+          ],
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "001518001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001006011",
+              "Domain": "Pluie",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001518001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "גשׁם"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": [
+        {
+          "LanguageCode": "pt",
+          "Meaning": ""
+        }
+      ],
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01600201900026",
+            "01600600100024",
+            "01600600200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Guèshem"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-17 13:16:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "= homme, encore appelé {L:Gashmou<SDBH:גַּשְׁמוּ>}; ◄ {L:Arabe<SDBH:עַרְבִי>}; ►  opposant de {L:Néhémie<SDBH:נְחֶמְיָה>}; après l'exil"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "001518002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001007",
+              "Domain": "Noms de peuples",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "גַּשְׁמוּ"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "name"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001518002000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "גשׁם"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "גֶּשֶׁם",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Matthew P. Anstey"
+  ],
+  "Version": "5",
+  "ContributorNote": "",
+  "Contributors": []
+}

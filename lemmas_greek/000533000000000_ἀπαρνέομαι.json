@@ -1,0 +1,271 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0533"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000533000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033022",
+              "Domain": "Admit, Confess, Deny",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002603400034",
+            "04002603500028",
+            "04002607500028",
+            "04101403000044",
+            "04101403100026",
+            "04101407200050",
+            "04202203400028",
+            "04202206100048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant ἀρνέομαι[a] et ἀπαρνέομαι[a], on peut souvent utiliser une expression correspondante telle que 'pour dire qu'on ne sait pas' ou 'pour dire que l'on n'a rien à voir avec'|En niant un événement, comme dans {S:04200804500018}, on peut traduire 'mais ils ont tous dit qu'ils ne savaient rien à ce sujet'.|Il est également possible de nier avoir fait quelque chose, et on peut donc traduire la réponse dans {S:04200804500018} par \"mais ils ont tous dit qu'ils ne l'avaient pas fait\" ou \"... qu'ils ne l'avaient pas touché\".",
+              "LastEdited": "2021-06-23 13:53:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "dire qu'on n'est pas au courant ou qu'en aucune façon on est lié à une personne ou un événement{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρὶν ἀλέκτορα φωνῆσαι τρὶς ἀπαρνήσῃ με",
+              "ILLLemma": "ἀπαρνέομαι",
+              "ILLEntryCode": "33.277",
+              "ILLReferences": [
+                "04002603400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘before the rooster crows, you will deny me three times’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000533001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.277",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030002",
+              "Domain": "Réfléchir, avec le but implicite de répondre de façon appropriée",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001602400028",
+            "04100803400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ignorer",
+                "ne pas prêter attention",
+                "dire non à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il y a un certain nombre de problèmes pour rendre de manière appropriée ἀρνέομαι[d] et ἀπαρνέομαι[b] comme dans {S:04200902300022} et {S:04100803400034}.|Dans un certain nombre de langues, il est tout simplement insensé de traduire 'se dire non à soi-même', et il n'est pas non plus possible dans de nombreux cas d'utiliser une expression telle que 'se priver', car elle implique presque toujours de se priver de quelque chose. Parfois, le sens peut être exprimé de manière figurative ou idiomatique, par exemple, \"refuser de prêter attention à ce que disent ses propres désirs\" ou \"refuser de penser à ce que l'on veut juste pour soi\". Dans certains cas, d'autres types d'expressions idiomatiques peuvent être employés, par exemple, \"se retrouver au bout du rouleau\" ou même \"dire à son cœur : \"Tais-toi\".",
+              "LastEdited": "2021-06-23 13:55:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de prêter attention ou de manifester de l'intérêt{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπαρνησάσθω ἑαυτὸν καὶ ἀράτω τὸν σταυρὸν αὐτοῦ",
+              "ILLLemma": "ἀπαρνέομαι",
+              "ILLEntryCode": "30.52",
+              "ILLReferences": [
+                "04100803400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he must say “No” to himself and take up his cross’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000533001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034005",
+              "Domain": "Establish or Confirm a Relation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201200900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "démentir",
+                "refuser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-15 07:51:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "nier fermement, impliquant l'idée de refus"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπαρνηθήσεται ἐνώπιον τῶν ἀγγέλων τοῦ θεοῦ",
+              "ILLLemma": "ἀπαρνέομαι",
+              "ILLEntryCode": "34.49",
+              "ILLReferences": [
+                "04201200900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will be rejected in the presence of the angels of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000533001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000533001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀρνέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπαρνέομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est tout à fait possible que ἀπαρνέομαι[a] ait une signification un peu plus forte que ἀρνέομαι[a], mais cela ne peut être démontré par l'utilisation du NT."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "ἀπαρνέομαι[b] semble avoir une signification un peu plus forte que ἀρνέομαι[d]."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

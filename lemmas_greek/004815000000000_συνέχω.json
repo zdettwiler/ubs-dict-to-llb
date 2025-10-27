@@ -1,0 +1,614 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4912"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004815000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνέσχον"
+          ],
+          "Form": "aor.",
+          "Lemma": "συνέχω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037001",
+              "Domain": "Contrôler, Restreindre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700501400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "contrôler, restreindre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il n'y a généralement aucune difficulté à parler de \"contrôle\" s'il est exercé par une personne, comme dans {S:06000201300022}. En revanche, il n'est pas toujours possible de parler de \"mort\" ayant le contrôle, à moins que la langue en question ne puisse personnifier la mort. Dans certains cas, {S:04400202400028} (voir {D:37.16}) doit être rendu par 'il était impossible qu'il continue à être mort', et dans {S:04700501400012} \"l'amour du Christ nous contrôle\" peut être rendu par \"le fait que le Christ nous aime nous fait agir comme nous le faisons\".",
+              "LastEdited": "2022-01-27 14:53:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "exercer contrôle continu sur quelqu'un ou quelque chose "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ γὰρ ἀγάπη τοῦ Χριστοῦ συνέχει ἡμᾶς",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "37.17",
+              "ILLReferences": [
+                "04700501400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for Christ's love controls us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037009",
+              "Domain": "Guard, Watch Over",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202206300010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garder, garder un oeil, garder"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'action de retenir quelqu'un en garde à vue ou de garder un individu peut être exprimée comme \"monter la garde pour s'assurer que quelqu'un ne s'échappera pas\" ou \"surveiller attentivement pour que quelqu'un ne puisse pas s'enfuir\" ou \"attacher quelqu'un pour qu'il ne puisse pas partir\".",
+              "LastEdited": "2022-01-27 14:54:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer de retenir en garde "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ ἄνδρες οἱ συνέχοντες αὐτὸν ἐνέπαιζον αὐτῷ δέροντες",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "37.122",
+              "ILLReferences": [
+                "04202206300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the men who were guarding him made fun of him and beat him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.122",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019005",
+              "Domain": "Press",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200804500036",
+            "04201904300034",
+            "05000102300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "compresser, presser autour de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-14 15:49:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "pressionner fortement de tous les côtés\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ ὄχλοι συνέχουσίν σε καὶ ἀποθλίβουσιν",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "19.45",
+              "ILLReferences": [
+                "04200804500036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the crowds are pressing in from all sides and crowding against you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "συνέχω τὰ ὦτα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400705700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "refuser d'écouter, refuser de prêter attention"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, le refus d'entendre peut être exprimé de manière idiomatique par \"ils ont mis leurs mains sur leurs oreilles\" ou \"ils ont fermé leurs oreilles\" ou \"les mots ne sont jamais entrés dans leur tête\".",
+              "LastEdited": "2022-01-27 14:55:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement : garder les oreilles fermées) refuser d'écouter ce qui est dit "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κράξαντες δὲ φωνῇ μεγάλῃ συνέσχον τὰ ὦτα αὐτῶν",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "24.70",
+              "ILLReferences": [
+                "04400705700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they shouted loudly and refused to listen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000402400042",
+            "04200403800032",
+            "04200803700034",
+            "04201205000014",
+            "04402800800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "expérimenter, avoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-18 14:15:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "expérimenter un état ou une condition, généralement cela implique duration"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσήνεγκαν αὐτῷ πάντας τοὺς κακῶς ἔχοντας",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "90.65",
+              "ILLReferences": [
+                "04000402400042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they brought to him all those who were sick’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐγένετο δὲ τὸν πατέρα τοῦ Ποπλίου πυρετοῖς καὶ δυσεντερίῳ συνεχόμενον κατακεῖσθαι",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "90.65",
+              "ILLReferences": [
+                "04402800800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Publius father was in bed, sick with fever and dysentery’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025021",
+              "Domain": "Worry, Anxiety, Distress, Peace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201205000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être ébranlé, être troublé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-18 14:22:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "éprouver une grande pression psychologique et anxiété "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πῶς συνέχομαι ἕως ὅτου τελεσθῇ",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "25.241",
+              "ILLReferences": [
+                "04201205000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how distressed I am until it is over’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.241",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401800500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "continuer de se donner à, continuer de s'appliquer à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-27 13:50:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer avec grande attention et dévotion.\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνείχετο τῷ λόγῳ ὁ Παῦλος",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "68.19",
+              "ILLReferences": [
+                "04401800500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Paul continued to give himself to (preaching) the word’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "συνέχομαι ἐκ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000102300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être tiré en deux directions",
+                "être entre les deux, avoir des pensées contradictoires"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, la traduction de cette déclaration dans {S:05000102300002} doit être exprimée de manière idiomatique, en disant par exemple : \"mon esprit me tire dans deux directions\" ou \"mes pensées vont dans deux directions différentes\" ou \"mon cœur me dit deux mots différents\".",
+              "LastEdited": "2022-01-27 14:56:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: être mantenu ensemble à partir de) être dans un état mental entre deux alternatives "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνέχομαι δὲ ἐκ τῶν δύο",
+              "ILLLemma": "συνέχω",
+              "ILLEntryCode": "30.18",
+              "ILLReferences": [
+                "05000102300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have conflicting thoughts’ or ‘I am in the middle between two sets of thoughts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004815001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004815001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "συνέχω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

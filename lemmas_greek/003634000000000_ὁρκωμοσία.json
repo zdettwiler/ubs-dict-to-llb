@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3728"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003634000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ὁρκωμοσία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800702000012",
+            "05800702000022",
+            "05800702100008",
+            "05800702800026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jurer",
+                "faire un serment",
+                "serment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire d'être très précis pour parler de la promesse d'un serment, comme par exemple \"dire quelque chose en demandant à Dieu d'écouter\" ou \"déclarer que quelque chose est vrai et demander à Dieu de punir si ce n'est pas vrai\" ou \"rendre Dieu responsable de ce que l'on a dit\".<br>",
+              "LastEdited": "2021-11-11 10:47:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "confirmer la véracité d'une déclaration en invoquant une divinité à prendre des mesures à l'encontre d'une personne si ladite déclaration n'est pas vraie (dans le cas d'une divinité prêtant serment, on considère que sa nature divine valide la déclaration)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ μὲν γὰρ χωρὶς ὁρκωμοσίας εἰσὶν ἱερεῖς γεγονότες",
+              "ILLLemma": "ὁρκωμοσία",
+              "ILLEntryCode": "33.463",
+              "ILLReferences": [
+                "05800702000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for these became priests without the swearing of an oath’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003634001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.463",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὁρκίζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ὀμνύω"
+            }
+          ],
+          "Lemma": "ὁρκωμοσία"
+        }
+      ],
+      "BaseFormID": "003634001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὁρκωμοσία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

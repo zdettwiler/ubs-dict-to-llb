@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0418"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000421000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀνένδεκτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201700100014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "impossible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Compte tenu de la double négation dans {S:04201700100014}, il serait peut-être préférable de traduire 'les choses qui font tomber les gens dans le péché ne manquent pas d'arriver'. Le sens dérivé de {L:ἀνένδεκτος<SDBG:ἀνένδεκτος:000000>} dans le contexte de {S:04201700100014} est donc une question d'inévitabilité fondée sur l'expérience humaine (voir {D:71.38}).",
+              "LastEdited": "2021-06-18 14:40:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas être possible, dans le sens de ne pas concorder avec l'expérience humaine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀνένδεκτόν ἐστιν τοῦ τὰ σκάνδαλα μὴ ἐλθεῖν",
+              "ILLLemma": "ἀνένδεκτος",
+              "ILLEntryCode": "71.5",
+              "ILLReferences": [
+                "04201700100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is impossible that things which cause people to sin should not happen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000421001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000421001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δέχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνένδεκτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

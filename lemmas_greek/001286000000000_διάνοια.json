@@ -1,0 +1,260 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1271"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001286000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "διάνοια",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04002203700050",
+            "04101203000044",
+            "04201002700062",
+            "04900200300042",
+            "04900401800006",
+            "05800801000042",
+            "05801001600046",
+            "06000101300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "intelligence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il n'existe pas de substantif tel qu'en français \"esprit\", et il faut donc utiliser un verbe signifiant \" penser \", \" raisonner \" ou \" comprendre \", selon le contexte. Dans certaines langues, l'équivalent le plus proche de \"esprit\" peut être une extension figurative d'un terme signifiant \"tête\", mais le plus souvent, la pensée est considérée comme étant dans une autre partie du corps, par exemple le \"cœur\" ou le \"foie\".",
+              "LastEdited": "2021-04-23 08:02:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "faculté psychique de compréhension, raisonnement, réflexion et décision"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσκοτωμένοι τῇ διανοίᾳ ὄντες",
+              "ILLLemma": "διάνοια",
+              "ILLEntryCode": "26.14",
+              "ILLReferences": [
+                "04900401800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whose minds are in the dark’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001286001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "026",
+              "Domain": "Psychological Faculties",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "26.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100102100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "façon de penser",
+                "tendance",
+                "mode de pensée",
+                "état d'esprit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut s'avérer nécessaire de rendre la \"manière de penser\" par une expression, par exemple \"comment les gens pensent\". Dans le cas de {S:06000400100018}, il peut être nécessaire de traduire \"vous aussi vous devez vous fortifier en pensant comme le Christ a pensé\".",
+              "LastEdited": "2021-04-23 08:03:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "une certaine manière ou façon de penser"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑμᾶς ποτε ὄντας ἀπηλλοτριωμένους καὶ ἐχθροὺς τῇ διανοίᾳ ἐν τοῖς ἔργοις τοῖς πονηροῖς",
+              "ILLLemma": "διάνοια",
+              "ILLEntryCode": "30.5",
+              "ILLReferences": [
+                "05100102100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at that time you were strangers and enemies because of the manner in which you thought and the evil things you did’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001286001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200105100016",
+            "06100300100032",
+            "06200502000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pensée",
+                "ce qu'on pense",
+                "opinion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'est tout simplement pas possible de trouver des mots nominaux pour désigner la pensée ou le raisonnement, et il peut donc être nécessaire d'utiliser l'équivalent d'un verbe. Par exemple, dans {S:04201101700012}, on peut traduire par \"mais Jésus savait ce qu'ils pensaient\".",
+              "LastEdited": "2021-04-23 08:04:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "la teneur d'une réflexion ou d'un raisonnement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διεσκόρπισεν ὑπερηφάνους διανοίᾳ καρδίας αὐτῶν",
+              "ILLLemma": "διάνοια",
+              "ILLEntryCode": "30.15",
+              "ILLReferences": [
+                "04200105100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he scatters the proud in the thoughts of their hearts’ or ‘... what they have thought in their hearts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001286001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001286001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νοέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διάνοια",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

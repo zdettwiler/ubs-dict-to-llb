@@ -1,0 +1,146 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1413"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001433000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δυνάστης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200105200004",
+            "04400802700018{N:001}",
+            "05400601500018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fonctionnaire",
+                "dirigeant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 07:14:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:δύναμις<SDBG:δύναμις:000003>}[d] \"dirigeant\", {D:37.61}) celui qui est en poste de responsabilité pour commander aux autres"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνὴρ Αἰθίοψ εὐνοῦχος δυνάστης Κανδάκης βασιλίσσης Αἰθιόπων",
+              "ILLLemma": "δυνάστης",
+              "ILLEntryCode": "37.62",
+              "ILLReferences": [
+                "04400802700018{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the man was an Ethiopian, a court official of Candace, the queen of Ethiopia’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἣν καιροῖς ἰδίοις δείξει ὁ μακάριος καὶ μόνος δυνάστης",
+              "ILLLemma": "δυνάστης",
+              "ILLEntryCode": "37.62",
+              "ILLReferences": [
+                "05400601500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which at the right time the blessed and only Ruler will bring about’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001433001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.62",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001433001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δύναμαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δυνάστης",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "{S:04400802700018} Dans {S:04400802700018}, δυνάστης renforce le sens de εὐνοῦχος au sens de 'fonctionnaire de justice' (voir {D:37.85})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

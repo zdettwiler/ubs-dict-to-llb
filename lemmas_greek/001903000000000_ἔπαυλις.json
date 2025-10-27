@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1886"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001903000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἔπαυλις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007002",
+              "Domain": "Bâtiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400102000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "propriété",
+                "maison",
+                "résidence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le NT, ἔπαυλις n'apparaît que dans {S:04400102000016} comme une référence à {S:01906902500000}. La mention immédiate est celle de la résidence traditionnelle d'une personne, mais l'ensemble du passage doit être interprété au sens figuré comme une mention de la position ou du lieu de service attendu d'une personne. La phrase γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος peut être rendue par \"que sa maison devienne vide\" ou \"que son foyer soit déserté\".",
+              "LastEdited": "2021-05-27 15:35:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "propriété où il est prévu qu'une personne réside, à la suite soit en devenant propriétaire soit par contrat légal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Γενηθήτω ἡ ἔπαυλις αὐτοῦ ἔρημος",
+              "ILLLemma": "ἔπαυλις",
+              "ILLEntryCode": "7.4",
+              "ILLReferences": [
+                "04400102000016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘may his place become deserted’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001903001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001903001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αὐλίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔπαυλις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

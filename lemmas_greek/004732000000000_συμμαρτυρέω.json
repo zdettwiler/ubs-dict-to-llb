@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4828"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004732000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033020",
+              "Domain": "Witness, Testify",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500201500024",
+            "04500801600008",
+            "04500900100014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "soutenir par témoignage, pourvoir appui d'évidence, testifier en soutien de (quelqu'un)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être nécessaire dans certaines langues de traduire cette phrase dans {S:04500201500024} par \"leur conscience leur dit que ceci est vrai\".",
+              "LastEdited": "2022-01-26 14:01:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "pourvoir confirmation d'évidence par le moyen de témoignage. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συμμαρτυρούσης αὐτῶν τῆς συνειδήσεως",
+              "ILLLemma": "συμμαρτυρέω",
+              "ILLEntryCode": "33.266",
+              "ILLReferences": [
+                "04500201500024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their consciences testify in support of this’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004732001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.266",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004732001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μαρτυρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμμαρτυρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0661"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000655000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀποτίσω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀποτίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057012",
+              "Domain": "Pay, Price, Cost",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05700101900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rembourser",
+                "rémunérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire cette expression dans {S:05700101900016} par \"Je vous paierai pour toute perte que vous avez eue\".",
+              "LastEdited": "2021-03-17 13:43:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "(terme technique juridique) verser une indemnité en dédommagement ou pour frais"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ ἀποτίσω",
+              "ILLLemma": "ἀποτίνω",
+              "ILLEntryCode": "57.156",
+              "ILLReferences": [
+                "05700101900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will remunerate you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000655001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.156",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000655001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποτίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

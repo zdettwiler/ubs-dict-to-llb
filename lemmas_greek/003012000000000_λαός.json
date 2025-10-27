@@ -1,0 +1,477 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G2992"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003012000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "λαός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011003",
+              "Domain": "Socio-Political",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000401600004",
+            "04001301500012",
+            "04002600500026",
+            "04200203100014",
+            "04301105000024",
+            "04301801400030",
+            "04400400800022",
+            "04401004200012",
+            "04401200400040",
+            "04401201100058",
+            "04401301700008",
+            "04401301700026",
+            "04402102800024",
+            "04501002100028",
+            "04501501100028",
+            "04601402100028",
+            "06000200900018",
+            "06000201000008",
+            "06600500900064",
+            "06600700900038",
+            "06601001100018",
+            "06601100900010",
+            "06601300700040",
+            "06601400600054",
+            "06601701500024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nation",
+                "peuple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, un terme signifiant essentiellement \"tribu\" a vu son sens étendu pour désigner des \"nations\". Dans d'autres cas, on parle de nations différentes simplement comme de \"peuples différents\". Dans certains cas, des nations distinctes sont classées principalement en fonction de leurs diverses langues, par exemple, \"les personnes qui parlent des langues différentes\". Une telle expression ne devrait cependant pas être utilisée si elle se réfère uniquement aux personnes multilingues.",
+              "LastEdited": "2021-08-23 10:45:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "le regroupement le plus large par lequel est découpé la population mondiale, sur la base de la communauté sociopolitique qui lui est constitutif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃ ἡτοίμασας κατὰ πρόσωπον πάντων τῶν λαῶν",
+              "ILLLemma": "λαός",
+              "ILLEntryCode": "11.55",
+              "ILLReferences": [
+                "04200203100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which you have made ready in the presence of all peoples’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003012001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102100028",
+            "04000200400018",
+            "04000200600042",
+            "04001500800004",
+            "04002102300032",
+            "04002600300018",
+            "04002604700052",
+            "04002700100026",
+            "04100700600034",
+            "04200101700046",
+            "04200106800026",
+            "04200107700012",
+            "04200201000036",
+            "04200203200014",
+            "04200701600044",
+            "04201904700046",
+            "04202102300046",
+            "04202206600018",
+            "04400302300030",
+            "04400401000016",
+            "04400402500034",
+            "04400402700050",
+            "04400701700032",
+            "04400703400012",
+            "04401004100008",
+            "04401301500054",
+            "04401301700008",
+            "04401301700026",
+            "04401302400024",
+            "04401303100042",
+            "04401501400022",
+            "04401801000028",
+            "04402300500032",
+            "04402601700010",
+            "04402602300030",
+            "04402801700052",
+            "04402802600010",
+            "04402802700012",
+            "04500902500020",
+            "04500902500024",
+            "04500902600020",
+            "04501100100016",
+            "04501100200012",
+            "04501501000016",
+            "04700601600064",
+            "05600201400030",
+            "05800201700048",
+            "05800400900010",
+            "05800500300016",
+            "05800700500030",
+            "05800701100022",
+            "05800702700040",
+            "05800801000078",
+            "05800900700042",
+            "05800901900024",
+            "05800901900070",
+            "05801003000028",
+            "05801102500010",
+            "05801301200022",
+            "06000201000014",
+            "06100200100014",
+            "06500100500022",
+            "06601800400022",
+            "06602100300046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "peuple de Dieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression \" peuple de Dieu \" peut être rendue dans certaines langues par \" le peuple qui appartient à Dieu \" ou \" le peuple que Dieu possède \", mais dans un certain nombre de langues, la relation entre le peuple et Dieu doit être exprimée en termes de révérence ou d'adoration, par exemple \" le peuple qui adore Dieu \" ou \" le peuple qui révère Dieu \". Voir aussi {D:11.27}.",
+              "LastEdited": "2021-08-23 10:46:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "nom collectif pour les gens qui appartiennent à Dieu (soit Juifs, soit chrétiens)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσται δὲ πᾶσα ψυχὴ ἥτις ἐὰν μὴ ἀκούσῃ τοῦ προφήτου ἐκείνου ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ",
+              "ILLLemma": "λαός",
+              "ILLEntryCode": "11.12",
+              "ILLReferences": [
+                "04400302300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘anyone who does not listen to what that prophet says will be separated from God's people and destroyed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003012001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011001",
+              "Domain": "Généralités",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000402300054",
+            "04002702500010",
+            "04002706400040",
+            "04200101000014",
+            "04200102100008",
+            "04200301500008",
+            "04200301800018",
+            "04200302100016",
+            "04200601700036",
+            "04200700100022",
+            "04200804700044",
+            "04200901300060",
+            "04201804300026",
+            "04201904800016",
+            "04202000100020",
+            "04202004500010",
+            "04202103800008",
+            "04202302700014",
+            "04202303500008",
+            "04202401900058",
+            "04300800200022",
+            "04400300900010",
+            "04400301100024",
+            "04400301200016",
+            "04400400100012",
+            "04400400200014",
+            "04400401700018",
+            "04400402100028",
+            "04400501200028",
+            "04400501300024",
+            "04400502000018",
+            "04400502500046",
+            "04400502600032",
+            "04400503400028",
+            "04400503700028",
+            "04400600800028",
+            "04401900400018",
+            "04402103000020",
+            "04402103600012",
+            "04402103900050",
+            "04402104000028",
+            "04601000700022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "foule",
+                "multitude"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de terme correspondant à \"foule\". Cependant, on peut généralement parler d'un tel groupe de personnes en disant \"beaucoup de gens\" ou \"beaucoup d'hommes et de femmes\". Selon le contexte, il peut être nécessaire d'indiquer une différence relative de taille, par exemple \"une très grande foule\" ou \"beaucoup, beaucoup de gens\". Si la foule est relativement petite, on peut parfois parler de \"quelques personnes seulement\".",
+              "LastEdited": "2021-08-23 10:47:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "groupe informel et indépendant de personnes, relativement nombreuses et rassemblées pour quelque raison{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποκριθεὶς πᾶς ὁ λαὸς εἶπεν",
+              "ILLLemma": "λαός",
+              "ILLEntryCode": "11.1",
+              "ILLReferences": [
+                "04002702500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the whole crowd answered back and said’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003012001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087004",
+              "Domain": "Low Status or Rank [including persons of low status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002600500026",
+            "04101400200022",
+            "04200702900008",
+            "04201904800016",
+            "04202000600014",
+            "04202000900010",
+            "04202001900040",
+            "04202002600018",
+            "04202200200030",
+            "04202300500016",
+            "04202301300022",
+            "04202301400024",
+            "04400204700020",
+            "04400601200008",
+            "04401000200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gens du peuple",
+                "populace"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de \"les gens du peuple\" est \"les pauvres\", mais dans d'autres langues, l'équivalent dépend de la situation géographique, comme par exemple \"ceux qui vivent à la périphérie de la ville\" (situation opposée à celle qui existe dans la plupart des métropoles actuelles). Dans d'autres langues encore, les \"gens du peuple\" peuvent être désignés en termes d'absence de statut, par exemple \"ceux qui n'ont aucune position\", \"ceux que les riches ne saluent pas\" ou \"ceux devant lesquels personne ne s'incline jamais\".",
+              "LastEdited": "2021-08-23 10:48:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "les gens ordinaires, par contraste avec ceux qui sont riches, dirigeants et/ou les autorités de la société, impliquant souvent mépris et manque d'estime"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα μὴ θόρυβος γένηται ἐν τῷ λαῷ",
+              "ILLLemma": "λαός",
+              "ILLEntryCode": "87.64",
+              "ILLReferences": [
+                "04002600500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that there might not be a riot among the common people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003012001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003012001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λειτουργέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "λειτουργία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "λειτουργικός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "λειτουργός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λαός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

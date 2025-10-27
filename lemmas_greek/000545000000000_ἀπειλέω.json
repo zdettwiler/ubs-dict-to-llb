@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0546"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000545000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033026",
+              "Domain": "Threaten",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400401700020",
+            "06000202300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "menacer",
+                "menace"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En raison de la réciprocité implicite dans ἀπειλέω et ἀπειλή, on peut traduire {S:06000202300014} par \"lorsqu'il a souffert, il n'a pas dit qu'il les ferait souffrir\".",
+              "LastEdited": "2021-06-23 13:58:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "annoncer qu'on va causer du tord à quelqu'un, en particulier si certaines conditions ne sont pas remplies"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάσχων οὐκ ἠπείλει",
+              "ILLLemma": "ἀπειλέω",
+              "ILLEntryCode": "33.291",
+              "ILLReferences": [
+                "06000202300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when he suffered, he did not threaten’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000545001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.291",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000545001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "press hard, coop up, strike"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "用力按壓，困住，撞擊"
+            }
+          ],
+          "Word": "εἴλω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀπειλή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσαπειλέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπειλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

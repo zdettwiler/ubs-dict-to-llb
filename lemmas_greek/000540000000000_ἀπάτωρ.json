@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0540"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000540000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ορος"
+          ],
+          "Form": "",
+          "Lemma": "ἀπάτωρ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800700300002{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans père"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-27 08:22:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "personne pour laquelle n'existe aucune trace d'un parent de sexe masculin ou qui n'a jamais eu de parent de sexe masculin ou dont le père est mort"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπάτωρ ἀμήτωρ",
+              "ILLLemma": "ἀπάτωρ",
+              "ILLEntryCode": "10.15",
+              "ILLReferences": [
+                "05800700300002{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘without record of father or mother’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000540001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πατήρ"
+            }
+          ],
+          "Lemma": "ἀπάτωρ"
+        }
+      ],
+      "BaseFormID": "000540001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπάτωρ",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "05800700300002"
+      ],
+      "Content": "Bien qu'il soit possible de comprendre ἀπάτωρ, ἀμήτωρ dans {S:05800700300002} comme faisant référence à une sorte de théophanie surnaturelle comme dans le cas des histoires de certains dieux et déesses grecs, il est peu probable que ce soit le sens. L'attention de {S:05800700300002} semble se concentrer sur la légitimité de la succession dans laquelle le sacerdoce du Christ est mis en contraste avec celui des descendants de Lévi."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

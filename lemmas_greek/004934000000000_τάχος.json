@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5034"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004934000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "τάχος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201800800018",
+            "04401200700046",
+            "04402201800020",
+            "04402500400030",
+            "04501602000028",
+            "05400301400018",
+            "06600100100034",
+            "06602200600062"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "très peu de temps",
+                "rapidement (en combinaison avec la préposition ἐν)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04402201800020}, τάχος fait évidemment référence à une brève période de temps avant l'accomplissement de la recommandation de quitter Jérusalem.",
+              "LastEdited": "2022-02-02 12:43:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "une période de temps très courte "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Σπεῦσον καὶ ἔξελθε ἐν τάχει ἐξ Ἰερουσαλήμ",
+              "ILLLemma": "τάχος",
+              "ILLEntryCode": "67.111",
+              "ILLReferences": [
+                "04402201800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘hurry, and leave Jerusalem quickly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004934001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.111",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004934001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ταχύς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τάχος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

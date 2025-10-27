@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4116"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004022000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εῖα, -ύ"
+          ],
+          "Form": "",
+          "Lemma": "πλατύς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081004",
+              "Domain": "Narrow, Wide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "large",
+                "vaste"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04000701300014} {L:πύλη<SDBG:πύλη:000000>} semble faire référence à la porte (autrement dit, à l'espace) plutôt qu'à la porte en tant qu'objet. (Voir {D:7.48}.)",
+              "LastEdited": "2021-12-24 10:45:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est large"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πλατεῖα ἡ πύλη",
+              "ILLLemma": "πλατύς",
+              "ILLEntryCode": "81.16",
+              "ILLReferences": [
+                "04000701300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the gate is wide’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004022001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001016",
+              "Domain": "Thoroughfares: Roads, Streets, Paths, etc.",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600500038",
+            "04001201900020",
+            "04201001000028",
+            "04201302600024",
+            "04201402100044",
+            "04400501500010",
+            "06601100800014",
+            "06602102100036",
+            "06602200200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avenue",
+                "grande rue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 10:04:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "large rue dans une ville"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδὲ ἀκούσει τις ἐν ταῖς πλατείαις τὴν φωνὴν αὐτοῦ",
+              "ILLLemma": "πλατύς",
+              "ILLEntryCode": "1.103",
+              "ILLReferences": [
+                "04001201900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘nor will anyone hear his voice in the wide streets’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004022001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.103",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004022001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίμπλημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλατύς",
+  "Notes": [],
+  "AlternateLemmas": [
+    "πλατεῖα"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

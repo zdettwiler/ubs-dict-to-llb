@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0902"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000901000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "βάϊον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003005",
+              "Domain": "Non-Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301201300006"
+          ],
+          "LEXLinks": [
+            "flora:2.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "branche de palmier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "βάϊον est un terme technique signifiant \" branche de palmier \", et dans {S:04301201300006} τῶν φοινίκων \" de palmiers \" a pu être ajouté de manière redondante, le terme βάϊον n'étant peut-être pas considéré comme suffisamment connu des lecteurs.",
+              "LastEdited": "2021-03-29 15:39:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "branche de palmier (φοῖνιξ{N:001})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔλαβον τὰ βαΐα τῶν φοινίκων",
+              "ILLLemma": "βάϊον",
+              "ILLEntryCode": "3.53",
+              "ILLReferences": [
+                "04301201300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they took palm branches’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000901001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000901001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βάϊον",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Bien qu'en français on ait généralement l'habitude de parler de ce qui en grec est βάϊον ou φοῖνιξ ({D:3.53}) comme d'une branche de palmier, techniquement ce n'est qu'une très grande feuille, car il n'y a pas de bourgeons sur ces soi-disant branches. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

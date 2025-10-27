@@ -1,0 +1,636 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0455"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000456000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέῳξα [ἠνέῳξα, ἤνοιξα]‏"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀνοίγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέῳγα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἀνοίγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέῳγμαι",
+            "ἠνέῳγμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "ἀνοίγω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνεῴχθην [ἠνεῴχθην, ἠνοίχθην, ἠνοίγην]"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἀνοίγω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079024",
+              "Domain": "Open, Closed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201100038",
+            "04000301600024",
+            "04000700700020",
+            "04000700800026",
+            "04001702700036",
+            "04002501100022",
+            "04002705200008",
+            "04200302100028",
+            "04201100900026",
+            "04201101000026",
+            "04201203600038",
+            "04201302500042",
+            "04300105100022",
+            "04301000300008",
+            "04400501900012",
+            "04400502300034",
+            "04400900800014",
+            "04400904000044",
+            "04401001100010",
+            "04401201000040",
+            "04401201400022",
+            "04401201600012",
+            "04401602600024",
+            "04401602700016",
+            "04500301300004",
+            "06600300700042",
+            "06600300700058",
+            "06600302000030",
+            "06600400100014",
+            "06600500200022",
+            "06600500300030",
+            "06600500400016",
+            "06600500500044",
+            "06600500900024",
+            "06600600100008",
+            "06600600300006",
+            "06600600500006",
+            "06600600700006",
+            "06600600900006",
+            "06600601200008",
+            "06600800100006",
+            "06600900200004",
+            "06601000200016",
+            "06601000800040",
+            "06601101900004",
+            "06601201600016",
+            "06601500500012",
+            "06601901100010",
+            "06602001200032",
+            "06602001200040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ouvrir",
+                "rendre ouvert"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-15 08:57:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose soit ouverte (voir aussi la réflexion en {D:79.111}){N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κρούετε καὶ ἀνοιγήσεται ὑμῖν",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "79.110",
+              "ILLReferences": [
+                "04000700700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘knock and it will be opened to you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐκ ἤνοιξεν τὸν πυλῶνα",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "79.110",
+              "ILLReferences": [
+                "04401201400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she did not open the outer door’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000456001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.110",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀνοίγουσιν αἱ ἀκοαί"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100703500006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "récupérer l'audition",
+                "avoir l'audition rétablie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être relativement inutile de traduire littéralement \"ses oreilles ont été ouvertes\", car cela peut ne signifier rien de plus que l'élimination d'un peu de cire du conduit auditif. Il peut donc s'avérer nécessaire de traduire \"ses oreilles ont été ouvertes pour qu'il puisse entendre à nouveau\" ou \"sa surdité a été guérie\".",
+              "LastEdited": "2021-06-23 12:52:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : oreilles ouvertes ou probablement : ouvrir l'audition) être rendu capable d'entendre{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἠνοίγησαν αὐτοῦ αἱ ἀκοαί",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "24.69",
+              "ILLReferences": [
+                "04100703500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his hearing was restored’ or ‘he was again able to hear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000456001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀνοίγω θύραν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401402700032",
+            "04601600900008",
+            "04700201200028",
+            "05100400300018",
+            "06600300800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "permettre",
+                "rendre possible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-15 08:57:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : ouvrir une porte) donner la possibilité à une occasion donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἤνοιξεν τοῖς ἔθνεσιν θύραν πίστεως",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "71.9",
+              "ILLReferences": [
+                "04401402700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because he made it possible for the Gentiles to have faith’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἵνα ὁ θεὸς ἀνοίξῃ ἡμῖν θύραν τοῦ λόγου",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "71.9",
+              "ILLReferences": [
+                "05100400300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that God may make it possible for us to preach the word’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000456001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀνοίγω τὸ στόμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033004",
+              "Domain": "Language Levels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500200004",
+            "04001303500018",
+            "04200106400002",
+            "04400803200050",
+            "04400803500002",
+            "04401003400002",
+            "04401801400010",
+            "06601300600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prendre la parole",
+                "commencer à dire",
+                "se mettre à dire",
+                "s'exprimer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-15 08:57:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution sémitique, littéralement : ouvrir la bouche) se mettre à parler d'une façon quelque peu officielle avec méthode"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀνοίξας δὲ Πέτρος τὸ στόμα",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "33.29",
+              "ILLReferences": [
+                "04401003400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then Peter began to address them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000456001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀνοίγω τοὺς ὀφθαλμούς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000903000004",
+            "04002003300010",
+            "04300901000012",
+            "04300901400026",
+            "04300901700024",
+            "04300902100018",
+            "04300902600016",
+            "04300903000040",
+            "04300903200014",
+            "04301002100028",
+            "04301103700020",
+            "04402601800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ouvrir les yeux",
+                "rendre la vue à un aveugle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction strictement littérale de ἀνοίγω τοὺς ὀφθαλμούς 'ouvrir les yeux' peut être totalement trompeuse puisqu'elle impliquerait simplement d'ouvrir les paupières. Il est donc préférable de traduire par \"faire voir\".",
+              "LastEdited": "2021-06-23 12:52:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : ouvrir les yeux) rendre quelqu'un capable de voir "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἠνεῴχθησαν αὐτῶν οἱ ὀφθαλμοί",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "24.43",
+              "ILLReferences": [
+                "04000903000004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and their eyes were opened’ or ‘they became able to see’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000456001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὸ στόμα ἀνοίγω πρός"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033018",
+              "Domain": "Speak Truth, Speak Falsehood",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700601100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parler librement",
+                "être complètement ouvert avec",
+                "dire toute la vérité à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-15 08:57:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : ouvrir la bouche à) dire toute la vérité à quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τὸ στόμα ἡμῶν ἀνέῳγεν πρὸς ὑμᾶς",
+              "ILLLemma": "ἀνοίγω",
+              "ILLEntryCode": "33.252",
+              "ILLReferences": [
+                "04700601100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we spoke the complete truth to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000456001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.252",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000456001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "open"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "開"
+            }
+          ],
+          "Word": "οἴγνυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄνοιξις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διανοίγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνοίγω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que διανοίγω[a] soit un peu plus emphatique que ἀνοίγω."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "La forme plurielle αἱ ἀκοαί fait probablement référence principalement à l'oreille interne ou à la faculté d'entendre plutôt qu'aux oreilles externes en tant que parties du corps."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

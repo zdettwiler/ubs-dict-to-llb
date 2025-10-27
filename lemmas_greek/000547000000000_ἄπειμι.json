@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0548",
+    "G0549"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000547000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015001",
+              "Domain": "Move, Come/Go",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701000046{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aller",
+                "venir",
+                "se rendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-27 09:41:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "partir d'un endroit vers une autre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵτινες παραγενόμενοι εἰς τὴν συναγωγὴν τῶν Ἰουδαίων ἀπῄεσαν",
+              "ILLLemma": "ἄπειμι",
+              "ILLEntryCode": "15.8",
+              "ILLReferences": [
+                "04401701000046{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they arrived, they went to the Jewish synagogue’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000547001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085001",
+              "Domain": "Be in a Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600500300008",
+            "04701000100042",
+            "04701001100024",
+            "04701300200018",
+            "04701301000008",
+            "05000102700030",
+            "05100200500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être absent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-27 09:41:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "être absent d'un endroit à un moment donné"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ τοῦτο ταῦτα ἀπὼν γράφω",
+              "ILLLemma": "ἄπειμι",
+              "ILLEntryCode": "85.27",
+              "ILLReferences": [
+                "04701301000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is why I write this while I am absent (from you)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000547001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000547001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄπειμι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04401701000046"
+      ],
+      "Content": "Malgré le fait que ἄπειμι[a] soit morphologiquement dérivé de ἀπό \"from\" et εἶμι \"venir\" ou \"aller\", il existe certains contextes, comme dans {S:04401701000046}, dans lesquels il semble n'y avoir aucune signification de séparation ou de départ, mais simplement un mouvement généralisé. ἄπειμι[a], cependant, ne semble pas avoir une signification de mouvement aussi généralisée que dans le cas de κινέω[a], γίνομαι[e], et μεταβαίνω[a] ({D:15.1}, 2)."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

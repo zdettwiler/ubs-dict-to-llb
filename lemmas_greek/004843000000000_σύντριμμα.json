@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4938"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004843000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "σύντριμμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500301600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ruine, destruction"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est impossible de parler de \" quitter la ruine \" autrement que dans le sens de \" sortir de la destruction \". Par conséquent, il peut être nécessaire de rendre cette expression en {S:04500301600002} par \"ils causent la destruction et la misère partout où ils vont\".",
+              "LastEdited": "2022-01-28 13:41:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "un état de destruction et ruine "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σύντριμμα καὶ ταλαιπωρία ἐν ταῖς ὁδοῖς αὐτῶν",
+              "ILLLemma": "σύντριμμα",
+              "ILLEntryCode": "20.59",
+              "ILLReferences": [
+                "04500301600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they leave ruin and misery wherever they go’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004843001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004843001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "rub"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "擦"
+            }
+          ],
+          "Word": "τρίβω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τρίβος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σύντριμμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

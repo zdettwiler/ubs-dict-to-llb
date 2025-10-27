@@ -1,0 +1,278 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0139"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000139000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "αἵρεσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400501700024",
+            "04401500500014",
+            "04402400500044",
+            "04402401400022",
+            "04402600500022",
+            "04402802200024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parti religieux",
+                "secte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comparez αἵρεσις[b] dans {D:33.241} où il désigne le contenu de fausses doctrines ou de faux enseignements.| Il est souvent difficile de trouver un terme dans une langue réceptrice qui désigne principalement un parti religieux. Il est souvent difficile de trouver un terme dans une langue réceptrice qui désigne principalement un parti religieux. Normalement, il faut employer un type de phrase dans lequel les différents éléments de αἵρεσις[a] sont quelque peu redistribués. Par exemple, dans {S:04402600500022}, le parti le plus strict de notre religion peut être rendu comme \"ceux qui ont les règles les plus strictes sur la façon dont ils doivent adorer Dieu\". De même, le mauvais type de parti religieux dans {S:04402401400022} peut être rendu comme \"le groupe de ceux qui adorent Dieu de la mauvaise manière\". ",
+              "LastEdited": "2020-10-16 15:45:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "branche ou groupe établi sur des opinions et/ou des allégeances doctrinales différentes, impliquant par conséquence dans certains cas un parti ou un groupe non-justifié (applicable dans le NT aux partis religieux)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὴν ὁδὸν ἣν λέγουσιν αἵρεσιν",
+              "ILLLemma": "αἵρεσις",
+              "ILLEntryCode": "11.50",
+              "ILLReferences": [
+                "04402401400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the way which they say is a false party’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὴν ἀκριβεστάτην αἵρεσιν τῆς ἡμετέρας θρησκείας",
+              "ILLLemma": "αἵρεσις",
+              "ILLEntryCode": "11.50",
+              "ILLReferences": [
+                "04402600500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the strictest party of our religion’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000139001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033017",
+              "Domain": "Enseigner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100200100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faux-enseignement",
+                "doctrine incorrect",
+                "hérésie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 15:42:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "le contenu d'un enseignement qui n'est pas exact"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵτινες παρεισάξουσιν αἱρέσεις ἀπωλείας",
+              "ILLLemma": "αἵρεσις",
+              "ILLEntryCode": "33.241",
+              "ILLReferences": [
+                "06100200100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will bring in false teachings which are destructive’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000139001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.241",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "063006",
+              "Domain": "Divide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601101900008",
+            "04800502000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "division",
+                "groupe distinct"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 15:45:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "une répartition de personnes en ensembles différents et opposés"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δεῖ γὰρ καὶ αἱρέσεις ἐν ὑμῖν εἶναι",
+              "ILLLemma": "αἵρεσις",
+              "ILLEntryCode": "63.27",
+              "ILLReferences": [
+                "04601101900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for it is necessary that divisions exist among you’ or ‘the existence of divisions among you is inevitable’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000139001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "063",
+              "Domain": "Whole, Unite, Part, Divide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "63.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000139001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἱρέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἵρεσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

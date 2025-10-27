@@ -1,0 +1,147 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1162"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001177000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "δέησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033012",
+              "Domain": "Ask For, Request",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200101300026",
+            "04200203700030",
+            "04200503300024",
+            "04501000100020",
+            "04700101100014",
+            "04700901400006",
+            "04900601800010",
+            "04900601800040",
+            "05000100400008",
+            "05000100400024",
+            "05000101900024",
+            "05000400600020",
+            "05400200100012",
+            "05400500500026",
+            "05500100300042",
+            "05800500700016",
+            "05900501600028",
+            "06000301200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prière",
+                "demande",
+                "requête"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-02 08:36:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:δέομαι<SDBG:δέομαι:000000>} \"supplier, implorer\", {D:33.170}) ce qui est demandé avec insistance en fonction d'un besoin implicite{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μὴ φοβοῦ, Ζαχαρία, διότι εἰσηκούσθη ἡ δέησίς σου",
+              "ILLLemma": "δέησις",
+              "ILLEntryCode": "33.171",
+              "ILLReferences": [
+                "04200101300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not be afraid, Zechariah! (God) has heard your prayer’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001177001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.171",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001177001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δέησις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Bien que δέησις signifie fondamentalement \" ce qui est demandé de manière urgente \", dans le NT, il n'apparaît qu'en relation avec les supplications faites à Dieu, et il est donc correctement traduit par \" prière \"."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

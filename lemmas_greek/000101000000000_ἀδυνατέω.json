@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0101"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000101000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001702000060",
+            "04200103700006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "impossible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Compte tenu de la double négation dans {S:04200103700006}, il est souvent préférable de la traduire par une affirmation positive, comme par exemple, \"Dieu peut tout faire\". ",
+              "LastEdited": "2022-03-12 17:27:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est irréalisable, sans doute par manque de capacité à changer ou maîtriser les circonstances"
+            }
+          ],
+          "LEXForms": [
+            "ἀδυνατεῖ"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι οὐκ ἀδυνατήσει παρὰ τοῦ θεοῦ πᾶν ῥῆμα",
+              "ILLLemma": "ἀδυνατέω",
+              "ILLEntryCode": "71.3",
+              "ILLReferences": [
+                "04200103700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for there is not a thing that God cannot do’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000101001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δύναμαι"
+            }
+          ],
+          "Lemma": "ἀδυνατέω"
+        }
+      ],
+      "BaseFormID": "000101001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀδυνατέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀδυνατεῖ"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0748"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000744000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-όν"
+          ],
+          "Form": "",
+          "Lemma": "ἀρχιερατικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400400600032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "du grand-prêtre",
+                "sacerdotale"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-29 08:50:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀρχιερεύς<SDBG:ἀρχιερεύς:000001>}[b] \"grand prêtre\", {D:53.89}) relatif au grand-prêtre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅσοι ἦσαν ἐκ γένους ἀρχιερατικοῦ",
+              "ILLLemma": "ἀρχιερατικός",
+              "ILLEntryCode": "53.90",
+              "ILLReferences": [
+                "04400400600032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘others who were members of the family of the high priest’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000744001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἄρχω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἱερατεύω"
+            }
+          ],
+          "Lemma": "ἀρχιερατικός"
+        }
+      ],
+      "BaseFormID": "000744001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρχιερατικός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

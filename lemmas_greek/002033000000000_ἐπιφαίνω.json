@@ -1,0 +1,205 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2014"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002033000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιφᾶναι"
+          ],
+          "Form": "aor.inf.",
+          "Lemma": "ἐπιφαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπεφάνην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐπιφαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014006",
+              "Domain": "Lumière",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200107900002",
+            "04402702000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "éclairer",
+                "briller sur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les expressions qui formulent le fait de faire briller la lumière sur un objet comportent souvent des éléments causatifs explicites, par exemple, \"faire briller la lumière sur\" ou \" faire en sorte qu'elle brille \" ou \" faire en sorte qu'elle soit brillante \" ou \" faire en sorte qu'elle soit dans la lumière \".",
+              "LastEdited": "2021-06-03 10:51:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire briller la lumière sur un objet, au sens d'éclairer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιφᾶναι τοῖς ἐν σκότει καὶ σκιᾷ θανάτου καθημένοις",
+              "ILLLemma": "ἐπιφαίνω",
+              "ILLEntryCode": "14.39",
+              "ILLReferences": [
+                "04200107900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to shine upon those seated in darkness and the shadow of death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002033001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402702000012",
+            "05600201100002",
+            "05600300400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "apparaître",
+                "apparence",
+                "apparition"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-12 12:18:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "apparaître à quelqu'un ou en un certain lieu"
+            }
+          ],
+          "LEXForms": [
+            "ἐπιφαίνομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μήτε δὲ ἡλίου μήτε ἄστρων ἐπιφαινόντων ἐπὶ πλείονας ἡμέρας",
+              "ILLLemma": "ἐπιφαίνω",
+              "ILLEntryCode": "24.21",
+              "ILLReferences": [
+                "04402702000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for many days neither sun nor stars appeared’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002033001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002033001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιφαίνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐπιφαίνομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,214 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1025"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001032000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "βρέφος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009004",
+              "Domain": "Children",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200104100026",
+            "04200104400036",
+            "04200201200014",
+            "04200201600028",
+            "04201801500012",
+            "04400701900026",
+            "06000200200006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bébé",
+                "enfant",
+                "foetus"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il faut faire une distinction claire entre un bébé après sa naissance et un bébé avant sa naissance, c'est-à-dire un fœtus. Par conséquent, dans ces langues, le terme employé dans {S:04200104100026} doit être très différent de celui utilisé dans {S:04200201200014}. ",
+              "LastEdited": "2021-04-06 14:34:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "un très jeune enfant, même s'il n'est pas encore né"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσκίρτησεν τὸ βρέφος ἐν τῇ κοιλίᾳ αὐτῆς",
+              "ILLLemma": "βρέφος",
+              "ILLEntryCode": "9.45",
+              "ILLReferences": [
+                "04200104100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the baby moved within her womb’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εὑρήσετε βρέφος ἐσπαργανωμένον καὶ κείμενον ἐν φάτνῃ",
+              "ILLLemma": "βρέφος",
+              "ILLEntryCode": "9.45",
+              "ILLReferences": [
+                "04200201200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you will find a baby wrapped in cloths and lying in a manger’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001032001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067008",
+              "Domain": "Indefinite Units of Time: Age, Lifetime, Interval, Period",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500301500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tendre enfance (signifiant probablement le temps où l'enfant est encore allaité)",
+                "bas âge"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-26 09:12:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "période pendant laquelle on est très jeune{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἀπὸ βρέφους ... οἶδας",
+              "ILLLemma": "βρέφος",
+              "ILLEntryCode": "67.152",
+              "ILLReferences": [
+                "05500301500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you know ... that ever since your childhood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001032001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.152",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001032001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βρέφος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les significations des termes des paragraphes {D:67.152}-{D:67.158} pourraient presque être traitées de la même manière dans le domaine 23 Processus et états physiologiques, puisque ceux-ci pourraient être considérés comme de simples dérivés d'états physiologiques. Toutefois, dans les contextes respectifs, l'accent semble être mis sur une période de temps particulière plutôt que sur un état ou une condition physiologique. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

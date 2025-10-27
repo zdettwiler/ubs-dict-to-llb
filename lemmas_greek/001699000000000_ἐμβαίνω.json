@@ -1,0 +1,230 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1684"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001699000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνέβην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐμβαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐμβάς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἐμβαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐμβῆναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐμβαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015008",
+              "Domain": "Come/Go Into",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802300004",
+            "04000900100004",
+            "04001300200022",
+            "04001402200012",
+            "04001503900010",
+            "04100400100036",
+            "04100501800004",
+            "04100604500014",
+            "04100801000006",
+            "04100801300010",
+            "04200500300002",
+            "04200802200018",
+            "04200803700040",
+            "04300601700004",
+            "04300602400030",
+            "04302100300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "embarquer",
+                "monter dans un bateau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains contextes, ἐμβαίνω[a] survient sans une indication spécifique à un bateau ou à une barque dans le contexte immédiat, comme par exemple, πάλιν ἐμβὰς ἀπῆλθεν εἰς τὸ πέραν  \"embarquant à nouveau, il partit pour l'autre rive\" {S:04100801300010}.|Dans de nombreuses langues, il est nécessaire d'introduire dans le récit une référence à une barque ou à un bateau.",
+              "LastEdited": "2021-05-06 08:12:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "aller dans ou sur, comme dans le cas d'un bateau."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐμβὰς εἰς πλοῖον διεπέρασεν",
+              "ILLLemma": "ἐμβαίνω",
+              "ILLEntryCode": "15.95",
+              "ILLReferences": [
+                "04000900100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he got into the boat and went back across (the lake)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001699001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015029",
+              "Domain": "Walk, Step",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300500300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aller dans",
+                "entrer dans"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce sens ne se trouve que comme une variante de lecture : ὁ οὖν πρῶτος ἐμβὰς μετὰ τὴν ταραχὴν τοῦ ὕδατος ὑγιὴς ἐγίνετο  \"le premier à entrer dans (la piscine) après que l'eau ait été remuée, sera guéri\" {S:04300500300018} (appareil).",
+              "LastEdited": "2021-05-06 08:16:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "poser le pied dans un certain lieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ οὖν πρῶτος ἐμβὰς μετὰ τὴν ταραχὴν τοῦ ὕδατος ὑγιὴς ἐγίνετο",
+              "ILLLemma": "ἐμβαίνω",
+              "ILLEntryCode": "15.225",
+              "ILLReferences": [
+                "04300500400000"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the first one to go into (the pool) after the water was stirred up was healed’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "001699001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.225",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001699001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμβαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

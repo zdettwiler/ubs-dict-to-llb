@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1219"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001234000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "δημόσιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028004",
+              "Domain": "Able To Be Known",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400501800026",
+            "04401603700018",
+            "04401802800012",
+            "04402002000026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "public",
+                "ouvertement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le rendu de διακατηλέγχετο dans {S:04401802800012} fournit les correspondances verbales \" il... réfuta... dans... un débat \". Le terme δημοσίᾳ indique que les débats avaient lieu en public, de sorte que chacun pouvait savoir ou savait ce qui était dit et prouvé. Il est, bien sûr, possible de comprendre δημοσίᾳ uniquement dans le sens de \" cadre public \", mais dans {S:04401802800012}, quelque chose de plus que le simple cadre semble être impliqué.",
+              "LastEdited": "2021-04-22 08:26:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de pouvoir être connu par tout le monde"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐτόνως γὰρ τοῖς Ἰουδαίοις διακατηλέγχετο δημοσίᾳ",
+              "ILLLemma": "δημόσιος",
+              "ILLEntryCode": "28.66",
+              "ILLReferences": [
+                "04401802800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he vigorously refuted the Jews in public debate’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001234001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001234001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δῆμος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δημόσιος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

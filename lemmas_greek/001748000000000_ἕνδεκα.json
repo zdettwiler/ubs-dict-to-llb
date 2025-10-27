@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1733"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001748000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060002",
+              "Domain": "One, Two, Three, Etc. [Cardinals]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002801600006",
+            "04101601400012",
+            "04202400900020",
+            "04202403300026",
+            "04400102600030",
+            "04400201400014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "onze"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Οἱ ἕνδεκα: utilisé pour désigner les onze disciples après que Judas ait quitté",
+              "LastEdited": "2018-07-05 08:20:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "le nombre cardinal 11"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οἱ δὲ ἕνδεκα μαθηταὶ ἐπορεύθησαν εἰς τὴν Γαλιλαίαν",
+              "ILLLemma": "ἕνδεκα",
+              "ILLEntryCode": "60.20",
+              "ILLReferences": [
+                "04002801600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the eleven disciples went to Galilee’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001748001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἕν"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δέκα"
+            }
+          ],
+          "Lemma": "ἕνδεκα"
+        }
+      ],
+      "BaseFormID": "001748001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δεκατόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἕνδεκα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

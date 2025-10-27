@@ -1,0 +1,435 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4095"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004001000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πίομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "πίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πίεσαι"
+          ],
+          "Form": "2sg.",
+          "Lemma": "πίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔπιον"
+          ],
+          "Form": "aor.",
+          "Lemma": "πίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πίω"
+          ],
+          "Form": "subj.",
+          "Lemma": "πίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πίε"
+          ],
+          "Form": "impv.",
+          "Lemma": "πίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πιεῖν",
+            "πεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "πίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πέπωκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "πίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602500028",
+            "04000603100018",
+            "04001101800014",
+            "04001101900016",
+            "04002403800028",
+            "04002404900020",
+            "04002602700018",
+            "04002602900012",
+            "04002602900042",
+            "04002703400006",
+            "04002703400024",
+            "04101402300016",
+            "04101402500016",
+            "04101402500040",
+            "04101601800020",
+            "04200101500026",
+            "04200503000046",
+            "04200503300048",
+            "04200503900006",
+            "04200703300020",
+            "04200703400016",
+            "04201000700018",
+            "04201201900032",
+            "04201202900018",
+            "04201204500054",
+            "04201302600016",
+            "04201700800030",
+            "04201700800042",
+            "04201702700004",
+            "04201702800018",
+            "04202201800014",
+            "04202203000008",
+            "04300400700028",
+            "04300400900028",
+            "04300401000040",
+            "04300401200036",
+            "04300401300016",
+            "04300401400008",
+            "04300605300040",
+            "04300605400014",
+            "04300605600014",
+            "04300703700046",
+            "04400900900022",
+            "04402301200028",
+            "04402302100040",
+            "04501402100014",
+            "04600900400014",
+            "04601000400012",
+            "04601000400016",
+            "04601000700028",
+            "04601002100010",
+            "04601003100010",
+            "04601102200020",
+            "04601102500048",
+            "04601102600022",
+            "04601102700016",
+            "04601102800030",
+            "04601102900010",
+            "04601102900020",
+            "04601503200034",
+            "06601401000006",
+            "06601600600022",
+            "06601800300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "boire",
+                "boisson"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, une distinction claire est faite entre boire de l'eau et boire des boissons alcoolisées. D'autres termes encore peuvent être employés pour parler de la consommation de soupes ou de bouillons.",
+              "LastEdited": "2021-12-21 11:25:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "ingérer des liquides, notamment l'eau et le vin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πᾶς ὁ πίνων ἐκ τοῦ ὕδατος τούτου διψήσει πάλιν",
+              "ILLLemma": "πίνω",
+              "ILLEntryCode": "23.34",
+              "ILLReferences": [
+                "04300401300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he who drinks from this water will become thirsty again’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004001001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800600700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "absorber",
+                "éponger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Au lieu de parler de \" la terre qui absorbe la pluie \" ou \" ... qui boit la pluie \", il est souvent plus naturel de décrire l'événement comme \" la pluie qui disparaît dans le sol \" ou \" la pluie qui coule dans le sol \".",
+              "LastEdited": "2021-12-21 11:26:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:πίνω<SDBG:πίνω:000000>}[a] \"boire\", {D:23.34}) l'action d'une substance qui absorbe un liquide"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γῆ γὰρ ἡ πιοῦσα τὸν ἐπ᾽ αὐτῆς ἐρχόμενον πολλάκις ὑετὸν",
+              "ILLLemma": "πίνω",
+              "ILLEntryCode": "14.35",
+              "ILLReferences": [
+                "05800600700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the ground absorbs the rain which frequently falls upon it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004001001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "πίνω ποτήριον"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002002200022",
+            "04002002200034",
+            "04002002300014",
+            "04002604200034",
+            "04101003800022",
+            "04101003800032",
+            "04101003900030",
+            "04101003900032",
+            "04301801100044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vivre une expérience difficile",
+                "boire la coupe",
+                "souffrir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'est pas possible d'utiliser l'expression \"boire la coupe\", car elle fait presque inévitablement référence à la consommation d'une coupe empoisonnée comme moyen de prouver son innocence dans une épreuve. Même si l'on utilise une traduction littérale de l'idiome \"boire la coupe\", il est généralement nécessaire d'expliquer la signification de l'idiome.",
+              "LastEdited": "2021-12-21 11:26:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : boire une coupe) subir une épreuve, une expérience difficile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δύνασθε πιεῖν τὸ ποτήριον ὃ ἐγὼ πίνω",
+              "ILLLemma": "πίνω",
+              "ILLEntryCode": "24.81",
+              "ILLReferences": [
+                "04101003800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘are you able to drink the cup of suffering that I must drink?’ or ‘are you able to suffer as I must suffer?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὸ ποτήριον ὃ δέδωκέν μοι ὁ πατὴρ οὐ μὴ πίω αὐτό;",
+              "ILLLemma": "πίνω",
+              "ILLEntryCode": "24.81",
+              "ILLReferences": [
+                "04301801100044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘shall I not drink the cup which the Father has given me?’ or ‘shall I not suffer in the way in which the Father has indicated to me?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004001001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004001001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καταπίνω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "οἰνοπότης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πόμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πόσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ποτήριον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ποτίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πότος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συμπίνω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συμπόσιον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑδροποτέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

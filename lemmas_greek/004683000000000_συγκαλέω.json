@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4779"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004683000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033029",
+              "Domain": "Call",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101501600026",
+            "04200900100002",
+            "04201500600012",
+            "04201500900006",
+            "04202301300006",
+            "04400502100040",
+            "04401002400028",
+            "04402801700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "convoquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être presque nécessaire d'indiquer quelque chose sur le lieu où les gens sont appelés. Par exemple, en {S:04402801700012}, on peut traduire \"il convoqua les chefs juifs locaux à l'endroit où il se trouvait\".",
+              "LastEdited": "2022-01-25 12:49:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "convoquer des gens. Ayant celui qui rassemble comme point de référence "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγένετο δὲ μετὰ ἡμέρας τρεῖς συγκαλέσασθαι αὐτὸν τοὺς ὄντας τῶν Ἰουδαίων πρώτους",
+              "ILLLemma": "συγκαλέω",
+              "ILLEntryCode": "33.309",
+              "ILLReferences": [
+                "04402801700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after three days, he called the local Jewish leaders together’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004683001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.309",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004683001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συγκαλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

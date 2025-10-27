@@ -1,0 +1,141 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4430"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004332000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "πτῶμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008001",
+              "Domain": "Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001401200016",
+            "04002402800010",
+            "04100602900020",
+            "04101504500016",
+            "06601100800006",
+            "06601100900026",
+            "06601100900042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "corps sans vie",
+                "cadavre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le parallèle avec {S:04002402800010} ({S:04201703700026}), le terme {L:σῶμα<SDBG:σῶμα:000000>} ({D:8.1}) apparaît. Étant donné que dans certaines langues, on doit distinguer différents degrés de décomposition d'un cadavre, il peut être important, dans certains contextes, d'indiquer s'il s'agit du corps d'une personne ou d'un animal récemment décédé ou d'un corps ayant subi une décomposition très avancée.",
+              "LastEdited": "2022-01-17 11:22:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "un corps mort, aussi bien d'un animal que d'un être humain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπου ἐὰν ᾖ τὸ πτῶμα, ἐκεῖ συναχθήσονται οἱ ἀετοί",
+              "ILLLemma": "πτῶμα",
+              "ILLEntryCode": "8.7",
+              "ILLReferences": [
+                "04002402800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘wherever there is a corpse, the vultures will gather’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἦραν τὸ πτῶμα αὐτοῦ καὶ ἔθηκαν αὐτὸ ἐν μνημείῳ",
+              "ILLLemma": "πτῶμα",
+              "ILLEntryCode": "8.7",
+              "ILLReferences": [
+                "04100602900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they took his dead body and buried it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004332001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004332001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πτῶμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

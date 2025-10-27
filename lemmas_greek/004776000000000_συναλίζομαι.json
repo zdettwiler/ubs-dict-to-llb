@@ -1,0 +1,177 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4871"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004776000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400100400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "συναλίζομαι dans {S:04400100400004} est interprété par certains comme étant {L:συναλίζομαι<SDBG:συναλίζομαι:000000>}[b] pour rester avec ({D:41.37}) en supposant que l'occurrence dans {S:04400100400004} est simplement une orthographe alternative pour συναυλίζομαι rester avec. Cette dernière lecture est soutenue par certains manuscrits.",
+              "LastEdited": "2022-01-26 16:23:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "manger ensemble, en mettant l'accent sur les rapports amicaux pendant le déroulement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ συναλιζόμενος παρήγγειλεν αὐτοῖς",
+              "ILLLemma": "συναλίζομαι",
+              "ILLEntryCode": "23.13",
+              "ILLReferences": [
+                "04400100400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and while he was at table with them, he commanded them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004776001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041003",
+              "Domain": "Particular Patterns of Behavior",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400100400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vivre avec",
+                "être en lien avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "συναλίζομαι dans le sens de \" être ensemble dans la fraternité \" s'adapte bien au contexte de {S:04400100400004}, mais ce sens semble quelque peu étranger à l'usage grec général, et donc συναλίζομαι est plus fréquemment compris dans le contexte de {S:04400100400004} comme signifiant 'manger avec' (voir {D:23.13}).",
+              "LastEdited": "2022-01-26 16:29:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre en bonne compagnie avec les autres (un sens de συναλίζομαι compte tenu qu'il est vu comme une variante de συναυλίζομαι 'être avec, rester avec', qui ne figure pas dans le NT)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συναλιζόμενος παρήγγειλεν αὐτοῖς",
+              "ILLLemma": "συναλίζομαι",
+              "ILLEntryCode": "41.37",
+              "ILLReferences": [
+                "04400100400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘while they were still together in fellowship, he commanded them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004776001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004776001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁλίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συναλίζομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

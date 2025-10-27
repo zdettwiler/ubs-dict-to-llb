@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0614"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000610000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀπόκρυφος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028005",
+              "Domain": "Not Able To Be Known, Secret",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100402200022",
+            "04200801700020",
+            "05100200300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "secret",
+                "qui ne peut être connu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La triple négation dans {S:04200801700020} peut entraîner un décalage dans un certain nombre de langues, par exemple, \"tout ce qui est secret maintenant sera connu\".",
+              "LastEdited": "2021-03-12 09:09:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui ne peut pas être connu et donc secret, compte tenu probablement de la mise à part d'une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδὲ ἀπόκρυφον ὃ οὐ μὴ γνωσθῇ",
+              "ILLLemma": "ἀπόκρυφος",
+              "ILLEntryCode": "28.70",
+              "ILLReferences": [
+                "04200801700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there is nothing secret which shall not be known’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν ᾧ εἰσιν πάντες οἱ θησαυροὶ τῆς σοφίας καὶ γνώσεως ἀπόκρυφοι",
+              "ILLLemma": "ἀπόκρυφος",
+              "ILLEntryCode": "28.70",
+              "ILLReferences": [
+                "05100200300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in whom are all the secret treasures of wisdom and knowledge’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000610001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000610001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρύπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπόκρυφος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

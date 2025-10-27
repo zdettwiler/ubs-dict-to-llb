@@ -1,0 +1,156 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0355"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000356000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναλώσει"
+          ],
+          "Form": "fut.3sg.",
+          "Lemma": "ἀναλίσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνήλωσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναλίσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναλοῖ"
+          ],
+          "Form": "opt.3sg.",
+          "Lemma": "ἀναλίσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνηλώθην"
+          ],
+          "Form": "pass.",
+          "Lemma": "ἀναλίσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200905400036",
+            "04800501500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "détruire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans des contextes tels que {S:04200905400036}, il est toujours possible de traduire un terme tel que ἀναλίσκω par \" faire mourir \".",
+              "LastEdited": "2021-06-17 14:38:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "détruire, avec la possible implication qu'une chose a été complètement consommée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Κύριε, θέλεις εἴπωμεν πῦρ καταβῆναι ἀπὸ τοῦ οὐρανοῦ καὶ ἀναλῶσαι αὐτούς;",
+              "ILLLemma": "ἀναλίσκω",
+              "ILLEntryCode": "20.47",
+              "ILLReferences": [
+                "04200905400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Lord, do you want us to call fire down from heaven and destroy them?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000356001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000356001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "be caught, captured"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "被抓住，被俘虜"
+            }
+          ],
+          "Word": "ἁλίσκομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναλίσκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

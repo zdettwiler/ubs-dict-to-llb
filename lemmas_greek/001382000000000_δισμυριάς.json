@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1364a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001382000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-άδος"
+          ],
+          "Form": "",
+          "Lemma": "δισμυριάς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060001",
+              "Domain": "Number, Countless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600901600016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inombrable",
+                "incalculable",
+                "un grand nombre de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien qu'il soit possible de comprendre δισμυριάδες μυριάδων dans {S:06600901600016} comme signifiant \"deux cents millions\" (littéralement \"vingt mille fois dix mille\"), l'intention évidente du texte est de souligner le nombre extrême plutôt que de spécifier une grande quantité.",
+              "LastEdited": "2021-04-23 15:06:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "nombre considérable indéterminé (encore plus grand que {L:μυριάς<SDBG:μυριάς:000001>}[b], {D:60.8})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δισμυριάδες μυριάδων",
+              "ILLLemma": "δισμυριάς",
+              "ILLEntryCode": "60.9",
+              "ILLReferences": [
+                "06600901600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘countless’ or ‘an enormous number’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001382001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δύο"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μυρίος"
+            }
+          ],
+          "Lemma": "δισμυριάς"
+        }
+      ],
+      "BaseFormID": "001382001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δισμυριάς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0419"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000422000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀνεξεραύνητος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032003",
+              "Domain": "Ease or Difficulty in Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501103300020{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "impossible à saisir",
+                "insondable",
+                "impossible à comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-11 14:25:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être incompréhensible sur la base d'un examen ou d'une enquête minutieuse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς ἀνεξεραύνητα τὰ κρίματα αὐτοῦ καὶ ἀνεξιχνίαστοι αἱ ὁδοὶ αὐτοῦ",
+              "ILLLemma": "ἀνεξεραύνητος",
+              "ILLEntryCode": "32.23",
+              "ILLReferences": [
+                "04501103300020{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how impossible it is to understand his decisions and to comprehend his ways’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000422001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000422001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐραυνάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνεξεραύνητος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04501103300020"
+      ],
+      "Content": "Il est possible que ἀνεξεραύνητος et ἀνεξιχνίαστος aient un sens différent, mais ils semblent être utilisés dans {S:04501103300020} comme des synonymes très proches. D'un point de vue sémantique, cependant, il est facile de comprendre pourquoi ἀνεξεραύνητα serait combiné avec κρίματα et ἀνεξιχνίαστοι serait combiné avec ὁδοί."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

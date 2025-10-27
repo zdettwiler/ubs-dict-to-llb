@@ -1,0 +1,220 @@
+{
+  "AlphaPos": "מ",
+  "StrongCodes": [
+    "H4102"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003747000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00101901600004",
+            "00104301000006",
+            "00201203900046",
+            "00700302600010",
+            "00701900800044",
+            "01001502800006",
+            "01911906000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "attendre",
+                "s'attarder",
+                "traîner",
+                "traînasser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-08-18 16:10:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action par laquelle les humains reportent une action, soit par indécision, soit parce que quelque chose d'autre doit se produire avant."
+            }
+          ],
+          "LEXForms": [
+            "verb hit"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "003747001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003003011",
+              "Domain": "Non-Engagement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "03500200300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "168",
+              "Domain": "Stage",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prendre le temps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-08-18 16:13:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "= processus par lequel un événement ne se produit pas aussi rapidement que prévu ou souhaité."
+            }
+          ],
+          "LEXForms": [
+            "verb hit"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "003747001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003003007",
+              "Domain": "Delay",
+              "DomainSource": "Non-Engagement",
+              "DomainSourceCode": "002003003011"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003747001000000",
+      "RelatedLemmas": null
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02302900900002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être étonné",
+                "être stupéfait",
+                "être confus"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-08-18 16:14:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "= processus par lequel les humains sont profondément affectés émotionnellement par une situation difficile, à tel point qu'ils ne savent pas comment réagir."
+            }
+          ],
+          "LEXForms": [
+            "verb hit"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "003747002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002001",
+              "Domain": "Peur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003747002000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "תמהּ"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "מההּ",
+  "Notes": [],
+  "AlternateLemmas": [
+    "מָהַהּ"
+  ],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "4",
+  "ContributorNote": ""
+}

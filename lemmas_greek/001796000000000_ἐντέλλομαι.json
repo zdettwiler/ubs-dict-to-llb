@@ -1,0 +1,177 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1781"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001796000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐντελοῦμαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐντέλλομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνετειλάμην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐντέλλομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐντειλάμενος"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἐντέλλομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐντέταλμαι"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἐντέλλομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400600036",
+            "04001700900014",
+            "04001900700012",
+            "04002802000012",
+            "04101000300016",
+            "04101303400044",
+            "04200401000014",
+            "04300800500014",
+            "04301403100024",
+            "04301501400018",
+            "04301501700004",
+            "04400100200008",
+            "04401304700006",
+            "05800902000016",
+            "05801102200032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commander"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-02 14:35:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner des ordres exprès, impliquant autorité ou sanction officielle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ταῦτα ἐντέλλομαι ὑμῖν, ἵνα ἀγαπᾶτε ἀλλήλους",
+              "ILLLemma": "ἐντέλλομαι",
+              "ILLEntryCode": "33.329",
+              "ILLReferences": [
+                "04301501700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is what I command you: love one another’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001796001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.329",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001796001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "arise"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "起來"
+            }
+          ],
+          "Word": "τέλλομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔνταλμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐντολή"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐντέλλομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

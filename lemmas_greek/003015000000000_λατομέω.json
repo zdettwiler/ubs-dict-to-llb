@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G2998"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003015000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019002",
+              "Domain": "Pierce, Cut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002706000020",
+            "04101504600032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "couper un rocher, tailler un rocher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, des distinctions importantes sont faites dans les termes utilisés pour la taille de la roche en fonction du type d'activité, par exemple, le façonnage de la roche par taille, l'extraction de la roche d'un affleurement ou le forage d'une zone à l'intérieur d'un affleurement rocheux (une structure en forme de grotte taillée dans la roche).",
+              "LastEdited": "2021-08-23 10:51:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "modeler un rocher en coupant ou en taillant, tantôt à l'intérieur comme à l'extérieur "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔθηκεν αὐτὸ ἐν τῷ καινῷ αὐτοῦ μνημείῳ ὃ ἐλατόμησεν ἐν τῇ πέτρᾳ",
+              "ILLLemma": "λατομέω",
+              "ILLEntryCode": "19.25",
+              "ILLReferences": [
+                "04002706000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he placed it in his own new tomb which he had cut in the rock’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003015001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "a rock"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "岩石"
+                }
+              ],
+              "Word": "λᾶς"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "cut"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "砍"
+                }
+              ],
+              "Word": "τέμνω"
+            }
+          ],
+          "Lemma": "λατομέω"
+        }
+      ],
+      "BaseFormID": "003015001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λατομέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

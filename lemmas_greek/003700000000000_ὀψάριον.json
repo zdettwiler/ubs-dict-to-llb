@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3795"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003700000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὀψάριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300600900022",
+            "04300601100032",
+            "04302100900022",
+            "04302101000016",
+            "04302101300024"
+          ],
+          "LEXLinks": [
+            "fauna:5.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "poisson"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En grec, le sens habituel de ὀψάριον est un morceau de nourriture mangé avec du pain, mais il apparaît dans le grec tardif dans le sens de poisson, et dans le NT ce sens n'apparaît que dans le quatrième évangile (comparer l'usage dans {S:04300600900022} avec {L:ἰχθύς<SDBG:ἰχθύς:000000>} dans des passages parallèles). |De nombreuses langues font une distinction claire entre les termes désignant les poissons qui vivent encore dans l'eau et les poissons qui ont été pêchés et qui sont vraisemblablement destinés à la consommation.",
+              "LastEdited": "2021-11-12 12:19:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "poisson destiné à être mangé ou chair de poisson en tant que nourriture"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔστιν παιδάριον ὧδε ὃς ἔχει πέντε ἄρτους κριθίνους καὶ δύο ὀψάρια",
+              "ILLLemma": "ὀψάριον",
+              "ILLEntryCode": "5.16",
+              "ILLReferences": [
+                "04300600900022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there is a boy here who has five barley loaves and two fish’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003700001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003700001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀψώνιον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παροψίς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀψάριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

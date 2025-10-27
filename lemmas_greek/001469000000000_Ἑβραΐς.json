@@ -1,0 +1,100 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1446"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001469000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ΐδος"
+          ],
+          "Form": "",
+          "Lemma": "Ἑβραΐς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "093001",
+              "Domain": "Personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402104000042",
+            "04402200200010",
+            "04402601400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hébraïque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La adición de γράμμασιν en algunos manuscritos se aplica literalmente a las letras hebreas, aunque la referencia parece ser a el idioma, probablemente arameo. En {S:04402104000042 04402200200010 04402601400028} se produce una forma peculiar de Ἑβραϊκός, es decir, Ἑβραΐδι. Los académicos, sin embargo, lo explican a partir de {L:Ἑβραΐς<SDBG:Ἑβραΐς:000000>}, relacionándolo con Εβραῖος ({D:93.105}).",
+              "LastEdited": "2021-04-23 16:01:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de Εβραῖος Hébreu, {D:93.105}) relatif aux Hébreux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "001469001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "093",
+              "Domain": "Noms des personnes et des lieux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "93.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001469001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "Ἑβραΐς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

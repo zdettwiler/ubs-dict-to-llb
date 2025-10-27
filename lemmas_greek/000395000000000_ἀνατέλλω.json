@@ -1,0 +1,304 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0393"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000395000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέτειλα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀνατέλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνατέταλκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἀνατέλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015010",
+              "Domain": "Come/Go Up, Ascend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504500028",
+            "04001300600006",
+            "04100400600006",
+            "04101600200024",
+            "04201205400020",
+            "05900101100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se lever",
+                "monter",
+                "s'élever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 13:20:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "monter, particulièrement à propos du mouvement ascendant du soleil, des étoiles ou des nuages"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὅταν ἴδητε [τὴν] νεφέλην ἀνατέλλουσαν ἐπὶ δυσμῶν",
+              "ILLLemma": "ἀνατέλλω",
+              "ILLEntryCode": "15.104",
+              "ILLReferences": [
+                "04201205400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when you see a cloud coming up in the west’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀνέτειλεν γὰρ ὁ ἥλιος σὺν τῷ καύσωνι καὶ ἐξήρανεν τὸν χόρτον",
+              "ILLLemma": "ἀνατέλλω",
+              "ILLEntryCode": "15.104",
+              "ILLReferences": [
+                "05900101100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sun rises in its blazing heat and burns the plant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000395001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014006",
+              "Domain": "Lumière",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000401600038",
+            "06100101900046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se lever",
+                "se mettre à briller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, le lever du jour est divisé en plusieurs aspects ou périodes de temps. La première peut n'être qu'une lueur de lumière à l'est ; la deuxième période rend la visibilité assez facile ; et la troisième période implique des rayons de lumière ou des nuages colorés visibles dans le ciel immédiatement avant le lever du soleil. Habituellement, l'expression désignant l'une de ces périodes de temps est d'un usage plus général, et il est donc probablement satisfaisant d'adopter une telle expression pour toute transition de l'obscurité à la lumière.",
+              "LastEdited": "2021-06-18 07:21:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "passer de l'obscurité à la lumière aux premières heures du matin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φῶς ἀνέτειλεν αὐτοῖς",
+              "ILLLemma": "ἀνατέλλω",
+              "ILLEntryCode": "14.41",
+              "ILLReferences": [
+                "04000401600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the light dawned upon them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000395001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800701400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être la descendance de",
+                "postérité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-07 09:01:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀνατέλλω<SDBG:ἀνατέλλω:000000>}[a] \"se lever\", à partir du soleil, {D:15.104}) être un descendant majeur, vraisemblablement d'un prestigieux ancêtre, avec normalement un certain nombre de générations intermédiaires"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρόδηλον γὰρ ὅτι ἐξ Ἰούδα ἀνατέταλκεν ὁ κύριος ἡμῶν",
+              "ILLLemma": "ἀνατέλλω",
+              "ILLEntryCode": "10.35",
+              "ILLReferences": [
+                "05800701400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘now it is clear that our Lord is a descendant of Judah’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000395001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000395001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "cause to rise"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "使……起來"
+            }
+          ],
+          "Word": "τέλλω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνατολή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξανατέλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνατέλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

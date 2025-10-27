@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0224"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000219000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄλευρον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001303300034",
+            "04201302100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "farine de blé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, la farine de blé est décrite comme \"blé moulu\" ou \"blé en poudre\".",
+              "LastEdited": "2021-03-05 08:09:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "une poudre obtenue en moulant le grain de blé ; utilisé dans la boulangerie, surtout pour le pain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἣν ... γυνὴ ἐνέκρυψεν εἰς ἀλεύρου σάτα τρία",
+              "ILLLemma": "ἄλευρον",
+              "ILLEntryCode": "5.9",
+              "ILLReferences": [
+                "04001303300034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which ... a woman hid in three measures of wheat flour’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000219001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000219001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "grind [of grain]"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "磨［穀物］"
+            }
+          ],
+          "Word": "ἀλέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀλήθω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄλευρον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

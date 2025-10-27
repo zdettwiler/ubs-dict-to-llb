@@ -1,0 +1,157 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0878"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000876000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον",
+            "-ονος"
+          ],
+          "Form": "",
+          "Lemma": "ἄφρων",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201104000002",
+            "04201202000012",
+            "04500202000004",
+            "04601503600002",
+            "04701101600014",
+            "04701101600030",
+            "04701101900010",
+            "04701200600014",
+            "04701201100004",
+            "04900501700010",
+            "06000201500024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "folie",
+                "insensé",
+                "imprudent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que l'ἄφρων de {S:04500202000004} (παιδευτὴν ἀφρόνων 'instructeur des insensés') désigne des personnes simplement non instruites ou ignorantes, car ἀφρόνων pourrait être parallèle à νηπίων, apparaissant dans le même verset. D'autre part, il semble y avoir un contraste dans les significations de ἀφρόνων et νηπίων en raison de la distinctivité des significations de παιδευτήν et διδάσκαλον. Par conséquent, ἄφρων dans {S:04500202000004} est mieux interprété comme faisant référence à ceux qui agissent de manière insensée parce qu'ils n'utilisent pas leur potentiel de compréhension.",
+              "LastEdited": "2021-03-29 14:54:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas utiliser sa compréhension, en particulier pour les questions pratiques"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ γίνεσθε ἄφρονες, ἀλλὰ συνίετε τί τὸ θέλημα τοῦ κυρίου",
+              "ILLLemma": "ἄφρων",
+              "ILLEntryCode": "32.52",
+              "ILLReferences": [
+                "04900501700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not be foolish, but understand what the Lord's will is’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀγαθοποιοῦντας φιμοῦν τὴν τῶν ἀφρόνων ἀνθρώπων ἀγνωσίαν",
+              "ILLLemma": "ἄφρων",
+              "ILLEntryCode": "32.52",
+              "ILLReferences": [
+                "06000201500024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by the good things you do, silence the ignorant talk of foolish men’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000876001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φρονέω"
+            }
+          ],
+          "Lemma": "ἄφρων"
+        }
+      ],
+      "BaseFormID": "000876001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄφρων",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

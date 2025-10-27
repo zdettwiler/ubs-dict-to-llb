@@ -1,0 +1,382 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5562"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005446000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015001",
+              "Domain": "Move, Come/Go",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001501700026",
+            "04300803700032",
+            "06100300900044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se déplacer, avancer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant {S:04001501700026}, il peut être nécessaire d'ajouter un élément qui suggère la déglutition, puisque quelque chose qui entre dans la bouche d'une personne ne va pas automatiquement dans l'estomac. Par conséquent, il peut être nécessaire de traduire \"tout ce qui entre dans la bouche d'une personne et est avalé va ensuite dans son estomac\". Il serait également possible de dire \"tout ce qui entre dans la gorge passe ensuite dans l'estomac d'une personne\".|Dans {S:04300803700032} χωρέω[a] semble être utilisé au sens figuré dans l'énoncé ὁ λόγος ὁ ἐμὸς οὐ χωρεῖ ἐν ὑμῖν 'ma parole ne fait aucun progrès en vous', mais il est également possible d'interpréter χωρέω dans ce contexte comme faisant référence à un lieu adéquat, et dire par exemple : 'ma parole ne trouve pas de place en toi' (voir {D:80.4}).",
+              "LastEdited": "2022-02-14 15:28:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer d'un lieu à un autre "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν τὸ εἰσπορευόμενον εἰς τὸ στόμα εἰς τὴν κοιλίαν χωρεῖ",
+              "ILLLemma": "χωρέω",
+              "ILLEntryCode": "15.13",
+              "ILLReferences": [
+                "04001501700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘anything that goes into a person's mouth moves on into his stomach’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005446001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "080001",
+              "Domain": "Space, Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100200200012",
+            "04300200600026",
+            "04302102500040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir de la place pour, contenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-25 15:23:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui est une quantité d'espace "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥστε μηκέτι χωρεῖν μηδὲ τὰ πρὸς τὴν θύραν",
+              "ILLLemma": "χωρέω",
+              "ILLEntryCode": "80.4",
+              "ILLReferences": [
+                "04100200200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that there was no longer any room, even around the door’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "χωροῦσαι ἀνὰ μετρητὰς δύο ἢ τρεῖς",
+              "ILLLemma": "χωρέω",
+              "ILLEntryCode": "80.4",
+              "ILLReferences": [
+                "04300200600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘holding between twenty and thirty gallons’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐδ᾽ αὐτὸν οἶμαι τὸν κόσμον χωρῆσαι τὰ γραφόμενα βιβλία",
+              "ILLLemma": "χωρέω",
+              "ILLEntryCode": "80.4",
+              "ILLReferences": [
+                "04302102500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I suppose the whole world (literally ‘the world itself’) would not be large enough to contain the books that would be written’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005446001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "080",
+              "Domain": "Space",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "80.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031007",
+              "Domain": "Accepter comme vrai",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001901100014",
+            "04001901200062",
+            "04001901200064"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être capable d'accepter, recevoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre χωρέω dans {S:04001901100014} comme signifiant \" être capable de comprendre \".",
+              "LastEdited": "2022-02-14 15:28:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "être capable d'accepter un message et répondre en conséquence "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐ πάντες χωροῦσιν τὸν λόγον [τοῦτον] ἀλλ᾽ οἷς δέδοται",
+              "ILLLemma": "χωρέω",
+              "ILLEntryCode": "31.57",
+              "ILLReferences": [
+                "04001901100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not everyone is able to accept this teaching, but only those to whom he has given it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005446001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034001",
+              "Domain": "Associé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700700200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ouvrir son coeur à, être amiable envers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-25 15:21:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:χωρέω<SDBG:χωρέω:000001>}[b] \"avoir de la place pour\", {D:80.4}) être amicalement disposé envers quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Χωρήσατε ἡμᾶς",
+              "ILLLemma": "χωρέω",
+              "ILLEntryCode": "34.13",
+              "ILLReferences": [
+                "04700700200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘be friendly toward us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005446001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005446001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀναχωρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀποχωρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκχωρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐρύχωρος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περίχωρος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στενοχωρέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στενοχωρία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑποχωρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χώρα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χωρίον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χωρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0333"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000335000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "observer",
+                "remarquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401702300008}, ἀναθεωρέω implique une activité mentale considérable, car Paul ne se contentait pas de regarder les objets du culte, mais réfléchissait sans aucun doute aux implications de ceux-ci. En fait, dans certaines langues, il peut être nécessaire de préciser les éléments de la vision et de la pensée en traduisant \"car, lorsque je me promenais, je voyais vos objets de culte et je pensais à eux\". ",
+              "LastEdited": "2021-03-05 16:56:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "examiner attentivement et prendre sérieusement en considération, suggérant la possibilité de quelque chose d'inhabituel"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διερχόμενος γὰρ καὶ ἀναθεωρῶν τὰ σεβάσματα ὑμῶν",
+              "ILLLemma": "ἀναθεωρέω",
+              "ILLEntryCode": "24.47",
+              "ILLReferences": [
+                "04401702300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for as I walked around and observed your objects of worship’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000335001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801300700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réfléchir à",
+                "repenser à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de cas, l'équivalent de \"repenser\" est \"penser à ce qui s'est passé\" ou \"réfléchir à ce qui s'est passé il y a quelque temps\". ",
+              "LastEdited": "2021-03-05 16:56:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer à repenser à"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναθεωροῦντες τὴν ἔκβασιν τῆς ἀναστροφῆς",
+              "ILLLemma": "ἀναθεωρέω",
+              "ILLEntryCode": "30.28",
+              "ILLReferences": [
+                "05801300700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘keep thinking back on the results of their lives’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000335001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000335001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θεωρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναθεωρέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

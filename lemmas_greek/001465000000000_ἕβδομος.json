@@ -1,0 +1,153 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1442"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001465000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-η, -ον"
+          ],
+          "Form": "",
+          "Lemma": "ἕβδομος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060003",
+              "Domain": "Premier, Deuxième, Troisième, Etc. [Ordinaux]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300405200034",
+            "05800400400012",
+            "05800400400032",
+            "06500101400010{N:001}",
+            "06600800100014",
+            "06601000700016",
+            "06601101500006",
+            "06601601700006",
+            "06602102000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "septième"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 12:04:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "septième dans une suite qui concerne soit le temps, soit l'espace, soit une ensemble"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥραν ἑβδόμην",
+              "ILLLemma": "ἕβδομος",
+              "ILLEntryCode": "60.54",
+              "ILLReferences": [
+                "04300405200034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the seventh hour’ or ‘one o'clock in the afternoon’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἕβδομος ἀπὸ Ἀδὰμ Ἑνὼχ",
+              "ILLLemma": "ἕβδομος",
+              "ILLEntryCode": "60.54",
+              "ILLReferences": [
+                "06500101400010{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Enoch, the seventh from Adam’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001465001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.54",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001465001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἑπτά"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἕβδομος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "06500101400010"
+      ],
+      "Content": "Dans la manière plus générale de compter une série ordinale, ἕβδομος dans {S:06500101400010} désignerait en réalité le sixième descendant d'Adam. Dans le système de comptage hébreu, Adam lui-même serait compté comme faisant partie de la série, d'où l'utilisation dans {S:06500101400010} de ἕβδομος plutôt que de ἕκτος."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

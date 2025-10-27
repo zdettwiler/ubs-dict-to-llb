@@ -1,0 +1,342 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4638"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004542000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "σκήνωμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007002",
+              "Domain": "Bâtiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400704600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "demeure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04400704600020} il y a un problème textuel complexe dans lequel le texte critique comporte τῷ οἴκῳ Ἰακώβ 'la maison de Jacob' (mais au sens figuré de 'peuple'), mais le texte byzantin indique τῷ θεῷ Ἰακώβ 'le Dieu de Jacob'. C'est seulement avec cette dernière forme du texte que {L:σκήνωμα<SDBG:σκήνωμα:000000>} signifierait une construction ou une habitation réelle. Si l'on adopte la forme du texte critique, alors {L:σκήνωμα<SDBG:σκήνωμα:000000>} désignerait \" un lieu pour habiter \", autrement dit, une zone ou une région (voir {D:85.77}).",
+              "LastEdited": "2022-01-20 11:40:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "une demeure, impliquant une durée provisoire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὑρεῖν σκήνωμα τῷ θεῷ Ἰακώβ (θεῷ from apparatus)",
+              "ILLLemma": "σκήνωμα",
+              "ILLEntryCode": "7.8",
+              "ILLReferences": [
+                "04400704600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to provide a dwelling for the God of Jacob’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004542001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085005",
+              "Domain": "Habiter, résider",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400704600020",
+            "06100101400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lieu de séjour",
+                "domicile temporaire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une lecture alternative de l'expression σκήνωμα τῷ οἴκῳ Ἰακώβ 'habitation pour le peuple de Jacob' dans {S:04400704600020} comprend θεῷ pour οἴκῳ (voir {D:7.8}) et la traduction qui en résulte 'une maison pour le Dieu de Jacob'.'|Pour une autre interprétation de σκήνωμα dans {S:06100101400016}, voir {D:8.5}.",
+              "LastEdited": "2022-01-20 11:42:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:σκηνόω<SDBG:σκηνόω:000000>} \"prendre résidence\", {D:85.75}) endroit où on peut résider, impliquant éventuellement dans certains cas que c'est pour une durée provisoire "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὑρεῖν σκήνωμα τῷ οἴκῳ Ἰακώβ",
+              "ILLLemma": "σκήνωμα",
+              "ILLEntryCode": "85.77",
+              "ILLReferences": [
+                "04400704600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to provide a dwelling place for the people of Jacob’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ταχινή ἐστιν ἡ ἀπόθεσις τοῦ σκηνώματός μου",
+              "ILLLemma": "σκήνωμα",
+              "ILLEntryCode": "85.77",
+              "ILLReferences": [
+                "06100101400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I shall soon put off this temporary dwelling place’ or ‘I shall soon no longer live in my body’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004542001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.77",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008001",
+              "Domain": "Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100101300020",
+            "06100101400016"
+          ],
+          "LEXLinks": [
+            "realia:3.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "corps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est rare que l'on puisse préserver dans la traduction les sens figurés suggérés par les termes {L:σκῆνος<SDBG:σκῆνος:000000>} et σκήνωμα. Ce qui est significatif dans ces contextes, c'est la nature temporaire de l'habitation, et donc le temps relativement bref pendant lequel le corps doit servir à la personne qui l'habite. Dans certains cas, il peut donc être pertinent d'avoir une note de bas de page pour signaler les aspects temporels de cet usage figuratif de {L:σκῆνος<SDBG:σκῆνος:000000>} et de σκήνωμα[c] . |Il est également possible d'interpréter σκήνωμα dans {S:06100101400016} comme signifiant une habitation temporaire, tout en faisant référence, bien sûr, au corps humain (voir {D:85.77}).",
+              "LastEdited": "2022-01-20 11:43:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:σκήνωμα<SDBG:σκήνωμα:000000>}[a] \"demeure provisoire\", {D:7.8}) habitation provisoire dans le corps humain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αχινή ἐστιν ἡ ἀπόθεσις τοῦ σκηνώματός μου",
+              "ILLLemma": "σκήνωμα",
+              "ILLEntryCode": "8.5",
+              "ILLReferences": [
+                "06100101400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I shall soon put off this body of mine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004542001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἶναι ἐν σκηνώματι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100101300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être en vie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La plupart des langues ont des expressions plutôt génériques pour \"vie\" ou \"vivre\", mais il existe parfois des expressions imagées qui peuvent facilement s'adapter aux types de contextes illustrés par {S:04700500600014} et {S:06100101300020}, comme par exemple \"avoir de la force\", \"avoir ses yeux\" et \"se promener sur la terre\".",
+              "LastEdited": "2022-01-20 11:44:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : être dans une demeure, voir {D:7.8}) être en vie, en insistant particulièrement sur l'existence physique sur cette terre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐφ᾽ ὅσον εἰμὶ ἐν τούτῳ τῷ σκηνώματι",
+              "ILLLemma": "σκήνωμα",
+              "ILLEntryCode": "23.91",
+              "ILLReferences": [
+                "06100101300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as long as I am alive’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004542001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004542001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκηνόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σκήνωμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

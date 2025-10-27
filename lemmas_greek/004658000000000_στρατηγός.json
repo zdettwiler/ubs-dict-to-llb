@@ -1,0 +1,207 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4755"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004658000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "στρατηγός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400502600008",
+            "04401602000010",
+            "04401602200018",
+            "04401603500012",
+            "04401603600028",
+            "04401603800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "magistrat",
+                "dirigeant d'un ville"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de cas, στρατηγός peut être rendu simplement par \" le chef de la ville \" ou \" le dirigeant de la ville \".",
+              "LastEdited": "2022-01-25 12:22:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "responsable en chef juridique d'une ville"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσαγαγόντες αὐτοὺς τοῖς στρατηγοῖς εἶπαν, Οὗτοι οἱ ἄνθρωποι ἐκταράσσουσιν ἡμῶν τὴν πόλιν",
+              "ILLLemma": "στρατηγός",
+              "ILLEntryCode": "37.90",
+              "ILLReferences": [
+                "04401602000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they brought them before the magistrates and said, These men are causing trouble in our city’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004658001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "στρατηγὸς τοῦ ἱεροῦ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202200400014",
+            "04202205200022",
+            "04400400100026",
+            "04400502400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commandant de la garde du temple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 07:24:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "(titre, littéralement : commandant du temple) commandant des soldats juifs en charge de la garde et du maintien de l'ordre dans le temple juif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ ἱερεῖς καὶ ὁ στρατηγὸς τοῦ ἱεροῦ καὶ οἱ Σαδδουκαῖοι",
+              "ILLLemma": "στρατηγός",
+              "ILLEntryCode": "37.91",
+              "ILLReferences": [
+                "04400400100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the priests and the captain of the Temple guard and the Sadducees’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004658001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "στρατεύομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἄγω"
+            }
+          ],
+          "Lemma": "στρατηγός"
+        }
+      ],
+      "BaseFormID": "004658001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στρατηγός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,118 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3084"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003102000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037010",
+              "Domain": "Release, Set Free",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202402100018",
+            "05600201400014",
+            "06000101800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "relâcher",
+                "libérer",
+                "délivrer",
+                "libération, délivrance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on ne peut pas parler de \"libération\" sans préciser la manière ou les circonstances dans lesquelles cela se produit. Dans le cas de {S:04202402100018}, par exemple, il peut être nécessaire de traduire \"libérer Israël\" par \"faire en sorte qu'Israël soit libéré d'un contrôle étranger\" ou \"... du pouvoir de Rome\". Un type de traduction similaire peut être requis dans {S:04200203800032}, mais dans le cas de {S:04900100700010}, il peut être nécessaire de préciser \"nous sommes libérés du péché\" ou \"nous sommes libérés de nos mauvais désirs\".",
+              "LastEdited": "2021-08-27 06:52:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "relâcher ou libérer, avec l'analogie implicite de l'affranchissement d'un esclave{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "λυτρόομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμεῖς δὲ ἠλπίζομεν ὅτι αὐτός ἐστιν ὁ μέλλων λυτροῦσθαι τὸν Ἰσραήλ",
+              "ILLLemma": "λυτρόω",
+              "ILLEntryCode": "37.128",
+              "ILLReferences": [
+                "04202402100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and we had hoped that he would be the one who was going to liberate Israel’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003102001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.128",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003102001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λυτρόω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "λυτρόομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

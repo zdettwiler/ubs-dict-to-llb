@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5336"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005227000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "φάτνη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006016",
+              "Domain": "Containers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200200700030",
+            "04200201200024",
+            "04200201600036"
+          ],
+          "LEXLinks": [
+            "realia:1.2.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une cage pour alimentation, mangeoire, étable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:φάτνη<SDBG:φάτνη:000000>}[a] n'apparaît que dans {S:04200200700030}, et il peut être important dans certaines langues de distinguer clairement les différentes alternatives. Le terme \" crèche \" désigne normalement l'endroit où se tient un animal lorsqu'il se nourrit. La \"mangeoire\" est une boîte ou un râtelier relativement grand contenant du foin, et une \"boîte à nourriture\" est un récipient beaucoup plus petit, généralement pour les céréales. Il n'y a bien sûr aucun moyen de savoir précisément où l'enfant Jésus a été placé, mais il serait fort approprié que le bébé ait été placé dans la mangeoire ou dans la crèche. Voir également {D:7.64}.",
+              "LastEdited": "2022-02-08 13:30:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "une cage ou mangeaoire où des animaux se nourrisent (ou possiblement même un lieu ouvert pour se nourrir sous le ciel) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέκλινεν αὐτὸν ἐν φάτνῃ",
+              "ILLLemma": "φάτνη",
+              "ILLEntryCode": "6.137",
+              "ILLReferences": [
+                "04200200700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she placed him in a manger’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005227001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.137",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007007",
+              "Domain": "Miscellaneous Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201301500046"
+          ],
+          "LEXLinks": [
+            "realia:1.2.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "stalle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:φάτνη<SDBG:φάτνη:000001>}[b] peut désigner une partie d'une étable, ou simplement un lieu d'usage où un animal est nourri à l'extérieur, souvent dans un semi-enclos (voir {D:6.137}).",
+              "LastEdited": "2022-02-08 13:31:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "Une stalle où les animaux se nourrissent "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἕκαστος ὑμῶν ... οὐ λύει τὸν βοῦν αὐτοῦ ἢ τὸν ὄνον ἀπὸ τῆς φάτνης",
+              "ILLLemma": "φάτνη",
+              "ILLEntryCode": "7.64",
+              "ILLReferences": [
+                "04201301500046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘would any one of you ... not untie his ox or his donkey from the stall?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005227001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005227001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φάτνη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

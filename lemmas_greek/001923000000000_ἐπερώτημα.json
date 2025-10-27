@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1906"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001923000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "ἐπερώτημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033012",
+              "Domain": "Ask For, Request",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06000302100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "demande",
+                "recours"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:ἐπερώτημα<SDBG:ἐπερώτημα:000000>} dans {S:06000302100030} comme signifiant \"gage\" ou \"promesse\", auquel cas il peut être classé sous {D:33.288}. Par conséquent, la phrase συνειδήσεως ἀγαθῆς ἐπερώτημα εἰς θεόν peut être rendu par \"une promesse faite à Dieu à partir d'une bonne conscience\".",
+              "LastEdited": "2021-05-28 06:51:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἐπερωτάω<SDBG:ἐπερωτάω:000000>}\n[b] 'demander,' {D:33.161}) ce qui est demandé."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βάπτισμα ... ἀλλὰ συνειδήσεως ἀγαθῆς ἐπερώτημα εἰς θεόν",
+              "ILLLemma": "ἐπερώτημα",
+              "ILLEntryCode": "33.162",
+              "ILLReferences": [
+                "06000302100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but baptism ... is a request to God for a good conscience’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001923001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.162",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001923001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐρωτάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπερώτημα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,905 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1097"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001110000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γνώσομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔγνων"
+          ],
+          "Form": "aor.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γνῶθι",
+            "γνώτω"
+          ],
+          "Form": "impv.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γνῷ",
+            "γνοῖ"
+          ],
+          "Form": "subj.3sg.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γνῶναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γνούς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔγνωκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐγνώκειν"
+          ],
+          "Form": "plpf.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐγνώσθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γνωσθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "γινώσκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002600032",
+            "04001201500008",
+            "04001203300054",
+            "04001600300030",
+            "04002201800002",
+            "04002403300016",
+            "04002404300006",
+            "04002405000034",
+            "04002502400022",
+            "04100502900020",
+            "04100504300014",
+            "04101302800038",
+            "04101302900016",
+            "04101501000002",
+            "04200101800018",
+            "04200204300034",
+            "04200604400016",
+            "04200703900032",
+            "04200801000012",
+            "04200804600020",
+            "04201001100036",
+            "04201002200020",
+            "04201203900006",
+            "04201204600034",
+            "04201204700012",
+            "04201204800008",
+            "04201600400002",
+            "04201601500030",
+            "04300104800012",
+            "04300500600014",
+            "04300504200004",
+            "04300601500006",
+            "04300606900010",
+            "04300701700016",
+            "04300702600022",
+            "04300702700024",
+            "04300705100030",
+            "04300803200004{N:001}",
+            "04300805200014",
+            "04301003800024",
+            "04301003800028",
+            "04301105700024",
+            "04301303500006",
+            "04301402000010",
+            "04301403100006",
+            "04301501800012",
+            "04301600300012",
+            "04301601900002",
+            "04301700700004",
+            "04301700800026",
+            "04301900400032",
+            "04302101700054",
+            "04400100700016",
+            "04401901500024",
+            "04401903500032",
+            "04402003400004",
+            "04402300600002",
+            "04500102100004",
+            "04500201800004",
+            "04500301700010",
+            "04500600600004",
+            "04501001900012",
+            "04501103400006",
+            "04600102100018",
+            "04600200800016",
+            "04600200800022",
+            "04600201100046",
+            "04600201600006",
+            "04600302000008",
+            "04600800200008",
+            "04600800200014",
+            "04600800300016",
+            "04601300900008",
+            "04601301200028",
+            "04700200400040",
+            "04700200900014",
+            "04700300200022",
+            "04700501600024",
+            "04700501600038",
+            "04700800900002",
+            "05000101200002",
+            "05000202200010",
+            "05000400500008",
+            "05100400800018",
+            "05200300500018",
+            "05500101800040",
+            "05500201900024",
+            "05800301000034",
+            "05800801100030",
+            "05801302300002",
+            "05900100300002",
+            "05900202000006",
+            "05900502000002",
+            "06200200300008",
+            "06200200500036",
+            "06200201400024",
+            "06200201800034",
+            "06200202900012",
+            "06200301600006",
+            "06200301900008",
+            "06200302000032",
+            "06200302400034",
+            "06200400200006",
+            "06200400600014",
+            "06200400600046",
+            "06200400700040",
+            "06200400800010",
+            "06200401300006",
+            "06200500200006",
+            "06200502000028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connaître",
+                "savoir",
+                "avoir connaissance de",
+                "être familiarisé avec",
+                "connaissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 07:01:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir des renseignements sur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὑμεῖς ἐστε οἱ δικαιοῦντες ἑαυτοὺς ἐνώπιον τῶν ἀνθρώπων, ὁ δὲ θεὸς γινώσκει τὰς καρδίας ὑμῶν",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "28.1",
+              "ILLReferences": [
+                "04201601500030{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you are the ones who make yourselves look right in people's sight, but God knows your hearts’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διότι γνόντες τὸν θεὸν οὐχ ὡς θεὸν ἐδόξασαν",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "28.1",
+              "ILLReferences": [
+                "04500102100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘since, although they knew about God, they did not honor him as God’ or ‘... they did not give him the honor that belongs to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001110001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600300012",
+            "04000903000028",
+            "04001600800002",
+            "04002601000002",
+            "04100603800022",
+            "04100702400030",
+            "04100801700004",
+            "04100903000024",
+            "04101504500004",
+            "04200801700028",
+            "04200901100008",
+            "04201200200024",
+            "04201901500044",
+            "04202401800030",
+            "04300400100006",
+            "04301200900002",
+            "04400902400002",
+            "04401701300006",
+            "04401701900022",
+            "04401702000022",
+            "04402103400026",
+            "04402203000010",
+            "04600401900022",
+            "04700502100006",
+            "04900602200018",
+            "05000201900026",
+            "05200300500018",
+            "05800301000034",
+            "06200401600006",
+            "06600202400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "apprendre",
+                "découvrir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 07:39:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "obtenir des informations par toute sorte de moyens, mais impliquant souvent un engagement ou une expérimentation personnelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ γνόντες λέγουσιν, Πέντε",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "27.2",
+              "ILLReferences": [
+                "04100603800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when they found out, they told him, Five (loaves)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001110001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300805500006",
+            "04301001400016",
+            "04301001400024",
+            "04301001500004",
+            "04301001500014",
+            "04301002700020",
+            "04301400700004",
+            "04301400700016",
+            "04301400700024",
+            "04301400900024",
+            "04301401700032",
+            "04301401700036",
+            "04301700300016",
+            "04301702500016",
+            "04301702500024",
+            "04600102100018",
+            "04600800200020",
+            "04800400900006",
+            "04900301900002",
+            "05000301000004",
+            "06200200300012",
+            "06200200400008",
+            "06200201300010",
+            "06200201400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connaître",
+                "se familiariser avec",
+                "être familier de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant γινώσκω dans {S:04301700300016}, il est important d'éviter une expression qui signifierait simplement \" apprendre à connaître \". Ici, l'accent doit être mis sur la relation interpersonnelle qui est vécue. ",
+              "LastEdited": "2021-04-20 07:36:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "apprendre à connaître une personne par un vécu personnel continu, impliquant un maintien des relations"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα γινώσκωσιν σὲ τὸν μόνον ἀληθινὸν θεὸν",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "27.18",
+              "ILLReferences": [
+                "04301700300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for people to know you, the only true God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Καὶ ἐν τούτῳ γινώσκομεν ὅτι ἐγνώκαμεν αὐτόν",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "27.18",
+              "ILLReferences": [
+                "06200200300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then we are sure that we know him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001110001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032002",
+              "Domain": "Venir à comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001200700006",
+            "04001301100018",
+            "04002104500022",
+            "04002403200038",
+            "04002403900006",
+            "04100401300028",
+            "04101201200018",
+            "04101302800038",
+            "04101302900016",
+            "04200801000012",
+            "04201803400032",
+            "04201904200008",
+            "04201904400042",
+            "04202001900042",
+            "04202102000018",
+            "04202103000014",
+            "04202103100016",
+            "04300202400022",
+            "04300202500028",
+            "04300301000030",
+            "04300405300002",
+            "04300704900014",
+            "04300802700004",
+            "04300802800026",
+            "04300804300016",
+            "04301000600022",
+            "04301201600006",
+            "04301300700026",
+            "04301301200034",
+            "04301302800008",
+            "04301702300028",
+            "04301702500030",
+            "04400203600006",
+            "04400803000030",
+            "04402102400030",
+            "04402103700046",
+            "04402201400022",
+            "04500600600004",
+            "04500700100008",
+            "04500700700026",
+            "04500701500010",
+            "04600200800016",
+            "04600200800022",
+            "04600201100046",
+            "04600201400036",
+            "04600201600006",
+            "04601400700034",
+            "04601400900026",
+            "04800200900004",
+            "04800300700002",
+            "04900500500008",
+            "05500300100006",
+            "05800301000034",
+            "05801003400030",
+            "05900502000002",
+            "06100102000006",
+            "06100300300006",
+            "06200202900012",
+            "06300100100044",
+            "06600202300018",
+            "06600300300042",
+            "06600300900060"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arriver à comprendre",
+                "saisir",
+                "concevoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:γινώσκω<SDBG:γινώσκω:000000>} dans {S:04001301100018} comme signifiant \" connaître \" (voir {D:28.1}). ",
+              "LastEdited": "2021-04-20 07:37:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "parvenir à une compréhension grâce à la capacité d'expérimenter et d'apprendre{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑμῖν δέδοται γνῶναι τὰ μυστήρια τῆς βασιλείας",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "32.16",
+              "ILLReferences": [
+                "04001301100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(God) will enable you to understand the secrets of the kingdom’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Σὺ εἶ ὁ διδάσκαλος τοῦ Ἰσραὴλ καὶ ταῦτα οὐ γινώσκεις;",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "32.16",
+              "ILLReferences": [
+                "04300301000030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘are you a teacher in Israel and don't understand these things?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὴν ἁμαρτίαν οὐκ ἔγνων εἰ μὴ διὰ νόμου",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "32.16",
+              "ILLReferences": [
+                "04500700700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I wouldn't have understood sin without the help of the Law’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001110001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031004",
+              "Domain": "Reconnaissance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000702300014",
+            "04202403500020",
+            "04300101000032",
+            "04600800300016",
+            "04701300600008",
+            "04800200900004",
+            "04800400900014",
+            "06200300100038",
+            "06200300100046",
+            "06200300600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible que dans {S:04600800300016} {L:γινώσκω<SDBG:γινώσκω:000000>} ne signifie que \"connaître\" ({D:28.1}).",
+              "LastEdited": "2021-04-20 07:38:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "préciser que l'on est bien au fait de"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δέ τις ἀγαπᾷ τὸν θεόν, οὗτος ἔγνωσται ὑπ᾽ αὐτοῦ",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "31.27",
+              "ILLReferences": [
+                "04600800300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone loves God, such a person is acknowledged by him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001110001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023004",
+              "Domain": "Relations sexuelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000102500006",
+            "04200103400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir des relations (sexuelles) avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans presque toutes les langues, il existe des manières euphémiques de parler des rapports sexuels, et l'utilisation de γινώσκω[f] et de συνέρχομαι[c] en est une illustration dans le NT grec. Il est possible de traduire γινώσκω dans {S:04200103400026} par simplement \"car je ne suis pas mariée à un homme\", et de même, συνέρχομαι dans {S:04000101800036} peut être rendu par \"avant qu'ils ne soient mariés\". Dans certaines langues, on peut utiliser des expressions telles que \"avant qu'ils ne soient unis\" ou \"avant qu'ils ne couchent ensemble\" ou \"avant qu'ils ne se découvrent l'un l'autre.\"",
+              "LastEdited": "2021-04-20 07:41:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:γινώσκω<SDBG:γινώσκω:000000>}[a] \"connaître\", {D:28.1})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πῶς ἔσται τοῦτο, ἐπεὶ ἄνδρα οὐ γινώσκω;",
+              "ILLLemma": "γινώσκω",
+              "ILLEntryCode": "23.61",
+              "ILLReferences": [
+                "04200103400026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how can this happen, for I have not had sexual intercourse with a man?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001110001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001110001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγνοέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀγνόημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄγνοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀγνωσία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄγνωστος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀκατάγνωστος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀναγινώσκω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀναγνωρίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καρδιογνώστης"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καταγινώσκω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προγινώσκω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πρόγνωσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συγγνώμη"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γινώσκω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04300803200004"
+      ],
+      "Content": "Dans {S:04300803200004} (γνώσεσθε τὴν ἀλήθειανκαὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς 'vous connaîtrez la vérité et la vérité vous rendra libres'), il est également possible de comprendre γινώσκω comme 'découvrir' ou 'apprendre' ({D:27.2})."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Il est possible que l'ἐπιγινώσκω[b] diffère quelque peu en termes de sens de l'γινώσκω[d] en focalisant l'attention sur ce qui est compris ou en indiquant que le processus de compréhension est un peu plus marqué, mais une telle distinction ne peut être déterminée à partir des contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

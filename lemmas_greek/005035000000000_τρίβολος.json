@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5146"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005035000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τρίβολος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003003",
+              "Domain": "Plants That Are Not Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701600028",
+            "05800600800010"
+          ],
+          "LEXLinks": [
+            "flora:6.2.3"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "plante épineuse",
+                "chardon",
+                "ronces"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme les plantes ayant des épines sont réparties presque partout dans le monde, il n'est pas difficile d'obtenir un terme satisfaisant pour ces plantes. Dans certains cas, cependant, un équivalent descriptif peut être nécessaire, tel que \"plantes à pointes perçantes\" ou \"plantes qui s'enfoncent dans la chair\".",
+              "LastEdited": "2022-02-03 14:00:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte de plante ayant des aspérités pointues sur ses tiges et/ou ses branches ; considérée comme inutile ; symbole de difficulté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μήτι συλλέγουσιν ἀπὸ ἀκανθῶν σταφυλὰς ἢ ἀπὸ τριβόλων σῦκα",
+              "ILLLemma": "τρίβολος",
+              "ILLEntryCode": "3.17",
+              "ILLReferences": [
+                "04000701600028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘thorn bushes do not bear grapes and briers do not bear figs’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005035001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τρεῖς"
+            },
+            {
+              "WordSenses": [],
+              "Word": "βάλλω"
+            }
+          ],
+          "Lemma": "τρίβολος"
+        }
+      ],
+      "BaseFormID": "005035001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τρίβολος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

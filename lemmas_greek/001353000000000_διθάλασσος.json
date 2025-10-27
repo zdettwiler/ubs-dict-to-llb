@@ -1,0 +1,204 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1337"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001353000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "διθάλασσος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402704100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "contre-courants"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "D'autres chercheurs, cependant, interprètent διθάλασσος avec τόπος comme étant un récif, un banc de sable ou même un promontoire (voir {D:1.68}).|Les courants croisés peuvent être qualifiés de \" ruisseaux dans la mer \" ou de \" rivières dans la mer \" ou de \" deux rivières qui se rencontrent dans la mer \". Il serait toutefois erroné de formuler l'expression \"deux fleuves qui se rencontrent dans la mer\" s'il s'agissait simplement de deux fleuves qui se rencontrent sur le littoral en venant de l'intérieur. Dans ce contexte, le terme \"fleuves\" ne peut désigner que les \"fleuves de la mer\", c'est-à-dire les \"courants\".",
+              "LastEdited": "2021-04-23 09:22:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "deux courants qui se rencontrent dans une masse d'eau"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περιπεσόντες δὲ εἰς τόπον διθάλασσον",
+              "ILLLemma": "διθάλασσος",
+              "ILLEntryCode": "14.32",
+              "ILLReferences": [
+                "04402704100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘encountering cross-currents’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001353001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τόπος διθάλασσος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001009",
+              "Domain": "Land in Contrast With the Sea",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402704100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "banc de sable",
+                "récif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre τόπος {L:διθάλασσος<SDBG:διθάλασσος:000000>} in {S:04402704100010}  comme un lieu de contre-courants ; voir {D:14.32}. Dans certaines langues, il peut être nécessaire de construire un équivalent descriptif pour 'banc de sable', par exemple, 'une colline de sable juste sous la surface de l'eau' ou 'une crête de sable cachée par l'eau'.",
+              "LastEdited": "2021-04-23 09:23:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "un banc ou un récif produit à l'endroit où deux courants se rencontrent"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περιπεσόντες δὲ εἰς τόπον διθάλασσον ἐπέκειλαν τὴν ναῦν",
+              "ILLLemma": "διθάλασσος",
+              "ILLEntryCode": "1.68",
+              "ILLReferences": [
+                "04402704100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the ship ran into a sandbank and went aground’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001353001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δύο"
+            },
+            {
+              "WordSenses": [],
+              "Word": "θάλασσα"
+            }
+          ],
+          "Lemma": "διθάλασσος"
+        }
+      ],
+      "BaseFormID": "001353001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁλίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διθάλασσος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0280"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000278000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄμετρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "εἰς τὰ ἄμετρα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078001",
+              "Domain": "Much, Little [Positive-Negative Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701001300012",
+            "04701001500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "excessif",
+                "dépasser la mesure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on peut peut-être mieux rendre cette déclaration en {S:04701001300012} en disant \"nous ne nous vanterons pas trop\" ou \"nous ne nous vanterons pas du tout\". ",
+              "LastEdited": "2021-03-05 10:47:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : dans ce qui n'est pas mesuré) un niveau sur une échelle qui va au-delà de ce qui était prévu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμεῖς δὲ οὐκ εἰς τὰ ἄμετρα καυχησόμεθα",
+              "ILLLemma": "ἄμετρος",
+              "ILLEntryCode": "78.27",
+              "ILLReferences": [
+                "04701001300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we will not boast beyond certain limits’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000278001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μετρέω"
+            }
+          ],
+          "Lemma": "ἄμετρος"
+        }
+      ],
+      "BaseFormID": "000278001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄμετρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

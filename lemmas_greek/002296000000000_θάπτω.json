@@ -1,0 +1,208 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2290"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002296000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐτάφην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "θάπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000802200024",
+            "04001401200020",
+            "04200906000014",
+            "04201602200044",
+            "04400202900034",
+            "04400500600018",
+            "04400500900036",
+            "04400501000038",
+            "04601500400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enterrer",
+                "ensevelir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-27 07:22:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "ensevelir une personne morte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπέθανεν δὲ καὶ ὁ πλούσιος καὶ ἐτάφη",
+              "ILLLemma": "θάπτω",
+              "ILLEntryCode": "52.4",
+              "ILLReferences": [
+                "04201602200044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘finally (literally ‘and also’) the rich man died and was buried’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002296001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "052",
+              "Domain": "Funerals and Burial",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "52.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "θάπτω τὸν πατέρα μου"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035004",
+              "Domain": "Prendre soin de, s'occuper de",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802100028",
+            "04200905900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prendre soin du père",
+                "s'occuper de son père jusqu'à sa mort"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-27 07:24:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "(peut-être une locution, littéralement : ensevelir mon père) prendre soin de son père jusqu'à sa mort"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπίτρεψόν μοι ἀπελθόντι πρῶτον θάψαι τὸν πατέρα μου",
+              "ILLLemma": "θάπτω",
+              "ILLEntryCode": "35.46",
+              "ILLReferences": [
+                "04200905900030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘allow me first to take care of my father until his death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002296001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002296001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐνταφιάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐνταφιασμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνθάπτομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ταφή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τάφος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θάπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

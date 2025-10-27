@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4902"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004805000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνείπετο"
+          ],
+          "Form": "impf.3sg.",
+          "Lemma": "συνέπομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015020",
+              "Domain": "Follow, Accompany",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402000400002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accompagner, suivre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-02-17 14:14:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "accompagner quelqu'un, avec une indication explicite d'association "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνείπετο δὲ αὐτῷ Σώπατρος Πύρρου Βεροιαῖος",
+              "ILLLemma": "συνέπομαι",
+              "ILLEntryCode": "15.157",
+              "ILLReferences": [
+                "04402000400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Sopater, the son of Pyrrhus, from Beroea, accompanied him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004805001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.157",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004805001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "follow"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "跟隨"
+            }
+          ],
+          "Word": "ἕπομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συνέπομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

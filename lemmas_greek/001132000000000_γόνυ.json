@@ -1,0 +1,418 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1119"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001132000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "γόνατος"
+          ],
+          "Form": "",
+          "Lemma": "γόνυ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200500800014",
+            "05801201200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "genou"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200500800014}, l'expression \" tomba à genoux devant Jésus \" ne doit normalement pas être rendue littéralement car elle pourrait impliquer un trébuchement accidentel. Un équivalent plus satisfaisant pourrait être 's'agenouiller devant', en signe d'adoration ou de gratitude.|Le terme γόνυ apparaît dans un certain nombre de phrases idiomatiques dans le NT. Par exemple, dans {S:05801201200016}, le commandement \" fortifier les genoux faibles \" ne doit normalement pas être traduit littéralement, mais par une expression signifiant \" renforcer la détermination \" ou \" donner du courage à \" (voir {D:25.152}). La \"flexion des genoux\" dans {S:04101501900026} était un signe de respect par dérision, et dans un tel contexte le terme pour \"genou\" est souvent sémantiquement absorbé dans une expression signifiant littéralement \"se prosterner devant\" (voir {D:53.61}).",
+              "LastEdited": "2021-04-21 13:40:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "principale articulation de la jambe qui relie la cuisse à la jambe"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσέπεσεν τοῖς γόνασιν Ἰησοῦ",
+              "ILLLemma": "γόνυ",
+              "ILLEntryCode": "8.47",
+              "ILLReferences": [
+                "04200500800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he fell on his knees before Jesus’ (literally, ‘he fell at the knees of Jesus’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001132001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009001",
+              "Domain": "Human Beings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501401100022",
+            "05000201000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "personne",
+                "individu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 09:56:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:γόνυ<SDBG:γόνυ:000000>}[a] \"genou\", {D:8.47}) une personne qui a la posture ou l'attitude de celui qui adore ou se soumet à une autorité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν τῷ ὀνόματι Ἰησοῦ πᾶν γόνυ κάμψῃ",
+              "ILLLemma": "γόνυ",
+              "ILLEntryCode": "9.16",
+              "ILLReferences": [
+                "05000201000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at the name of Jesus every person shall bow’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001132001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "κάμπτω τὸ γόνυ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053007",
+              "Domain": "Worship, Reverence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501100400028",
+            "04501401100022",
+            "04900301400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "adorer",
+                "s'incliner devant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 09:56:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution sémitique, littéralement : plier le genou ou courber le genou) fléchir ou courber le genou en signe de dévotion religieuse{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐμοὶ κάμψει πᾶν γόνυ",
+              "ILLLemma": "γόνυ",
+              "ILLEntryCode": "53.61",
+              "ILLReferences": [
+                "04501401100022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every knee will bow to me’ or ‘everyone will worship me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001132001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὰ παραλελυμένα γόνατα ἀνορθόω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025013",
+              "Domain": "Encouragement, Consolation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801201200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être encouragé",
+                "se motiver par la volonté"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir la discussion {D:23.170}.",
+              "LastEdited": "2021-04-21 13:41:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : fortifier les genou paralysés) recevoir du soutien par une forte détermination"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ παραλελυμένα γόνατα ἀνορθώσατε",
+              "ILLLemma": "γόνυ",
+              "ILLEntryCode": "25.152",
+              "ILLReferences": [
+                "05801201200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘strengthen your weak knees’ or ‘rather become more determined and encouraged’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001132001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.152",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τίθημι τὰ γόνατα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017003",
+              "Domain": "Kneel",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101501900026",
+            "04202204100024",
+            "04400706000008",
+            "04400904000020",
+            "04402003600012",
+            "04402100500048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'agenouiller",
+                "se mettre à genoux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de cultures, l'agenouillement n'implique ni révérence ni acte de supplication. Dans certains cas, les traducteurs ont utilisé un substitut fonctionnel impliquant un type de posture similaire, à savoir \"s'incliner bas devant\", mais il peut être nécessaire d'utiliser une description plus ou moins littérale de \"s'agenouiller devant\", puis de placer dans une note en marge une indication des implications d'un tel acte.",
+              "LastEdited": "2021-04-21 13:42:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : mettre les genoux, latinisme) s'agenouiller devant, impliquant une marque de respect ou d'imploration "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τιθέντες τὰ γόνατα προσεκύνουν αὐτῷ",
+              "ILLLemma": "γόνυ",
+              "ILLEntryCode": "17.19",
+              "ILLReferences": [
+                "04101501900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and kneeling, they prostrated themselves before him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001132001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001132001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γόνυ",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Dans ce sous-domaine (Êtres humains), un certain nombre d'expressions se référant aux personnes sont basées sur des métonymies impliquant des termes désignant des parties ou des aspects des personnes. De telles figures de style métonymiques sont impliquées dans σὰρξ καὶ αἷμα ({D:9.14}), γόνυ[b] ({D:9.16}), χείρ[b] ({D:9.17}), γλῶσσα[g] ({D:9.18}), ὄνομα[b] ({D:9.19}), and ψυχή[c] ({D:9.20})."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "On peut également interpréter l'idiome κάμπτω τὸ γόνυ comme consistant en une métonymie dans le cas de τὸ γόνυ (autrement dit, le genou comme substitut de la personne). En conséquence, κάμπτω se courber ou s'incliner pourrait alors être interprété comme signifiant simplement adorer."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

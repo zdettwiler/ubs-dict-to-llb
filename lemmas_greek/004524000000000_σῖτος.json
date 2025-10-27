@@ -1,0 +1,221 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4621"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004524000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σῖτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003004",
+              "Domain": "Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301200032",
+            "04001303000060",
+            "04100402800022",
+            "04200301700030",
+            "04201201800034",
+            "04201600700026",
+            "04202203100024",
+            "04402703800018",
+            "04601503700030",
+            "06600600600024",
+            "06601801300036"
+          ],
+          "LEXLinks": [
+            "flora:3.1.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "grain",
+                "blé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-18 09:29:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte de graminée comestible, bien que faisant généralement référence au blé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνάξει τὸν σῖτον αὐτοῦ εἰς τὴν ἀποθήκην",
+              "ILLLemma": "σῖτος",
+              "ILLEntryCode": "3.41",
+              "ILLReferences": [
+                "04000301200032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will gather his grain into his barn’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004524001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003003",
+              "Domain": "Plants That Are Not Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001302500034",
+            "04001302900026",
+            "04301202400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "blé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Partout ailleurs dans le NT, σῖτος, lorsqu'il est utilisé seul, désigne le blé en tant que grain, mais même dans {S:04301202400020} τοῦ σίτου peut être interprété comme un génitif dit \" appositif \", c'est-à-dire \" graine qui est du blé \" ou \" graine de blé \".|\nSi, dans certaines parties du monde, le blé en tant que grain ou plante n'est pas connu, dans presque tous les cas, les gens connaissent la farine de blé, et il est donc souvent possible de traduire \"blé\" par \"plante à farine\" ou \"plante dont le grain sert à faire de la farine\". Dans certaines langues, cependant, le seul équivalent possible est \"plante semblable au riz\", où \"semblable au riz\" signifie essentiellement \"semblable à l'herbe\", tout en indiquant une céréale comestible.",
+              "LastEdited": "2022-01-19 11:19:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "plante du blé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ κόκκος τοῦ σίτου",
+              "ILLLemma": "σῖτος",
+              "ILLEntryCode": "3.31",
+              "ILLReferences": [
+                "04301202400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the seed of wheat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004524001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004524001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀσιτία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄσιτος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπισιτισμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σιτίον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σιτιστός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σιτομέτριον"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σῖτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

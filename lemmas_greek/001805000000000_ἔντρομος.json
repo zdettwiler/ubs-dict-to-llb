@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1790"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001805000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἔντρομος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04400703200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tremblant",
+                "chancelant",
+                "frissonnant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il existe deux termes distincts pour désigner le tremblement, l'un lié à la maladie (comme dans le cas des crises d'épilepsie ou des frissons et de la fièvre associés à la malaria) et l'autre associé à la peur.",
+              "LastEdited": "2021-05-14 10:36:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "frissonnant ou tremblant, souvent avec l'idée de crainte et/ou de consternation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔντρομος δὲ γενόμενος Μωϋσῆς οὐκ ἐτόλμα κατανοῆσαι",
+              "ILLLemma": "ἔντρομος",
+              "ILLEntryCode": "16.6",
+              "ILLReferences": [
+                "04400703200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Moses trembled and dared not look’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001805001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025022",
+              "Domain": "Peur, Terreur, Alarme",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401602900012",
+            "05801202100024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tremblant de frayeur",
+                "extrêmement effrayé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05801202100024}, les sens de {L:ἔκφοβος<SDBG:ἔκφοβος:000000>} ({D:25.256}) et ἔντρομος se renforcent mutuellement.",
+              "LastEdited": "2021-05-14 10:37:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "sujet à une terreur ou une crainte extrême, souvent accompagnée de tremblement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔντρομος γενόμενος προσέπεσεν τῷ Παύλῳ",
+              "ILLLemma": "ἔντρομος",
+              "ILLEntryCode": "25.261",
+              "ILLReferences": [
+                "04401602900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he fell trembling with fear at Paul's feet’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἔκφοβός εἰμι καὶ ἔντρομος",
+              "ILLLemma": "ἔντρομος",
+              "ILLEntryCode": "25.261",
+              "ILLReferences": [
+                "05801202100024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am fearful and trembling’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001805001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.261",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001805001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρέμω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔντρομος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

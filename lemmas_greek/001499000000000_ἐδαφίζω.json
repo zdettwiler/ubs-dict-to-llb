@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1474"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001499000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐδαφιῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐδαφίζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201904400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "raser",
+                "jeter à terre",
+                "détuire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201904400004}, le pronom σε \" vous \" désigne la ville de Jérusalem.",
+              "LastEdited": "2021-04-26 12:49:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἔδαφος<SDBG:ἔδαφος:000000>} \"sol\", {D:1.44}) détruire ou démolir, en faisant qu'une chose soit ramenée au niveau du sol"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδαφιοῦσίν σε",
+              "ILLLemma": "ἐδαφίζω",
+              "ILLEntryCode": "20.57",
+              "ILLReferences": [
+                "04201904400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will raze you to the ground’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001499001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201904400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "abattre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le verbe {L:ἐδαφίζω<SDBG:ἐδαφίζω:000000>} en relation avec le pronom σε (en référence à Jérusalem) signifie \" raser \" (voir {D:20.57}), mais en référence à τὰ τέκνα σου ἐν σοί, le sens est \" tuer \". Par conséquent, {L:ἐδαφίζω<SDBG:ἐδαφίζω:000000>} doit être considéré comme ayant deux significations différentes dans le même contexte : (1) \"raser le sol\" et (2) \"tuer\".",
+              "LastEdited": "2021-04-26 12:54:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἐδαφίζω<SDBG:ἐδαφίζω:000000>}[a] \"raser; jeter à terre\", {D:20.57}) anéantir ou abattre une population"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδαφιοῦσίν σε καὶ τὰ τέκνα σου ἐν σοί",
+              "ILLLemma": "ἐδαφίζω",
+              "ILLEntryCode": "20.64",
+              "ILLReferences": [
+                "04201904400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will raze you to the ground and kill those who live in you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001499001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001499001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔδαφος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐδαφίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "ι",
+  "StrongCodes": [
+    "G2447"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002449000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἰός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008003",
+              "Domain": "Physiological Products of the Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500301300020",
+            "05900300800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venin",
+                "poison (employé spécialement pour le venin de serpents)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-29 09:15:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "la secrétion empoisonnée de certains animaux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰὸς ἀσπίδων ὑπὸ τὰ χείλη αὐτῶν",
+              "ILLLemma": "ἰός",
+              "ILLEntryCode": "8.74",
+              "ILLReferences": [
+                "04500301300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the poison of asps is under their lips’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002449001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "002007",
+              "Domain": "Metals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900500300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rouille",
+                "corrosion",
+                "ternissure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'or pur n'est pas affecté de manière significative par l'oxydation, mais une grande partie de l'or du monde antique n'était pas pur, et donc l'oxydation et la ternissure qui en résultait avaient lieu. Cependant, dans la plupart des langues, il est inapproprié de parler de \"rouille\" pour désigner l'or et l'argent. S'il n'existe pas de terme satisfaisant pour désigner la détérioration de l'or et de l'argent entraînant un ternissement extrême, il est possible de traduire {S:05900500300020} par \"votre or et votre argent seront ruinés et cela servira de témoignage contre vous\".",
+              "LastEdited": "2021-08-13 05:25:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "la substance résultant de la lente oxydation de métaux (rouille dans le cas du fer et ternissure dans le cas de l'or et de l'argent)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ χρυσὸς ὑμῶν καὶ ὁ ἄργυρος κατίωται καὶ ὁ ἰὸς αὐτῶν εἰς μαρτύριον ὑμῖν ἔσται",
+              "ILLLemma": "ἰός",
+              "ILLEntryCode": "2.60",
+              "ILLReferences": [
+                "05900500300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your gold and silver will be covered with tarnish, and the tarnish will serve as a witness against you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002449001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002",
+              "Domain": "Substances naturelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "2.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002449001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατιόομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἰός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

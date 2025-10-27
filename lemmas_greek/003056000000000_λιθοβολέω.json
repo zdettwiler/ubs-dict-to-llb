@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3036"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003056000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002103500032",
+            "04002303700016",
+            "04201303400016",
+            "04400705800012",
+            "04400705900004",
+            "04401400500032",
+            "05801202000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tuer à coup de pierre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 08:35:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "tuer ou essayer de tuer en jettant des pierres, normalement apportées par la foule furieuse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐκβαλόντες ἔξω τῆς πόλεως ἐλιθοβόλουν",
+              "ILLLemma": "λιθοβολέω",
+              "ILLEntryCode": "20.79",
+              "ILLReferences": [
+                "04400705800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and driving him out of the city, they stoned him to death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003056001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.79",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "λιθάζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "βάλλω"
+            }
+          ],
+          "Lemma": "λιθοβολέω"
+        }
+      ],
+      "BaseFormID": "003056001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λιθοβολέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

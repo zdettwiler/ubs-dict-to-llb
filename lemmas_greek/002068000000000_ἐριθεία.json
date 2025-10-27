@@ -1,0 +1,212 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2052"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002068000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἐριθεία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088023",
+              "Domain": "Resentful, Hold a Grudge Against",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500200800008",
+            "04701202000044",
+            "04800502000014",
+            "05000101700008",
+            "05000200300006",
+            "05900301400014",
+            "05900301600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ambition personnelle",
+                "rivalité",
+                "ressentiment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἐριθεία dans {S:05000101700008}, voir {D:39.7}.|Le sens de \"rivalité\" peut être formulé comme \"vouloir être meilleur que quelqu'un d'autre\" ou \"vouloir faire croire aux gens qu'il est meilleur\". Le sens de \" ambition égoïste \" peut être rendu par \" ce qu'ils font, c'est juste pour paraître plus grands \" ou \" ce qu'ils font, c'est juste pour eux-mêmes \".",
+              "LastEdited": "2021-06-03 16:03:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "sentiment d'amertume fondé sur la jalousie et impliquant une rivalité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῖς δὲ ἐξ ἐριθείας καὶ ἀπειθοῦσιν τῇ ἀληθείᾳ",
+              "ILLLemma": "ἐριθεία",
+              "ILLEntryCode": "88.167",
+              "ILLReferences": [
+                "04500200800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘others are selfishly ambitious and reject what is right’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οἱ δὲ ἐξ ἐριθείας τὸν Χριστὸν καταγγέλλουσιν",
+              "ILLLemma": "ἐριθεία",
+              "ILLEntryCode": "88.167",
+              "ILLReferences": [
+                "05000101700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘others proclaim Christ out of a feeling of rivalry’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002068001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.167",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000101700008",
+            "05900301400014",
+            "05900301600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hostilité",
+                "être contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:ἐριθεία<SDBG:ἐριθεία:000000>} dans {S:05000101700008} comme signifiant 'ambition égoïste' ou 'rivalité' (voir {D:88.167}).",
+              "LastEdited": "2021-06-03 16:03:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "sentiment d'hostilité ou de contestation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ δὲ ἐξ ἐριθείας τὸν Χριστὸν καταγγέλλουσιν",
+              "ILLLemma": "ἐριθεία",
+              "ILLEntryCode": "39.7",
+              "ILLReferences": [
+                "05000101700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but they announce Christ out of a sense of hostility’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002068001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002068001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐρίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐριθεία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

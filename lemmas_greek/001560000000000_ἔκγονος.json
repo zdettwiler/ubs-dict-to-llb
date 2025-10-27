@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1549"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001560000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἔκγονος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400500400014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "petit-enfant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le seul passage où ἔκγονος apparaît dans le NT (à savoir, {S:05400500400014}), il est question de petits-enfants adultes, et dans certaines langues, cet élément de sens doit être explicité. Dans les langues où il n'existe pas de terme générique pour inclure à la fois les \" petits-fils \" et les \" petites-filles \", il peut être nécessaire de traduire ἔκγονος dans {S:05400500400014} par \" petits-fils ou petites-filles \".",
+              "LastEdited": "2021-04-30 16:17:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "la progéniture de son propre enfant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δέ τις χήρα τέκνα ἢ ἔκγονα ἔχει",
+              "ILLLemma": "ἔκγονος",
+              "ILLEntryCode": "10.48",
+              "ILLReferences": [
+                "05400500400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but if a widow has children or grandchildren’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001560001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001560001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔκγονος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἔκγονον"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,144 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1241"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001255000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διέζωσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "διαζώννυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διεζωσάμην"
+          ],
+          "Form": "aor.midd.",
+          "Lemma": "διαζώννυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διεζωσμένος"
+          ],
+          "Form": "pf.pass.ptc.",
+          "Lemma": "διαζώννυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04301300400024",
+            "04301300500040",
+            "04302100700050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ceindre",
+                "serrer sa ceinture",
+                "porter une étroite bande de tissu à la taille",
+                "serrer autour de la taille"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-09 12:37:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "rentrer ou maintenir fermement en place un vêtement en l'enveloppant d'une ceinture, d'une gaine ou d'un morceau de tissu (comparer {L:ζώνη<SDBG:ζώνη:000000>} \"ceinture, gaine\", {D:6.178}){N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαβὼν λέντιον διέζωσεν ἑαυτόν",
+              "ILLLemma": "διαζώννυμι",
+              "ILLEntryCode": "49.14",
+              "ILLReferences": [
+                "04301300400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he took a towel and tied it around his waist’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001255001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "049",
+              "Domain": "Activities Involving Clothing and Adorning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "49.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001255001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ζώννυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαζώννυμι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que διαζώννυμι ait un sens un peu plus fort que ζώννυμι[a], mais cela ne peut être déterminé à partir des contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

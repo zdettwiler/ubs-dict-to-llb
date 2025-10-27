@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4963"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004867000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "συστροφή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039008",
+              "Domain": "Émeute",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401904000040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tumulte",
+                "révolte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, le sens du mot \"émeute\" peut être exprimé comme suit : \"des gens qui crient avec force contre\", \"des gens qui crient et se battent contre\" ou \"une foule qui crie contre le gouvernement\".",
+              "LastEdited": "2022-01-28 16:00:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "soulèvement de foule désorganisé, impliquant particulièrement du tumulte et des troubles"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μηδενὸς αἰτίου ὑπάρχοντος περὶ οὗ [οὐ] δυνησόμεθα ἀποδοῦναι λόγον περὶ τῆς συστροφῆς ταύτης",
+              "ILLLemma": "συστροφή",
+              "ILLEntryCode": "39.43",
+              "ILLReferences": [
+                "04401904000040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there is no excuse for all this uproar and we would not be able to give a good reason for it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004867001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030004",
+              "Domain": "To Intend, To Purpose, To Plan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402301200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "complot",
+                "stratagème",
+                "conspiration"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir {L:conspiracy<SDBG:conspiracy:000000>}. {D:30.73} et sa note de bas de page.",
+              "LastEdited": "2022-01-28 16:01:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "plan élaboré par un certain nombre de personnes qui sont d'accord pour agir contre quelqu'un ou une institution donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ποιήσαντες συστροφὴν οἱ Ἰουδαῖοι",
+              "ILLLemma": "συστροφή",
+              "ILLEntryCode": "30.72",
+              "ILLReferences": [
+                "04402301200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some Jews formed a conspiracy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004867001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004867001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συστροφή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

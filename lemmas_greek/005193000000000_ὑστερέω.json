@@ -1,0 +1,371 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5302"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005193000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057005",
+              "Domain": "Besoin, manque",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201501400030",
+            "04202203500030",
+            "04300200300004",
+            "04600100700008",
+            "04701100900012",
+            "05000401200040",
+            "05801103700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manquer de, être dans le besoin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-12 14:22:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir manque dans ce qui est essentiel ou nécessaire{N:001}\n\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὅτε ἀπέστειλα ὑμᾶς ἄτερ βαλλαντίου καὶ πήρας καὶ ὑποδημάτων, μή τινος ὑστερήσατε;",
+              "ILLLemma": "ὑστερέω",
+              "ILLEntryCode": "57.37",
+              "ILLReferences": [
+                "04202203500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when I sent you out that time without purse, bag, and shoes, did you lack anything?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "παρὼν πρὸς ὑμᾶς καὶ ὑστερηθεὶς οὐ κατενάρκησα οὐθενός",
+              "ILLLemma": "ὑστερέω",
+              "ILLEntryCode": "57.37",
+              "ILLReferences": [
+                "04701100900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and during the time I was with you I did not burden anyone for help when I was in need’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "περιῆλθον ἐν μηλωταῖς, ἐν αἰγείοις δέρμασιν, ὑστερούμενοι",
+              "ILLLemma": "ὑστερέω",
+              "ILLEntryCode": "57.37",
+              "ILLReferences": [
+                "05801103700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they went around in skins of sheep or goats; they were in need’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005193001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065005",
+              "Domain": "Avantageuse, pas avantageux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600100700008",
+            "04600800800024",
+            "05800400100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manquer de bénéfices, manquer d'une avantage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-12 14:23:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "être en manque d'un bénéfice spécial ou avantage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὔτε ἐὰν μὴ φάγωμεν ὑστερούμεθα",
+              "ILLLemma": "ὑστερέω",
+              "ILLEntryCode": "65.51",
+              "ILLReferences": [
+                "04600800800024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if we do not eat, we shall not be lacking in any advantage’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005193001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087004",
+              "Domain": "Low Status or Rank [including persons of low status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601202400030",
+            "04701100500008",
+            "04701201100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être inférieur, manquer d'honneur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-12 14:26:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "être dans un état de statut inférieur "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῷ ὑστερουμένῳ περισσοτέραν δοὺς τιμήν",
+              "ILLLemma": "ὑστερέω",
+              "ILLEntryCode": "87.65",
+              "ILLReferences": [
+                "04601202400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he gave greater honor to the parts that are inferior’ or ‘... to the parts that are lacking in honor’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005193001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001902000020",
+            "04101002100026",
+            "04500302300010",
+            "04600100700008",
+            "05800400100030",
+            "05801201500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faillir à atteindre, ne pas atteindre, être derrière dans"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-12 14:25:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "faillir dans une certaine mesure à atteindre un certain état ou condition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥστε ὑμᾶς μὴ ὑστερεῖσθαι ἐν μηδενὶ χαρίσματι",
+              "ILLLemma": "ὑστερέω",
+              "ILLEntryCode": "13.21",
+              "ILLReferences": [
+                "04600100700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that you have not failed to attain a single blessing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005193001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005193001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀφυστερέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑστέρημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑστέρησις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὕστερον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὕστερος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑστερέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2764"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002776000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "κεραμικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "002005",
+              "Domain": "Earth, Mud, Sand, Rock",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600202700022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en terre",
+                "argile"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut sembler trop répétitif de parler de \"pots d'argile\" dans {S:06600202700022}, car le terme de pot ne peut désigner que des objets en argile. Or, à l'époque biblique, certaines σκεύη étaient en métal et d'autres en pierre ou en bois. Il est possible de traduire cette expression dans {S:06600202700022} par \" ils seront brisés comme des pots \" ou \" ... comme des plats \".",
+              "LastEdited": "2022-03-08 07:16:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:κέραμος<SDBG:κέραμος:000000>} \"argile de potier\", qui ne figure pas dans le NT) relatif à ce qui est fait en argile de potier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται",
+              "ILLLemma": "κεραμικός",
+              "ILLEntryCode": "2.19",
+              "ILLReferences": [
+                "06600202700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they shall be broken like clay pots’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002776001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002",
+              "Domain": "Substances naturelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "2.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002776001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κεραμεύς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κεραμικός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

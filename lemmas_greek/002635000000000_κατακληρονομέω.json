@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2624"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002635000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401301900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "donner en héritage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-08 14:49:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:κληρονομέω<SDBG:κληρονομέω:000000>}[a] \"recevoir\" {D:57.131}) faire qu'une personne reçoive une chose de valeur en cadeau"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατεκληρονόμησεν τὴν γῆν αὐτῶν",
+              "ILLLemma": "κατακληρονομέω",
+              "ILLEntryCode": "57.135",
+              "ILLReferences": [
+                "04401301900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he caused (his people) to receive their land’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002635001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.135",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κληρόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            }
+          ],
+          "Lemma": "κατακληρονομέω"
+        }
+      ],
+      "BaseFormID": "002635001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατακληρονομέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

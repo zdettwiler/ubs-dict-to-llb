@@ -1,0 +1,196 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3565"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003468000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "νύμφη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010004",
+              "Domain": "Kinship Relations Based upon Marriage",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300302900008",
+            "06601802300028",
+            "06602100200036",
+            "06602100900058",
+            "06602201700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mariée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans le cas de \"époux\" ({D:10.56}), il peut être nécessaire dans certaines langues d'indiquer avec \"épouse\" si la personne vient de se marier ou est sur le point de se marier.",
+              "LastEdited": "2021-10-04 16:34:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "femme qui est sur le point de se marier ou qui vient juste de se marier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἔχων τὴν νύμφην νυμφίος ἐστίν",
+              "ILLLemma": "νύμφη",
+              "ILLEntryCode": "10.57",
+              "ILLReferences": [
+                "04300302900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the bridegroom is the one to whom the bride belongs’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003468001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010004",
+              "Domain": "Kinship Relations Based upon Marriage",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001003500032",
+            "04201205300042",
+            "04201205300048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "belle-fille"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour les langues qui n'ont pas de termes spécifiques pour \"belle-mère\" et \"belle-fille\", il est possible de rendre {S:04201205300048} en traduisant \"les femmes seront contre les épouses de leurs fils, et les jeunes femmes contre les mères de leurs maris\".",
+              "LastEdited": "2021-10-04 16:34:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'épouse du fils d'une famille"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διαμερισθήσονται ... πενθερὰ ἐπὶ τὴν νύμφην αὐτῆς καὶ νύμφη ἐπὶ τὴν πενθεράν",
+              "ILLLemma": "νύμφη",
+              "ILLEntryCode": "10.60",
+              "ILLReferences": [
+                "04201205300042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘mothers-in-law will be against their daughters-in-law, and daughters-in-law against their mothers-in-law’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003468001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003468001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νυμφίος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "νυμφών"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νύμφη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

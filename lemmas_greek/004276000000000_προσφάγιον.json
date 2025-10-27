@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4371"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004276000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "προσφάγιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302100500018"
+          ],
+          "LEXLinks": [
+            "fauna:5.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "poisson"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans la littérature en dehors du NT, προσφάγιον fait normalement référence à un type de condiment mangé avec du pain, mais dans {S:04302100500018} (la seule occurrence dans le NT), il fait référence à la chair du poisson.",
+              "LastEdited": "2022-01-14 10:39:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "la chair de poisson comme aliment{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Παιδία, μή τι προσφάγιον ἔχετε;",
+              "ILLLemma": "προσφάγιον",
+              "ILLEntryCode": "5.17",
+              "ILLReferences": [
+                "04302100500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘children, have you any fish?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004276001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004276001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φάγος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "προσφάγιον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

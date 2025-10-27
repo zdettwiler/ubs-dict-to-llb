@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1408"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001428000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "δρόμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05500400700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "course",
+                "parcours"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Le cadre de {S:05500400700012} est figuratif.",
+              "LastEdited": "2019-05-20 13:43:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "le trajet qui est parcouru lors d'une course"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸν δρόμον τετέλεκα",
+              "ILLLemma": "δρόμος",
+              "ILLEntryCode": "50.5",
+              "ILLReferences": [
+                "05500400700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have finished the race’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001428001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "050",
+              "Domain": "Contests and Play",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "50.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042002",
+              "Domain": "Do, Perform",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401302500012",
+            "04402002400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tâche",
+                "mission"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-20 13:48:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:δρόμος<SDBG:δρόμος:000000>}[a] \"course\", {D:50.5}) une tâche ou une fonction qui nécessite continuité, d'importants effort et éventuellement un engagement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς τελειῶσαι τὸν δρόμον μου",
+              "ILLLemma": "δρόμος",
+              "ILLEntryCode": "42.26",
+              "ILLReferences": [
+                "04402002400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that I may complete my mission’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001428001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001428001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρέχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δρόμος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

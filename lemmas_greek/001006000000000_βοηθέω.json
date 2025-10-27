@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0997"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001006000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035001",
+              "Domain": "Help",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001502500016",
+            "04100902200036",
+            "04100902400018",
+            "04401600900044",
+            "04402102800008",
+            "04700600200022",
+            "05800201800020",
+            "06601201600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aider"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:10:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "venir en aide en pourvoyant ce qui est nécessaire{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴ τι δύνῃ, βοήθησον ἡμῖν σπλαγχνισθεὶς ἐφ᾽ ἡμᾶς",
+              "ILLLemma": "βοηθέω",
+              "ILLEntryCode": "35.1",
+              "ILLReferences": [
+                "04100902200036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have pity on us and help us if you possibly can’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001006001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "βοάω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "run"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "跑"
+                }
+              ],
+              "Word": "θέω"
+            }
+          ],
+          "Lemma": "βοηθέω"
+        }
+      ],
+      "BaseFormID": "001006001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βοηθέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0034"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000035000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "ἀγέλη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000803000012",
+            "04000803100028",
+            "04000803200034",
+            "04100501100014",
+            "04100501300034",
+            "04200803200008",
+            "04200803300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "troupeau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, un \"troupeau\" doit être traduit simplement par \"beaucoup\", car il n'existe souvent pas de terme collectif correspondant qui s'appliquerait uniquement ou même principalement aux porcs. Dans certaines langues, il existe cependant des termes très spécifiques pour différents types de groupes d'animaux, de sorte qu'une expression collective distinctive peut être utilisée pour les porcs, les moutons, les chevaux, les chameaux, etc.",
+              "LastEdited": "2020-10-09 14:33:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "nom collectif pour un regroupement d'animaux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀγέλη χοίρων πολλῶν βοσκομένη",
+              "ILLLemma": "ἀγέλη",
+              "ILLEntryCode": "4.8",
+              "ILLReferences": [
+                "04000803000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a herd of many pigs was feeding’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000035001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000035001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγέλη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

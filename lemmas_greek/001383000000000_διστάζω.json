@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1365"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001383000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001403100032",
+            "04002801700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "douter",
+                "ne pas être sûr de",
+                "hésitation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, le \"doute\" est formulé au moyen d'expressions idiomatiques, par exemple \"avoir deux pensées\" ou \"penser seulement peut-être\" ou \"croire seulement un peu\" ou \"s'interroger dans son cœur\". ",
+              "LastEdited": "2021-04-23 15:06:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "penser qu'une chose peut ne pas être vraie ou certaine"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὀλιγόπιστε, εἰς τί ἐδίστασας;",
+              "ILLLemma": "διστάζω",
+              "ILLEntryCode": "31.37",
+              "ILLReferences": [
+                "04001403100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how little faith you have; why did you doubt?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001383001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δύο"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "dread, be afraid"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "恐懼，害怕"
+                }
+              ],
+              "Word": "ἅζω"
+            }
+          ],
+          "Lemma": "διστάζω"
+        }
+      ],
+      "BaseFormID": "001383001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διστάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

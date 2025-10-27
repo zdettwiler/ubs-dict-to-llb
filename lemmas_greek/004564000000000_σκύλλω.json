@@ -1,0 +1,216 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4660"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004564000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "σκύλλου"
+          ],
+          "Form": "midd.impv.",
+          "Lemma": "σκύλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔσκυλμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "σκύλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "022003",
+              "Domain": "Cause Trouble, Hardship",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000903600020",
+            "04100503500032",
+            "04200804900032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "troubler, harceler, embêter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-16 15:32:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "causer trouble ou coercion "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τί ἔτι σκύλλεις τὸν διδάσκαλον;",
+              "ILLLemma": "σκύλλω",
+              "ILLEntryCode": "22.23",
+              "ILLReferences": [
+                "04100503500032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why should you bother the Teacher any longer?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004564001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "022",
+              "Domain": "Trouble, Hardship, Relief, Favorable Circumstances",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "22.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "022002",
+              "Domain": "Vivre des difficultés, des épreuves",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200700600048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être troublé, être harcelé, être embêté"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200700600048} σκύλλου peut sans doute être mieux restitué dans certaines langues en proposant un pronom, comme, par exemple, \" ne vous dérangez pas \" ou \" ne vous troublez pas \" ou même \" ne vous causez pas de difficultés \".",
+              "LastEdited": "2022-01-20 16:29:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "suffrir de trouble ou harcèlement "
+            }
+          ],
+          "LEXForms": [
+            "σκύλλομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰδὼν δὲ τοὺς ὄχλους ἐσπλαγχνίσθη περὶ αὐτῶν, ὅτι ἦσαν ἐσκυλμένοι καὶ ἐρριμμένοι ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα",
+              "ILLLemma": "σκύλλω",
+              "ILLEntryCode": "22.16",
+              "ILLReferences": [
+                "04000903600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘seeing the crowds, he had pity upon them because they were harassed and helpless like sheep without a shepherd’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Κύριε, μὴ σκύλλου, οὐ γὰρ ἱκανός εἰμι",
+              "ILLLemma": "σκύλλω",
+              "ILLEntryCode": "22.16",
+              "ILLReferences": [
+                "04200700600048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘master, do not be bothered, for I am not worthy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004564001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "022",
+              "Domain": "Trouble, Hardship, Relief, Favorable Circumstances",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "22.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004564001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκῦλα"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σκύλλω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σκύλλομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

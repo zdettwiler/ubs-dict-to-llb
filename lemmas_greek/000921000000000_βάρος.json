@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0922"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000921000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "βάρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "022001",
+              "Domain": "Trouble, Hardship, Distress",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002001200032",
+            "04401502800026",
+            "04800600200006",
+            "05200200700006",
+            "06600202400058"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "charge",
+                "fardeau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04002001200032}, le βάρος ne se réfère pas aux difficultés en général mais à la difficulté spécifique du travail pendant toute la journée.| Dans un certain nombre de langues, la difficulté résultant du travail peut être exprimée en termes d'effet sur les travailleurs, par exemple, \" se fatiguer en travaillant \" ou \" s'affaiblir en travaillant \".",
+              "LastEdited": "2021-04-01 16:39:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "épreuve qui est considérée comme particulièrement pesante et épuisante"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἴσους ἡμῖν αὐτοὺς ἐποίησας τοῖς βαστάσασιν τὸ βάρος τῆς ἡμέρας",
+              "ILLLemma": "βάρος",
+              "ILLEntryCode": "22.4",
+              "ILLReferences": [
+                "04002001200032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you treated them the same as you treated us who bore the hardship of the day’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000921001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "022",
+              "Domain": "Trouble, Hardship, Relief, Favorable Circumstances",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "22.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078001",
+              "Domain": "Much, Little [Positive-Negative Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700401700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "énorme",
+                "très important"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 12:21:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "un point culminant sur une échelle de grandeur signifiant souvent l'importance et la valeur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βάρος δόξης",
+              "ILLLemma": "βάρος",
+              "ILLEntryCode": "78.23",
+              "ILLReferences": [
+                "04700401700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘tremendous glory’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000921001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000921001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βαρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βάρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

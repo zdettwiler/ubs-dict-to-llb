@@ -1,0 +1,391 @@
+{
+  "AlphaPos": "ξ",
+  "StrongCodes": [
+    "G3583"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003486000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξήρανα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ξηραίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξηράνθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ξηραίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξήραμμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "ξηραίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079015",
+              "Domain": "Wet, Dry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001300600022",
+            "04002101900064",
+            "04002102000018",
+            "04200800600018",
+            "05900101100018",
+            "06000102400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dessécher",
+                "sécher",
+                "faner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 09:18:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose devienne sèche"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέτειλεν γὰρ ὁ ἥλιος σὺν τῷ καύσωνι καὶ ἐξήρανεν τὸν χόρτον",
+              "ILLLemma": "ξηραίνω",
+              "ILLEntryCode": "79.82",
+              "ILLReferences": [
+                "05900101100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the sun comes up with its heat and withers the grass’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003486001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.82",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079015",
+              "Domain": "Wet, Dry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100400600026",
+            "04100502900006",
+            "04101102000014",
+            "04101102100026",
+            "04301500600026",
+            "06601601200032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sécher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il serait peut-être plus approprié, dans un certain nombre de langues, de traduire cette expression de {S:04100502900006} comme suit: \"et immédiatement ses saignements menstruels ont cessé\".",
+              "LastEdited": "2021-10-04 17:10:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ξηρός<SDBG:ξηρός:000000>}[a] \"sec\", {D:79.80}) devenir sec"
+            }
+          ],
+          "LEXForms": [
+            "ξηραίνομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ εὐθὺς ἐξηράνθη ἡ πηγὴ τοῦ αἵματος αὐτῆς",
+              "ILLLemma": "ξηραίνω",
+              "ILLEntryCode": "79.81",
+              "ILLReferences": [
+                "04100502900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and immediately the flow of her blood dried up’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐβλήθη ἔξω ὡς τὸ κλῆμα καὶ ἐξηράνθη",
+              "ILLLemma": "ξηραίνω",
+              "ILLEntryCode": "79.81",
+              "ILLReferences": [
+                "04301500600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is thrown out like a branch and dries up’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐξηράνθη τὸ ὕδωρ",
+              "ILLLemma": "ξηραίνω",
+              "ILLEntryCode": "79.81",
+              "ILLReferences": [
+                "06601601200032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the river dried up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003486001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023012",
+              "Domain": "Ripen, Produce Fruit, Bear Seed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601401500058"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "devenir mûr",
+                "être mûr"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 09:20:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ξηρός<SDBG:ξηρός:000000>}[a] sec, {D:79.80}) devenir mûr, renvoyant au grain qui sèche lors du processus de maturation"
+            }
+          ],
+          "LEXForms": [
+            "ξηραίνομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξηράνθη ὁ θερισμὸς τῆς γῆς",
+              "ILLLemma": "ξηραίνω",
+              "ILLEntryCode": "23.198",
+              "ILLReferences": [
+                "06601401500058"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the harvest of the earth is ripe’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003486001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.198",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100300100022",
+            "04100901800030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être raide",
+                "être paralysé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut exprimer le sens de \"être raide partout» par \"incapable de bouger la moindre partie du corps\".",
+              "LastEdited": "2021-10-04 17:11:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ξηραίνομαι[a] \"sécher\", {D:79.81}) devenir raide au point de ne plus pouvoir bouger"
+            }
+          ],
+          "LEXForms": [
+            "ξηραίνομαι[c]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τρίζει τοὺς ὀδόντας καὶ ξηραίνεται",
+              "ILLLemma": "ξηραίνω",
+              "ILLEntryCode": "23.172",
+              "ILLReferences": [
+                "04100901800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he grits his teeth and becomes stiff all over’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003486001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.172",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003486001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ξηρός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ξηραίνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ξηραίνομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

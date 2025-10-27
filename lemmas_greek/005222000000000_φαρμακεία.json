@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5331"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005222000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "φαρμακεία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053010",
+              "Domain": "Magic",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800502000004",
+            "06601802300066"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pratiquer la magie",
+                "jeter des sorts",
+                "se livrer à la sorcellerie",
+                "magie",
+                "sorcellerie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:φαρμακεία<SDBG:φαρμακεία:000000>} et la variante {L:φάρμακον<SDBG:φάρμακον:000000>} (comme dans {S:06600902100022}) diffèrent des termes précédents ({D:53.96}-{D:53.99}) dans la mesure où l'accent est mis sur l'utilisation de certaines potions ou drogues et le lancement de sorts.",
+              "LastEdited": "2022-02-08 13:27:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir recours à la magie, incluant souvent des drogues et des sorts jetés sur les gens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν τῇ φαρμακείᾳ σου ἐπλανήθησαν πάντα τὰ ἔθνη",
+              "ILLLemma": "φαρμακεία",
+              "ILLEntryCode": "53.100",
+              "ILLReferences": [
+                "06601802300066"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘with your magic spells you deceived all the peoples (of the world)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005222001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.100",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005222001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φάρμακος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φαρμακεία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

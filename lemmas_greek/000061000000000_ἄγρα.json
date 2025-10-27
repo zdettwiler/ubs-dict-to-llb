@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0061"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000061000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἄγρα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018001",
+              "Domain": "Grasp, Hold",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200500400038",
+            "04200500900024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "attraper",
+                "une prise"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien qu'en grec, le terme ἄγρα puisse être utilisé pour désigner la capture d'une grande variété d'objets, dans le contexte de {S:04200500400038}, il s'agit de poissons, et il faut s'assurer que le terme approprié dans la langue du récepteur est employé, selon, par exemple, que l'on capture des poissons, des animaux ou des personnes.",
+              "LastEdited": "2020-10-09 16:25:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'action d'attraper une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χαλάσατε τὰ δίκτυα ὑμῶν εἰς ἄγραν",
+              "ILLLemma": "ἄγρα",
+              "ILLEntryCode": "18.8",
+              "ILLReferences": [
+                "04200500400038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘put in your nets for a catch’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000061001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000061001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγρεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄγρα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

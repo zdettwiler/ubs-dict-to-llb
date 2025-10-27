@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5268"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005157000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὑποζύγιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002100500040",
+            "06100201600012"
+          ],
+          "LEXLinks": [
+            "fauna:2.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "animal de troupeau, bête de somme, animal d'équitation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04002100500040}, il n'est peut-être pas nécessaire de traduire \" la progéniture d'une bête de somme \" (υἱὸν ὑποζυγίου), car cela peut être considéré comme totalement redondant après avoir parlé d'une ânesse et de son ânon. Dans certaines langues, il peut être nécessaire, dans certains contextes, d'indiquer le sexe d'un âne. Dans {S:06100201600012}, la référence de ὑποζύγιον est un âne femelle, comme l'indique le texte hébreu de {S:00402202200000}.",
+              "LastEdited": "2022-02-05 20:11:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "un animal qui peut être utilisé pour porter un poids ou qui peut être monté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιβεβηκὼς ἐπὶ ὄνον καὶ ἐπὶ πῶλον υἱὸν ὑποζυγίου",
+              "ILLLemma": "ὑποζύγιον",
+              "ILLEntryCode": "4.7",
+              "ILLReferences": [
+                "04002100500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and rides on a donkey, and on a colt, the foal of a beast of burden’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005157001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005157001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ζυγός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑποζύγιον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

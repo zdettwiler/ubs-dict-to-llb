@@ -1,0 +1,633 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4198"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004101000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015001",
+              "Domain": "Move, Come/Go",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000901300002",
+            "04001000700002",
+            "04001200100010",
+            "04002100600002",
+            "04002200900002",
+            "04002201500004",
+            "04002501600002",
+            "04002801900002",
+            "04101601500008",
+            "04200502400054",
+            "04200700600008",
+            "04200801400040",
+            "04200901200032",
+            "04200905600004",
+            "04200905700004",
+            "04201100500022",
+            "04201303300020",
+            "04201401000008",
+            "04201501500004",
+            "04201501800004",
+            "04201603000024",
+            "04201903600002",
+            "04202100800044",
+            "04202203300032",
+            "04301000400016",
+            "04302001700026",
+            "04400803600006",
+            "04400803900038",
+            "04400901100014",
+            "04400901500014",
+            "04401002000010",
+            "04401601600006",
+            "04402100500018",
+            "04402501200026",
+            "04402502000022",
+            "04402802600004",
+            "04601002700018",
+            "04601600400014",
+            "04601600400020",
+            "04601600600030",
+            "06000301900016",
+            "06000302200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se déplacer",
+                "aller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-13 10:53:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer d'un endroit à un autre, impliquant éventuellement une continuité et de la distance{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν τὰ ἴδια πάντα ἐκβάλῃ, ἔμπροσθεν αὐτῶν πορεύεται",
+              "ILLLemma": "πορεύομαι",
+              "ILLEntryCode": "15.10",
+              "ILLReferences": [
+                "04301000400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when he has brought his own (sheep) out, he goes ahead of them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐὰν δὲ ἄξιον ᾖ τοῦ κἀμὲ πορεύεσθαι, σὺν ἐμοὶ πορεύσονται",
+              "ILLLemma": "πορεύομαι",
+              "ILLEntryCode": "15.10",
+              "ILLReferences": [
+                "04601600400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if it seems worthwhile for me to go, then they will go along with me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004101001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015002",
+              "Domain": "Travel, Journey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000202000022",
+            "04002801600010",
+            "04101601200024",
+            "04200103900016",
+            "04200200300004",
+            "04200204100004",
+            "04200404200010",
+            "04200701100012",
+            "04200905100034",
+            "04200905300020",
+            "04201003800008",
+            "04201701100010",
+            "04201901200012",
+            "04201902800008",
+            "04202401300022",
+            "04202402800014",
+            "04300703500020",
+            "04300703500046",
+            "04301101100028",
+            "04400802600020",
+            "04400802700006",
+            "04400900300008",
+            "04401600700020",
+            "04401701400018",
+            "04401902100032",
+            "04402000100032",
+            "04402002200016",
+            "04402200500042",
+            "04402200600008",
+            "04402201000026",
+            "04402302300024",
+            "04402601200006",
+            "04402601300042",
+            "04501502400006",
+            "04501502500006",
+            "05400100300014",
+            "05500401000020",
+            "05900401300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parcourir",
+                "voyager",
+                "être en chemin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-13 10:42:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer sur une énorme distance, soit en ayant une destination unique, soit d'une destination à une autre à la suite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐν δὲ τῷ πορεύεσθαι αὐτοὺς αὐτὸς εἰσῆλθεν εἰς κώμην τινά",
+              "ILLLemma": "πορεύομαι",
+              "ILLEntryCode": "15.18",
+              "ILLReferences": [
+                "04201003800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as they went on their way, he came to a certain village’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004101001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200800014",
+            "04000200900012",
+            "04000800900030",
+            "04000800900034",
+            "04001000600002",
+            "04001100400014",
+            "04001100700006",
+            "04001204500004",
+            "04001702700012{N:002}",
+            "04001801200048",
+            "04001901500012",
+            "04002100200006",
+            "04002400100016",
+            "04002500900026",
+            "04002504100014",
+            "04002601400004",
+            "04002706600006",
+            "04002800700006",
+            "04002801100002",
+            "04101601000004",
+            "04200403000014",
+            "04200404200046",
+            "04200700800032",
+            "04200700800036",
+            "04200702200010",
+            "04200705000022",
+            "04200804800022",
+            "04200901300048",
+            "04200905200016",
+            "04201003700030",
+            "04201102600004",
+            "04201303100024",
+            "04201303200008",
+            "04201401900018",
+            "04201403100008",
+            "04201500400044",
+            "04201701400010",
+            "04201701900010",
+            "04202200800014",
+            "04202203900006",
+            "04202402800024",
+            "04300405000010",
+            "04300405000042",
+            "04300705300004",
+            "04300800100006",
+            "04300801100028",
+            "04301400200034",
+            "04301400300006",
+            "04301401200050",
+            "04301402800034",
+            "04301600700048",
+            "04301602800030",
+            "04400101000016",
+            "04400101100056",
+            "04400102500026",
+            "04400502000002",
+            "04400504100008",
+            "04401201700054",
+            "04401603600040",
+            "04401800600054",
+            "04402202100010",
+            "04402402500042",
+            "04402700300036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'en aller",
+                "partir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-19 13:08:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'éloigner d'un point de repère"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πορευθεὶς εἰς θάλασσαν βάλε ἄγκιστρον",
+              "ILLLemma": "πορεύομαι",
+              "ILLEntryCode": "15.34",
+              "ILLReferences": [
+                "04001702700012{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so go to the lake and throw in a hook and line’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004101001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041001",
+              "Domain": "Behavior, Conduct",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100600016",
+            "04400903100034",
+            "04401401600020",
+            "06000400300022",
+            "06100201000018",
+            "06100300300036",
+            "06500101100016",
+            "06500101600018",
+            "06500101800026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vivre",
+                "se conduire",
+                "se mettre à faire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-07 08:22:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "vivre ou se comporter d'une façon habituelle, en mettant sans doute l'accent sur le maintien de l'action"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πορευόμενοι ἐν πάσαις ταῖς ἐντολαῖς καὶ δικαιώμασιν τοῦ κυρίου ἄμεμπτοι",
+              "ILLLemma": "πορεύομαι",
+              "ILLEntryCode": "41.11",
+              "ILLReferences": [
+                "04200100600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they lived blamelessly in all the commandments and rules of the Lord’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004101001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202202200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quitter ce monde",
+                "mourir",
+                "mort",
+                "départ"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-29 13:53:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "quitter la vie, euphémisme pour exprimer la mort{N:003}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ὁ υἱὸς μὲν τοῦ ἀνθρώπου κατὰ τὸ ὡρισμένον πορεύεται",
+              "ILLLemma": "πορεύομαι",
+              "ILLEntryCode": "23.101",
+              "ILLReferences": [
+                "04202202200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the Son of Man will die as was decided’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004101001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004101001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπορέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀπορία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαπορέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εἰσπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐμπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐμπορία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐμπόριον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔμπορος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξαπορέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐπορέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐπορία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὁδοιπορέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὁδοιπορία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παραπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πορεία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πορισμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσπορεύομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συμπορεύομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πορεύομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

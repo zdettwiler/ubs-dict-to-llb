@@ -1,0 +1,223 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3780"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003685000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "069002",
+              "Domain": "Negation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200106000014",
+            "04201205100018",
+            "04201300300002",
+            "04201300500002",
+            "04201603000008",
+            "04201803000004",
+            "04300900900016",
+            "04301301000048",
+            "04301301100020",
+            "04301402200034",
+            "04500302700022",
+            "04500302900012",
+            "04500803200030",
+            "04600500200012",
+            "04600600100028",
+            "04600600700030",
+            "04600600700040",
+            "04601002900008",
+            "04800201400046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "non, pas vraiment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-23 12:20:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur de proposition un peu plus catégoriquement négativée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τί γέγονεν ὅτι ἡμῖν μέλλεις ἐμφανίζειν σεαυτὸν καὶ οὐχὶ τῷ κόσμῳ;",
+              "ILLLemma": "οὐχί",
+              "ILLEntryCode": "69.4",
+              "ILLReferences": [
+                "04301402200034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how can it be that you will reveal yourself to us and not to the world?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003685001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "069",
+              "Domain": "Affirmation, négation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "69.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "069004",
+              "Domain": "Marqueurs pour une réponse affirmative aux questions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504600020",
+            "04000504700022",
+            "04000602500042",
+            "04001002900002",
+            "04001201100044",
+            "04001302700020",
+            "04001305600010",
+            "04001801200030",
+            "04002001300022",
+            "04200402200040",
+            "04200603900022",
+            "04201200600002",
+            "04201402800016",
+            "04201403100020",
+            "04201500800022",
+            "04201700800004",
+            "04201701700012",
+            "04202202700018",
+            "04202303900018",
+            "04202402600002",
+            "04202403200010",
+            "04301100900006",
+            "04400500400002",
+            "04400705000002",
+            "04600102000020",
+            "04600300300024",
+            "04600501200014",
+            "04600801000024",
+            "04600900100014",
+            "04601001600014",
+            "04601001600036",
+            "04700300800004",
+            "05200201900022",
+            "05800101400002",
+            "05800301700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "certainement ne ... pas, certes ne ... pas, pourtant ne ... pas, donc ne ... pas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 14:17:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur d'une réponse affirmative un peu plus emphatique\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐχὶ καὶ οἱ τελῶναι τὸ αὐτὸ ποιοῦσιν;",
+              "ILLLemma": "οὐχί",
+              "ILLEntryCode": "69.12",
+              "ILLReferences": [
+                "04000504600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even the tax collectors do that, do they not?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003685001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "069",
+              "Domain": "Affirmation, négation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "69.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003685001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οὐχί",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

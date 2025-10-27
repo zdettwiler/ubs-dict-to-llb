@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0073"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000073000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῶνος"
+          ],
+          "Form": "",
+          "Lemma": "ἀγών",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039005",
+              "Domain": "Strife, Struggle",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000103000006",
+            "05100200100012",
+            "05200200200046",
+            "05500400700006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lutter",
+                "combattre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on fait une nette distinction entre les combats physiques et les combats non physiques avec une personne. Il est donc souvent impossible de transposer une terminologie impliquant une guerre ou des combats physiques à des contextes dans lesquels on parle d'hostilité ou de conflit interpersonnel.",
+              "LastEdited": "2020-10-16 08:42:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre part à un intense combat, impliquant une puissance physique ou non-physique contre une forte opposition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸν αὐτὸν ἀγῶνα ἔχοντες, οἷον εἴδετε ἐν ἐμοὶ",
+              "ILLLemma": "ἀγών",
+              "ILLEntryCode": "39.29",
+              "ILLReferences": [
+                "05000103000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘now you can be engaged in the same struggle which you saw I had to struggle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000073001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05200200200046",
+            "05400601200008",
+            "05500400700006",
+            "05801200100046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "course"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-12-20 10:59:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "course comprenant compétition et lutte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δι᾽ ὑπομονῆς τρέχωμεν τὸν προκείμενον ἡμῖν ἀγῶνα",
+              "ILLLemma": "ἀγών",
+              "ILLEntryCode": "50.4",
+              "ILLReferences": [
+                "05801200100046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us run with determination the race that lies before us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000073001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "050",
+              "Domain": "Contests and Play",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "50.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000073001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγωνίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγών",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

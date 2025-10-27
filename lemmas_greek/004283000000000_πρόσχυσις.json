@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4378"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004283000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "πρόσχυσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "047001",
+              "Domain": "Movement of Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801102800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "verser (ou possiblement asperger)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque dans la plupart des contextes, cet acte de {L:πρόσχυσις<SDBG:πρόσχυσις:000000>} τοῦ αἵματος est désigné par le terme \" aspersion \", il peut être préférable d'employer \" aspersion \" dans {S:05801102800014}, car {L:πρόσχυσις<SDBG:πρόσχυσις:000000>} peut avoir acquis un sens générique qui comprendrait l'acte spécifique d'asperger. Voir aussi {D:47.16}.",
+              "LastEdited": "2022-01-14 10:45:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'act de verser quelque chose sur ou contre quelqu'un "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πίστει πεποίηκεν τὸ πάσχα καὶ τὴν πρόσχυσιν τοῦ αἵματος",
+              "ILLLemma": "πρόσχυσις",
+              "ILLEntryCode": "47.7",
+              "ILLReferences": [
+                "05801102800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by faith he established the Passover and the pouring of blood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004283001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "047",
+              "Domain": "Activities Involving Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "47.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004283001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "pour"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "倒"
+            }
+          ],
+          "Word": "χέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πρόσχυσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

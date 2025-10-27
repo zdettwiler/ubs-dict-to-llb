@@ -1,0 +1,167 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1355"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001371000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089008",
+              "Domain": "Résultat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600801300002",
+            "04601001400002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "par conséquent",
+                "pour cette raison",
+                "la raison même, c'est pourquoi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-28 13:52:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de résultat assez appuyé, indiquant habituellement que la déduction va de soi{N:001}{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διόπερ εἰ βρῶμα σκανδαλίζει τὸν ἀδελφόν μου, οὐ μὴ φάγω κρέα εἰς τὸν αἰῶνα",
+              "ILLLemma": "διόπερ",
+              "ILLEntryCode": "89.47",
+              "ILLReferences": [
+                "04600801300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore, if meat causes offense to my fellow believer, I will never eat meat’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Διόπερ, ἀγαπητοί μου, φεύγετε ἀπὸ τῆς εἰδωλολατρίας",
+              "ILLLemma": "διόπερ",
+              "ILLEntryCode": "89.47",
+              "ILLReferences": [
+                "04601001400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so then, my dear friends, keep away from the worship of idols’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001371001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "διά"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ὅς"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "much (emphatic particle)"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "許多（＜強調虛詞＞）"
+                }
+              ],
+              "Word": "-πέρ"
+            }
+          ],
+          "Lemma": "διόπερ"
+        }
+      ],
+      "BaseFormID": "001371001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διόπερ",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "διόπερ peut être considéré comme un peu plus emphatique que διό."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Puisque le résultat est formulé comme une déduction fondée sur ce qui a précédé, on peut traduire cette expression du résultat par \"pour cette raison\" ou \"pour cette raison même\". Ce qui précède constitue la raison, mais le résultat peut être effectivement introduit en se référant à la raison."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

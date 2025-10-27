@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2788"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002801000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "κιθάρα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006012",
+              "Domain": "Musical Instruments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601400700018",
+            "06600500800040",
+            "06601400200052",
+            "06601500200066"
+          ],
+          "LEXLinks": [
+            "realia:7.2.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lyre",
+                "harpe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'équivalent le plus proche de κιθάρα est dans la plupart des cas une petite harpe.",
+              "LastEdited": "2021-08-18 07:17:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "petit instrument à corde en forme de harpe qu'on tient à la main pour pincer les cordes "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔχοντες ἕκαστος κιθάραν",
+              "ILLLemma": "κιθάρα",
+              "ILLEntryCode": "6.83",
+              "ILLReferences": [
+                "06600500800040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘each having a lyre’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002801001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002801001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κιθαρίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κιθάρα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

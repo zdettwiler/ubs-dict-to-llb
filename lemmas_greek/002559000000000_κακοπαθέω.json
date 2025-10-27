@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2553"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002559000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500200900006",
+            "05500400500012",
+            "05900501300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "éprouver de l'angoisse",
+                "supporter la souffrance",
+                "souffrir des difficultés"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "En traduisant \" endurer la souffrance \" ({S:05500400500012}) il faut souvent augmenter quelque peu le nombre d’articles lexicaux pour donner le sens correct, par exemple, «continuez de faire ce que vous devriez, même si vous souffrez» ou «restez ferme même si les gens vous font souffrir».",
+              "LastEdited": "2019-07-08 12:53:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "éprouver des douleurs physiques, des difficultés et de l'angoisse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ᾧ κακοπαθῶ μέχρι δεσμῶν ὡς κακοῦργος",
+              "ILLLemma": "κακοπαθέω",
+              "ILLEntryCode": "24.89",
+              "ILLReferences": [
+                "05500200900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because of which I suffer as a criminal to the point of being chained’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σὺ δὲ νῆφε ἐν πᾶσιν, κακοπάθησον, ἔργον ποίησον εὐαγγελιστοῦ",
+              "ILLLemma": "κακοπαθέω",
+              "ILLEntryCode": "24.89",
+              "ILLReferences": [
+                "05500400500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but in everything exhibit self-control, endure suffering, and do the work of one who preaches the good news’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002559001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κακόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πάσχω"
+            }
+          ],
+          "Lemma": "κακοπαθέω"
+        }
+      ],
+      "BaseFormID": "002559001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κακοπαθέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

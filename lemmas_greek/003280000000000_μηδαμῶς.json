@@ -1,0 +1,126 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3365"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003280000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "069002",
+              "Domain": "Negation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401001400010{N:001}",
+            "04401100800006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "non en effet",
+                "en aucun cas",
+                "très certainement pas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-08 14:33:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur de négation fortement emphatique "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ Πέτρος εἶπεν, Μηδαμῶς",
+              "ILLLemma": "μηδαμῶς",
+              "ILLEntryCode": "69.6",
+              "ILLReferences": [
+                "04401001400010{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then Peter said, No, indeed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003280001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "069",
+              "Domain": "Affirmation, négation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "69.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "μή"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δέ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἐγώ"
+            }
+          ],
+          "Lemma": "μηδαμῶς"
+        }
+      ],
+      "BaseFormID": "003280001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μηδαμῶς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

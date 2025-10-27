@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5353"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005243000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "φθόγγος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014009",
+              "Domain": "Sound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601400700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "son"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans de nombreuses langues, une distinction importante est faite entre les sons verbaux, c'est-à-dire les sons de la parole, et les sons non verbaux. Dans certaines langues, les sons musicaux nécessitent également un type de terminologie très particulier, souvent avec des distinctions en fonction de l'instrument utilisé.",
+              "LastEdited": "2022-02-09 13:22:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte de son, y compris la parole humaine, mais normalement un genre de son identifiable à l'opposé du bruit confus"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν διαστολὴν τοῖς φθόγγοις μὴ δῷ",
+              "ILLLemma": "φθόγγος",
+              "ILLEntryCode": "14.74",
+              "ILLReferences": [
+                "04601400700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘unless the notes are sounded distinctly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005243001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501001800026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "énoncé",
+                "message",
+                "ce qui est dit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 13:31:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:φθέγγομαι<SDBG:φθέγγομαι:000000>} \"prononcer\", {D:33.76}) un énoncé, en pouvant mettre l'accent sur la clarté des sons oraux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εἰς πᾶσαν τὴν γῆν ἐξῆλθεν ὁ φθόγγος αὐτῶν",
+              "ILLLemma": "φθόγγος",
+              "ILLEntryCode": "33.104",
+              "ILLReferences": [
+                "04501001800026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘their message went out to all the world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005243001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005243001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φθέγγομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φθόγγος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

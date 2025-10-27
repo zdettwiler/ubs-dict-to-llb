@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1626"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001639000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "ἔκτρωμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601500800012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "naissance prématurée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le rendu de ἔκτρωμα dans {S:04601500800012} pose un certain problème fondamental. Ici, Paul fait référence à lui-même, mais l'événement en question est l'apparition de Jésus à Paul, de toute évidence sur le chemin de Damas. La référence semble donc être sa naissance en tant que chrétien. Cette naissance spirituelle, cependant, semble être plutôt tardive que prématurée. C'est pour cette raison qu'il peut être judicieux de traduire ἔκτρωμα dans certains cas par \" naissance inopportune \" ou \" né au mauvais moment \", plutôt que d'indiquer qu'il est \" né trop tôt \".",
+              "LastEdited": "2021-05-04 08:23:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "naissance prématurée ou avant terme"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσχατον δὲ πάντων ὡσπερεὶ τῷ ἐκτρώματι ὤφθη κἀμοί",
+              "ILLLemma": "ἔκτρωμα",
+              "ILLEntryCode": "23.55",
+              "ILLReferences": [
+                "04601500800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘last of all he appeared also to me, even though I was like one who was born at the wrong time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001639001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001639001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "wound, hurt"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "傷口，傷害"
+            }
+          ],
+          "Word": "τιτρώσκω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τραυματίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔκτρωμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

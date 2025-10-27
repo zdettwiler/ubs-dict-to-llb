@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0293a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000291000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100101600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jeter le filet"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le filet impliqué dans l'utilisation du verbe ἀμφιβάλλω était probablement un filet circulaire qui avait de petits poids sur son bord et qui pouvait être lancé par une seule personne. ",
+              "LastEdited": "2021-03-05 15:20:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "jeter un filet afin de prendre du poisson"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶδεν ... ἀμφιβάλλοντας ἐν τῇ θαλάσσῃ",
+              "ILLLemma": "ἀμφιβάλλω",
+              "ILLEntryCode": "44.8",
+              "ILLReferences": [
+                "04100101600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he saw ... them casting a fishnet into the sea’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000291001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "044",
+              "Domain": "Animal Husbandry, Fishing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "44.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "on both sides, all around"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "兩邊，四周"
+                }
+              ],
+              "Word": "ἀμφί"
+            },
+            {
+              "WordSenses": [],
+              "Word": "βάλλω"
+            }
+          ],
+          "Lemma": "ἀμφιβάλλω"
+        }
+      ],
+      "BaseFormID": "000291001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀμφιβάλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

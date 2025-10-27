@@ -1,0 +1,212 @@
+{
+  "AlphaPos": "ד",
+  "StrongCodes": [
+    "H1779b",
+    "A1780"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001634000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01500702600030",
+            "01700101300044",
+            "01801902900024{N:001}",
+            "01803601700010",
+            "01907600900008",
+            "02002000800010",
+            "02301000200008",
+            "02400502800014",
+            "02700403400036",
+            "02700702200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "095",
+              "Domain": "Justice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "016",
+              "Domain": "Authority",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "02400502800014"
+              ],
+              "CONValencies": null,
+              "CONID": "001634001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": [
+                "verb qal"
+              ],
+              "CONCollocations": [
+                "דין דִּין"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jugement",
+                "justice"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-09-11 14:37:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "= l'acte de rendre un verdict à propos d'un cas ou d'une personne en litige et s'assurer que le verdict est appliqué, ce qui, dans l'idéal, donne lieu à une disculpation de l'innocent et au châtiment du coupable ; ceci ne peut être fait que par quelqu'un en charge, tel un juge, un dirigeant ou même Dieu lui-même"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "001634001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002004002006",
+              "Domain": "Juge",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00501700800026",
+            "00501700800030",
+            "01803501400012",
+            "01803601700004{N:002}",
+            "01900900500010",
+            "01914001300012",
+            "02002201000016",
+            "02002900700006",
+            "02003100500016",
+            "02003100800012",
+            "02400502800020",
+            "02402201600004",
+            "02403001300006",
+            "02700701000038",
+            "02700702600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "095",
+              "Domain": "Justice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "affaire",
+                "cause",
+                "requête"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-09-11 14:43:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "= situation dans laquelle deux parties sont impliquées dans un conflit et une décision de justice est nécessaire pour le résoudre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "001634001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003002007",
+              "Domain": "Conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "מִשְׁפָּט"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001634001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "דין"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": true,
+  "Lemma": "דִּין",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "5",
+  "ContributorNote": "",
+  "Contributors": []
+}

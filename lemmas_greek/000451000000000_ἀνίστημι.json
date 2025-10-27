@@ -1,0 +1,808 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0450"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000451000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναστήσω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέστησα"
+          ],
+          "Form": "1aor.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναστήσας"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέστην"
+          ],
+          "Form": "2aor.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναστῶ"
+          ],
+          "Form": "subj.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνάστα",
+            "ἀνάστηθι"
+          ],
+          "Form": "impv.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναστῆναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναστάς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἀνίστημι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017001",
+              "Domain": "Etre debout",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400500600002",
+            "04400501700002",
+            "04400703700024",
+            "04400904100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire se lever",
+                "élever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-14 12:23:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un se lève"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δοὺς δὲ αὐτῇ χεῖρα ἀνέστησεν αὐτήν",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "17.7",
+              "ILLReferences": [
+                "04400904100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘taking her by the hand, he raised her up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300603900038",
+            "04300604000046",
+            "04300604400032",
+            "04300605400030",
+            "04400202400008",
+            "04400203200008",
+            "04400302600006",
+            "04401303300020",
+            "04401303400006",
+            "04401703100038",
+            "04900501400026",
+            "05200401400016",
+            "05200401600044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ramener à la vie",
+                "faire revivre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 12:25:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire revivre quelqu'un alors qu'il était auparavant mort"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλ᾽ ἀναστήσω αὐτὸ [ἐν] τῇ ἐσχάτῃ ἡμέρᾳ",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "23.94",
+              "ILLReferences": [
+                "04300603900038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but that I should raise them to life on the last day’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.94",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀνίστημι σπέρμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023003",
+              "Domain": "Birth, Procreation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002202400038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "engendrer",
+                "procréer",
+                "devenir le père de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans des contextes tels que {S:04002202400038}, {S:04101201900050}, et {S:04202002800048}, il peut être important d'ajouter une note concernant les responsabilités du lévirat, c'est-à-dire l'obligation pour un frère cadet d'engendrer des enfants par la femme d'un frère aîné décédé et la comptabilisation d'une telle progéniture comme étant la descendante du frère aîné décédé.",
+              "LastEdited": "2021-06-23 12:31:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : faire pousser des graines) le rôle de l'homme dans la procréation d'enfants"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναστήσει σπέρμα τῷ ἀδελφῷ αὐτοῦ",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "23.59",
+              "ILLReferences": [
+                "04002202400038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will have to beget children for his brother’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017001",
+              "Domain": "Etre debout",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001204100006",
+            "04002606200004",
+            "04101405700006",
+            "04101406000004",
+            "04200401600046",
+            "04200403900026",
+            "04200502500006",
+            "04200805500014",
+            "04201002500010",
+            "04201100700050",
+            "04201100800016",
+            "04201103200006",
+            "04202204600012",
+            "04301103100038",
+            "04400101500012",
+            "04400503400002",
+            "04400900600004",
+            "04400901100012",
+            "04400901800026",
+            "04400903400022",
+            "04400903400034",
+            "04400903900002",
+            "04400904000038",
+            "04401001300012",
+            "04401002000004",
+            "04401002300016",
+            "04401002600014",
+            "04401100700014",
+            "04401102800002",
+            "04401200700042",
+            "04401301600002",
+            "04401401000008",
+            "04401402000012",
+            "04401500700010",
+            "04402201000024",
+            "04402201600010",
+            "04402300900012",
+            "04402601600004",
+            "04402603000002",
+            "04601000700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se lever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἀνίσταμαι[a] : ἀνέστη ἀναγνῶναι, \" il se leva pour lire ( les Escritures) \" (Lc 4.16).",
+              "LastEdited": "2022-02-18 10:02:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "adopter la position debout"
+            }
+          ],
+          "LEXForms": [
+            "ἀνίσταμαι",
+            "(and 2nd aorist active)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέστη ἀναγνῶναι",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "17.6",
+              "ILLReferences": [
+                "04200401600046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he stood up to read (the Scriptures)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000900900040",
+            "04100103500010",
+            "04100201400036",
+            "04100702400006",
+            "04100902700022",
+            "04101000100006",
+            "04200103900002",
+            "04200402900004",
+            "04200403800002",
+            "04200502800008",
+            "04200600800046",
+            "04201501800002",
+            "04201502000004",
+            "04201701900008",
+            "04202204500004",
+            "04202300100004",
+            "04202401200008",
+            "04202403300004",
+            "04400802600016",
+            "04400802700004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "partir",
+                "s'éloigner de",
+                "quitter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-14 09:51:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'éloigner d'un point de repère, impliquant probablement de \"se lever et de sortir\""
+            }
+          ],
+          "LEXForms": [
+            "ἀνίσταμαι",
+            "(and 2nd aorist active)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀναστὰς δὲ ἀπὸ τῆς συναγωγῆς εἰσῆλθεν εἰς τὴν οἰκίαν Σίμωνος",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "15.36",
+              "ILLReferences": [
+                "04200403800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he left the synagogue and went to Simon's home’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400302200014",
+            "04400503700006",
+            "04400600900002",
+            "04400701800006",
+            "04402003000010",
+            "04501501200024",
+            "05800701100048",
+            "05800701500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "voir le jour",
+                "apparaître",
+                "se lever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-15 07:50:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "voir le jour, impliquant l'idée d'occuper un poste ou une situation"
+            }
+          ],
+          "LEXForms": [
+            "ἀνίσταμαι",
+            "(and 2nd aorist active)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄχρι οὗ ἀνέστη βασιλεὺς ἕτερος [ἐπ᾽ Αἴγυπτον]",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "13.81",
+              "ILLReferences": [
+                "04400701800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at length another king arose in Egypt’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τίς ἔτι χρεία ... ἕτερον ἀνίστασθαι ἱερέα",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "13.81",
+              "ILLReferences": [
+                "05800701100048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what need would there have been ... for a new priest to come into existence’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100504200006",
+            "04100803100060",
+            "04100900900046",
+            "04100901000026",
+            "04100903100052",
+            "04101003400032",
+            "04101202300010",
+            "04101202500010",
+            "04101600900002",
+            "04200900800028",
+            "04200901900036",
+            "04201603100032",
+            "04201803300020",
+            "04202400700038",
+            "04202404600022",
+            "04301102300010",
+            "04301102400014",
+            "04302000900022",
+            "04401004100040",
+            "04401700300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "revenir à la vie",
+                "revivre",
+                "être ressuscité",
+                "resurrection"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est difficile de formuler une expression pour \"résurrection\" ou \"revivre\", car une telle phrase peut faire référence à ce que l'on appelle techniquement la métempsycose, c'est-à-dire la renaissance de l'âme dans une autre existence, une croyance largement répandue dans un certain nombre de régions d'Asie du Sud. Ce problème peut être évité dans certaines langues en parlant de \"son corps revivra\" ou \"son corps reviendra à la vie\" ou \"il sera la même personne quand il revivra\".",
+              "LastEdited": "2021-06-23 12:46:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "revenir à la vie alors qu'auparavant on était mort"
+            }
+          ],
+          "LEXForms": [
+            "ἀνίσταμαι",
+            "(and 2nd aorist active)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προφήτης τις τῶν ἀρχαίων ἀνέστη",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "23.93",
+              "ILLReferences": [
+                "04200900800028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one of the prophets of long ago came back to life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039007",
+              "Domain": "Rebellion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100302600010",
+            "04400503600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se rebeller contre",
+                "se révolter",
+                "entrer en insurrection",
+                "rébellion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-18 09:27:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "se soulever en défiant ouvertement l'autorité, avec l'intention supposée de la renverser ou d'agir en complète opposition avec ses exigences{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "ἀνίσταμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρὸ γὰρ τούτων τῶν ἡμερῶν ἀνέστη Θευδᾶς ... καὶ ἐγένοντο εἰς οὐδέν",
+              "ILLLemma": "ἀνίστημι",
+              "ILLEntryCode": "39.34",
+              "ILLReferences": [
+                "04400503600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some time ago Theudas rebelled ... but they came to nothing’ or ‘... the movement died out’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000451001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000451001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἵστημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνίστημι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que ἐπανίστημι et ἐπίστασις[b], avec le préfixe ἐπι, diffèrent dans une certaine mesure de ἀνίστημι[h] et στάσις[a] en raison de l'élément préfixe qui peut suggérer une action dirigée spécifiquement vers un objet, mais il n'y a pas suffisamment de preuves contextuelles pour soutenir ces significations distinctes. "
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀνίσταμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

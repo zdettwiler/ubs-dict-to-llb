@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "αι",
+  "StrongCodes": [
+    "G0103"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000103000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033007",
+              "Domain": "Sing, Lament",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900501900020",
+            "05100301600046",
+            "06600500900004",
+            "06601400300004",
+            "06601500300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chanter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-07 08:20:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "émettre des mots sur une structure mélodique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ᾄδουσιν [ὡς] ᾠδὴν καινὴν ἐνώπιον τοῦ θρόνου",
+              "ILLLemma": "ᾄδω",
+              "ILLEntryCode": "33.109",
+              "ILLReferences": [
+                "06601400300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they stood facing the throne and sang a new song’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000103001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.109",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000103001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κιθαρῳδός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ᾠδή"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ᾄδω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

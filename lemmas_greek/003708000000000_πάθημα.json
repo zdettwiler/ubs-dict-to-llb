@@ -1,0 +1,230 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3804"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003708000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "πάθημα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500801800014",
+            "04700100500010",
+            "04700100600044{N:001}",
+            "04700100700028",
+            "05000301000028",
+            "05100102400010",
+            "05500301100008",
+            "05800200900024",
+            "05800201000048",
+            "05801003200024",
+            "06000101100034",
+            "06000401300014",
+            "06000500100026",
+            "06000500900020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "douleur",
+                "souffrance",
+                "souffrir",
+                "éprouver une douleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06000401300014}, la phrase τοῖς τοῦ Χριστοῦ παθήμασιν \" dans les souffrances du Christ \" peut signifier \" les souffrances vécues au temps du Messie \", c'est-à-dire \" les malheurs messianiques \". Voir aussi {D:24.87}.",
+              "LastEdited": "2021-11-12 12:26:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "ressentir de la douleur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῶν αὐτῶν παθημάτων ὧν καὶ ἡμεῖς πάσχομεν",
+              "ILLLemma": "πάθημα",
+              "ILLEntryCode": "24.78",
+              "ILLReferences": [
+                "04700100600044{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the same experiences of suffering which we suffer’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003708001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.78",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025002",
+              "Domain": "Désirer fortement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500700500016",
+            "04800502400022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passion",
+                "convoitise",
+                "désir mauvais",
+                "convoiter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-03 07:55:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "éprouver de forts désirs physiques, notamment de nature sexuelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ παθήματα τῶν ἁμαρτιῶν τὰ διὰ τοῦ νόμου ἐνηργεῖτο ἐν τοῖς μέλεσιν ἡμῶν",
+              "ILLLemma": "πάθημα",
+              "ILLEntryCode": "25.30",
+              "ILLReferences": [
+                "04500700500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sinful passions aroused by the Law were at work in our bodies’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὴν σάρκα ἐσταύρωσαν σὺν τοῖς παθήμασιν καὶ ταῖς ἐπιθυμίαις",
+              "ILLLemma": "πάθημα",
+              "ILLEntryCode": "25.30",
+              "ILLReferences": [
+                "04800502400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they have crucified their sinful nature with its passions and desires’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003708001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003708001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πάσχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πάθημα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

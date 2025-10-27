@@ -1,0 +1,221 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2767"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002779000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκέρασα"
+          ],
+          "Form": "aor.",
+          "Lemma": "κεράννυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κεκέρασμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "κεράννυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "063003",
+              "Domain": "Mix",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601401000024",
+            "06601800600038",
+            "06601800600040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mélanger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Notez que dans le processus de mélange, les différentes substances deviennent une masse unique et que les composants ne sont pas distinguables. Pour une autre interprétation de {L:κεράννυμι<SDBG:κεράννυμι:000000>} dans {S:06601401000024}, voir {D:47.3}.",
+              "LastEdited": "2019-07-26 08:39:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "mélanger des substances, normalement liquides"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ οἴνου τοῦ θυμοῦ τοῦ θεοῦ τοῦ κεκερασμένου ἀκράτου",
+              "ILLLemma": "κεράννυμι",
+              "ILLEntryCode": "63.9",
+              "ILLReferences": [
+                "06601401000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘of the wine of the wrath of God mixed at full strength’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν τῷ ποτηρίῳ ᾧ ἐκέρασεν κεράσατε αὐτῇ διπλοῦν",
+              "ILLLemma": "κεράννυμι",
+              "ILLEntryCode": "63.9",
+              "ILLReferences": [
+                "06601800600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the cup in which she has mixed, mix her a double portion’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002779001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "063",
+              "Domain": "Whole, Unite, Part, Divide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "63.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "047001",
+              "Domain": "Movement of Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601401000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "verser",
+                "servir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Puisque κεράννυμι signifie normalement 'mélanger', il est possible d'interpréter la forme participative κεκερασμένου dans {S:06601401000024} comme signifiant 'être mélangé' (voir {D:63.9}). , mais cela semblerait contredire dans une certaine mesure l’adjectif suivant {L:κρατος<SDBG:ἄκρατος:000000>} 'force pure, pure' ({D:79.99}).",
+              "LastEdited": "2019-07-26 08:40:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "verser quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκ τοῦ οἴνου τοῦ θυμοῦ τοῦ θεοῦ τοῦ κεκερασμένου ἀκράτου ἐν τῷ ποτηρίῳ τῆς ὀργῆς αὐτοῦ",
+              "ILLLemma": "κεράννυμι",
+              "ILLEntryCode": "47.3",
+              "ILLReferences": [
+                "06601401000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘from the wine of the wrath of God poured out undiluted into the cup of his anger’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002779001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "047",
+              "Domain": "Activities Involving Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "47.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002779001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀκέραιος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄκρατος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συγκεράννυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κεράννυμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

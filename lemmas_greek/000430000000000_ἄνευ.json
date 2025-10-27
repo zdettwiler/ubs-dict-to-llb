@@ -1,0 +1,149 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0427"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000430000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089021",
+              "Domain": "Dissociation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002900030",
+            "06000300100040",
+            "06000400900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans",
+                "pas sans",
+                "sans lien avec",
+                "à part",
+                "indépendamment de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase ἄνευ τοῦ πατρὸς ὑμῶν dans {S:04001002900030} est elliptique, car elle présume une certaine forme d'implication de Dieu dans un tel événement. Certains ont interprété la phrase ἄνευ τοῦ πατρὸς ὑμῶν comme signifiant \" sans le consentement de votre Père \", tandis que d'autres l'interprètent comme signifiant \" sans la connaissance de votre Père \". La manière ou le mode particulier d'implication de Dieu doit dépendre du contexte plus large et non du sens de ἄνευ.|L'expression ἄνευ λόγου dans {S:06000300100040} est sémantiquement équivalente à un événement, car elle signifie essentiellement 'sans qu'ils disent un mot' ou 'sans qu'ils disent quoi que ce soit'.",
+              "LastEdited": "2021-06-23 09:14:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque de corrélation négative entre des éléments{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἓν ἐξ αὐτῶν οὐ πεσεῖται ἐπὶ τὴν γῆν ἄνευ τοῦ πατρὸς ὑμῶν",
+              "ILLLemma": "ἄνευ",
+              "ILLEntryCode": "89.120",
+              "ILLReferences": [
+                "04001002900030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not a single one of them falls to the ground without your Father’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διὰ τῆς τῶν γυναικῶν ἀναστροφῆς ἄνευ λόγου κερδηθήσονται",
+              "ILLLemma": "ἄνευ",
+              "ILLEntryCode": "89.120",
+              "ILLReferences": [
+                "06000300100040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they may be won without a word by the behavior of their wives’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "φιλόξενοι εἰς ἀλλήλους ἄνευ γογγυσμοῦ",
+              "ILLLemma": "ἄνευ",
+              "ILLEntryCode": "89.120",
+              "ILLReferences": [
+                "06000400900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘hospitality toward one another without complaining’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000430001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.120",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "prep. (with gen.)"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000430001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄνευ",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il semble impossible de trouver une distinction significative entre ἄνευ et ἄτερ. Il se peut que χωρίς[a] diffère de ἄνευ et ἄτερ en se concentrant sur un plus grand degré de séparation ou de manque d'implication."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

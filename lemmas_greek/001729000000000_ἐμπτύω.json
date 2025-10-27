@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1716"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001729000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023002",
+              "Domain": "Processes Involving the Mouth, Other Than Eating and Drinking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002606700004",
+            "04002703000004",
+            "04101003400010",
+            "04101406500008",
+            "04101501900016",
+            "04201803200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cracher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines sociétés, le fait de cracher a une signification symbolique tout à fait différente de celle qu'il a dans le monde occidental. En effet, dans certaines sociétés d'Afrique, cracher sur la tête d'une personne revient à lui conférer une bénédiction. Il peut donc être nécessaire, dans le cas de {S:04002606700004}, de traduire \"ils lui ont craché au visage\" par \"ils lui ont craché au visage pour le déshonorer\" ou \"... pour montrer leur colère contre lui\".",
+              "LastEdited": "2021-05-10 16:17:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "cracher à ou sur quelque chose ou quelqu'un{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐνέπτυσαν εἰς τὸ πρόσωπον αὐτοῦ καὶ ἐκολάφισαν αὐτόν",
+              "ILLLemma": "ἐμπτύω",
+              "ILLEntryCode": "23.43",
+              "ILLReferences": [
+                "04002606700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they spat in his face and beat him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001729001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001729001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πτύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμπτύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

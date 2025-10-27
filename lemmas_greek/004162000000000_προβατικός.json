@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4262"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004162000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "προβατικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300500200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de brebis"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase ἐπὶ τῇ προβατικῇ est une expression elliptique dans laquelle le substantif pour 'porte' (qui est de genre féminin) est omis. L'expression 'à la porte des brebis' peut être rendue dans certaines langues par 'près de la porte de la ville par laquelle les brebis entraient' ou '... étaient conduites' ou '... étaient menées'.",
+              "LastEdited": "2022-01-06 09:49:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:πρόβατον<SDBG:πρόβατον:000000>} \"brebis\", {D:4.22}) ce qui est propre aux brebis."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπὶ τῇ προβατικῇ",
+              "ILLLemma": "προβατικός",
+              "ILLEntryCode": "4.23",
+              "ILLReferences": [
+                "04300500200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at the Sheep Gate’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004162001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004162001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "προβατικός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

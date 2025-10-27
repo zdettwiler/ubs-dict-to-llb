@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "ι",
+  "StrongCodes": [
+    "G2416"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002420000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057021",
+              "Domain": "Voler, Dérober",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500202200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "piller des temples"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:ἱεροσυλέω<SDBG:ἱεροσυλέω:000000>} dans {S:04500202200020} comme signifiant \" commettre un sacrilège \", dans le sens de faire du mal ou d'endommager les objets sacrés dans les temples (voir {D:53.104}).",
+              "LastEdited": "2021-08-12 14:47:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre de force ou voler des choses dans un temple"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ βδελυσσόμενος τὰ εἴδωλα ἱεροσυλεῖς;",
+              "ILLLemma": "ἱεροσυλέω",
+              "ILLEntryCode": "57.241",
+              "ILLReferences": [
+                "04500202200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you who abhor idols, do you not rob temples?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002420001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.241",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053012",
+              "Domain": "Sacrilege",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500202200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commettre un sacrilège, profaner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "À l'époque biblique, l'endommagement d'objets de valeur dans un temple était plus qu'un simple acte criminel, puisqu'il impliquait un grave manque de respect envers les êtres surnaturels. En conséquence, endommager des objets sacrés dans un temple serait considéré comme un acte particulièrement impie. Pour une autre interprétation de {L:ἱεροσυλέω<SDBG:ἱεροσυλέω:000000>} dans {S:04500202200020}, voir {D:57.241}.",
+              "LastEdited": "2021-08-12 14:48:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "commettre un sacrilège en portant atteinte ou en endommageant les choses sacrées des temples"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ βδελυσσόμενος τὰ εἴδωλα ἱεροσυλεῖς;",
+              "ILLLemma": "ἱεροσυλέω",
+              "ILLEntryCode": "53.104",
+              "ILLReferences": [
+                "04500202200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you who detest idols, do you commit sacrilege?’ or ‘... commit sacrilege by damaging temples?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002420001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.104",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἱερατεύω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "συλάω"
+            }
+          ],
+          "Lemma": "ἱεροσυλέω"
+        }
+      ],
+      "BaseFormID": "002420001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἱεροσυλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

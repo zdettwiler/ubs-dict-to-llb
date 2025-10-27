@@ -1,0 +1,297 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1398"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001419000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087005",
+              "Domain": "Slave, Free",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300803300018",
+            "04400700700012",
+            "05200100900040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être esclave"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-28 10:42:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "être l'esclave de quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδενὶ δεδουλεύκαμεν πώποτε",
+              "ILLLemma": "δουλεύω",
+              "ILLEntryCode": "87.79",
+              "ILLReferences": [
+                "04300803300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we have never been anyone's slaves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001419001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.79",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037001",
+              "Domain": "Contrôler, Restreindre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500600600034",
+            "04500901200026",
+            "04501601800018",
+            "04800400800014",
+            "04800400900044",
+            "04800402500030",
+            "05600300300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être esclave de",
+                "être asservi à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être difficile de traduire plus ou moins littéralement \"mais ils servent leurs propres appétits\". On peut cependant souvent traduire cette expression dans {S:04501601800018} par \"mais ils font exactement ce que leurs propres désirs leur ont dit de faire\" ou \"ils font tout ce qu'ils ont voulu faire\".",
+              "LastEdited": "2021-04-23 15:26:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:δουλεύω<SDBG:δουλεύω:000000>}[a] \"être esclave\", {D:87.79}) être sous la maîtrise d'une influence donnée et d'en servir les intérêts"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ μηκέτι δουλεύειν ἡμᾶς τῇ ἁμαρτίᾳ",
+              "ILLLemma": "δουλεύω",
+              "ILLEntryCode": "37.25",
+              "ILLReferences": [
+                "04500600600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that we might no longer be slaves to sin’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "δουλεύουσιν ἀλλὰ τῇ ἑαυτῶν κοιλίᾳ",
+              "ILLLemma": "δουλεύω",
+              "ILLEntryCode": "37.25",
+              "ILLReferences": [
+                "04501601800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but they serve their own appetites’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001419001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035002",
+              "Domain": "Serve",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602400010",
+            "04000602400050",
+            "04201502900022",
+            "04201601300012",
+            "04201601300052",
+            "04402001900002",
+            "04500700600024",
+            "04500702500036",
+            "04501201100020",
+            "04501401800010",
+            "04800501300038",
+            "04900600700006",
+            "05000202200024",
+            "05100302400026",
+            "05200100900040",
+            "05400600200026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "servir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:04000602400050} {L:δουλεύω<SDBG:δουλεύω:000000>}[a], à savoir être un esclave (voir {D:87.79}).",
+              "LastEdited": "2021-04-23 15:27:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "servir, normalement d'une façon humble et en réponse aux exigences ou ordres des autres"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐδεὶς δύναται δυσὶ κυρίοις δουλεύειν",
+              "ILLLemma": "δουλεύω",
+              "ILLEntryCode": "35.27",
+              "ILLReferences": [
+                "04000602400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one can serve two masters’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀλλὰ διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις",
+              "ILLLemma": "δουλεύω",
+              "ILLEntryCode": "35.27",
+              "ILLReferences": [
+                "04800501300038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but through love serve one another’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001419001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001419001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δουλόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δουλεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

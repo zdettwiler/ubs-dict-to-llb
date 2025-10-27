@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3737"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003644000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "ὀρφανός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900102700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "orphelin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines langues font une distinction dans les termes pour 'orphelin' en indiquant si l'enfant a été abandonné ou si l'un ou les deux parents sont morts. Dans les langues où une indication de l'âge relatif doit être introduite en parlant d'\"orphelins\", il est préférable pour {S:05900102700026} d'utiliser un terme qui se rapporte aux jeunes enfants.",
+              "LastEdited": "2021-11-11 10:57:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "progéniture dont les parents, soit ne sont plus vivants, soit ne remplissent plus le rôle de parents (suite à l'abandon de leur progéniture)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπισκέπτεσθαι ὀρφανοὺς καὶ χήρας ἐν τῇ θλίψει αὐτῶν",
+              "ILLLemma": "ὀρφανός",
+              "ILLEntryCode": "10.40",
+              "ILLReferences": [
+                "05900102700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to take care of orphans and widows in their suffering’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003644001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034001",
+              "Domain": "Associé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301401800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "personne sans amis",
+                "sans défense"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:31:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de of {L:ὀρφανός<SDBG:ὀρφανός:000000>}[a] \"orphelin\", {D:10.40}) celui qui n'a pas de partenaires qui pourraient lui venir en aide"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἀφήσω ὑμᾶς ὀρφανούς",
+              "ILLLemma": "ὀρφανός",
+              "ILLEntryCode": "34.21",
+              "ILLReferences": [
+                "04301401800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will not leave you helpless’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003644001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003644001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπορφανίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀρφανός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

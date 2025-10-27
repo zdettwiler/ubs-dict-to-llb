@@ -1,0 +1,276 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4931"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004836000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068003",
+              "Domain": "Complete, Finish, Succeed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101300400026",
+            "04200400200032",
+            "04200401300004",
+            "04500902800006",
+            "05800800800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "achever",
+                "terminer",
+                "finir",
+                "accomplir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire cette phrase dans {S:04500902800006} par \" afin qu'il résolve la situation \", ce qui implique qu'il accomplira ce qu'il a dit qu'il ferait.",
+              "LastEdited": "2022-01-28 09:54:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "mener à bonne fin une activité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συντελέσας πάντα πειρασμὸν ὁ διάβολος ἀπέστη ἀπ᾽ αὐτοῦ ἄχρι καιροῦ",
+              "ILLLemma": "συντελέω",
+              "ILLEntryCode": "68.22",
+              "ILLReferences": [
+                "04200401300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the Devil finished tempting him in every way, he left him for a while’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "λόγον γὰρ συντελῶν",
+              "ILLLemma": "συντελέω",
+              "ILLEntryCode": "68.22",
+              "ILLReferences": [
+                "04500902800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for he will accomplish what he has said’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004836001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800800800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arriver à faire",
+                "concrétiser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-24 10:44:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire exister en vertu du fait que cela se trouve enfin réalisé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συντελέσω ἐπὶ τὸν οἶκον Ἰσραὴλ καὶ ἐπὶ τὸν οἶκον Ἰούδα διαθήκην καινήν",
+              "ILLLemma": "συντελέω",
+              "ILLEntryCode": "13.88",
+              "ILLReferences": [
+                "05800800800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will bring into existence a new covenant with the people of Israel and Judah’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004836001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.88",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067003",
+              "Domain": "A Point of Time with Reference to Duration of Time: Beginning, End",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402102700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "achever",
+                "arriver au terme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 11:52:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:συντέλεια<SDBG:συντέλεια:000000>} \"fin\", {D:67.66}) se produire ou arriver à la fin d'une durée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὡς δὲ ἔμελλον αἱ ἑπτὰ ἡμέραι συντελεῖσθαι",
+              "ILLLemma": "συντελέω",
+              "ILLEntryCode": "67.67",
+              "ILLReferences": [
+                "04402102700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the seven days were about to come to an end’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004836001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.67",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004836001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τελέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συντελέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

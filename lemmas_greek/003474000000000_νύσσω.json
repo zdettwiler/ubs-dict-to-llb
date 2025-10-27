@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3572"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003474000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔνυξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "νύσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019002",
+              "Domain": "Pierce, Cut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301903400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "piquer",
+                "percer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-06-03 07:14:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "percer avec un instrument pointu; normalement cela n'implique pas une blessure aussi grave que l’implique {L:ἐκκεντέω<SDBG:{L:ἐκκεντέω<SDBG:ἐκκεντέω:000000>}>} \"piquer\", {D:19.14}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἷς τῶν στρατιωτῶν λόγχῃ αὐτοῦ τὴν πλευρὰν ἔνυξεν",
+              "ILLLemma": "νύσσω",
+              "ILLEntryCode": "19.15",
+              "ILLReferences": [
+                "04301903400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one of the soldiers pierced his side with a spear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003474001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003474001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατάνυξις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατανύσσομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νύσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

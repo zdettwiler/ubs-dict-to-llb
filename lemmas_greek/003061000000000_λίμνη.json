@@ -1,0 +1,194 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3041"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003061000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "λίμνη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001010",
+              "Domain": "Bodies of Water",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200500100042",
+            "04200500200016",
+            "04200802200050",
+            "04200802300022",
+            "04200803300042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lac",
+                "étang"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'utilisation de {L:λίμνη<SDBG:λίμνη:000000>} pour désigner le lac de Galilée (appelé aussi lac de Génésareth) ne pose normalement aucune difficulté particulière, mais dans l'expression \" lac de feu \" ({S:06602001000020}), des complications se présentent, comme déjà signalé dans {D:1.22}.<br>",
+              "LastEdited": "2022-03-09 08:46:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "assez petite étendue d'eau soit naturelle soit artificielle, entourée de terre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς ἦν ἑστὼς παρὰ τὴν λίμνην Γεννησαρὲτ",
+              "ILLLemma": "λίμνη",
+              "ILLEntryCode": "1.72",
+              "ILLReferences": [
+                "04200500100042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was standing on the shore of Lake Gennesaret’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003061001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "λίμνη τοῦ πυρὸς (καὶ θείου)"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001003",
+              "Domain": "Regions Below the Surface of the Earth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601902000074",
+            "06602001000020",
+            "06602001400020",
+            "06602001400040",
+            "06602001500030",
+            "06602100800050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lac de feu",
+                "enfer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est impossible de traduire littéralement \"lac de feu\", car l'eau et le feu semblent tellement contradictoires qu'un lac de feu n'est même pas imaginable. Dans certains cas, il est possible de parler d'un \"endroit qui ressemble à un lac en feu\", mais dans d'autres langues, l'équivalent le plus proche est simplement \"une grande étendue de feu\". Dans certaines parties du monde, les gens connaissent bien le type de magma en ébullition dans le cône des volcans, et les termes pour un tel endroit peuvent être facilement adaptés pour parler d'un \" lac de feu \", puisque l'activité volcanique semble être la base de cette expression biblique particulière.",
+              "LastEdited": "2022-03-09 08:47:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : lac de feu [et de soufre], figure sous six formes légèrement différentes dans l'Apocalypse, trois fois avec en plus de θεῖον \"soufre\") endroit de châtiment et de destruction éternels{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ὁ διάβολος ὁ πλανῶν αὐτοὺς ἐβλήθη εἰς τὴν λίμνην τοῦ πυρὸς καὶ θείου",
+              "ILLLemma": "λίμνη",
+              "ILLEntryCode": "1.22",
+              "ILLReferences": [
+                "06602001000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then the Devil, who deceived them, was thrown into the lake of fire and sulfur’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003061001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003061001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λίμνη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

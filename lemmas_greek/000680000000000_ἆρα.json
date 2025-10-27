@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0687"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000680000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "069005",
+              "Domain": "Marqueurs pour une réponse négative aux questions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201800800032",
+            "04400803000026",
+            "04800201700022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en fait",
+                "alors",
+                "mais"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour tenter de rendre quelque justice à l'occurrence de la particule ἆρα, on peut introduire une variété de termes qui rendent une question un peu plus emphatiquement négative. Dans le cas de {S:04201800800032}, on pourrait traduire \" trouvera-t-il vraiment la foi ? \". Dans le cas de {S:04800201700022}, on pourrait traduire \"comment donc le Christ pourrait-il être un serviteur du péché ?\".",
+              "LastEdited": "2021-03-26 08:35:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque de réponse négative aux quesitons, suggère généralement de l'inquiétude ou de l'impatience{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἆρα εὑρήσει τὴν πίστιν ...;",
+              "ILLLemma": "ἆρα",
+              "ILLEntryCode": "69.14",
+              "ILLReferences": [
+                "04201800800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘will he find faith?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἆρα Χριστὸς ἁμαρτίας διάκονος;",
+              "ILLLemma": "ἆρα",
+              "ILLEntryCode": "69.14",
+              "ILLReferences": [
+                "04800201700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘is Christ then a servant of sin?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000680001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "069",
+              "Domain": "Affirmation, négation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "69.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "part."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000680001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἆρα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "En anglais, il est difficile de fournir une traduction directe de ἆρα dans ce sens, bien que d'autres langues puissent avoir une particule régulièrement correspondante ayant essentiellement la même signification. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

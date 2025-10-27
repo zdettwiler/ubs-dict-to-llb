@@ -1,0 +1,462 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G5315"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002083000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "φάγομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐσθίω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔφαγον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐσθίω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "φαγεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐσθίω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602500022",
+            "04000603100012",
+            "04000901100032",
+            "04001101800010",
+            "04001101900012",
+            "04001200100046",
+            "04001200400026",
+            "04001200400038",
+            "04001401600026",
+            "04001402000004",
+            "04001402100006",
+            "04001500200038",
+            "04001502000022",
+            "04001502700020",
+            "04001503200046",
+            "04001503700004",
+            "04001503800006",
+            "04002404900014",
+            "04002503500012",
+            "04002504200014",
+            "04002601700032",
+            "04002602100004",
+            "04002602600002",
+            "04002602600034",
+            "04100100600032",
+            "04100201600016",
+            "04100201600048",
+            "04100202600032",
+            "04100202600040",
+            "04100302000032",
+            "04100504300026",
+            "04100603100050",
+            "04100603600028",
+            "04100603700018",
+            "04100603700042",
+            "04100604200004",
+            "04100604400008",
+            "04100700200026",
+            "04100700300030",
+            "04100700400016",
+            "04100700500048",
+            "04100702800028",
+            "04100800100026",
+            "04100800200030",
+            "04100800800004",
+            "04101101400026",
+            "04101401200042",
+            "04101401400048",
+            "04101401800010",
+            "04101401800038",
+            "04101402200004",
+            "04200400200018",
+            "04200503000042",
+            "04200503300044",
+            "04200600100030",
+            "04200600400028",
+            "04200600400046",
+            "04200703300014",
+            "04200703400012",
+            "04200703600016",
+            "04200805500026",
+            "04200901300016",
+            "04200901700004",
+            "04201000700014",
+            "04201000800020",
+            "04201201900030",
+            "04201202200032",
+            "04201202900012",
+            "04201204500048",
+            "04201302600008",
+            "04201400100030",
+            "04201401500022",
+            "04201501600016",
+            "04201502300018",
+            "04201700800026",
+            "04201700800038",
+            "04201702700002",
+            "04201702800016",
+            "04202200800026",
+            "04202201100044",
+            "04202201500020",
+            "04202201600014",
+            "04202203000004",
+            "04202404300010",
+            "04300403100020",
+            "04300403200016",
+            "04300403300022",
+            "04300600500044",
+            "04300602300020",
+            "04300602600038",
+            "04300603100012",
+            "04300603100038",
+            "04300604900008",
+            "04300605000028",
+            "04300605100028",
+            "04300605200032",
+            "04300605300024",
+            "04300605800022",
+            "04301802800050",
+            "04400900900018",
+            "04401001300020",
+            "04401001400018",
+            "04401100700022",
+            "04402301200024",
+            "04402302100036",
+            "04402703500030",
+            "04501400200008",
+            "04501400200020",
+            "04501400300004",
+            "04501400300010",
+            "04501400300022",
+            "04501400300026",
+            "04501400600018",
+            "04501400600022",
+            "04501400600038",
+            "04501400600044",
+            "04501402000038",
+            "04501402100008",
+            "04501402300010",
+            "04600800700034",
+            "04600800800022",
+            "04600800800030",
+            "04600801000046",
+            "04600801300020",
+            "04600900400010",
+            "04600900700028",
+            "04600900700052",
+            "04600901300024",
+            "04601000300014",
+            "04601000700024",
+            "04601001800016",
+            "04601002500012",
+            "04601002700028",
+            "04601002800020",
+            "04601003100006",
+            "04601102000022",
+            "04601102100018",
+            "04601102200016",
+            "04601102600008",
+            "04601102700008",
+            "04601102800020",
+            "04601102900006",
+            "04601102900016",
+            "04601103300014",
+            "04601103400012",
+            "04601503200030",
+            "05300300800008",
+            "05300301000034",
+            "05300301200036",
+            "05801301000010",
+            "06600200700030",
+            "06600201400046",
+            "06600202000046",
+            "06601001000048",
+            "06601701600048",
+            "06601901800004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger",
+                "boire",
+                "consommer des aliments",
+                "s'alimenter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme indiqué dans les contextes de {S:04001200100046} et {S:04600900700052}, {L:ἐσθίω<SDBG:ἐσθίω:000000>}[a] est générique en ce sens qu'il inclut la consommation d'aliments solides et de liquides, mais {L:ἐσθίω<SDBG:ἐσθίω:000001>}[b] boire librement du vin ou de la bière, {D:23.37}).|Dans certaines langues, une distinction importante est faite entre la consommation d'aliments solides et la consommation de liquides. Dans certaines langues, une distinction importante est faite entre les termes utilisés pour parler de \"manger\", selon que le repas est pris par un adulte ou par un très jeune enfant, qui dans la plupart des cas doit être aidé pour manger. D'autres distinctions dans la terminologie de l'alimentation peuvent concerner les quantités de nourriture (petites ou grandes), la rapidité avec laquelle on mange ( goulûment ou hâtivement), l'état de ce qui est mangé (cru, frais, cuit) ou le type de nourriture, par exemple, viande, céréales, fruits ou légumes à feuilles.",
+              "LastEdited": "2021-06-03 16:46:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "consommer des aliments, généralement solides mais aussi liquides{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἤρξαντο τίλλειν στάχυας καὶ ἐσθίειν",
+              "ILLLemma": "ἐσθίω",
+              "ILLEntryCode": "23.1",
+              "ILLReferences": [
+                "04001200100046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they began to pick heads of wheat and eat (the grain)’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τίς ποιμαίνει ποίμνην καὶ ἐκ τοῦ γάλακτος τῆς ποίμνης οὐκ ἐσθίει;",
+              "ILLLemma": "ἐσθίω",
+              "ILLEntryCode": "23.1",
+              "ILLReferences": [
+                "04600900700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who will tend a flock without drinking the milk from his sheep?’ or ‘... without using the milk from his sheep?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002083001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801002700018",
+            "05900500300034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "détruire",
+                "dévorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:11:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἐσθίω<SDBG:ἐσθίω:000000>}[a] \"manger\", {D:23.1}) détruire, impliquant l'élimination de toute trace de la chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κρίσεως καὶ πυρὸς ζῆλος ἐσθίειν μέλλοντος τοὺς ὑπεναντίους",
+              "ILLLemma": "ἐσθίω",
+              "ILLEntryCode": "20.44",
+              "ILLReferences": [
+                "05801002700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the judgment and the fierce fire which will destroy those who oppose (God)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002083001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὸν ἑαυτοῦ ἄρτον ἐσθίω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057016",
+              "Domain": "Earn, Gain, Do Business",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05300301200036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gagner sa vie",
+                "gagner sa subsistance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 09:58:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : manger son pain) gagner sa vie par ses propres moyens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα μετὰ ἡσυχίας ἐργαζόμενοι τὸν ἑαυτῶν ἄρτον ἐσθίωσιν",
+              "ILLLemma": "ἐσθίω",
+              "ILLEntryCode": "57.190",
+              "ILLReferences": [
+                "05300301200036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that they may live calmly and work to earn their living’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002083001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.190",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002083001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατεσθίω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνεσθίω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐσθίω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

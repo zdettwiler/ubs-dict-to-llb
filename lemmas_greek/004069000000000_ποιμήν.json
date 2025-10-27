@@ -1,0 +1,196 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4166"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004069000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ένος"
+          ],
+          "Form": "",
+          "Lemma": "ποιμήν",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000903600034",
+            "04002503200030",
+            "04002603100038",
+            "04100603400032",
+            "04101402700026",
+            "04200200800004",
+            "04200201500026",
+            "04200201800022",
+            "04200202000008",
+            "04301000200014",
+            "05801302000022",
+            "06000202500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "berger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:52:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ποιμαίνω<SDBG:ποιμαίνω:000000>}[a] \"prendre soin de moutons ou de chèvres\", {D:44.3}) celui qui prend soin des moutons ou des brebis"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐρριμμένοι ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα",
+              "ILLLemma": "ποιμήν",
+              "ILLEntryCode": "44.4",
+              "ILLReferences": [
+                "04000903600034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘dejected like sheep without a shepherd’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004069001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "044",
+              "Domain": "Animal Husbandry, Fishing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "44.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301001100008",
+            "04301001100016",
+            "04301001200012",
+            "04301001400008",
+            "04301001600052",
+            "04900401100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pasteur",
+                "ministre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Notez que dans {S:04900401100030} il y a quatre catégories de personnes, et non cinq, car la dernière catégorie implique deux rôles complémentaires, celui de pasteur et d'enseignant, à savoir guider et aider une congrégation ainsi qu'enseigner.",
+              "LastEdited": "2021-12-27 14:10:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ποιμήν<SDBG:ποιμήν:000000>}[a] \"berger\", {D:44.4}) celui qui a la charge de prendre soin et de diriger une assemblée chrétienne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς ἔδωκεν τοὺς μὲν ἀποστόλους, τοὺς δὲ προφήτας, τοὺς δὲ εὐαγγελιστάς, τοὺς δὲ ποιμένας καὶ διδασκάλους",
+              "ILLLemma": "ποιμήν",
+              "ILLEntryCode": "53.72",
+              "ILLReferences": [
+                "04900401100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he appointed some to be apostles, some to be prophets, some to be evangelists, others to be pastors and teachers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004069001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004069001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ποιμαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ποιμήν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

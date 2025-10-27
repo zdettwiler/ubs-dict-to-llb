@@ -1,0 +1,212 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0079"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000079000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "ἀδελφή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010003",
+              "Domain": "Kinship Relations of the Same Generation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001205000034",
+            "04001305600006",
+            "04001902900018",
+            "04100303200038",
+            "04100303500026",
+            "04100600300046",
+            "04101002900030",
+            "04101003000028",
+            "04201003900008",
+            "04201004000034",
+            "04201402600052",
+            "04301100100030",
+            "04301100300008",
+            "04301100500018",
+            "04301102800018",
+            "04301103900020",
+            "04301902500026",
+            "04402301600012",
+            "04501601500016",
+            "05400500200012",
+            "06300101300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sœur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une discussion sur ἀδελφή[a] dans le sens possible de cousin, voir la discussion sous {L:ἀδελφός<SDBG:ἀδελφός:000000>}[a] ({D:10.49}).|Un certain nombre de langues font une distinction sur l'âge relatif des sœurs, parallèlement à l'utilisation de termes distincts pour \"frère\" (voir {D:10.49}). L'ordre des noms dans le NT suggère normalement l'âge relatif, et donc en parlant de Marthe et de Marie dans ces langues, on peut désigner Marie comme la plus jeune sœur, puisque l'ordre est normalement d'abord Marthe puis Marie, bien que dans {S:04301100100030} l'ordre soit inversé.",
+              "LastEdited": "2022-03-12 17:24:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "femme qui a les mêmes père et mère que la personne de référence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ εἰσὶν αἱ ἀδελφαὶ αὐτοῦ ὧδε πρὸς ἡμᾶς;",
+              "ILLLemma": "ἀδελφή",
+              "ILLEntryCode": "10.50",
+              "ILLReferences": [
+                "04100600300046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘aren't his sisters living here among us?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000079001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501600100012",
+            "04600701500026",
+            "04600900500010",
+            "05700100200008",
+            "05900201500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "membre croyant",
+                "sœur en Christ",
+                "sœur dans la foi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien qu'il soit possible, dans un certain nombre de langues, d'utiliser un terme signifiant \"sœur\" au sens d'un coreligionnaire, cela n'est pas possible dans d'autres. Comme dans le cas de {L:ἀδελφός<SDBG:ἀδελφός:000001>}[b] (voir {D:11.23}), il peut être possible d'utiliser un terme tel que \"parent\", mais le plus souvent, il peut être nécessaire d'utiliser une expression telle que \"celui qui croit aussi\" ou \"celui qui croit en Christ tout comme nous\".",
+              "LastEdited": "2022-03-12 17:24:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "une proche associée féminine d'un groupe dont l'appartenance est bien définie (fait spécifiquement référence dans le NT aux membres croyants en Christ)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν ἀδελφὸς ἢ ἀδελφὴ γυμνοὶ ὑπάρχωσιν",
+              "ILLLemma": "ἀδελφή",
+              "ILLEntryCode": "11.24",
+              "ILLReferences": [
+                "05900201500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if there is a brother or sister who needs clothes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000079001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000079001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀδελφός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀδελφή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0970"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000977000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "βία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020001",
+              "Domain": "Violence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400502600024",
+            "04402103500030",
+            "04402704100044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "force",
+                "violence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est difficile, voire impossible, de trouver un terme tel que \"violence\", mais on peut décrire les effets de la violence par des expressions qui indiquent le mal qui est fait. Par exemple, dans {S:04400502600024}, on peut traduire \" ils ne voulaient faire de mal à personne, car ils avaient peur du peuple \", et de la même façon dans {S:04402704100044}, on peut traduire \" les vagues ont fait de grands dégâts à la poupe \".",
+              "LastEdited": "2021-04-02 09:35:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "grande force destructrice"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ μετὰ βίας, ἐφοβοῦντο γὰρ τὸν λαὸν",
+              "ILLLemma": "βία",
+              "ILLEntryCode": "20.1",
+              "ILLReferences": [
+                "04400502600024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not with violence, for they were afraid of the people’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἡ δὲ πρύμνα ἐλύετο ὑπὸ τῆς βίας [τῶν κυμάτων]",
+              "ILLLemma": "βία",
+              "ILLEntryCode": "20.1",
+              "ILLReferences": [
+                "04402704100044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the stern was destroyed by the violence of the waves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000977001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000977001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βιάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5331a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005223000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "φάρμακον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053010",
+              "Domain": "Magic",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600902100022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pratiquer la magie",
+                "jeter des sorts",
+                "se livrer à la sorcellerie",
+                "magie",
+                "sorcellerie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:φαρμακεία<SDBG:φαρμακεία:000000>} et la variante {L:φάρμακον<SDBG:φάρμακον:000000>} (comme dans {S:06600902100022}) diffèrent des termes précédents ({D:53.96}-{D:53.99}) dans la mesure où l'accent est mis sur l'utilisation de certaines potions ou drogues et le lancement de sorts.",
+              "LastEdited": "2022-02-08 13:29:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir recours à la magie, incluant souvent des drogues et des sorts jetés sur les gens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ μετενόησαν ἐκ τῶν φόνων αὐτῶν οὔτε ἐκ τῶν φαρμάκων αὐτῶν",
+              "ILLLemma": "φάρμακον",
+              "ILLEntryCode": "53.100",
+              "ILLReferences": [
+                "06600902100022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they did not repent of their murders or of their magic’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005223001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.100",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005223001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φάρμακος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φάρμακον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

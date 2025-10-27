@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2974"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002991000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "κωφός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000903200016",
+            "04000903300014",
+            "04001202200014",
+            "04001202200026",
+            "04001503000024",
+            "04001503100012",
+            "04200102200044",
+            "04201101400016",
+            "04201101400032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "muet",
+                "silencieux",
+                "incapable de parler",
+                "incapable de s'exprimer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 10:55:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pouvoir parler ou s'exprimer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἦν ἐκβάλλων δαιμόνιον [καὶ αὐτὸ ἦν] κωφόν",
+              "ILLLemma": "κωφός",
+              "ILLEntryCode": "33.106",
+              "ILLReferences": [
+                "04201101400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he drove out a demon that could not talk’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002991001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001100500018",
+            "04100703200008",
+            "04100703700020",
+            "04100902500036",
+            "04200702200038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sourd"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues l'équivalent de \"sourd\" est une expression, comme par exemple, \"ses oreilles sont fermées\" ou \"il n’a pas d’oreilles\" ou \"ses oreilles sont en pierre\".",
+              "LastEdited": "2021-08-23 09:26:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à l'incapacité d'entendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φέρουσιν αὐτῷ κωφὸν",
+              "ILLLemma": "κωφός",
+              "ILLEntryCode": "24.68",
+              "ILLReferences": [
+                "04100703200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they brought him a man who was deaf’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002991001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002991001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κόπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κωφός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

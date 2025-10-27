@@ -1,0 +1,380 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0243"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000239000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-η, -ο"
+          ],
+          "Form": "",
+          "Lemma": "ἄλλος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058006",
+              "Domain": "Different Kind or Class",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401903200008",
+            "04402103400002",
+            "04601503900016",
+            "04601503900022",
+            "04601503900030",
+            "04601503900038",
+            "04601504100002",
+            "04601504100010",
+            "04601504100018",
+            "04701100400012",
+            "04800501000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "différent",
+                "autrement",
+                "autre que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-25 08:07:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est différent en genre ou catégorie par rapport à toutes les autres entités{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ πᾶσα σὰρξ ἡ αὐτὴ σὰρξ ἀλλ᾽ ἄλλη μὲν ἀνθρώπων, ἄλλη δὲ σὰρξ κτηνῶν, ἄλλη δὲ σὰρξ πτηνῶν, ἄλλη δὲ ἰχθύων",
+              "ILLLemma": "ἄλλος",
+              "ILLEntryCode": "58.36",
+              "ILLReferences": [
+                "04601503900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not all flesh is the same flesh, but there is one type of flesh of humans, another of animals, another of birds, and another of fish’ or ‘not all flesh is the same, for there is one kind for people, a different kind for animals, a different kind for birds, and a different kind for fish’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000239001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058006",
+              "Domain": "Different Kind or Class",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201200020",
+            "04000402100010",
+            "04000503900044",
+            "04000800900038",
+            "04001201300032",
+            "04001300500002",
+            "04001300700002",
+            "04001300800002",
+            "04001302400002",
+            "04001303100002",
+            "04001303300002",
+            "04001601400018",
+            "04001900900032",
+            "04002000300014",
+            "04002000600014",
+            "04002100800024",
+            "04002103300002",
+            "04002103600006",
+            "04002104100022",
+            "04002200400006",
+            "04002501600024",
+            "04002501700012",
+            "04002502000018",
+            "04002502000038",
+            "04002502200030",
+            "04002607100016",
+            "04002704200002",
+            "04002706100018",
+            "04002800100030",
+            "04100400500004",
+            "04100400700004",
+            "04100400800004",
+            "04100401800004",
+            "04100403600026",
+            "04100601500002",
+            "04100601500014",
+            "04100700400020",
+            "04100802800022",
+            "04100802800026",
+            "04101001100024",
+            "04101001200018",
+            "04101100800020",
+            "04101200400012",
+            "04101200500004",
+            "04101200500016",
+            "04101200900034",
+            "04101203100022",
+            "04101203200034",
+            "04101405800036",
+            "04101503100024",
+            "04101504100026",
+            "04200502900034",
+            "04200602900020",
+            "04200700800040",
+            "04200701900022",
+            "04200702000042",
+            "04200900800014",
+            "04200901900016",
+            "04200901900022",
+            "04202001600022",
+            "04202205900012",
+            "04202303500024",
+            "04300403700018",
+            "04300403700028",
+            "04300403800018",
+            "04300500700048",
+            "04300503200002",
+            "04300504300028",
+            "04300602200026",
+            "04300701200032",
+            "04300704100002",
+            "04300900900002",
+            "04300900900012",
+            "04300901600038",
+            "04301001600004",
+            "04301002100002",
+            "04301202900022",
+            "04301401600012",
+            "04301502400020",
+            "04301801500016",
+            "04301801600028",
+            "04301803400018",
+            "04301901800014",
+            "04301903200028",
+            "04302000200022",
+            "04302000300014",
+            "04302000400016",
+            "04302000800012",
+            "04302002500010",
+            "04302003000010",
+            "04302100200044",
+            "04302100800006",
+            "04302101800044",
+            "04302102500008",
+            "04400201200012",
+            "04400201200016",
+            "04400401200010",
+            "04401500200044",
+            "04401903200002",
+            "04402103400006",
+            "04600101600024",
+            "04600301000028",
+            "04600301100006",
+            "04600900200004",
+            "04600901200004",
+            "04600902700020",
+            "04601002900036",
+            "04601200800020",
+            "04601200900014",
+            "04601201000002",
+            "04601201000010",
+            "04601201000016",
+            "04601201000030",
+            "04601401900026",
+            "04601402900018",
+            "04601403000006",
+            "04601503900016",
+            "04601503900022",
+            "04601503900030",
+            "04601503900038",
+            "04601504100002",
+            "04601504100010",
+            "04601504100018",
+            "04700101300006",
+            "04700801300008",
+            "04701100800002",
+            "04800100700008",
+            "05000300400022",
+            "05200200600022",
+            "05800400800018",
+            "05801103500016",
+            "05900501200030",
+            "06600202400056",
+            "06600600400006",
+            "06600700200006",
+            "06600800300004",
+            "06601000100006",
+            "06601200300006",
+            "06601301100006",
+            "06601400600006",
+            "06601400800004",
+            "06601400900004",
+            "06601401500004",
+            "06601401700004",
+            "06601401800004",
+            "06601500100006",
+            "06601701000016",
+            "06601800100008",
+            "06601800400006",
+            "06602001200036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "autre",
+                "un autre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-25 08:12:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est différent de certains autres items implicites ou définis par le contexte{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δι᾽ ἄλλης ὁδοῦ ἀνεχώρησαν",
+              "ILLLemma": "ἄλλος",
+              "ILLEntryCode": "58.37",
+              "ILLReferences": [
+                "04000201200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they went home by another route’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μή πως ἄλλοις κηρύξας αὐτὸς ἀδόκιμος γένωμαι",
+              "ILLLemma": "ἄλλος",
+              "ILLEntryCode": "58.37",
+              "ILLReferences": [
+                "04600902700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that I myself will not be rejected after having proclaimed the message to others’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000239001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000239001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀλλάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄλλος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0431"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000434000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἀνεψιός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010003",
+              "Domain": "Kinship Relations of the Same Generation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100401000020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cousin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines langues font une distinction claire entre les \"cousins directs\" et les \"cousins éloignés\". Les cousins directs sont les descendants du frère du père ou de la sœur de la mère, tandis que les cousins éloignés sont les descendants de la sœur du père ou du frère de la mère. Il n'y a aucun moyen de savoir, à partir du contexte de {S:05100401000020}, quelle est la relation spécifique entre Marc et Barnabé, mais pour les langues qui n'ont pas de terme général pour les cousins, mais seulement des termes spécifiques pour les cousins directs ou les cousins éloignés, il est nécessaire de choisir l'un ou l'autre de ces termes spécifiques en parlant de Marc. Au moyen d'une note de bas de page, on peut indiquer que le texte grec ne précise pas de quel type de cousin il s'agit.",
+              "LastEdited": "2021-06-23 09:16:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'enfant d'un oncle et d'une tante, que ce soit du côté du père ou de la mère"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μᾶρκος ὁ ἀνεψιὸς Βαρναβᾶ",
+              "ILLLemma": "ἀνεψιός",
+              "ILLEntryCode": "10.52",
+              "ILLReferences": [
+                "05100401000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Marcus, the cousin of Barnabas’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000434001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000434001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνεψιός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

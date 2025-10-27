@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0631"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000626000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201001100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "essuyer",
+                "nettoyer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme l'action d'essuyer la poussière de ses pieds était un acte symbolique de dénonciation, il peut être nécessaire dans certaines langues de traduire cette expression de {S:04201001100028} par \" nous essuyons pour te dénoncer \" ou \" nous essuyons pour montrer combien tu es mauvais \". ",
+              "LastEdited": "2021-03-12 17:05:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "essuyer, de façon à se débarraser de matière qui reste collée"
+            }
+          ],
+          "LEXForms": [
+            "ἀπομάσσομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Καὶ τὸν κονιορτὸν τὸν κολληθέντα ἡμῖν ἐκ τῆς πόλεως ὑμῶν εἰς τοὺς πόδας ἀπομασσόμεθα ὑμῖν",
+              "ILLLemma": "ἀπομάσσω",
+              "ILLEntryCode": "16.9",
+              "ILLReferences": [
+                "04201001100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even the dust from your town which sticks to our feet we wipe off against you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000626001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000626001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "touch, rub"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "接觸，摩擦"
+            }
+          ],
+          "Word": "μάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπομάσσω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀπομάσσομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

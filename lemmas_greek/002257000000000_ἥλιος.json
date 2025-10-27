@@ -1,0 +1,165 @@
+{
+  "AlphaPos": "η",
+  "StrongCodes": [
+    "G2246"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002257000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἥλιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001004",
+              "Domain": "Heavenly Bodies",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504500024",
+            "04001300600002",
+            "04001304300014",
+            "04001700200024",
+            "04002402900020",
+            "04100103200014",
+            "04100400600010",
+            "04101302400022",
+            "04101600200028",
+            "04200404000008",
+            "04202102500010",
+            "04202304500004",
+            "04400202000004",
+            "04401301100028",
+            "04402601300026",
+            "04402702000006",
+            "04601504100006",
+            "04900402600012",
+            "05900101100008",
+            "06600101600050",
+            "06600601200030",
+            "06600700200016",
+            "06600701600026",
+            "06600801200022",
+            "06600900200040",
+            "06601000100050",
+            "06601200100022",
+            "06601600800020",
+            "06601601200058",
+            "06601901700016",
+            "06602102300016",
+            "06602200500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "soleil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les traducteurs ont relativement peu de difficultés à trouver un terme satisfaisant pour le soleil, bien qu'il y ait une tendance dans certaines langues à ajouter une sorte de titre honorifique au mot, par exemple, \"notre père le soleil\". Les problèmes des traducteurs se posent cependant avec les verbes décrivant l'action ou l'effet du soleil. Par exemple, dans {S:04001300600002}, au lieu de parler du \"soleil qui se lève\", il serait peut-être plus satisfaisant de parler du \"soleil qui brille\" ou, dans ce contexte particulier, peut-être \"lorsque le soleil était au-dessus de nos têtes\" ou \"au moment où le soleil avait atteint le ciel\". Dans {S:04101302400022}, on peut peut-être mieux rendre le sens par \"le soleil ne brillera plus\" ou \"... cessera de briller\".",
+              "LastEdited": "2021-08-06 08:45:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "grand corps céleste qui fournit à la terre chaleur et lumière pendant la journée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡλίου δὲ ἀνατείλαντος ἐκαυματίσθη",
+              "ILLLemma": "ἥλιος",
+              "ILLEntryCode": "1.28",
+              "ILLReferences": [
+                "04001300600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but when the sun rose, they were burned’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ ἥλιος σκοτισθήσεται",
+              "ILLLemma": "ἥλιος",
+              "ILLEntryCode": "1.28",
+              "ILLReferences": [
+                "04101302400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sun will become dark’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002257001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002257001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "εἰλικρίνεια"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἥλιος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

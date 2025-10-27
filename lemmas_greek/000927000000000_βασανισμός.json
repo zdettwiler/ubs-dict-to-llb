@@ -1,0 +1,126 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0929"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000927000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "βασανισμός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600900500030",
+            "06600900500036",
+            "06601401100010",
+            "06601800700018",
+            "06601801000016",
+            "06601801500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tourment",
+                "douleur intense",
+                "souffrance énorme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une traduction strictement littérale de ὁ καπνὸς τοῦ βασανισμοῦ αὐτῶν peut être sérieusement trompeuse, car elle pourrait laisser entendre que c'est la fumée qui cause la souffrance, mais c'est clairement le feu qui les tourmente (comme indiqué dans {S:06601401000000}). Par conséquent, il peut être nécessaire de traduire \"et la fumée du feu qui les tourmente\".",
+              "LastEdited": "2021-04-01 16:48:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "douleur intense liée au supplice et au tourment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ὁ καπνὸς τοῦ βασανισμοῦ αὐτῶν",
+              "ILLLemma": "βασανισμός",
+              "ILLEntryCode": "24.90",
+              "ILLReferences": [
+                "06601401100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the smoke of their severe suffering’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000927001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.90",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000927001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βασανίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βασανισμός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

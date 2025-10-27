@@ -1,0 +1,136 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4083"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003988000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "πῆχυς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081006",
+              "Domain": "Specific Measures of Length",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602700024",
+            "04201202500024",
+            "04302100800036",
+            "06602101700018"
+          ],
+          "LEXLinks": [
+            "realia:11.4.2.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coudée",
+                "cinquante centimètres",
+                "dix-huit pouces"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'interprétation de πῆχυς dans {S:04000602700024} comme une mesure de la stature plutôt que de la longévité peut être justifiée comme un exemple d'hyperbole littéraire ou d'exagération. La plupart des traductions modernes, cependant, interprètent πῆχυς dans ce contexte comme une référence à la longévité plutôt qu'à une mesure de la taille (voir la discussion sous {L:ἡλικία<SDBG:ἡλικία:000000>}[a] dans {D:67.151}).",
+              "LastEdited": "2021-12-21 11:19:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "par tradition la distance qui sépare le coude du bout des doigts, environ cinquante centimètres ou dix-huit pouces"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τίς δὲ ἐξ ὑμῶν μεριμνῶν δύναται προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ πῆχυν ἕνα;",
+              "ILLLemma": "πῆχυς",
+              "ILLEntryCode": "81.25",
+              "ILLReferences": [
+                "04000602700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who of you by worrying is able to add a half meter to his stature?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐ γὰρ ἦσαν μακρὰν ἀπὸ τῆς γῆς ἀλλ᾽ ὡς ἀπὸ πηχῶν διακοσίων",
+              "ILLLemma": "πῆχυς",
+              "ILLEntryCode": "81.25",
+              "ILLReferences": [
+                "04302100800036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not very far from land, about 200 cubits’ or ‘... about 100 yards’ or ‘... about 100 meters’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003988001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003988001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "πῆχυς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

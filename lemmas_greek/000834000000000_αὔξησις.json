@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0838"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000834000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "αὔξησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023011",
+              "Domain": "Grow, Growth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900401600044",
+            "05100201900042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "grandir",
+                "pousser",
+                "croissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il faut faire une distinction claire dans le choix des termes se référant à la croissance d'un être animé (animal ou humain) et à la croissance des plantes.|En {S:05100201900042}, αὔξησις est utilisé au sens figuré dans le sens où la référence du 'corps' est l'église plutôt qu'un corps physique. Normalement, un terme de 'croissance' impliquerait non seulement la taille mais aussi le nombre, c'est-à-dire que la croissance de l'église serait en termes d'augmentation des membres de l'église, bien qu'il puisse faire référence à la maturité spirituelle. Dans certains cas, cependant, il peut être nécessaire de préciser \"croissance en nombre\" afin d'éviter l'implication qui pourrait être tirée du contexte, à savoir que l'église est simplement un bâtiment qui devient de plus en plus grand.",
+              "LastEdited": "2021-03-26 10:43:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "pousser, croître en taille, aussi bien pour les êtres vivants que les plantes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν τὸ σῶμα ... αὔξει τὴν αὔξησιν τοῦ θεοῦ",
+              "ILLLemma": "αὔξησις",
+              "ILLEntryCode": "23.188",
+              "ILLReferences": [
+                "05100201900042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the whole body . . . grows as God wants it to grow’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000834001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.188",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000834001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αὐξάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὔξησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

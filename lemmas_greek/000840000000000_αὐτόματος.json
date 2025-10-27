@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0844"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000840000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-η, -ον"
+          ],
+          "Form": "",
+          "Lemma": "αὐτόματος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100402800002",
+            "04401201000038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans aucune cause",
+                "sans rien qui provoque",
+                "par soi-même"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on ne peut exprimer \"s'est ouvert ... par lui-même\" dans {S:04401201000038} que par \"s'est ouvert ... personne ne l'a fait s'ouvrir\".",
+              "LastEdited": "2021-03-26 10:44:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être sa propre cause (ou éventuellement, sans cause manifeste){N:001}\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἥτις αὐτομάτη ἠνοίγη αὐτοῖς",
+              "ILLLemma": "αὐτόματος",
+              "ILLEntryCode": "89.21",
+              "ILLReferences": [
+                "04401201000038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(the gate) opened for them by itself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000840001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000840001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αὐτός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὐτόματος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": " Il est difficile de déterminer si l'αὐτόματος se concentre principalement sur un événement ayant lieu en raison de l'action d'un objet lui-même ou si l'implication est qu'il n'y a pas de cause évidente."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,112 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3621"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003525000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04201600200042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "administrer un foyer, gérer un foyer, être en charge d'un foyer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "À l'époque biblique, un ménage ne se composait pas seulement de la famille nucléaire, c'est-à-dire du mari, de l'épouse et des enfants, car les serviteurs, les esclaves et les travailleurs, engagés à titre permanent et vivant avec la famille, étaient considérés comme faisant partie du ménage.",
+              "LastEdited": "2021-10-04 17:57:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "administrer et pourvoir à un foyer "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπόδος τὸν λόγον τῆς οἰκονομίας σου, οὐ γὰρ δύνῃ ἔτι οἰκονομεῖν",
+              "ILLLemma": "οἰκονομέω",
+              "ILLEntryCode": "46.1",
+              "ILLReferences": [
+                "04201600200042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘give an account of your management of the household, for you can no longer be in charge of my household’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003525001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οἰκέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            }
+          ],
+          "Lemma": "οἰκονομέω"
+        }
+      ],
+      "BaseFormID": "003525001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "οἰκονομέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

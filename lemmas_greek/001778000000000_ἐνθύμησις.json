@@ -1,0 +1,152 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1761"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001778000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἐνθύμησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000900400012",
+            "04001202500008",
+            "04401702900034",
+            "05800401200056"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pensée",
+                "ce qu'on pense",
+                "opinion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est tout simplement impossible de trouver des mots nominaux pour désigner la pensée ou le raisonnement, et il peut donc être nécessaire d'utiliser l'équivalent d'un verbe. Par exemple, dans {S:04201101700012}, on peut traduire par \"mais Jésus savait ce qu'ils pensaient\".",
+              "LastEdited": "2021-05-14 10:11:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "la teneur d'une réflexion ou d'un raisonnement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδὼν ὁ Ἰησοῦς τὰς ἐνθυμήσεις αὐτῶν",
+              "ILLLemma": "ἐνθύμησις",
+              "ILLEntryCode": "30.15",
+              "ILLReferences": [
+                "04000900400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus knew what they were thinking’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "χαράγματι τέχνης καὶ ἐνθυμήσεως ἀνθρώπου",
+              "ILLLemma": "ἐνθύμησις",
+              "ILLEntryCode": "30.15",
+              "ILLReferences": [
+                "04401702900034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘formed by the skill and thought of people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001778001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001778001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "soul, heart"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "靈魂，心"
+            }
+          ],
+          "Word": "θυμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θυμόομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐνθύμησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

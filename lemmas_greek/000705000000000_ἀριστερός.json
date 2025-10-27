@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0710"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000705000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ά, -όν"
+          ],
+          "Form": "",
+          "Lemma": "ἀριστερός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "082002",
+              "Domain": "Left, Right, Straight Ahead, Opposite",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600300016",
+            "04101003700030",
+            "04202303300046",
+            "04700600700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gauche",
+                "à gauche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04700600700030}, l'expression ὅπλον ἀριστερόν, littéralement \" arme de la main gauche \", désigne une arme utilisée par la main gauche et donc une arme défensive, tandis que ὅπλον δεξιόν, littéralement \" arme de la main droite \", désigne une arme offensive.|Pour une interprétation de ἀριστερός comme faisant partie d'une idiome dans {S:04101003700030}, voir {D:87.35}.",
+              "LastEdited": "2021-03-26 09:06:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui se trouve à la gauche d'un point de référence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἷς σου ἐκ δεξιῶν καὶ εἷς ἐξ ἀριστερῶν καθίσωμεν",
+              "ILLLemma": "ἀριστερός",
+              "ILLEntryCode": "82.7",
+              "ILLReferences": [
+                "04101003700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us sit (with you), one at your right and one at your left’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000705001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "082",
+              "Domain": "Spacial Orientations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "82.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600300016",
+            "04700600700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "main gauche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La main gauche est désignée dans un certain nombre de langues par une expression idiomatique qui contraste normalement avec les expressions relatives à la main droite. Par exemple, on parle souvent de la main gauche comme de la \"mauvaise main\" ou de la \"main faible\", et dans certains cas comme de la \"main de l'anus\", puisque c'est la main utilisée pour nettoyer le corps après la défécation. Voir aussi {D:8.32}. ",
+              "LastEdited": "2021-03-26 09:07:02",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": [
+            "ἀριστερά",
+            "(ᾶς",
+            "f)"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ γνώτω ἡ ἀριστερά σου τί ποιεῖ ἡ δεξιά σου",
+              "ILLLemma": "ἀριστερός",
+              "ILLEntryCode": "8.33",
+              "ILLReferences": [
+                "04000600300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not let your left hand know what your right hand is doing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000705001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000705001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀριστερός",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀριστερά"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

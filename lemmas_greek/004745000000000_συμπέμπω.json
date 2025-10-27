@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4842"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004745000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700801800002",
+            "04700802200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "envoyer avec, envoyer ensemble"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être difficile d'exprimer de manière succincte le sens d' \"envoyer avec\". Par exemple, dans {S:04700802200002}, il peut être nécessaire de traduire \" ils partent et nous faisons donc en sorte que notre frère chrétien parte avec eux \", et dans {S:04701201800008}, on peut traduire par \" j'ai supplié Titus de partir, et j'ai fait en sorte que l'autre frère chrétien parte avec lui \".",
+              "LastEdited": "2022-01-26 14:08:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "envoyer quelqu'un avec quelqu'un d'autre "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνεπέμψαμεν δὲ αὐτοῖς τὸν ἀδελφὸν ἡμῶν",
+              "ILLLemma": "συμπέμπω",
+              "ILLEntryCode": "15.69",
+              "ILLReferences": [
+                "04700802200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we have sent our Christian brother with them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004745001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004745001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πέμπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμπέμπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

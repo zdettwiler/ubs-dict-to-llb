@@ -1,0 +1,112 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1773"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001787000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100103500006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de nuit",
+                "dans la nuit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être nécessaire de traduire ἔννυχα λίαν dans {S:04100103500006} par \" avant le lever du soleil \" ou \" bien avant le jour \" ou \" avant que les cieux ne s'ouvrent \".",
+              "LastEdited": "2022-03-14 08:01:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à la période entre le coucher et le lever du soleil"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Καὶ πρωῒ ἔννυχα λίαν ἀναστὰς ἐξῆλθεν",
+              "ILLLemma": "ἔννυχος",
+              "ILLEntryCode": "67.193",
+              "ILLReferences": [
+                "04100103500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and early in the morning while it was still dark (literally ‘and early morning, very much at night’) he rose and went out’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001787001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.193",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001787001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "νύξ"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἔννυχος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἔννυχα"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

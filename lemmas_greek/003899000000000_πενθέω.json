@@ -1,0 +1,137 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3996"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003899000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025012",
+              "Domain": "Laugh, Cry, Groan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500400006",
+            "04000901500024",
+            "04101601000016",
+            "04200602500026",
+            "04600500200016",
+            "04701202100026",
+            "05900400900006",
+            "06601801100016",
+            "06601801500038",
+            "06601801900024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être triste",
+                "pleurer",
+                "avoir du chagrin",
+                "douleur",
+                "deuil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La référence dans {S:04000500400006} ne concerne pas le chagrin ou le deuil à cause des morts, mais plutôt la tristesse et le chagrin à cause de la méchanceté et de l'oppression.",
+              "LastEdited": "2021-12-10 14:55:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "éprouver de la tristesse ou du chagrin à la suite de circonstances difficiles ou de la situation des personnes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μακάριοι οἱ πενθοῦντες",
+              "ILLLemma": "πενθέω",
+              "ILLEntryCode": "25.142",
+              "ILLReferences": [
+                "04000500400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘happy are those who grieve’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πενθήσω πολλοὺς τῶν προημαρτηκότων",
+              "ILLLemma": "πενθέω",
+              "ILLEntryCode": "25.142",
+              "ILLReferences": [
+                "04701202100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will grieve for many who sinned in the past’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003899001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.142",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003899001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πένθος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πενθέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

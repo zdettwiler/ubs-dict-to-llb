@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4789"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004693000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "συγκληρονόμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057009",
+              "Domain": "Recevoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500801700018",
+            "04900300600008",
+            "05801100900034",
+            "06000300700032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bénéficiaire, celui qui reçoit également, cohéritier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est essentiel dans le rendu de {L:κληρονόμος<SDBG:κληρονόμος:000000>} ({D:57.133}) ou {L:συγκληρονόμος<SDBG:συγκληρονόμος:000000>} d'éviter toute insinuation disant qu'il est \"l'héritier\" d'une personne décédée. L'accent est mis sur la réception d'un don non mérité. Au sens biblique, les 'héritiers de Dieu' sont ceux qui recevront les bénédictions que Dieu réserve à son peuple.",
+              "LastEdited": "2022-01-25 12:52:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui, avec un autre, reçoit une propriété "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κληρονόμοι μὲν θεοῦ, συγκληρονόμοι δὲ Χριστοῦ",
+              "ILLLemma": "συγκληρονόμος",
+              "ILLEntryCode": "57.134",
+              "ILLReferences": [
+                "04500801700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘heirs of God and fellow heirs with Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004693001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.134",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κληρόω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            }
+          ],
+          "Lemma": "συγκληρονόμος"
+        }
+      ],
+      "BaseFormID": "004693001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "συγκληρονόμος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,172 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0119"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000119000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἄθλησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05801003200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lutter: lutte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter ἄθλησις dans {S:05801003200020} comme signifiant \"défi\" (voir {D:74.13}).",
+              "LastEdited": "2020-10-16 15:07:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "lutter contre une opposition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πολλὴν ἄθλησιν ὑπεμείνατε παθημάτων",
+              "ILLLemma": "ἄθλησις",
+              "ILLEntryCode": "50.3",
+              "ILLReferences": [
+                "05801003200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you endured much struggle in your sufferings’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000119001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "050",
+              "Domain": "Contests and Play",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "50.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05801003200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "défi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ἄθλησις<SDBG:ἄθλησις:000000>} dans {S:05801003200020}, voir {D:50.3}. ",
+              "LastEdited": "2020-10-16 15:09:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "épreuve d'aptitude pour quelqu'un à résister ou à réagir à une difficulté donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πολλὴν ἄθλησιν ὑπεμείνατε παθημάτων",
+              "ILLLemma": "ἄθλησις",
+              "ILLEntryCode": "74.13",
+              "ILLReferences": [
+                "05801003200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in your sufferings you stood up to the great challenge’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000119001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000119001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀθλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄθλησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

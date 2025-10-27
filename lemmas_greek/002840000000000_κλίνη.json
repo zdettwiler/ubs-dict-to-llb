@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2825"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002840000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "κλίνη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006015",
+              "Domain": "Furniture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000900200014",
+            "04000900600048",
+            "04100402100032",
+            "04100700400046",
+            "04100703000026",
+            "04200501800012",
+            "04200801600020",
+            "04201703400018",
+            "06600202200010"
+          ],
+          "LEXLinks": [
+            "realia:5.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lit",
+                "couche",
+                "civière",
+                "natte",
+                "brancard"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans {S:04000900200014}, un rendu tel que \"civière\" ou \"couche\" est certainement plus conseillé que le rendu traditionnel \"lit\", qui peut impliquer un grand meuble. Dans chaque passage, il faut employer un terme qui est le plus susceptible d'identifier le type d'objet qui correspond au contexte.",
+              "LastEdited": "2019-07-29 09:33:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "tout meuble utilisé pour s'étendre ou s'allonger"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσέφερον αὐτῷ παραλυτικὸν ἐπὶ κλίνης βεβλημένον",
+              "ILLLemma": "κλίνη",
+              "ILLEntryCode": "6.106",
+              "ILLReferences": [
+                "04000900200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they brought him a paralyzed man, lying on a stretcher’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002840001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002840001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κλίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κλίνη",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

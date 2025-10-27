@@ -1,0 +1,222 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0294"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000294000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἠμφίεσμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "ἀμφιέννυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000603000034{N:001}",
+            "04001100800016",
+            "04200702500018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "habiller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-31 11:18:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre des habits, supposant que les vêtements sont totalement présents ; voir aussi  {D:49.5}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ τὸν χόρτον τοῦ ἀγροῦ ... ὁ θεὸς οὕτως ἀμφιέννυσιν, οὐ πολλῷ μᾶλλον ὑμᾶς",
+              "ILLLemma": "ἀμφιέννυμι",
+              "ILLEntryCode": "49.3",
+              "ILLReferences": [
+                "04000603000034{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if this is how God clothes the wild grass ... how much more (will he clothe) you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000294001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "049",
+              "Domain": "Activities Involving Clothing and Adorning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "49.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000603000034{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "revêtir",
+                "orner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-31 11:36:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "habiller pour décorer la forme extérieure d'une chose{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ τὸν χόρτον τοῦ ἀγροῦ ... ὁ θεὸς οὕτως ἀμφιέννυσιν, οὐ πολλῷ μᾶλλον ὑμᾶς",
+              "ILLLemma": "ἀμφιέννυμι",
+              "ILLEntryCode": "49.5",
+              "ILLReferences": [
+                "04000603000034{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if this is how God clothes the wild grass ... how much more (will he clothe) you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000294001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "049",
+              "Domain": "Activities Involving Clothing and Adorning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "49.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "on both sides, all around"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "兩邊，四周"
+                }
+              ],
+              "Word": "ἀμφί"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "put on"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "穿上"
+                }
+              ],
+              "Word": "ἕννυμι"
+            }
+          ],
+          "Lemma": "ἀμφιέννυμι"
+        }
+      ],
+      "BaseFormID": "000294001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀμφιέννυμι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04000603000034"
+      ],
+      "Content": "Les manuscrits alternent fréquemment entre ἀμφιάζω et ἀμφιέννυμι, qui semblent être des synonymes étroitement liés."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Comme le montrent les contextes cités au point {D:49.3}, ἀμφιέζω, ἀμφιέννυμι et περιβάλλω ne se produisent pas seulement dans le sens de mettre des vêtements mais aussi dans le sens plus générique d'orner l'apparence extérieure de quelque chose, car ces verbes peuvent s'utiliser non seulement pour des personnes qui sont littéralement vêtues mais aussi pour des plantes qui sont rendues attrayantes."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

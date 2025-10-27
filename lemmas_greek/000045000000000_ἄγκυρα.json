@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0045"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000045000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἄγκυρα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006008",
+              "Domain": "Boats and Parts of Boats",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402702900024",
+            "04402703000040",
+            "04402704000006",
+            "05800601900006"
+          ],
+          "LEXLinks": [
+            "realia:8.1.6"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ancre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour les langues n'ayant pas de terme pour \"ancre\", on peut utiliser un équivalent descriptif, par exemple, \"poids lourd au bout d'une corde pour empêcher un bateau de bouger\". ",
+              "LastEdited": "2020-10-09 15:44:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "lourd objet rattaché à une embarcation par une corde ou une chaîne, qu'on jette au fond d'une masse d'eau afin d'empêcher ou de limiter les déplacements de l'embarcation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκ πρύμνης ῥίψαντες ἀγκύρας τέσσαρας",
+              "ILLLemma": "ἄγκυρα",
+              "ILLEntryCode": "6.48",
+              "ILLReferences": [
+                "04402702900024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they lowered four anchors from the back of the ship’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000045001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.48",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000045001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγκιστρον"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄγκυρα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

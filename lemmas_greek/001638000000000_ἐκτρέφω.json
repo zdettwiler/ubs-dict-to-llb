@@ -1,0 +1,179 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1625"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001638000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900502900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pourvoir à la nourriture de",
+                "donner à manger à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-20 08:59:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "pourvoir à la nourriture de, impliquant une importante durée de temps et une alimnetaiton satisfaisante pour se nourrir{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς γάρ ποτε τὴν ἑαυτοῦ σάρκα ἐμίσησεν ἀλλ᾽ ἐκτρέφει καὶ θάλπει αὐτήν",
+              "ILLLemma": "ἐκτρέφω",
+              "ILLEntryCode": "23.6",
+              "ILLReferences": [
+                "04900502900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one ever hates his own body; instead he feeds it and takes care of it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001638001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035006",
+              "Domain": "Rear, Bring Up",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900600400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "élever",
+                "former",
+                "faire grandir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Élever des enfants peut être formulé de différentes manières, par exemple, \"donner de la nourriture aux enfants\", \"prendre soin des enfants\", \"être un parent pour les enfants\", \"faire en sorte qu'un enfant devienne un adulte\" ou \"faire en sorte qu'un enfant devienne comme soi-même\".",
+              "LastEdited": "2021-05-04 08:21:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "élever un enfant jusqu'à sa maturité en pourvoyant à ses besoins physiques et psychologiques{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκτρέφετε αὐτὰ ἐν παιδείᾳ καὶ νουθεσίᾳ κυρίου",
+              "ILLLemma": "ἐκτρέφω",
+              "ILLEntryCode": "35.51",
+              "ILLReferences": [
+                "04900600400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘raise your children with Christian discipline and instruction’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001638001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001638001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκτρέφω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

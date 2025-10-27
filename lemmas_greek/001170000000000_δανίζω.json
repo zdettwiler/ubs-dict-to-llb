@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1155a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001170000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "δανίσω"
+          ],
+          "Form": "aor.subj.",
+          "Lemma": "δανίζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057017",
+              "Domain": "Lend, Loan, Interest, Borrow, Bank",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200603400006",
+            "04200603400030",
+            "04200603500018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire un prêt",
+                "prêter de l'argent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200603400030}, il est possible qu'aucun paiement d'intérêt ne soit impliqué, auquel cas le sens est similaire à celui de {L:κίχρημι<SDBG:κίχρημι:000000>} \"prêter\" ({D:57.214}).",
+              "LastEdited": "2021-04-21 14:49:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "prêter de l'argent, normalement dans l'attente de recevoir en retour le même montant majoré des intérêts"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἁμαρτωλοὶ ἁμαρτωλοῖς δανίζουσιν ἵνα ἀπολάβωσιν τὰ ἴσα",
+              "ILLLemma": "δανίζω",
+              "ILLEntryCode": "57.209",
+              "ILLReferences": [
+                "04200603400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even sinners give loans to sinners and hope to get back the same amount’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001170001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.209",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057017",
+              "Domain": "Lend, Loan, Interest, Borrow, Bank",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "emprunter de l'argent"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible, cependant, que dans {S:04000504200020} les intérêts sur le prêt ne soient pas impliqués.",
+              "LastEdited": "2021-04-21 14:53:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "emprunter de l'argent, avec normalement pour conséquence de payer des intérêts"
+            }
+          ],
+          "LEXForms": [
+            "δανείζομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸν θέλοντα ἀπὸ σοῦ δανίσασθαι μὴ ἀποστραφῇς",
+              "ILLLemma": "δανίζω",
+              "ILLEntryCode": "57.213",
+              "ILLReferences": [
+                "04000504200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not turn your back on the person who wishes to borrow from you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001170001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.213",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001170001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δάνειον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "δανιστής"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δανίζω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "δανείζω",
+    "δανείζομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

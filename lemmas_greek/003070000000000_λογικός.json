@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G3050"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003070000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "λογικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04501200100042",
+            "06000200200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rationnel, authentique, vrai"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le contexte étant figuratif dans {S:06000200200010}, certains traducteurs ont préféré rendre λογικός par \" spirituel \", afin de rendre la référence non pas littérale mais figurative.",
+              "LastEdited": "2021-08-26 07:16:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "être authentique, dans le sens où elle est fidèle à la nature réelle et essentielle de quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὴν λογικὴν λατρείαν ὑμῶν",
+              "ILLLemma": "λογικός",
+              "ILLEntryCode": "73.5",
+              "ILLReferences": [
+                "04501200100042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this is your true worship’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὡς ἀρτιγέννητα βρέφη τὸ λογικὸν ἄδολον γάλα ἐπιποθήσατε",
+              "ILLLemma": "λογικός",
+              "ILLEntryCode": "73.5",
+              "ILLReferences": [
+                "06000200200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as newborn babes you drank the true, unadulterated milk’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003070001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "073",
+              "Domain": "Genuine, Phony",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "73.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003070001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λογικός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

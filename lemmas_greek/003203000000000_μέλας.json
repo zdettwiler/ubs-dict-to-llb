@@ -1,0 +1,214 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3189"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003203000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μέλαινα, μέλαν"
+          ],
+          "Form": "",
+          "Lemma": "μέλας",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ανος, -αίνης, -ανος"
+          ],
+          "Form": "gen.",
+          "Lemma": "μέλας",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079007",
+              "Domain": "Color",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000503600030",
+            "06600600500038",
+            "06600601200034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "noir",
+                "de couleur noir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les expressions d'un certain nombre de termes relatifs à la couleur diffèrent en fonction de l'objet désigné comme ayant cette couleur. Par exemple, le terme noir appliqué à un cheval peut être un terme différent de celui que l'on utiliserait pour parler d'une boîte noire.",
+              "LastEdited": "2021-08-27 14:35:22",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδοὺ ἵππος μέλας",
+              "ILLLemma": "μέλας",
+              "ILLEntryCode": "79.26",
+              "ILLReferences": [
+                "06600600500038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a black horse’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ ἥλιος ἐγένετο μέλας",
+              "ILLLemma": "μέλας",
+              "ILLEntryCode": "79.26",
+              "ILLReferences": [
+                "06600601200034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sun became black’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003203001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006010",
+              "Domain": "Instruments Used in Marking and Writing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700300300022",
+            "06300101200020",
+            "06400101300018"
+          ],
+          "LEXLinks": [
+            "realia:1.7.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "encre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'utilisation de l'encre est si universelle à l'heure actuelle qu'un terme ou une expression la désignant apparaît presque inévitablement dans toutes les langues. Cependant, dans certains cas, l'équivalent est une expression essentiellement descriptive, comme par exemple \"tache noire\" ou \"tache d'écriture\".",
+              "LastEdited": "2021-08-27 14:36:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "liquide noir servant à écrire ou tracer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐστὲ ἐπιστολὴ Χριστοῦ διακονηθεῖσα ὑφ᾽ ἡμῶν, ἐγγεγραμμένη οὐ μέλανι",
+              "ILLLemma": "μέλας",
+              "ILLEntryCode": "6.57",
+              "ILLReferences": [
+                "04700300300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you are a letter from Christ delivered by us, written not with ink’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003203001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003203001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μέλας",
+  "Notes": [],
+  "AlternateLemmas": [
+    ""
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

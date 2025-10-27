@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1297"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001312000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "διάταγμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801102300038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordre",
+                "commandement",
+                "décret, arrêté",
+                "instruction"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-14 12:11:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:διατάσσω<SDBG:διατάσσω:000000>}[a] \"ordonner, donner des instructions\", {D:33.325}) ce qui a été spécifiquement ordonné ou commandé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἐφοβήθησαν τὸ διάταγμα τοῦ βασιλέως",
+              "ILLLemma": "διάταγμα",
+              "ILLEntryCode": "33.326",
+              "ILLReferences": [
+                "05801102300038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they were not afraid of the kings order’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001312001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.326",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001312001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διάταγμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

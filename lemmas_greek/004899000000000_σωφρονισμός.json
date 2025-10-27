@@ -1,0 +1,200 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4995"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004899000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "σωφρονισμός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032004",
+              "Domain": "Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500100700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir un jugement sûr",
+                "être sensé",
+                "avoir du bon sens",
+                "jugement sûr"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:σωφρονισμός<SDBG:σωφρονισμός:000000>} dans {S:05500100700028} comme faisant référence à la modération et au comportement raisonnable (voir {D:88.93}).",
+              "LastEdited": "2022-02-02 08:17:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir une intelligence des questions pratiques et être ainsi capable d'agir de façon rationnelle "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλὰ δυνάμεως καὶ ἀγάπης καὶ σωφρονισμοῦ",
+              "ILLLemma": "σωφρονισμός",
+              "ILLEntryCode": "32.34",
+              "ILLReferences": [
+                "05500100700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘instead (his Spirit fills us) with power, love, and the ability to understand how to make wise decisions’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004899001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088012",
+              "Domain": "Comportement sensé, comportement insensé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500100700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "modération",
+                "judicieusement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:σωφρονισμός<SDBG:σωφρονισμός:000000>} dans {S:05500100700028}, voir {D:32.34}.",
+              "LastEdited": "2022-02-02 08:17:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "se comporter de façon raisonnable, impliquant une prise de conscience réfléchie de ce qui est le meilleur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πνεῦμα ... ἀγάπης καὶ σωφρονισμοῦ",
+              "ILLLemma": "σωφρονισμός",
+              "ILLEntryCode": "88.93",
+              "ILLReferences": [
+                "05500100700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(his) Spirit ... (fills us) with love and moderation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004899001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "σῴζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φρονέω"
+            }
+          ],
+          "Lemma": "σωφρονισμός"
+        }
+      ],
+      "BaseFormID": "004899001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σωφρονισμός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1879"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001895000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπαναπαήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ἐπαναπαύομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201000600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reposer sur",
+                "continuer à être sur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-07 13:05:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer à être en l'état dans ou sur quelqu'un, avec un résultat bénéfique implicite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπαναπαήσεται ἐπ᾽ αὐτὸν ἡ εἰρήνη ὑμῶν",
+              "ILLLemma": "ἐπαναπαύομαι",
+              "ILLEntryCode": "13.25",
+              "ILLReferences": [
+                "04201000600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your greeting of peace will remain on him’ or ‘... continue to be with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001895001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500201700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se reposer sur",
+                "dépendre de",
+                "faire confiance à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le concept de dépendance ou de recours à quelque chose peut être formulé de différentes manières. Par exemple, la phrase ἐπαναπαύω νόμῳ dans {S:04500201700014} peut être rendue dans certaines langues par \" vous croyez que tout ce dont vous avez besoin est la Loi \" ou \" vous croyez que la Loi vous aidera de toutes les manières \".",
+              "LastEdited": "2021-05-27 15:28:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré d'ἐπαναπαύομαι \"rester sur quelque chose ou quelqu'un\", qui n'apparaît pas dans le NT) continuer à croire fermement en quelque chose ou quelqu'un, et donc se reposer sur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σὺ Ἰουδαῖος ἐπονομάζῃ καὶ ἐπαναπαύῃ νόμῳ",
+              "ILLLemma": "ἐπαναπαύομαι",
+              "ILLEntryCode": "31.83",
+              "ILLReferences": [
+                "04500201700014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you call yourself a Jew and you depend on the Law’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001895001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001895001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "παύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπαναπαύομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

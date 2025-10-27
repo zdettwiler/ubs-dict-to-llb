@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2302"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002308000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "θέατρον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007004",
+              "Domain": "Open Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401902900024",
+            "04401903100036"
+          ],
+          "LEXLinks": [
+            "realia:3.13.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "théâtre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401902900024}, l'accent est mis sur le théâtre comme lieu de rassemblement et non comme lieu de représentation. Dans certaines langues, l'équivalent le plus approprié est en fait \"lieu de réunion\". Dans d'autres cas, on peut utiliser un terme qui désigne une \"enceinte\".",
+              "LastEdited": "2021-08-12 08:57:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "assez grand édifice ouvert semi-circulaire pouvant accueillir plusieurs milliers de personnes servant souvent aux réunions publiques"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥρμησάν τε ὁμοθυμαδὸν εἰς τὸ θέατρον",
+              "ILLLemma": "θέατρον",
+              "ILLEntryCode": "7.54",
+              "ILLReferences": [
+                "04401902900024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they rushed with one mind to the theater’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002308001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.54",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600400900026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en spectacle",
+                "spectacle insolite"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-11 13:21:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:θεωρέω<SDBG:θεωρέω:000000>}[a] \"observer\", {D:24.14}) une chose ou manifestation inhabituelle qu'on remarque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι θέατρον ἐγενήθημεν τῷ κόσμῳ",
+              "ILLLemma": "θέατρον",
+              "ILLEntryCode": "24.15",
+              "ILLReferences": [
+                "04600400900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because we became a spectacle for the world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002308001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002308001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θεάομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θέατρον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

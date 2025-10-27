@@ -1,0 +1,485 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1330"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001346000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διελεύσομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "διέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "διέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διελθεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "διέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διελήλυθα"
+          ],
+          "Form": "pf.",
+          "Lemma": "διέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διεληλυθώς"
+          ],
+          "Form": "ptc.",
+          "Lemma": "διέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015001",
+              "Domain": "Move, Come/Go",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200201500034",
+            "04300401500032",
+            "04400903800046",
+            "04401101900024",
+            "04401102200038",
+            "04401802700008",
+            "04401900100022",
+            "04500501200052",
+            "04700101600008",
+            "05800401400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer à",
+                "poursuivre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il serait également possible de traduire διέρχομαι dans {S:04401101900024} par \" arrivé \" ou \" finalement atteint \".",
+              "LastEdited": "2021-04-23 09:14:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "déplacement total dans une certaine direction"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οἱ μὲν οὖν διασπαρέντες ἀπὸ τῆς θλίψεως τῆς γενομένης ἐπὶ Στεφάνῳ διῆλθον ἕως Φοινίκης",
+              "ILLLemma": "διέρχομαι",
+              "ILLEntryCode": "15.17",
+              "ILLReferences": [
+                "04401101900024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(the believers) who were scattered by the persecution which took place when Stephen was killed, went as far as Phoenicia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001346001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015002",
+              "Domain": "Travel, Journey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001204300020",
+            "04200403000006",
+            "04200501500002",
+            "04200900600006",
+            "04201102400018",
+            "04201701100020",
+            "04201900100006",
+            "04201900400030",
+            "04400800400010",
+            "04400804000014",
+            "04400903200008",
+            "04401003800030",
+            "04401300600002",
+            "04401301400006",
+            "04401402400004",
+            "04401500300016",
+            "04401504100002",
+            "04401600600002",
+            "04401702300002",
+            "04401802300012",
+            "04401902100022",
+            "04402000200002",
+            "04402002500032",
+            "04601600500014",
+            "04601600500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "circuler à travers",
+                "voyager tout à travers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour formuler le sens de διοδεύω, διαπορεύομαι[a] et διέρχομαι[b] dans ce type de contextes, il peut être nécessaire, dans certaines langues, de dire \" il alla d'une ville à l'autre \" ou, comme dans {S:04401300600002}, \" il voyagea dans tous les endroits de l'île \" ou \" ... dans les différentes villes de l'île \".",
+              "LastEdited": "2021-04-23 09:15:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "traverser une région, impliquant une circulation à la fois large et approfondie de la région"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διήρχοντο κατὰ τὰς κώμας εὐαγγελιζόμενοι",
+              "ILLLemma": "διέρχομαι",
+              "ILLEntryCode": "15.21",
+              "ILLReferences": [
+                "04200900600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they travelled around throughout the villages preaching the good news’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διελθόντες δὲ ὅλην τὴν νῆσον ἄχρι Πάφου",
+              "ILLLemma": "διέρχομαι",
+              "ILLEntryCode": "15.21",
+              "ILLReferences": [
+                "04401300600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they had travelled throughout the entire island, they came to Paphos’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001346001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015003",
+              "Domain": "Passer, traverser, contourner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100403500020",
+            "04200802200040",
+            "04300400400008",
+            "04601000100042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "traverser",
+                "passer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-27 08:53:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer d'un côté à l'autre sur un domaine géographique donné (par exemple une masse d'eau, un gouffre, une vallée, etc.)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Διέλθωμεν εἰς τὸ πέραν τῆς λίμνης",
+              "ILLLemma": "διέρχομαι",
+              "ILLEntryCode": "15.31",
+              "ILLReferences": [
+                "04200802200040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘lets go to the other side of the lake’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001346001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015003",
+              "Domain": "Passer, traverser, contourner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001902400022",
+            "04101002500018",
+            "04200203500014",
+            "04401201000002",
+            "04500501200052",
+            "05800401400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer par",
+                "(trans)percer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'utilisation de διέρχομαι dans {S:04401201000002} suggérerait que le poste de garde était une sorte d'enceinte où les gardes restaient pour contrôler le passage.",
+              "LastEdited": "2021-04-23 09:16:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déplacer à travers un espace tridimensionnel"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σοῦ [δὲ] αὐτῆς τὴν ψυχὴν διελεύσεται ῥομφαία",
+              "ILLLemma": "διέρχομαι",
+              "ILLEntryCode": "15.32",
+              "ILLReferences": [
+                "04200203500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your own heart will be pierced with a sword’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διελθόντες δὲ πρώτην φυλακὴν",
+              "ILLLemma": "διέρχομαι",
+              "ILLEntryCode": "15.32",
+              "ILLReferences": [
+                "04401201000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they passed through the first guard station’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001346001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὴν ψυχὴν διέρχεται ῥομφαία"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025023",
+              "Domain": "Sorrow, Regret",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200203500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ressentir une douleur et du chagrin",
+                "être attristé et affligé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-17 09:10:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : une épée transperce l'âme) ressentir un chagrin d'une profonde douleur "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "001346001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.279",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001346001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διέρχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

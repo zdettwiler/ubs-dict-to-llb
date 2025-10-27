@@ -1,0 +1,259 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0659"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000653000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπεθέμην"
+          ],
+          "Form": "aor.midd.",
+          "Lemma": "ἀποτίθημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀποθῶμαι"
+          ],
+          "Form": "subj.",
+          "Lemma": "ἀποτίθημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπόθεσθε"
+          ],
+          "Form": "impv.2pl.",
+          "Lemma": "ἀποτίθημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀποθέσθαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀποτίθημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀποθέμενος"
+          ],
+          "Form": "ptc.",
+          "Lemma": "ἀποτίθημι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085002",
+              "Domain": "Put, Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001400300024",
+            "04400705800020",
+            "04501301200016",
+            "05801200100022",
+            "05900102100004",
+            "06000200100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rejeter",
+                "enlever du chemin",
+                "retirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04001400300024}, l'élément sémantique \" hors du chemin \" est impliqué dans l'activité de \" mise en prison \".",
+              "LastEdited": "2021-03-17 13:35:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre de côté ou enlever quelque chose de son emplacement normal{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔδησεν [αὐτὸν] καὶ ἐν φυλακῇ ἀπέθετο",
+              "ILLLemma": "ἀποτίθημι",
+              "ILLEntryCode": "85.44",
+              "ILLReferences": [
+                "04001400300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have him tied up and put in prison’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οἱ μάρτυρες ἀπέθεντο τὰ ἱμάτια αὐτῶν παρὰ τοὺς πόδας νεανίου",
+              "ILLLemma": "ἀποτίθημι",
+              "ILLEntryCode": "85.44",
+              "ILLReferences": [
+                "04400705800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the witnesses put their clothes at a young man's feet’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000653001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900402200002",
+            "04900402500004",
+            "05100300800006",
+            "05900102100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arrêter",
+                "cesser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-20 08:59:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀποτίθημι<SDBG:ἀποτίθημι:000000>}[a] \"retirer\", {D:85.44}) cesser de faire ce qu'on avait l'habitude de faire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποθέσθαι ὑμᾶς κατὰ τὴν προτέραν ἀναστροφὴν",
+              "ILLLemma": "ἀποτίθημι",
+              "ILLEntryCode": "68.37",
+              "ILLReferences": [
+                "04900402200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘stop living the way you did formerly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000653001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000653001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίθημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποτίθημι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il serait également possible de classer les significations de ἀποτίθημι[a] et ἀφαιρέω[a] dans le domaine 15 Mouvement linéaire, mais dans un certain nombre de contextes, l'accent ne semble pas être mis principalement sur le mouvement mais sur le retrait d'un endroit particulier. En d'autres termes, l'accent est mis sur l'absence d'un objet à un endroit plutôt que sur le mouvement impliqué dans le retrait."
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀποτίθεμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

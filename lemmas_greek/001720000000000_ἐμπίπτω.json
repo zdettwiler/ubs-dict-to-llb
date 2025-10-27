@@ -1,0 +1,218 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1706"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001720000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐμπεσοῦμαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐμπίπτω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνέπεσον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐμπίπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015012",
+              "Domain": "Fall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001201100032",
+            "04200603900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tomber dans"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-06-27 13:00:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "tomber dans un point ou un lieu particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐὰν ἐμπέσῃ τοῦτο τοῖς σάββασιν εἰς βόθυνον",
+              "ILLLemma": "ἐμπίπτω",
+              "ILLEntryCode": "15.121",
+              "ILLReferences": [
+                "04001201100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and if it falls on the Sabbath into a pit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001720001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.121",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201003600020",
+            "05400300600016",
+            "05400300700028",
+            "05400600900010",
+            "05801003100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tomber sur",
+                "tomber aux mains de",
+                "rencontrer",
+                "faire l'expérience de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-06-27 13:04:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire l'expérience assez soudaine de ce qui est difficile ou mauvais"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ ἐμπεσόντος εἰς τοὺς λῃστάς",
+              "ILLLemma": "ἐμπίπτω",
+              "ILLEntryCode": "90.71",
+              "ILLReferences": [
+                "04201003600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘of the one who is beset by robbers’ or ‘who suddenly found himself attacked by robbers’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἵνα μὴ τυφωθεὶς εἰς κρίμα ἐμπέσῃ τοῦ διαβόλου",
+              "ILLLemma": "ἐμπίπτω",
+              "ILLEntryCode": "90.71",
+              "ILLReferences": [
+                "05400300600016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that he may not be puffed up and thus experience the condemnation meted out to the Devil’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001720001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.71",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001720001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμπίπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

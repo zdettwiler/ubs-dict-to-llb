@@ -1,0 +1,215 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4536"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004439000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ιγγος"
+          ],
+          "Form": "",
+          "Lemma": "σάλπιγξ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006012",
+              "Domain": "Musical Instruments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601400800010",
+            "06600101000030",
+            "06600400100038",
+            "06600800200030",
+            "06600800600018",
+            "06600801300052",
+            "06600901400016"
+          ],
+          "LEXLinks": [
+            "realia:7.3.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "trompette"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'équivalent actuel de σάλπιγξ est le clairon.",
+              "LastEdited": "2022-01-18 17:45:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "instrument musical à vent, métallique ; régulièrement utilisé pour avertir, particulièrement en lien avec la guerre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν ἄδηλον σάλπιγξ φωνὴν δῷ",
+              "ILLLemma": "σάλπιγξ",
+              "ILLEntryCode": "6.89",
+              "ILLReferences": [
+                "04601400800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if the trumpet gives an unclear sound’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004439001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006012",
+              "Domain": "Musical Instruments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002403100014",
+            "04601505200018",
+            "05200401600024",
+            "05801201900004"
+          ],
+          "LEXLinks": [
+            "realia:7.3.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coup de trompette",
+                "son de la trompette"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Avec {L:σαλπίζω<SDBG:σαλπίζω:000001>}[b] ({D:6.92}) et {L:σάλπιγξ<SDBG:σάλπιγξ:000001>}[b], il peut être nécessaire d'introduire un agent, même indéfini. Par exemple, ἐν τῇ ἐσχάτω σάλπιγγι peut être traduit par \" lorsque quelqu'un souffle dans la trompette pour la dernière fois \", et σαλπίσει peut être traduit par \" lorsque quelqu'un sonne de la trompette \" ou \" lorsque quelqu'un produit un bruit sur la trompette \". Cependant, tout terme pour 'bruit' devrait impliquer un son significatif.",
+              "LastEdited": "2022-01-18 17:53:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:σαλπίζω<SDBG:σαλπίζω:000000>}[a] \"jouer de la trompette\", {D:6.90}) le son produit par une trompette{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀποστελεῖ τοὺς ἀγγέλους αὐτοῦ μετὰ σάλπιγγος μεγάλης",
+              "ILLLemma": "σάλπιγξ",
+              "ILLEntryCode": "6.93",
+              "ILLReferences": [
+                "04002403100014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he will send out his angels after the great trumpet blast’ or ‘... with the great trumpet blast’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν ῥιπῇ ὀφθαλμοῦ, ἐν τῇ ἐσχάτῃ σάλπιγγι",
+              "ILLLemma": "σάλπιγξ",
+              "ILLEntryCode": "6.93",
+              "ILLReferences": [
+                "04601505200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in a blinking of the eye, at the last trump’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004439001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004439001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σαλπίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σάλπιγξ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

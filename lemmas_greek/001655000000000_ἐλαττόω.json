@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1642"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001655000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087004",
+              "Domain": "Low Status or Rank [including persons of low status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800200700002",
+            "05800200900014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre moindre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-21 07:45:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose ait un statut ou un rang moindre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἠλάττωσας αὐτὸν βραχύ τι παρ᾽ ἀγγέλους",
+              "ILLLemma": "ἐλαττόω",
+              "ILLEntryCode": "87.68",
+              "ILLReferences": [
+                "05800200700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having caused him to be somewhat less than angels’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001655001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087004",
+              "Domain": "Low Status or Rank [including persons of low status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300303000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "devenir moins important"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Comparer {L:αὐξάνω<SDBG:αὐξάνω:000003>}[d] 'devenir plus important' {D:87.37}.",
+              "LastEdited": "2019-06-21 07:43:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "diminer de statut ou de rang"
+            }
+          ],
+          "LEXForms": [
+            "ἐλαττόομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι",
+              "ILLLemma": "ἐλαττόω",
+              "ILLEntryCode": "87.69",
+              "ILLReferences": [
+                "04300303000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he must become more important while I become less important’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001655001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001655001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐλάσσων"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐλαττονέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐλάχιστος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐλαττόω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐλαττόομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

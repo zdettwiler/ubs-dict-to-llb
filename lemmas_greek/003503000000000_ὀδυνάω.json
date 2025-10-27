@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3600"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003503000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201602400052",
+            "04201602500052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "souffrir beaucoup",
+                "avoir une forte douleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, \"le feu\" doit être plus clairement marqué comme agent causal, de sorte que l'expression dans {S:04201602400052} peut être reformulée comme suit : \"ce feu me cause une grande douleur\".",
+              "LastEdited": "2021-10-04 17:28:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir une douleur grave ou intense"
+            }
+          ],
+          "LEXForms": [
+            "ὀδυνάομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀδυνῶμαι ἐν τῇ φλογὶ ταύτῃ",
+              "ILLLemma": "ὀδυνάω",
+              "ILLEntryCode": "24.92",
+              "ILLReferences": [
+                "04201602400052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am in great pain in this fire’ or ‘I am suffering terribly in this fire’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003503001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.92",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025021",
+              "Domain": "Worry, Anxiety, Distress, Peace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200204800044",
+            "04402003800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être très angoissé",
+                "être vraiment inquiet"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 09:03:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὀδύνη<SDBG:ὀδύνη:000000>} \"grand désarroi\", {D:25.235}) éprouver un grand désarroi ou angoisse"
+            }
+          ],
+          "LEXForms": [
+            "ὀδυνάομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ πατήρ σου κἀγὼ ὀδυνώμενοι ἐζητοῦμέν σε",
+              "ILLLemma": "ὀδυνάω",
+              "ILLEntryCode": "25.236",
+              "ILLReferences": [
+                "04200204800044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your father and I have been terribly worried trying to find you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003503001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.236",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003503001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀδύνη"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀδυνάω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ὀδυνάομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

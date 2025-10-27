@@ -1,0 +1,203 @@
+{
+  "AlphaPos": "מ",
+  "StrongCodes": [
+    "H4341"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003966000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01803301900008",
+            "01903801800014",
+            "01906902700016",
+            "02403001500012",
+            "02405100800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "076",
+              "Domain": "Health and Sickness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être blessé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2017-10-05 14:41:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "= état dans lequel des humains sont physiquement blessés"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "003966001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001023",
+              "Domain": "Impact",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00200300700044",
+            "01400602900042",
+            "01903201000004",
+            "02100101800022",
+            "02100202300008",
+            "02305300300012",
+            "02305300400012",
+            "02404500300020",
+            "02500101200022",
+            "02500101200026",
+            "02500101800032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "093",
+              "Domain": "Joy and Grief",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "02305300300012"
+              ],
+              "CONValencies": null,
+              "CONID": "003966001002001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "אִישׁ מַכְאֹבֹות"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tristesse",
+                "chagrin",
+                "douleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2022-08-23 07:40:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "littéralement : blessure ; d'où : = état dans lequel les humains éprouvent un profond sentiment de chagrin, ◄ comme s'ils étaient blessés dans leur esprit."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "003966001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002013",
+              "Domain": "Chagrin/Deuil",
+              "DomainSource": "Impact",
+              "DomainSourceCode": "002001001023"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "יָגֹון"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003966001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "כאב"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "מַכְאֹוב",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "4",
+  "ContributorNote": ""
+}

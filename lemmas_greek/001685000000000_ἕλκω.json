@@ -1,0 +1,236 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1670"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001685000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἷλκον"
+          ],
+          "Form": "impf.",
+          "Lemma": "ἕλκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἑλκύσω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἕλκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἵλκυσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἕλκω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἑλκύσῃ"
+          ],
+          "Form": "subj.3sg.",
+          "Lemma": "ἕλκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015025",
+              "Domain": "Tirer, Extraire, Traîner/Glisser",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300604400026",
+            "04301203200016",
+            "04301801000012",
+            "04302100600042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tirer",
+                "traîner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 12:28:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "tirer ou traîner, nécessitant de la force à cause de l'inertie de l'objet traîné."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Σίμων οὖν Πέτρος ἔχων μάχαιραν εἵλκυσεν αὐτὴν",
+              "ILLLemma": "ἕλκω",
+              "ILLEntryCode": "15.212",
+              "ILLReferences": [
+                "04301801000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Simon Peter had a sword and drew it’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐκέτι αὐτὸ ἑλκύσαι ἴσχυον",
+              "ILLLemma": "ἕλκω",
+              "ILLEntryCode": "15.212",
+              "ILLReferences": [
+                "04302100600042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they could not pull the net back in’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001685001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.212",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015023",
+              "Domain": "Diriger, Apporter, Prendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302101100012",
+            "04401601900038",
+            "04402103000030",
+            "05900200600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "traîner",
+                "mener par la force"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 12:31:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "traîner ou tirer par la force physique, souvent avec l'idée de résistance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιλαβόμενοι τὸν Παῦλον καὶ τὸν Σιλᾶν εἵλκυσαν εἰς τὴν ἀγορὰν ἐπὶ τοὺς ἄρχοντας",
+              "ILLLemma": "ἕλκω",
+              "ILLEntryCode": "15.178",
+              "ILLReferences": [
+                "04401601900038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they grabbed Paul and Silas and dragged them to the authorities in the public square’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001685001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.178",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001685001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐξέλκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἕλκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

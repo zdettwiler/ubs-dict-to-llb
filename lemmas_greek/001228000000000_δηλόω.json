@@ -1,0 +1,227 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1213"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001228000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600101100002",
+            "04600301300018",
+            "05100100800006",
+            "05800900800004",
+            "05801202700010",
+            "06100101400034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire connaître",
+                "rendre clair",
+                "révéler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-07 07:16:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire connaître quelque chose en rendant manifeste ce qui était jusque-là inconnu ou ce qui aurait pu être difficile à comprendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδηλώθη γάρ μοι περὶ ὑμῶν",
+              "ILLLemma": "δηλόω",
+              "ILLEntryCode": "28.42",
+              "ILLReferences": [
+                "04600101100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was made plain to me about you’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἡ γὰρ ἡμέρα δηλώσει",
+              "ILLLemma": "δηλόω",
+              "ILLEntryCode": "28.42",
+              "ILLReferences": [
+                "04600301300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the day will make it clearly known’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ καὶ δηλώσας ἡμῖν τὴν ὑμῶν ἀγάπην ἐν πνεύματι",
+              "ILLLemma": "δηλόω",
+              "ILLEntryCode": "28.42",
+              "ILLReferences": [
+                "05100100800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who made known to us the love which the Spirit has given you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001228001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801202700010",
+            "06000101100014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre clair",
+                "rendre évident"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-07 07:18:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre évident ou clair une chose par des explications"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ δὲ Ἔτι ἅπαξ δηλοῖ",
+              "ILLLemma": "δηλόω",
+              "ILLEntryCode": "33.152",
+              "ILLReferences": [
+                "05801202700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the words once more make clear that ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001228001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.152",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001228001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δῆλος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔκδηλος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατάδηλος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πρόδηλος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δηλόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

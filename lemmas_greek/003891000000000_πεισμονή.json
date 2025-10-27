@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3988"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003891000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "πεισμονή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033028",
+              "Domain": "Urge, Persuade",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800500800004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui persuade, moyens de convaincre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter πεισμονή dans {S:04800500800004} comme étant le procédé effectif de persuasion, auquel cas πεισμονή serait classé comme une forme nominale correspondant à {L:πείθω<SDBG:πείθω:000000>}[a] ({D:33.301}). Une telle interprétation exigerait que l'on traduise {S:04800500800004} par \"celui qui t'a appelé n'est pas celui qui t'a persuadé\".",
+              "LastEdited": "2021-12-03 10:21:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:πείθω<SDBG:πείθω:000000>}[a] \"persuader\",  {D:33.301}) les moyens auxquels quelqu'un est améné à croire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ πεισμονὴ οὐκ ἐκ τοῦ καλοῦντος ὑμᾶς",
+              "ILLLemma": "πεισμονή",
+              "ILLEntryCode": "33.303",
+              "ILLReferences": [
+                "04800500800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that which persuaded (you) did not come from the one who called you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003891001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.303",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003891001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πείθω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πεισμονή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0660"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000654000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04200900500036",
+            "04402800500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "secouer",
+                "enlever",
+                "chasser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, des termes très différents pour secouer seront nécessaires pour les contextes de {S:04402800500008} et {S:04200900500036}, puisque dans le premier cas il s'agit d'un être animé qui s'accroche, et dans le second cas il s'agit simplement d'une substance qui adhère.|Dans un certain nombre de langues, cependant, le sens symbolique de \"secouer la poussière de ses pieds\" n'est pas du tout clair, de sorte qu'il peut être nécessaire d'ajouter un type de classificateur pour indiquer qu'une telle action symbolise la rupture de l'association. C'est pour cette raison que l'expression ἐκτιναξάμενος τὰ ἱμάτια dans {S:04401800600012} est souvent traduite par 'il protesta en secouant la poussière de ses vêtements'.",
+              "LastEdited": "2021-03-17 13:42:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "secouer ou battre quelque chose, afin de se débarrasser d'un objet ou d'une matière"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξερχόμενοι ἀπὸ τῆς πόλεως ἐκείνης τὸν κονιορτὸν ἀπὸ τῶν ποδῶν ὑμῶν ἀποτινάσσετε εἰς μαρτύριον ἐπ᾽ αὐτούς",
+              "ILLLemma": "ἀποτινάσσω",
+              "ILLEntryCode": "16.8",
+              "ILLReferences": [
+                "04200900500036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘leave that town and shake the dust off your feet as a warning to them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ μὲν οὖν ἀποτινάξας τὸ θηρίον εἰς τὸ πῦρ ἔπαθεν οὐδὲν κακόν",
+              "ILLLemma": "ἀποτινάσσω",
+              "ILLEntryCode": "16.8",
+              "ILLReferences": [
+                "04402800500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but he shook the snake off into the fire without being harmed at all’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000654001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000654001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "shake [something]"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "搖動［某物］"
+            }
+          ],
+          "Word": "τινάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποτινάσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

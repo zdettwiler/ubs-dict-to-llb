@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2907"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002923000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κρέατος",
+            "κρέως"
+          ],
+          "Form": "",
+          "Lemma": "κρέας",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κρέα"
+          ],
+          "Form": "acc.pl.",
+          "Lemma": "κρέας",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501402100010",
+            "04600801300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "viande"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans certaines langues une distinction est faite entre la viande des animaux sauvages et la viande provenante des animaux domestiques. Dans {S:04501402100010} et {S:04600801300022} c'est ce dernier qui est impliqué.",
+              "LastEdited": "2019-07-30 11:00:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "la chair des animaux utilisés comme norriture "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ φαγεῖν κρέα μηδὲ πιεῖν οἶνον",
+              "ILLLemma": "κρέας",
+              "ILLEntryCode": "5.14",
+              "ILLReferences": [
+                "04501402100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not to eat meat or drink wine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002923001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002923001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κρέας",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

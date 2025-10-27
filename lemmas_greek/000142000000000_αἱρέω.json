@@ -1,0 +1,233 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0138"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000142000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000102200026",
+            "05801102500004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir",
+                "sélectionner",
+                "préférer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, le choix des termes ou des expressions pour \"choisir\" ou \"sélectionner\" dépend souvent soit (1) de ce qui est choisi ou sélectionné, soit (2) de l'objectif d'un tel choix, comme par exemple, le plaisir personnel, l'évaluation rationnelle ou le préjudice pur et simple.",
+              "LastEdited": "2020-10-16 15:46:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire un choix entre une ou plusieurs options possibles"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τί αἱρήσομαι οὐ γνωρίζω",
+              "ILLLemma": "αἱρέω",
+              "ILLEntryCode": "30.86",
+              "ILLReferences": [
+                "05000102200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I do not know which I should prefer’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μᾶλλον ἑλόμενος συγκακουχεῖσθαι τῷ λαῷ τοῦ θεοῦ ἢ πρόσκαιρον ἔχειν ἁμαρτίας ἀπόλαυσιν",
+              "ILLLemma": "αἱρέω",
+              "ILLEntryCode": "30.86",
+              "ILLReferences": [
+                "05801102500004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he chose to suffer with God's people rather than enjoy sin for a little while’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000142001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.86",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05300201300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir",
+                "sélectionner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-15 11:49:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire un choix ou une sélection dans l 'intention de manifester une faveur ou un intérêt particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἵλατο ὑμᾶς ὁ θεὸς ἀπαρχὴν εἰς σωτηρίαν",
+              "ILLLemma": "αἱρέω",
+              "ILLEntryCode": "30.91",
+              "ILLReferences": [
+                "05300201300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘God chose you as the first to be saved’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000142001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000142001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἵρεσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "αἱρετίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "αἱρετικός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "αὐθαίρετος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀφαιρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διαιρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐξαιρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθαίρεσις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περιαιρέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προαιρέομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἱρέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "αἱρέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

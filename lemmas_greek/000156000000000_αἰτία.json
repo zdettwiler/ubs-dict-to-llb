@@ -1,0 +1,414 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0156"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000156000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "αἰτία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001900300036",
+            "04200804700030",
+            "04401002100030",
+            "04402202400034",
+            "04402802000010",
+            "05500100600006",
+            "05500101200006",
+            "05600101300016",
+            "05800201100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "raison",
+                "cause",
+                "source",
+                "à cause de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-04-26 08:32:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "raison ou cause d'un événement ou d'un état"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ ταύτην οὖν τὴν αἰτίαν παρεκάλεσα ὑμᾶς ἰδεῖν καὶ προσλαλῆσαι",
+              "ILLLemma": "αἰτία",
+              "ILLEntryCode": "89.15",
+              "ILLReferences": [
+                "04402802000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore, for this reason I have asked to see you and to talk with you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000156001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056003",
+              "Domain": "Accusation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301803800048",
+            "04301900400038",
+            "04301900600058",
+            "04401302800006",
+            "04402302800010",
+            "04402801800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cause",
+                "cas",
+                "fondement d'une inculpation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant αἰτία[b] comme base d'une accusation, on peut parfois parler d'une raison d'accuser quelqu'un ou de pourquoi quelqu'un devrait être accusé de quelque chose de mauvais.| Pour une autre interprétation de αἰτία dans {S:04301803800048}, voir {D:88.315}.",
+              "LastEdited": "2020-11-20 08:39:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(terme juridique technique) le fondement ou les motifs d'une inculpation au tribunal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγὼ οὐδεμίαν εὑρίσκω ἐν αὐτῷ αἰτίαν",
+              "ILLLemma": "αἰτία",
+              "ILLEntryCode": "56.4",
+              "ILLReferences": [
+                "04301803800048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I find in him no reason for an accusation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000156001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056003",
+              "Domain": "Accusation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002703700016",
+            "04101502600012",
+            "04402501800014",
+            "04402502700024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accusation",
+                "charges",
+                "plainte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-04-30 08:55:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "la teneur du chef d'accusation porté contre quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπέθηκαν ἐπάνω τῆς κεφαλῆς αὐτοῦ τὴν αἰτίαν αὐτοῦ γεγραμμένην",
+              "ILLLemma": "αἰτία",
+              "ILLEntryCode": "56.5",
+              "ILLReferences": [
+                "04002703700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘above his head they put the written notice of the accusation against him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000156001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088038",
+              "Domain": "Péché, actes répréhensibles, culpabilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301803800048",
+            "04301900600058",
+            "04401302800006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "culpabilité",
+                "méfait",
+                "raison de condamnation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre αἰτία dans {S:04301803800048} comme \"motif d'accusation légale\", comme indiqué dans {D:56.4}.",
+              "LastEdited": "2020-11-20 08:43:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "culpabilité comme fondement ou raison d'une condamnation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει αὐτοῖς, Ἐγὼ οὐδεμίαν εὑρίσκω ἐν αὐτῷ αἰτίαν",
+              "ILLLemma": "αἰτία",
+              "ILLEntryCode": "88.315",
+              "ILLReferences": [
+                "04301803800048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said to them, “I can find no guilt in him”’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000156001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.315",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089001",
+              "Domain": "Relation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001901000020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rapport"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-04-26 08:32:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "lien qui existe entre deux ou plusieurs choses ou événements"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εἰ οὕτως ἐστὶν ἡ αἰτία τοῦ ἀνθρώπου μετὰ τῆς γυναικός, οὐ συμφέρει γαμῆσαι",
+              "ILLLemma": "αἰτία",
+              "ILLEntryCode": "89.1",
+              "ILLReferences": [
+                "04001901000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if that is the relation between a man and a woman, it is better not to marry’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000156001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000156001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἴτιος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἰτία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

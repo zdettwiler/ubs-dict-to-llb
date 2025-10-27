@@ -1,0 +1,264 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3676"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003583000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089011",
+              "Domain": "Concession",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601400700002",
+            "04800301500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "malgré, quoique, même si, bien que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'interprétation de ὅμως dans {S:04800301500010} et {S:04601400700002} comme indiquant une concession est douteuse, et il est peut-être préférable de comprendre ὅμως dans ces contextes comme signifiant \" de même \" ou \" de façon similaire \", comme par exemple \" de même, dans le cas d'une volonté humaine, personne ne l'annule \" et \" de même, dans le cas d'une flûte ou d'une harpe, des instruments sans vie qui produisent un son \" (voir {D:64.11}).",
+              "LastEdited": "2021-10-11 14:38:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur de concession, avec la possible implication d'un aspect de similarité ajouté "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅμως τὰ ἄψυχα φωνὴν διδόντα, εἴτε αὐλὸς εἴτε κιθάρα",
+              "ILLLemma": "ὅμως",
+              "ILLEntryCode": "89.74",
+              "ILLReferences": [
+                "04601400700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘although the flute and harp are lifeless, they give a sound ...’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὅμως ἀνθρώπου ... διαθήκην οὐδεὶς ἀθετεῖ",
+              "ILLLemma": "ὅμως",
+              "ILLEntryCode": "89.74",
+              "ILLReferences": [
+                "04800301500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘although it is only a human ... will, no one annuls it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003583001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04601400700002",
+            "04800301500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de façon similaire, également"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ὅμως<SDBG:ὅμως:000000>} dans {S:04800301500010}, voir {D:89.74}.",
+              "LastEdited": "2021-10-11 14:39:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "se rapportant à être, au moins à certains regards, similaire "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅμως ἀνθρώπου κεκυρωμένην διαθήκην οὐδεὶς ἀθετεῖ",
+              "ILLLemma": "ὅμως",
+              "ILLEntryCode": "64.11",
+              "ILLReferences": [
+                "04800301500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘similarly, no one invalidates a covenant which has been duly authorized by someone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003583001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "064",
+              "Domain": "Comparaison",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "64.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ὅμως μέντοι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089011",
+              "Domain": "Concession",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301204200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "néanmoins, et encore"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-20 12:31:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur d'une clause de concession impliqué{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅμως μέντοι καὶ ἐκ τῶν ἀρχόντων πολλοὶ ἐπίστευσαν εἰς αὐτόν",
+              "ILLLemma": "ὅμως",
+              "ILLEntryCode": "89.75",
+              "ILLReferences": [
+                "04301204200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and yet even many of the rulers believed in him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003583001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.75",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003583001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁμοιόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὅμως",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

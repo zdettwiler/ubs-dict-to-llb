@@ -1,0 +1,177 @@
+{
+  "AlphaPos": "ρ",
+  "StrongCodes": [
+    "G4517"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004419000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023008",
+              "Domain": "Health, Vigor, Strength",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401502900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "portez vous bien"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'occurrence de ῥώννυμαι comme formule épistolaire peut être comprise dans deux sens différents : soit comme l'expression sincère du souhait que la personne impliquée se porte bien, soit simplement comme un dispositif pour indiquer que la lettre est complète. Ce deuxième sens de ῥώννυμαι est traité dans {D:33.24}.",
+              "LastEdited": "2022-01-18 17:35:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé d'une racine signifiant littéralement \"être fort\", \"aller bien\", mais uniquement utilisé dans le NT comme formule de conclusion pour les lettres) bien aller et bien s'en sortir{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "ῥώννυμαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἔρρωσθε",
+              "ILLLemma": "ῥώννυμι",
+              "ILLEntryCode": "23.133",
+              "ILLReferences": [
+                "04401502900030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘may you fare well’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004419001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.133",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033003",
+              "Domain": "Discourse Types",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401502900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "adieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque dans {S:04401502900030} ἔρρωσθε termine une lettre, il peut être nécessaire dans certaines langues d'employer une formule de fin de lettre typique qui sera en même temps favorable, comme par exemple \"avec mes meilleurs vœux\" ou \"avec mes sincères salutations\". Il serait tout à fait erroné d'utiliser littéralement une expression telle que \" au revoir \" si celle-ci est employée uniquement ou principalement dans une allocution directe plutôt qu'à la fin d'une lettre. Pour une autre interprétation de ἔρρωσθε dans {S:04401502900030}, voir {D:23.133}.",
+              "LastEdited": "2022-01-18 17:36:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "terminer une lettre au moyen d'une expression ἔρρωσθε (ἐρρώσσω dans certains manuscrits), ayant toujours une connotation positive"
+            }
+          ],
+          "LEXForms": [
+            "ῥώννυμαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξ ὧν διατηροῦντες ἑαυτοὺς εὖ πράξετε. Ἔρρωσθε",
+              "ILLLemma": "ῥώννυμι",
+              "ILLEntryCode": "33.24",
+              "ILLReferences": [
+                "04401502900030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you will do well if you keep yourselves from doing these things. Goodbye’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004419001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004419001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ῥώννυμι",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ῥώννυμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

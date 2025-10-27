@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5522a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005414000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "χοός"
+          ],
+          "Form": "",
+          "Lemma": "χοῦς",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "χοῦν"
+          ],
+          "Form": "acc.",
+          "Lemma": "χοῦς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "002005",
+              "Domain": "Earth, Mud, Sand, Rock",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100601100030",
+            "06601801900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "poussière",
+                "terre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "\"Secouer la poussière de ses pieds\" peut être exprimé par \"donner un coup de pied à la poussière de ses pieds\". Dans certains cas, cependant, l'équivalent le plus approprié serait \"se débarrasser de la poussière de ses pieds\" ou même \"enlever la poussière de ses pieds et la laisser là\".",
+              "LastEdited": "2022-02-14 12:40:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "poussière, terre (voir aussi {D:2.16})."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκτινάξατε τὸν χοῦν τὸν ὑποκάτω τῶν ποδῶν ὑμῶν",
+              "ILLLemma": "χοῦς",
+              "ILLEntryCode": "2.15",
+              "ILLReferences": [
+                "04100601100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘shake the dust from your feet’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005414001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002",
+              "Domain": "Substances naturelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "2.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005414001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "pour"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "倒"
+            }
+          ],
+          "Word": "χέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χοῦς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

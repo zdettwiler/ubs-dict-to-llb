@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "ζ",
+  "StrongCodes": [
+    "G2202"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002215000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ζευκτηρία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006004",
+              "Domain": "Instruments Used in Binding and Fastening",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402704000024"
+          ],
+          "LEXLinks": [
+            "realia:1.14"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "amarre",
+                "corde"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04402704000024} ζευκτηρία fait référence aux cordes employées pour relier les deux gouvernails d'un bateau. Dans la plupart des langues, cependant, on utilisera simplement un terme pour désigner une \" corde \".",
+              "LastEdited": "2021-08-04 09:46:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "un instrument pour joindre ensemble des objets (normalement deux)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέντες τὰς ζευκτηρίας τῶν πηδαλίων",
+              "ILLLemma": "ζευκτηρία",
+              "ILLEntryCode": "6.19",
+              "ILLReferences": [
+                "04402704000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘loosening the bands of the rudders’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002215001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002215001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ζυγός"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ζευκτηρία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

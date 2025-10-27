@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0460"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000461000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500201200006",
+            "04500201200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sans la Loi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Même à partir des deux contextes de {S:04600902100030} et {S:04500201200010}, il devrait être clair que ἄνομος[b] et ἀνόμως portent des implications assez différentes selon les contextes. Dans {S:04600902100030}, une expression telle que \" sans la Loi \" doit être comprise dans le sens de \" ne pas être soumis à la Loi \" ou \" ne pas être lié par la Loi \", et ainsi {S:04600902100030} doit être traduit dans un certain nombre de langues par \" avec ceux qui ne sont pas liés par la Loi, je vis comme quelqu'un qui n'est pas lié par la Loi \", faisant référence dans ces cas à la Loi de Moïse. Il est toutefois important, en rendant l'expression \"non lié par la loi\", d'éviter une expression qui signifierait \"sans loi\" ou \"sans tenir compte de la loi\". Dans le cas de {S:04500201200010}, l'expression \"sans la Loi\" doit se référer à ceux qui ignorent la Loi et ne sont donc pas liés par elle, et c'est pourquoi {S:04500201200010} doit être rendu dans certaines langues par \"ceux qui pèchent sans rien savoir de la Loi sont perdus, mais en dehors de toute relation avec la Loi\".",
+              "LastEdited": "2021-06-23 13:19:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est sans la Loi (plus précisément les cinq premiers livres de l'AT)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅσοι γὰρ ἀνόμως ἥμαρτον, ἀνόμως καὶ ἀπολοῦνται",
+              "ILLLemma": "ἀνόμως",
+              "ILLEntryCode": "33.57",
+              "ILLReferences": [
+                "04500201200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as many as sin without the Law, perish without the Law’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000461001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νομίζω"
+            }
+          ],
+          "Lemma": "ἀνόμως"
+        }
+      ],
+      "BaseFormID": "000461001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνόμως",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

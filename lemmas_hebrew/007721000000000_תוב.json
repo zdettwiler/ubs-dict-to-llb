@@ -1,0 +1,171 @@
+{
+  "AlphaPos": "ת",
+  "StrongCodes": [
+    "A8421"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "007721000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01500500500038",
+            "01500600500044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [],
+          "LEXForms": [
+            "verb haf'el"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "007721001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001012",
+              "Domain": "Se déplacer",
+              "DomainSource": "Tour",
+              "DomainSourceCode": "002002001020"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02700403100028",
+            "02700403300008",
+            "02700403300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "répondre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "",
+              "LastEdited": "2023-08-20 11:36:21",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": [
+            "verb pe'al"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "007721001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002003003",
+              "Domain": "Se réaliser",
+              "DomainSource": "Se déplacer",
+              "DomainSourceCode": "002002001012"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 1
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01500501100008",
+            "02700201400008",
+            "02700301600036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [],
+          "LEXForms": [
+            "verb haf'el"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "007721001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002004001009008",
+              "Domain": "Parler",
+              "DomainSource": "Se déplacer",
+              "DomainSourceCode": "002002001012"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 1
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "007721001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": true,
+  "Lemma": "תוב",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "3",
+  "ContributorNote": "",
+  "Contributors": []
+}

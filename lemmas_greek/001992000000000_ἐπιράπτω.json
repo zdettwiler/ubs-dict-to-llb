@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1976"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001992000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04100202100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coudre sur",
+                "coudre à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette déclaration dans {S:04100202100010} peut sembler totalement insensée dans certaines sociétés, puisqu'il est courant de coudre du tissu neuf sur un vieux vêtement ; en fait, les vêtements peuvent être tellement rapiécés qu'il est difficile de déterminer quelle était la pièce de tissu d'origine. Il peut donc être important d'avoir une explication en annexe.",
+              "LastEdited": "2021-05-28 17:03:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "coudre ensemble des pièces de tissu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐδεὶς ἐπίβλημα ῥάκους ἀγνάφου ἐπιράπτει ἐπὶ ἱμάτιον παλαιόν",
+              "ILLLemma": "ἐπιράπτω",
+              "ILLEntryCode": "48.5",
+              "ILLReferences": [
+                "04100202100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no one sews a piece of new cloth on to an old garment’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001992001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "048",
+              "Domain": "Activities Involving Cloth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "48.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001992001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "stitch, sew"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "縫，縫合"
+            }
+          ],
+          "Word": "ῥάπτω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ῥαφίς"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιράπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

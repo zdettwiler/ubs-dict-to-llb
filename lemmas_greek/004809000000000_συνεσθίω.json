@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4906"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004809000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνέφαγον"
+          ],
+          "Form": "aor.",
+          "Lemma": "συνεσθίω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201500200030",
+            "04401004100028",
+            "04401100300018",
+            "04600501100052",
+            "04800201200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger ensemble"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, un terme signifiant \"manger ensemble avec d'autres\" est complètement différent d'une expression faisant référence au fait de manger seul. En outre, un terme signifiant essentiellement \"manger ensemble\" peut être axé sur la convivialité et le festin plutôt que sur le simple fait de manger. Dans {S:04401100300018}, il n'y a aucune indication de \"festin\".",
+              "LastEdited": "2022-01-27 14:51:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "manger avec ou au même temps que d'autres "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εἰσῆλθες πρὸς ἄνδρας ἀκροβυστίαν ἔχοντας καὶ συνέφαγες αὐτοῖς",
+              "ILLLemma": "συνεσθίω",
+              "ILLEntryCode": "23.12",
+              "ILLReferences": [
+                "04401100300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you were a guest in the home of uncircumcised Gentiles, and you even ate with them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004809001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004809001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐσθίω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συνεσθίω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

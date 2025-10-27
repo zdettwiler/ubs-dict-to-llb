@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5198"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005089000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023008",
+              "Domain": "Health, Vigor, Strength",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200503100024",
+            "04200701000022",
+            "04201502700040",
+            "05600100900034",
+            "05600200100014",
+            "05600200200012",
+            "06400100200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être bien, être en bonne santé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, la santé est exprimée uniquement en termes de force, car \"être bien\" signifie \"être fort\". Dans d'autres langues, cependant, être bien ou être en bonne santé est une négation de la maladie ou du malaise, de sorte que dans {S:04101601800040} on peut traduire \"ils imposeront leurs mains à ceux qui sont malades et ces personnes ne seront pas malades\".",
+              "LastEdited": "2022-02-05 18:00:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'état d'être en bonne santé, bien (contrairement à la maladie)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐ χρείαν ἔχουσιν οἱ ὑγιαίνοντες ἰατροῦ ἀλλ᾽ οἱ κακῶς ἔχοντες",
+              "ILLLemma": "ὑγιαίνω",
+              "ILLEntryCode": "23.129",
+              "ILLReferences": [
+                "04200503100024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘people who are well do not need a doctor, but (only) those who are sick’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005089001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.129",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "072002",
+              "Domain": "Précis, inexact",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400101000022",
+            "05400600300014",
+            "05500101300006",
+            "05500400300012",
+            "05600101300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être correct, être sain, être précis"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-03 11:17:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ὑγιής<SDBG:ὑγιής:000001>}[b] \"correct, accuré\", {D:72.14}) être correct dans son point de vue, avec l'implication d'un tel état étant évalué positivement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔλεγχε αὐτοὺς ἀποτόμως, ἵνα ὑγιαίνωσιν ἐν τῇ πίστει",
+              "ILLLemma": "ὑγιαίνω",
+              "ILLEntryCode": "72.15",
+              "ILLReferences": [
+                "05600101300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘rebuke them sharply that they might be correct in their faith’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005089001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "072",
+              "Domain": "Vrai, Faux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "72.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005089001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὑγιής"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὑγιαίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

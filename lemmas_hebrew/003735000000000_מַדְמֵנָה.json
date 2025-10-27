@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "מ",
+  "StrongCodes": [
+    "H4087",
+    "H4088"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003735000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02302501000038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Animal",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "012",
+              "Domain": "Animal Husbandry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "008",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fumier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-02-03 16:00:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "= tas ou fosse de fumier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": [
+            "Manure"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "003735001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001005",
+              "Domain": "Paysages",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun f"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003735001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "דֹּמֶן"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": [
+        {
+          "LanguageCode": "en",
+          "Meaning": ""
+        },
+        {
+          "LanguageCode": "pt",
+          "Meaning": ""
+        }
+      ],
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02301003100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": [
+            "31.800000,35.250000"
+          ],
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "Madména"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-02-03 16:01:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "= ville; ◄ territoire de {L:Benjamin<SDBH:בִּנְיָמִן>}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "003735002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003001010",
+              "Domain": "Noms de lieux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "name"
+      ],
+      "RelatedNames": [
+        {
+          "WordSenses": [],
+          "Word": "מַדְמֵן"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מַדְמַנָּה"
+        }
+      ],
+      "Constructs": null,
+      "BaseFormID": "003735002000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "מַדְמֵנָה",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "5",
+  "ContributorNote": "",
+  "Contributors": []
+}

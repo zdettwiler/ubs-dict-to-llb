@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4598"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004498000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "σητόβρωτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020002",
+              "Domain": "Harm, Wound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900500200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mangé par des papillons, ruiné par des papillons"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette expression dans {S:05900500200018} peut souvent être rendue par \"tes vêtements ont été mangés par les vers\" ou \"tes vêtements sont pleins de trous\".",
+              "LastEdited": "2022-01-19 07:56:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui a été endommagé par la chenille "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ ἱμάτια ὑμῶν σητόβρωτα",
+              "ILLLemma": "σητόβρωτος",
+              "ILLEntryCode": "20.20",
+              "ILLReferences": [
+                "05900500200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your garments are moth-eaten’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004498001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "σής"
+            },
+            {
+              "WordSenses": [],
+              "Word": "βιβρώσκω"
+            }
+          ],
+          "Lemma": "σητόβρωτος"
+        }
+      ],
+      "BaseFormID": "004498001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σητόβρωτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

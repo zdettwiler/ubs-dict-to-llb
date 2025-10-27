@@ -1,0 +1,210 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1856"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001871000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξῶσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐξωθέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξῶσαι",
+            "ἐξέωσαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐξωθέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400704500032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "expulser",
+                "faire partir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut s'avérer nécessaire d'indiquer plus explicitement les facteurs impliqués dans l'expulsion des nations, par exemple : \"les nations que Dieu a forcées à quitter leur terre au moment où nos ancêtres sont arrivés\".",
+              "LastEdited": "2021-05-27 14:35:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "forcer quelqu'un ou quelque chose à partir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῶν ἐθνῶν, ὧν ἐξῶσεν ὁ θεὸς ἀπὸ προσώπου τῶν πατέρων ἡμῶν",
+              "ILLLemma": "ἐξωθέω",
+              "ILLEntryCode": "15.45",
+              "ILLReferences": [
+                "04400704500032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the nations whom God drove out before our ancestors’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001871001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04402703900040{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mener à terre",
+                "échouer un bateau sur une plage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-08 12:58:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "le mouvement d'un bateau conduit sur le littoral"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κόλπον δέ τινα κατενόουν ἔχοντα αἰγιαλὸν εἰς ὃν ἐβουλεύοντο εἰ δύναιντο ἐξῶσαι τὸ πλοῖον",
+              "ILLLemma": "ἐξωθέω",
+              "ILLEntryCode": "54.17",
+              "ILLReferences": [
+                "04402703900040{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they noticed a bay with a beach and decided that if possible, they would run the ship aground there’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001871001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἐκ"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "push"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "推"
+                }
+              ],
+              "Word": "ὠθέω"
+            }
+          ],
+          "Lemma": "ἐξωθέω"
+        }
+      ],
+      "BaseFormID": "001871001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξωθέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,266 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5420"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005307000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "φραγῶ"
+          ],
+          "Form": "aor.pass.subj.",
+          "Lemma": "φράσσω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "φραγήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "φράσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701101000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "provoquer la fin, arrêter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-23 15:18:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelque chose cèsse (employé en tant que référence particulière au discours) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ καύχησις αὕτη οὐ φραγήσεται εἰς ἐμὲ ἐν τοῖς κλίμασιν τῆς Ἀχαΐας",
+              "ILLLemma": "φράσσω",
+              "ILLEntryCode": "68.45",
+              "ILLReferences": [
+                "04701101000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as far as I am concerned, this boasting will not be stopped in the regions of Achaia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005307001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "στόμα φράσσω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033008",
+              "Domain": "Keep Silent",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500301900032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "silencier, supprimer toute raison de parole"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-23 15:19:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: bloquer la bouche) faire en sorte que quelqu'un n'ait rien à dire "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα πᾶν στόμα φραγῇ",
+              "ILLLemma": "φράσσω",
+              "ILLEntryCode": "33.125",
+              "ILLReferences": [
+                "04500301900032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order to stop everyone from having anything to say’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005307001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.125",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "φράσσω στόμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020002",
+              "Domain": "Harm, Wound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801103300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fermer la bouche de, se tenir loin des nuisances"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La référence historique particulière de cette phrase dans {S:05801103300020} n'est pas claire. Dans le récit de {S:02700602200000}, c'est l'ange de Dieu qui ferme la gueule des lions.",
+              "LastEdited": "2022-02-09 15:55:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: taire la bouche) prévenir la nuisance ou injure ( dans le contexte du NT, {S:05801103300022}, une référence aux lions) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔφραξαν στόματα λεόντων",
+              "ILLLemma": "φράσσω",
+              "ILLEntryCode": "20.30",
+              "ILLReferences": [
+                "05801103300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they shut the mouths of lions’ or ‘they kept lions from doing harm’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005307001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005307001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φραγμός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φράσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

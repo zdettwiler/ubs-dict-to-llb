@@ -1,0 +1,151 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0453"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000454000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀνόητος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202402500014",
+            "04500101400016",
+            "04800300100004",
+            "04800300300004",
+            "05400600900026",
+            "05600300300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "insensé",
+                "stupide",
+                "sans intelligence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme dans le cas de {L:ἀσύνετος<SDBG:ἀσύνετος:000000>}. ({D:32.49}), {L:ἀνόητος<SDBG:ἀνόητος:000000>} signifie que les gens n'utiliseraient probablement pas leur capacité de compréhension et, par conséquent, penseraient et se comporteraient de manière insensée. {L:ἀνόητος<SDBG:ἀνόητος:000000>} ne désigne pas l'état mental d'être un idiot ou un imbécile.",
+              "LastEdited": "2021-06-23 12:49:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au refus d'utiliser ses facultés mentales afin de comprendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σοφοῖς τε καὶ ἀνοήτοις ὀφειλέτης εἰμί",
+              "ILLLemma": "ἀνόητος",
+              "ILLEntryCode": "32.50",
+              "ILLReferences": [
+                "04500101400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am obligated to both wise and foolish men’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ὦ ἀνόητοι Γαλάται",
+              "ILLLemma": "ἀνόητος",
+              "ILLEntryCode": "32.50",
+              "ILLReferences": [
+                "04800300100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘oh, foolish Galatians’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000454001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νοέω"
+            }
+          ],
+          "Lemma": "ἀνόητος"
+        }
+      ],
+      "BaseFormID": "000454001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνόητος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

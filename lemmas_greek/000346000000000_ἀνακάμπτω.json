@@ -1,0 +1,218 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0344"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000346000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015007",
+              "Domain": "Return",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201200012",
+            "04201000600038",
+            "04401802100012",
+            "05801101500024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reculer",
+                "retourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201000600038} ἀνακάμπτω[a] se situe dans un contexte quelque peu figuratif, mais il est difficile de déterminer précisément dans quelle mesure l'utilisation de ce terme suggère un mouvement réel.{N:001}",
+              "LastEdited": "2021-03-05 17:03:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "revenir au point ou à la zone d'où on est précédemment parti, mais en insistant de façon plus explicite sur le retour (comparer {L:ὑποστρέφω<SDBG:ὑποστρέφω:000000>}[a], {D:15.88}) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χρηματισθέντες κατ᾽ ὄναρ μὴ ἀνακάμψαι πρὸς Ἡρῴδην",
+              "ILLLemma": "ἀνακάμπτω",
+              "ILLEntryCode": "15.89",
+              "ILLReferences": [
+                "04000201200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they were warned in a dream not to return to Herod’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰ δὲ μή γε, ἐφ᾽ ὑμᾶς ἀνακάμψει",
+              "ILLLemma": "ἀνακάμπτω",
+              "ILLEntryCode": "15.89",
+              "ILLReferences": [
+                "04201000600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if not, it will come back to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000346001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031008",
+              "Domain": "Change an Opinion Concerning Truth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100202100027{N:002}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'en retourner à",
+                "échanger pour une ancienne croyance",
+                "se détourner de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-05 08:15:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀνακάμπτω<SDBG:ἀνακάμπτω:000000>}[a] \"retourner\", {D:15.89}) revenir à une précédente croyance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἢ ἐπιγνοῦσιν εἰς τὰ ὀπίσω ἀνακάμψαι ἀπὸ τῆς παραδοθείσης αὐτοῖς ἁγίας ἐντολῆς",
+              "ILLLemma": "ἀνακάμπτω",
+              "ILLEntryCode": "31.64",
+              "ILLReferences": [
+                "06100202100027{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘than to know it and turn back to things in the past from the sacred command that was given to them’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "000346001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000346001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κάμπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνακάμπτω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "06100202100027"
+      ],
+      "Content": "Dans {S:06100202100026} ἀνακάμπτω se produit dans une variante d'appareil dans un sens figuré de retour à un état antérieur à la révélation divine. "
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [
+        "06100202100027"
+      ],
+      "Content": "La substitution de ἀνακάμπτω à ὑποστρέφω dans certains manuscrits de {S:06100202100026} indiquerait clairement à quel point ces termes semblent être étroitement liés dans leur signification. Toute distinction de sens qu'ils auraient pu avoir aurait évidemment été connoté. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

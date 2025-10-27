@@ -1,0 +1,277 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3324"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003240000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "μεστός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059004",
+              "Domain": "Plein, Vide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301902900008",
+            "04301902900014",
+            "04302101100024",
+            "05900300800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "très plein"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-07 14:49:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "se rapportant à une quantité que rempli toute un espace au délà des attentes ou convenance "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ δίκτυον ... μεστὸν ἰχθύων μεγάλων",
+              "ILLLemma": "μεστός",
+              "ILLEntryCode": "59.39",
+              "ILLReferences": [
+                "04302101100024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the net ... very full of big fish’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003240001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078004",
+              "Domain": "Completely, Enough [Completive Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002302800026",
+            "05900301700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "plein de",
+                "complètement",
+                "très",
+                "totalement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'est tout simplement pas possible de dire qu'une personne est \"pleine\" d'une certaine qualité ou \"pleine\" d'un certain type d'activité. Par conséquent, il faut souvent reformuler les relations sémantiques de manière à indiquer qu'une personne est \"complètement\" d'une certaine nature ou \"entièrement\" engagée dans une activité. En fait, dans certaines langues, cela peut être exprimé de manière négative dans le cas de {S:04002302800026} comme \"à l'intérieur il n'y a que de l'hypocrisie et de l'anarchie\". Dans le cas de {S:05900301700026}, on peut souvent exprimer le sens en termes d'activité habituelle, en disant par exemple : \"toujours miséricordieux et faisant de bonnes choses\".",
+              "LastEdited": "2021-09-03 08:02:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "un degré d'exhaustivité, avec l'implication de l'abondance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσωθεν δέ ἐστε μεστοὶ ὑποκρίσεως καὶ ἀνομίας",
+              "ILLLemma": "μεστός",
+              "ILLEntryCode": "78.45",
+              "ILLReferences": [
+                "04002302800026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘within you are completely hypocritical and lawless’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μεστὴ ἐλέους καὶ καρπῶν ἀγαθῶν",
+              "ILLLemma": "μεστός",
+              "ILLEntryCode": "78.45",
+              "ILLReferences": [
+                "05900301700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘entirely merciful and engaged in good deeds’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003240001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068006",
+              "Domain": "Do Intensely or Extensively",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500102900014",
+            "04501501400026",
+            "06100201400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être rempli de, être constamment engagé dans"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-07 14:52:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "se rapportant à être très engagé dans une activité ou une attitude"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτοὶ μεστοί ἐστε ἀγαθωσύνης",
+              "ILLLemma": "μεστός",
+              "ILLEntryCode": "68.77",
+              "ILLReferences": [
+                "04501501400026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you yourselves are full of goodness’ or ‘you yourselves are constantly engaged in doing good’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003240001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.77",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003240001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μεστόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μεστός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

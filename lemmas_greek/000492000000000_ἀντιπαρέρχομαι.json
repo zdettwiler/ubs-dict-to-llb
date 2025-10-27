@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0492"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000492000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀντιπαρῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀντιπαρέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015003",
+              "Domain": "Passer, traverser, contourner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201003100028",
+            "04201003200024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer de l'autre côté"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La restitution de ἀντιπαρέρχομαι dans {S:04201003100028} peut toutefois poser un certain nombre de problèmes, car dans de nombreuses langues, il est difficile de concevoir qu'une route ait un \" côté opposé \". On peut souvent rendre cette phrase dans {S:04201003100028} par \"l'ayant vu, il passa devant, en restant aussi loin de lui qu'il le pouvait.\"",
+              "LastEdited": "2021-06-23 13:30:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "passer par un point de repère du côté opposé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδὼν αὐτὸν ἀντιπαρῆλθεν",
+              "ILLLemma": "ἀντιπαρέρχομαι",
+              "ILLEntryCode": "15.30",
+              "ILLReferences": [
+                "04201003100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘seeing him, he went by on the other side’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000492001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000492001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντιπαρέρχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

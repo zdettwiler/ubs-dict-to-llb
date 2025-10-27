@@ -1,0 +1,262 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3803"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003707000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ίδος"
+          ],
+          "Form": "",
+          "Lemma": "παγίς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006005",
+              "Domain": "Traps, Snares",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202103500004",
+            "04501100900018"
+          ],
+          "LEXLinks": [
+            "realia:1.4.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "piège",
+                "trappe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque les collets ou les pièges pour capturer les oiseaux sont presque universels, il ne devrait y avoir aucune difficulté à obtenir un terme approprié, bien que dans le contexte de {S:04202103400000-04202103500000} la fonction de παγίς soit figurative et clairement marquée comme une comparaison. Il peut être nécessaire, dans certains cas, d'élargir quelque peu la comparaison en disant \" comme on utilise un collet pour attraper des oiseaux \".",
+              "LastEdited": "2021-11-12 12:23:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "dispositif utilisé pour capturer ou piéger, essentiellement des oiseaux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐπιστῇ ἐφ᾽ ὑμᾶς αἰφνίδιος ἡ ἡμέρα ἐκείνη ὡς παγίς",
+              "ILLLemma": "παγίς",
+              "ILLEntryCode": "6.23",
+              "ILLReferences": [
+                "04202103400000",
+                "04202103500004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and that day will come suddenly upon you like a snare’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003707001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021001",
+              "Domain": "Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400300700032",
+            "05400600900018",
+            "05500202600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "danegr",
+                "piège"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans {S:05400600900018} παγίδα et ἐπιθυμίας πολλάς soient syntaxiquement coordonnés, la relation sémantique implique une dépendance, puisque le danger consiste en de nombreux désirs insensés et nuisibles. On pourrait donc traduire : \" le danger des nombreux désirs insensés et nuisibles \" ou \" le danger d'être piégé par de nombreux désirs insensés et nuisibles. De cette façon, on peut conserver à la fois quelque chose du sens littéral et du sens figuré de παγίς.",
+              "LastEdited": "2021-11-12 12:24:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:παγίς<SDBG:παγίς:000000>}[a] \"piège\", {D:6.23}) ce qui entraîne ou provoque un danger soudain"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ δὲ βουλόμενοι πλουτεῖν ἐμπίπτουσιν εἰς πειρασμὸν καὶ παγίδα καὶ ἐπιθυμίας πολλὰς ἀνοήτους",
+              "ILLLemma": "παγίς",
+              "ILLEntryCode": "21.4",
+              "ILLReferences": [
+                "05400600900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘those who want to get rich fall into temptation and danger and many foolish and harmful desires’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003707001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037001",
+              "Domain": "Contrôler, Restreindre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501100900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "moyens de contrôle",
+                "façon de piéger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est possible de rendre compte du sens figuré de {L:παγίς<SDBG:παγίς:000000>} en traduisant le terme par un verbe, et de dire, par exemple, \" qu'ils soient pris et piégés lors de leurs fêtes \" ou \" que leurs fêtes les prennent au piège \" (voir {D:6.23} et {D:6.24}).",
+              "LastEdited": "2021-11-12 12:25:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:παγίς<SDBG:παγίς:000000>}[a] \"piège\", {D:6.23}) instrument ou moyen pour prendre le contrôle, supposant un élement de surprise "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Γενηθήτω ἡ τράπεζα αὐτῶν εἰς παγίδα καὶ εἰς θήραν",
+              "ILLLemma": "παγίς",
+              "ILLEntryCode": "37.15",
+              "ILLReferences": [
+                "04501100900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘may their feast become a snare to trap them’ or ‘may their feast become a means of gaining control over them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003707001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003707001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "παγιδεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παγίς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

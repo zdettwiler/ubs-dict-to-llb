@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2123"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002135000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "εὔκοπος",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εὐκοπώτερος"
+          ],
+          "Form": "comp.",
+          "Lemma": "εὔκοπος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "022006",
+              "Domain": "Easy, Light",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000900500008",
+            "04001902400010",
+            "04100200900006",
+            "04101002500002",
+            "04200502300006",
+            "04201601700002",
+            "04201802500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "facile",
+                "sans peine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est difficile de formuler de manière succincte une expression telle que 'plus facile à faire', car une expression comparative impliquant le degré d'effort peut nécessiter une formulation complexe. Ainsi, on peut souvent traduire la première partie de cette expression dans {S:04001902400010} par \"un chameau ne doit pas lutter autant pour passer par le chas d'une aiguille que...\".",
+              "LastEdited": "2021-06-04 08:28:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "(n'apparaît qu'à la forme comparative dans le NT) qui est facile, dans le sens de ne pas nécessiter beaucoup d'efforts ou de travail"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐκοπώτερόν ἐστιν κάμηλον διὰ τρυπήματος ῥαφίδος διελθεῖν",
+              "ILLLemma": "εὔκοπος",
+              "ILLEntryCode": "22.39",
+              "ILLReferences": [
+                "04001902400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is easier for a camel to go through the eye of a needle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002135001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "022",
+              "Domain": "Trouble, Hardship, Relief, Favorable Circumstances",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "22.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002135001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κόπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὔκοπος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

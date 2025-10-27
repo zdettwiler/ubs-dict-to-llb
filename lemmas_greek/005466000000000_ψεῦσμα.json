@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5582"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005466000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "ψεῦσμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033018",
+              "Domain": "Speak Truth, Speak Falsehood",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500300700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mensonge",
+                "fausseté"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains cas, il peut être important de reformuler les relations sémantiques de cette phrase dans {S:04500300700020}, en disant par exemple : \"si mon mensonge rend la vérité de Dieu plus glorieuse\".",
+              "LastEdited": "2022-02-14 15:50:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ψεύδομαι<SDBG:ψεύδομαι:000000>} \"mentir\", {D:33.253}) la teneur d'un énoncé faux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ ἡ ἀλήθεια τοῦ θεοῦ ἐν τῷ ἐμῷ ψεύσματι ἐπερίσσευσεν εἰς τὴν δόξαν αὐτοῦ",
+              "ILLLemma": "ψεῦσμα",
+              "ILLEntryCode": "33.254",
+              "ILLReferences": [
+                "04500300700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and if God's truth abounds to his glory because of my falsehood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005466001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.254",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005466001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ψεύδομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ψεῦσμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

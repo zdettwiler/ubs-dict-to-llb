@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2214a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001579000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἐκζήτησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031005",
+              "Domain": "Suppose, Think Possible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400100400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "spéculation: vaine spéculation",
+                "conjecture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:ἐκζήτησις<SDBG:ἐκζήτησις:000000>} dans {S:05400100400016} comme signifiant \"controverses\" ou \"arguments\" (voir {D:33.442}).",
+              "LastEdited": "2021-04-30 16:34:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "se faire des idées qui n'ont aucun rapport avec la réalité, ayant normalement une connotation négative"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αἵτινες ἐκζητήσεις παρέχουσιν",
+              "ILLLemma": "ἐκζήτησις",
+              "ILLEntryCode": "31.33",
+              "ILLReferences": [
+                "05400100400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘these promote worthless speculations’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001579001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033050",
+              "Domain": "Dispute, Débat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400100400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vaine discussion",
+                "spéculation inutile"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἐκζήτησις dans {S:05400100400016}, voir {D:31.33}.",
+              "LastEdited": "2022-03-12 19:15:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "contestation concernant des spéculations creuses"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αἵτινες ἐκζητήσεις παρέχουσιν μᾶλλον ἢ οἰκονομίαν θεοῦ",
+              "ILLLemma": "ἐκζήτησις",
+              "ILLEntryCode": "33.442",
+              "ILLReferences": [
+                "05400100400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which only produce idle disputes rather than serving God's plan’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001579001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.442",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001579001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ζητέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκζήτησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,151 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1419"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001438000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "δυσβάστακτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "022004",
+              "Domain": "Difficult, Hard",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002300400012",
+            "04201104600028{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ardu",
+                "difficile à porter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-21 07:40:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est difficile à porter ou à supporter"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φορτίζετε τοὺς ἀνθρώπους φορτία δυσβάστακτα",
+              "ILLLemma": "δυσβάστακτος",
+              "ILLEntryCode": "22.34",
+              "ILLReferences": [
+                "04201104600028{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you place upon men burdens that are difficult to bear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001438001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "022",
+              "Domain": "Trouble, Hardship, Relief, Favorable Circumstances",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "22.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "hard, difficult"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "艱難的，困難的"
+                }
+              ],
+              "Word": "δῦσ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "βαστάζω"
+            }
+          ],
+          "Lemma": "δυσβάστακτος"
+        }
+      ],
+      "BaseFormID": "001438001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δυσβάστακτος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04201104600028"
+      ],
+      "Content": "Il est parfois possible de rendre δυσβάστακτος par \" difficile à porter \", à condition que le terme de la langue réceptrice pour les fardeaux dans {S:04201104600028} puisse faire référence aux obligations religieuses."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

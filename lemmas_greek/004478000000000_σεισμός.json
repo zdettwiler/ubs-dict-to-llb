@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4578"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004478000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "σεισμός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014010",
+              "Domain": "Movement of the Earth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002400700028",
+            "04002705400026",
+            "04002800200006",
+            "04101300800022",
+            "04202101100002",
+            "04401602600006",
+            "06600601200020",
+            "06600800500056",
+            "06601101300014",
+            "06601101300038",
+            "06601101900060",
+            "06601601800018",
+            "06601601800046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tremblement de terre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme les tremblements de terre sont universels, il n'y a normalement aucune difficulté à trouver un moyen d'en parler.|Dans {S:04401602600006}, le tremblement de terre est considéré comme la cause de l'ébranlement des fondations de la prison, et il est peut-être préférable de restructurer les relations exprimées dans {S:04401602600006} en disant \"la prison a tremblé à cause du tremblement de terre\".",
+              "LastEdited": "2022-01-18 18:46:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "mouvement soudain et sérieux de la terre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄφνω δὲ σεισμὸς ἐγένετο μέγας",
+              "ILLLemma": "σεισμός",
+              "ILLEntryCode": "14.87",
+              "ILLReferences": [
+                "04401602600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and suddenly there was a strong earthquake’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004478001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.87",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tempête de mer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que le terme σεισμός[b] implique évidemment la forte action du vent, l'accent est mis sur le mouvement violent provoqué par les vagues. Il serait donc plus approprié de traduire {S:04000802400006} par \"il y avait d'énormes vagues sur la mer\" ou \"... sur le lac\". Une telle traduction serait alors appropriée pour la phrase suivante.",
+              "LastEdited": "2022-01-18 18:47:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "action violente de la surface d'une masse d'eau découlant de hautes vagues causées par un vent fort"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο ἐν τῇ θαλάσσῃ",
+              "ILLLemma": "σεισμός",
+              "ILLEntryCode": "14.22",
+              "ILLReferences": [
+                "04000802400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and there was a great storm on the sea’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004478001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004478001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σείω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σεισμός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

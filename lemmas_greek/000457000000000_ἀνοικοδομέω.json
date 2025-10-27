@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0456"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000457000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04401501600010",
+            "04401501600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconstruire",
+                "rétablir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-15 09:37:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "reconstruire une chose qui avait été détruite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ κατεσκαμμένα αὐτῆς ἀνοικοδομήσω",
+              "ILLLemma": "ἀνοικοδομέω",
+              "ILLEntryCode": "45.3",
+              "ILLReferences": [
+                "04401501600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will rebuild its ruins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000457001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "045",
+              "Domain": "Building, Constructing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "45.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οἰκέω"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "build"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "建造"
+                }
+              ],
+              "Word": "δέμω"
+            }
+          ],
+          "Lemma": "ἀνοικοδομέω"
+        }
+      ],
+      "BaseFormID": "000457001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δῶμα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνοικοδομέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,133 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0288"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000286000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄμπελος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003003",
+              "Domain": "Plants That Are Not Trees",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002602900028",
+            "04101402500026",
+            "04202201800030",
+            "04301500100008",
+            "04301500400042",
+            "04301500500008",
+            "05900301200018",
+            "06601401800072",
+            "06601401900028"
+          ],
+          "LEXLinks": [
+            "flora:2.12"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vigne cultivée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le fait de rendre ἄμπελος comme \"vigne\" plutôt que comme \"cépage\" dans {S:04301500100008} peut entraîner de sérieux malentendus, car il pourrait s'agir d'une simple vigne qui ne produit pas de fruits. En conséquence, s'il n'y a pas d'expression particulière pour \"vigne\", il peut être plus satisfaisant dans {S:04301500100008} de parler de \"buisson fruitier\" ou de \"plante fruitière\". Un terme dans {S:04301500100008} qui indiquerait uniquement les vignes de la jungle entraînerait également une incompréhension totale de la fonction de la taille (voir {D:43.12}), puisque ces vignes de la jungle ne sont jamais taillées et ne sont en fait utiles que lorsqu'elles ont été coupées et utilisées à des fins de construction.| Dans certaines langues, une vigne peut être appelée \"un buisson produisant des raisins\", et dans certaines autres langues, elle est appelée \"la plante à vin\".",
+              "LastEdited": "2021-03-05 15:11:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "plante rampante qui grandit à maturité en pied ligneux ; Vitis vinifera ; progresse à même le sol jusqu'à trouver un arbre ou autre chose sur lequel elle grimpe grâce à ses vrilles ; porte des grappes de petits fruits ronds qui sont juteux et sucrés ; symbole de bénédiction, prospérité et bonheur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγώ εἰμι ἡ ἄμπελος ἡ ἀληθινὴ",
+              "ILLLemma": "ἄμπελος",
+              "ILLEntryCode": "3.27",
+              "ILLReferences": [
+                "04301500100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am the true grapevine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000286001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000286001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀμπελουργός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀμπελών"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄμπελος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

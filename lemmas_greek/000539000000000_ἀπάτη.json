@@ -1,0 +1,146 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0539"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000539000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "ἀπάτη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031002",
+              "Domain": "Hold a Wrong View, Be Mistaken",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001302200040",
+            "04100401900016",
+            "04900402200032",
+            "05100200800026",
+            "05300201000008",
+            "05800301300036",
+            "06100201300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tromper",
+                "égarer",
+                "trompeur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-26 15:48:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un ait des avis qui s'égarent ou erronés au sujet de la vérité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ ἀπάτη τοῦ πλούτου",
+              "ILLLemma": "ἀπάτη",
+              "ILLEntryCode": "31.12",
+              "ILLReferences": [
+                "04100401900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘being misled by riches’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000539001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἀπατάω"
+            }
+          ],
+          "Lemma": "ἀπάτη"
+        }
+      ],
+      "BaseFormID": "000539001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπάτη",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Cette série de significations contenant la racine ἀπατ chevauche considérablement les significations de la série précédente contenant la racine πλαν ({D:31.8}-{D:31.11}). Les deux séries de termes impliquent une tromperie et des vues erronées. Il est difficile de déterminer les implications précises des différences de signification, mais il se peut que les termes contenant la racine πλαν soient un peu plus liés à un comportement général trompeur plutôt qu'à des idées erronées."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

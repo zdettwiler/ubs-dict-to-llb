@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2085"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002095000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033017",
+              "Domain": "Enseigner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400100300028",
+            "05400600300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enseigner autre chose",
+                "enseigner une autre doctrine",
+                "enseigner une hétérodoxie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant ἑτεροδιδασκαλέω dans {S:05400100300028}, il peut être nécessaire d'être spécifique quant à la doctrine particulière qui constitue la base du contraste, par exemple : \" que tu puisses leur ordonner de cesser d'enseigner une doctrine différente de celle qui a déjà été enseignée \" ou \" ... de ce que j'ai déjà enseigné \" ou \" ... de ce qu'ils devraient enseigner \".",
+              "LastEdited": "2021-06-04 07:43:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "enseigner ce qui est différent "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα παραγγείλῃς τισὶν μὴ ἑτεροδιδασκαλεῖν",
+              "ILLLemma": "ἑτεροδιδασκαλέω",
+              "ILLEntryCode": "33.235",
+              "ILLReferences": [
+                "05400100300028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that you may order them to stop teaching a different doctrine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002095001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.235",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἕτερος"
+            },
+            {
+              "WordSenses": [],
+              "Word": "διδάσκω"
+            }
+          ],
+          "Lemma": "ἑτεροδιδασκαλέω"
+        }
+      ],
+      "BaseFormID": "002095001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἑτεροδιδασκαλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

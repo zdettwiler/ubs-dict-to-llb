@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4694"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004596000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-άδος"
+          ],
+          "Form": "",
+          "Lemma": "σπιλάς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021001",
+              "Domain": "Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "danger invisible",
+                "danger caché"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:σπιλάς<SDBG:σπιλάς:000000>} dans {S:06500101200016} peut également être compris comme signifiant \"tache\" ou \"souillure\" (voir {D:79.57}).",
+              "LastEdited": "2022-01-24 13:20:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de σπιλάς \"rocher\" ou \"récif baigné par la mer\", qui ne figure pas dans le NT) source méconnue de danger ou de péril "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗτοί εἰσιν οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες",
+              "ILLLemma": "σπιλάς",
+              "ILLEntryCode": "21.5",
+              "ILLReferences": [
+                "06500101200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘these are the hidden dangers in your fellowship meals’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004596001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079011",
+              "Domain": "Spotted, Spotless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tache",
+                "souillure"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible que dans {S:06500101200016} σπιλάς signifie un \" danger invisible \", dans la mesure où il peut désigner un rocher qui est en grande partie ou complètement recouvert par la mer (voir {D:21.5}).",
+              "LastEdited": "2022-01-24 13:21:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui constitue une tache ou une souillure indésirable sur une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗτοί εἰσιν οἱ ἐν ταῖς ἀγάπαις ὑμῶν σπιλάδες",
+              "ILLLemma": "σπιλάς",
+              "ILLEntryCode": "79.57",
+              "ILLReferences": [
+                "06500101200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they are like dirty spots on your fellowship meals’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004596001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004596001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σπιλόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σπιλάς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2324"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002329000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οντος"
+          ],
+          "Form": "",
+          "Lemma": "θεράπων",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035002",
+              "Domain": "Serve",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800300500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "serviteur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant θεράπων, ὑπηρέτης et διάκονος[a] dans le sens de 'serviteur', il importe d'éviter un terme qui serait trop spécifique, par exemple 'celui qui sert les repas' ou 'celui qui travaille dans la maison'. Il peut, en effet, être nécessaire d'utiliser une expression qui signifie essentiellement \"aide\".",
+              "LastEdited": "2021-08-12 09:51:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:θεραπεύω<SDBG:θεραπεύω:000001>}[b] \"servir\", {D:35.19}) une personne qui fournit un service"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μωϋσῆς μὲν πιστὸς ἐν ὅλῳ τῷ οἴκῳ αὐτοῦ ὡς θεράπων",
+              "ILLLemma": "θεράπων",
+              "ILLEntryCode": "35.20",
+              "ILLReferences": [
+                "05800300500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Moses was faithful in God's whole house as a servant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002329001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002329001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θεραπεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "θεράπων",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

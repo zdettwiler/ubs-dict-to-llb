@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0856"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000853000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῶνος"
+          ],
+          "Form": "",
+          "Lemma": "ἀφεδρών",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007007",
+              "Domain": "Miscellaneous Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001501700032",
+            "04100701900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "latrines",
+                "toilettes"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le terme ἀφεδρών n'apparaît que dans {S:04001501700032} et {S:04100701900030} et peut être rendu dans un certain nombre de langues par 'lieu de défécation'. Dans certaines langues, cependant, une référence à des toilettes peut sembler inappropriée pour les Écritures, et il est possible de traduire un passage tel que {S:04001501700032} par \" entre dans l'estomac et ressort ensuite \". Le sens est donc clair sans référence spécifique à une latrine ou à des toilettes. ",
+              "LastEdited": "2021-03-29 13:55:11",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς ἀφεδρῶνα ἐκβάλλεται",
+              "ILLLemma": "ἀφεδρών",
+              "ILLEntryCode": "7.72",
+              "ILLReferences": [
+                "04001501700032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is cast out into the latrine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000853001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000853001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "seat, chair"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "座位，椅子"
+            }
+          ],
+          "Word": "ἕδρα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἑδραῖος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀφεδρών",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

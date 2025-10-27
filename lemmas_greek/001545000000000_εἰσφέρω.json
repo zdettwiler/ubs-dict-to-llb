@@ -1,0 +1,343 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1533"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001545000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰσήνεγκον"
+          ],
+          "Form": "aor.",
+          "Lemma": "εἰσφέρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰσενεγκεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "εἰσφέρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015024",
+              "Domain": "Porter, Soutenir, Supporter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200501800028",
+            "04200501900010",
+            "04201201100006",
+            "05400600700006",
+            "05801301100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "apporter",
+                "amener"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-03 13:21:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "porter ou amener une chose dans une zone ou une structure"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὧν γὰρ εἰσφέρεται ζῴων τὸ αἷμα περὶ ἁμαρτίας εἰς τὰ ἅγια διὰ τοῦ ἀρχιερέως",
+              "ILLLemma": "εἰσφέρω",
+              "ILLEntryCode": "15.194",
+              "ILLReferences": [
+                "05801301100006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Jewish High Priest brings the blood of the animals into the Most Holy Place to offer it as a sacrifice for sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001545001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.194",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090014",
+              "Domain": "To Cause To Experience",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000601300006",
+            "04201100400032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "entraîner",
+                "faire entrer",
+                "conduire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-05 12:22:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une personne entre dans une activité ou une situation donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν",
+              "ILLLemma": "εἰσφέρω",
+              "ILLEntryCode": "90.93",
+              "ILLReferences": [
+                "04000601300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and do not lead us to trial’ or ‘do not cause us to be tested’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001545001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰσφέρω εἰς τὰς ἀκοάς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire entendre",
+                "faire percevoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, cependant, il est maladroit de parler de \"faire entendre\" ; il semble plutôt préférable d'utiliser une expression comme \"parler\", par exemple, \"ce que nous vous entendons dire est étrange\". Pour une autre interprétation de cet idiome dans {S:04401702000008}, voir {D:33.92}.",
+              "LastEdited": "2021-04-28 17:00:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : mettre dans les oreilles) faire qu'une personne entende"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ξενίζοντα γάρ τινα εἰσφέρεις εἰς τὰς ἀκοὰς ἡμῶν",
+              "ILLLemma": "εἰσφέρω",
+              "ILLEntryCode": "24.55",
+              "ILLReferences": [
+                "04401702000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you cause us to hear some strange things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001545001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰσφέρω εἰς τὰς ἀκοάς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "porter à l'attention de",
+                "parler de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de cet idiome dans {S:04401702000008}, voir {D:24.55}.",
+              "LastEdited": "2021-04-28 17:00:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : mettre dans les oreilles) porter une chose à l'attention des gens par l'intermédiaire de mots, non pas forcément d'une façon officielle ou publique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ξενίζοντα γάρ τινα εἰσφέρεις εἰς τὰς ἀκοὰς ἡμῶν",
+              "ILLLemma": "εἰσφέρω",
+              "ILLEntryCode": "33.92",
+              "ILLReferences": [
+                "04401702000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you speak to us about strange things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001545001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.92",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001545001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φέρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἰσφέρω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

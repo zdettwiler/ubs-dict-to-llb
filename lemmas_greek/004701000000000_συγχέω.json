@@ -1,0 +1,168 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4797"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004701000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνέχεον",
+            "συνέχυννον"
+          ],
+          "Form": "impf.",
+          "Lemma": "συγχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνεχύθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "συγχέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συγκέχυμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "συγχέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025020",
+              "Domain": "Surprise, Astonish",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400200600020",
+            "04400902200012",
+            "04401903200022",
+            "04402102700036",
+            "04402103100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "provoquer consternation, déconcerter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de rendre cette expression dans {S:04402102700036} par \"ils ont excité toute la foule\".",
+              "LastEdited": "2022-01-25 12:55:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "sens élargi au figuré de συγχέω ou συγχύννω \" mettre ensemble, mélanger\", qui ne figurent pas dans le NT) provoquer une telle stupéfaction au point de laisser perplexe et consterné."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνέχυννεν [τοὺς] Ἰουδαίους τοὺς κατοικοῦντας ἐν Δαμασκῷ",
+              "ILLLemma": "συγχέω",
+              "ILLEntryCode": "25.221",
+              "ILLReferences": [
+                "04400902200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he caused consternation among the Jews living in Damascus’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "συνέχεον πάντα τὸν ὄχλον",
+              "ILLLemma": "συγχέω",
+              "ILLEntryCode": "25.221",
+              "ILLReferences": [
+                "04402102700036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they threw the whole crowd into consternation’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004701001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.221",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004701001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "pour"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "倒"
+            }
+          ],
+          "Word": "χέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συγχέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "συγχύννω"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

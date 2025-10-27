@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4752"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004655000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "στρατεία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055002",
+              "Domain": "To Fight",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701000400010",
+            "05400101800040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "guerre, combat, combattre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "στρατεύω[a] et στρατεία dans {S:05400101800040} et {S:04701000400010} sont utilisés au sens figuré, et il peut être essentiel de marquer cet usage figuré comme étant une sorte de comparaison. Par exemple, dans {S:05400101800040}, στρατεύομαι peut être rendu par \" vous pouvez, pour ainsi dire, mener la bonne bataille \" ou \" c'est comme si vous vous battiez \". De même, dans {S:04701000400010} στρατεία peut être rendu par 'dans ce qui est comme une bataille pour nous.'",
+              "LastEdited": "2022-01-25 12:19:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "participer d'une guerre ou bataille en tant que soldat "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὰ γὰρ ὅπλα τῆς στρατείας ἡμῶν οὐ σαρκικὰ ἀλλὰ δυνατὰ τῷ θεῷ",
+              "ILLLemma": "στρατεία",
+              "ILLEntryCode": "55.4",
+              "ILLReferences": [
+                "04701000400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the weapons we use in our battle are not the worlds but God's powerful weapons’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004655001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004655001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στρατεύομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στρατεία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

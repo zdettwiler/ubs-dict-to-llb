@@ -1,0 +1,138 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3511"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003414000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "νεωκόρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401903500040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gardien du temple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401903500040} νεωκόρος est utilisé dans un sens quelque peu figuré, puisque c'est la ville d'Éphèse elle-même qui est considérée comme étant la gardienne du temple.",
+              "LastEdited": "2021-09-16 14:02:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui avait la responsabilité d'entretenir et de garder un temple"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τίς γάρ ἐστιν ἀνθρώπων ὃς οὐ γινώσκει τὴν Ἐφεσίων πόλιν νεωκόρον οὖσαν τῆς μεγάλης Ἀρτέμιδος",
+              "ILLLemma": "νεωκόρος",
+              "ILLEntryCode": "53.95",
+              "ILLReferences": [
+                "04401903500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘everyone knows that the city of Ephesus is the keeper of the temple of the great Artemis’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003414001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ναός"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "sweep, be in charge of"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "打掃，負責"
+                }
+              ],
+              "Word": "κορέω"
+            }
+          ],
+          "Lemma": "νεωκόρος"
+        }
+      ],
+      "BaseFormID": "003414001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νεωκόρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

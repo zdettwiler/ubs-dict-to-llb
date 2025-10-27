@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1985"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002003000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἐπίσκοπος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035004",
+              "Domain": "Prendre soin de, s'occuper de",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06000202500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui est en charge de",
+                "celui qui veille sur",
+                "gardien",
+                "veilleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06000202500026} {L:ἐπίσκοπος<SDBG:ἐπίσκοπος:000001>}[b] dans {D:53.71}, mais l'accent dans {S:06000202500026} n'est pas mis sur le leadership mais sur le besoin de prendre soin des croyants.",
+              "LastEdited": "2021-06-03 08:33:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui a la charge de veiller aux questions spirituelles"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλ᾽ ἐπεστράφητε νῦν ἐπὶ τὸν ποιμένα καὶ ἐπίσκοπον τῶν ψυχῶν ὑμῶν",
+              "ILLLemma": "ἐπίσκοπος",
+              "ILLEntryCode": "35.43",
+              "ILLReferences": [
+                "06000202500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but you have now turned to the Shepherd and Keeper of your souls’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002003001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402002800030",
+            "05000100100036",
+            "05400300200008",
+            "05600100700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dirigeant d'église"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour ἐπίσκοπος dans {S:06000202500026}, voir {D:35.43}.|En traduisant {L:ἐπισκοπή<SDBG:ἐπισκοπή:000001>}[b] ({D:53.69}), {L:ἐπίσκοπος<SDBG:ἐπίσκοπος:000002>}[c] ({D:53.70}), ou ἐπίσκοπος[b], il est important d'essayer de combiner les concepts de service et de leadership, à savoir la responsabilité de s'occuper des besoins d'une congrégation tout en dirigeant les activités des membres. Dans certaines traductions, un équivalent peut être \"aide\" et \"responsable\".",
+              "LastEdited": "2021-06-03 08:35:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui sert en tant que dirigeant dans une église"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δεῖ γὰρ τὸν ἐπίσκοπον ἀνέγκλητον εἶναι ὡς θεοῦ οἰκονόμον",
+              "ILLLemma": "ἐπίσκοπος",
+              "ILLEntryCode": "53.71",
+              "ILLReferences": [
+                "05600100700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘since he is in charge of God's work, the church leader should be without fault’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002003001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.71",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002003001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκοπέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπίσκοπος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

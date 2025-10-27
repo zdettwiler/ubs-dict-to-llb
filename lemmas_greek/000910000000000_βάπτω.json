@@ -1,0 +1,147 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0911"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000910000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "βέβαμμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "βάπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "047002",
+              "Domain": "Use of Liquids",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201602400026",
+            "04301302600016",
+            "04301302600028",
+            "06601901300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tremper"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-11 08:41:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "tremper quelque chose dans un liquide{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πέμψον Λάζαρον ἵνα βάψῃ τὸ ἄκρον τοῦ δακτύλου αὐτοῦ ὕδατος",
+              "ILLLemma": "βάπτω",
+              "ILLEntryCode": "47.11",
+              "ILLReferences": [
+                "04201602400026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘send Lazarus so he may dip the end of his finger in water’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000910001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "047",
+              "Domain": "Activities Involving Liquids or Masses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "47.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000910001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βαπτίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "βάπτισμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "βαπτισμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "βαπτιστής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐμβάπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βάπτω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que le sens de ἐμβάπτω diffère de celui de βάπτω en spécifiant un peu plus clairement le fait qu'une chose soit dans une autre."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,833 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G1492"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003511000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἴστε"
+          ],
+          "Form": "pf. with pres. meaning (may be 2pl.ind. or impv.)",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "οἴδασι",
+            "ἴσασι"
+          ],
+          "Form": "ind.3pl.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰδῶ"
+          ],
+          "Form": "subj.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰδέναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰδώς"
+          ],
+          "Form": "masc.ptc.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰδυῖα"
+          ],
+          "Form": "fem.ptc.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ᾔδειν"
+          ],
+          "Form": "plpf.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "εἰδήσω"
+          ],
+          "Form": "fut.",
+          "Lemma": "οἶδα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600800010",
+            "04000603200014",
+            "04000900600006",
+            "04001501200014",
+            "04002002500014",
+            "04002102700014",
+            "04002201600024",
+            "04002403600018",
+            "04002404200010",
+            "04002404300012",
+            "04002501200018",
+            "04002501300010",
+            "04002502600024",
+            "04002600200002",
+            "04002607200016",
+            "04002607400016",
+            "04002701800002",
+            "04002800500022",
+            "04100102400022",
+            "04100103400038",
+            "04100201000006",
+            "04100503300014",
+            "04100602000014",
+            "04100900600006",
+            "04101001900006",
+            "04101004200016",
+            "04101103300014",
+            "04101201400012",
+            "04101201500006",
+            "04101303200020",
+            "04101303300008",
+            "04101303500008",
+            "04101404000030",
+            "04101406800012",
+            "04101407100018",
+            "04200204900020",
+            "04200403400022",
+            "04200404100048",
+            "04200502400006",
+            "04200600800006",
+            "04200805300008",
+            "04200904700008",
+            "04201104400034",
+            "04201203000026",
+            "04201203900012",
+            "04201205600034",
+            "04201302500056",
+            "04201302700012",
+            "04201802000006",
+            "04201902200022",
+            "04202000700008",
+            "04202002100012",
+            "04202203400030",
+            "04202205700012",
+            "04202206000014",
+            "04300102600032",
+            "04300103100006",
+            "04300103300006",
+            "04300200900024",
+            "04300200900036",
+            "04300300200020",
+            "04300300800026",
+            "04300301100014",
+            "04300401000014",
+            "04300402200010",
+            "04300402200018",
+            "04300402500010",
+            "04300403200024",
+            "04300501300010",
+            "04300503200016",
+            "04300600600016",
+            "04300604200024",
+            "04300606100002",
+            "04300606400018",
+            "04300701500018",
+            "04300702700006",
+            "04300702800024",
+            "04300702800028",
+            "04300702800062",
+            "04300702900004",
+            "04300801400034",
+            "04300801400052",
+            "04300801900026",
+            "04300801900040",
+            "04300801900052",
+            "04300803700002",
+            "04300805500014",
+            "04300805500026",
+            "04300805500040",
+            "04300901200018",
+            "04300902000016",
+            "04300902100012",
+            "04300902100030",
+            "04300902400036",
+            "04300902500016",
+            "04300902500020",
+            "04300902900004",
+            "04300902900022",
+            "04300903000032",
+            "04300903100002",
+            "04301000400030",
+            "04301000500024",
+            "04301102200008",
+            "04301104200006",
+            "04301203500062",
+            "04301205000004",
+            "04301300100014",
+            "04301300300002",
+            "04301301100002",
+            "04301301700006",
+            "04301301800014",
+            "04301400400010",
+            "04301400500012",
+            "04301400500026",
+            "04301501500018",
+            "04301502100026",
+            "04301603000004",
+            "04301603000008",
+            "04301800200002",
+            "04301800400006",
+            "04301802100024",
+            "04301901000020",
+            "04301903500026",
+            "04302000200056",
+            "04302001300034",
+            "04302001400028",
+            "04302100400024",
+            "04302101200034",
+            "04302101500042",
+            "04302101600028",
+            "04302101700050",
+            "04302102400028",
+            "04400202200066",
+            "04400203000010",
+            "04400301600024",
+            "04400301700008",
+            "04400500700024",
+            "04400701800020",
+            "04400704000042",
+            "04401003700004",
+            "04401200900012",
+            "04401201100018",
+            "04401600300042",
+            "04402002200034",
+            "04402002500010",
+            "04402002900004",
+            "04402300500012",
+            "04402600400040",
+            "04402602700012",
+            "04500200200002",
+            "04500301900002",
+            "04500500300020",
+            "04500600900002",
+            "04500601600004",
+            "04500700700046",
+            "04500701400002",
+            "04500701800002",
+            "04500802200002",
+            "04500802600034",
+            "04500802700012",
+            "04500802800002",
+            "04501100200024",
+            "04501301100006",
+            "04501502900002",
+            "04600200200010",
+            "04600201100006",
+            "04600201200034",
+            "04600301600004",
+            "04600500600014",
+            "04600600200006",
+            "04600600300004",
+            "04600600900006",
+            "04600601500004",
+            "04600601600006",
+            "04600601900006",
+            "04600701600006",
+            "04600701600022",
+            "04600800100010",
+            "04600800400014",
+            "04600901300004",
+            "04600902400004",
+            "04601100300008",
+            "04601200200002",
+            "04601300200012",
+            "04601601500010",
+            "04700100700016",
+            "04700401400002",
+            "04700500100002",
+            "04700500600010",
+            "04700501100002",
+            "04700501600014",
+            "04700900200002",
+            "04701101100018",
+            "04701103100016",
+            "04701200200002",
+            "04701200200024",
+            "04701200200036",
+            "04701200200042",
+            "04701200300004",
+            "04701200300028",
+            "04701200300034",
+            "04800201600002",
+            "04800400800010",
+            "04800401300002",
+            "04900500500006",
+            "04900600800002",
+            "04900600900024",
+            "04900602100006",
+            "05000101600010",
+            "05000101900002",
+            "05000102500008",
+            "05000401500002",
+            "05100200100008",
+            "05100302400002",
+            "05100400100022",
+            "05200100400002",
+            "05200100500050",
+            "05200400200002",
+            "05200400500022",
+            "05300100800016",
+            "05500101200020",
+            "05500101500002",
+            "05500202300016",
+            "05500301400018",
+            "05500301500016",
+            "05600101600006",
+            "05600301100002",
+            "05700102100014",
+            "05800801100040",
+            "05900300100014",
+            "05900400400006",
+            "05900401700002",
+            "06000101800002",
+            "06100101200018",
+            "06200201100036",
+            "06200202000018",
+            "06200202100012",
+            "06200202100022",
+            "06200202900004",
+            "06200300200022",
+            "06200300500004",
+            "06200301400004",
+            "06200301500020",
+            "06200501300010",
+            "06200501500006",
+            "06200501800002",
+            "06200501900002",
+            "06200502000002",
+            "06400101200030",
+            "06600200900002",
+            "06600201300002",
+            "06600201700066",
+            "06600201900002",
+            "06600300100044",
+            "06600300800002",
+            "06600301500002",
+            "06600701400014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connaître",
+                "savoir",
+                "avoir connaissance de",
+                "être familiarisé avec",
+                "connaissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 07:02:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir des renseignements sur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "28.1",
+              "ILLReferences": [
+                "04002501300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘watch out, then, because you do not know the day or hour’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὰς ἐντολὰς οἶδας",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "28.1",
+              "ILLReferences": [
+                "04101001900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you know the commandments’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003511001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701100012",
+            "04002706500020",
+            "04201101300012",
+            "04201205600018",
+            "05000401200002",
+            "05000401200008",
+            "05100400600018",
+            "05200400400002",
+            "05300300700006",
+            "05400300500018",
+            "05400301500010",
+            "06100200900002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "savoir comment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 14:09:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "connaître les modalités pour accomplir une activité particulière ou atteindre un certain but"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ οὖν ὑμεῖς πονηροὶ ὄντες οἴδατε δόματα ἀγαθὰ διδόναι τοῖς τέκνοις ὑμῶν",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "28.7",
+              "ILLReferences": [
+                "04000701100012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if you, then, though you are evil, know how to give good gifts to your children’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003511001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032001",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001202500002",
+            "04002002200014",
+            "04002202900018",
+            "04002607000016",
+            "04100401300010",
+            "04100402700032",
+            "04101003800014",
+            "04101202400020",
+            "04200903300068",
+            "04201101700006",
+            "04202303400020",
+            "04300402200010",
+            "04300402200018",
+            "04300404200032",
+            "04301102400010",
+            "04301104900032",
+            "04301300700022",
+            "04301301700006",
+            "04301601800022",
+            "04301902800006",
+            "04302000900006",
+            "04401200900012",
+            "04401201100018",
+            "04401903200032",
+            "04402402200014",
+            "04501401400002",
+            "04600201100006",
+            "04600201200034",
+            "04601100300008",
+            "04601401100008",
+            "04601401600048",
+            "04601505800030",
+            "04900101800018",
+            "05200200100006",
+            "05200200200012",
+            "05200200500018",
+            "05200201100004",
+            "05200300300020",
+            "05200300400032",
+            "05200500200008",
+            "05300200600010",
+            "05400100800002",
+            "05500202300016",
+            "05500301500016",
+            "05801003000002",
+            "05801201700002",
+            "05900101900002",
+            "05900400400006",
+            "06000500900012",
+            "06100101400002",
+            "06200202100012",
+            "06200501500020",
+            "06500100500010",
+            "06500101000012",
+            "06600200200002",
+            "06600301700028",
+            "06601201200052"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "comprendre",
+                "saisir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 14:12:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "saisir le sens d'une chose, en mettant l'accent sur le savoir qui en résulte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ οἴδαμεν τί λαλεῖ",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "32.4",
+              "ILLReferences": [
+                "04301601800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we don't understand what he is saying’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐλάβομεν ἀλλὰ τὸ πνεῦμα τὸ ἐκ τοῦ θεοῦ, ἵνα εἰδῶμεν τὰ ὑπὸ τοῦ θεοῦ χαρισθέντα ἡμῖν",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "32.4",
+              "ILLReferences": [
+                "04600201200034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but we received the Spirit from God so that we might understand those things graciously given to us by God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πῶς ἐρεῖ τὸ Ἀμὴν ... ἐπειδὴ τί λέγεις οὐκ οἶδεν",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "32.4",
+              "ILLReferences": [
+                "04601401600048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how can he say Amen ... if he doesn't understand what you are saying?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003511001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029002",
+              "Domain": "Recalling from Memory",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600101600018",
+            "05400100900002",
+            "05500301400018",
+            "06601901200040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se souvenir",
+                "rappeler",
+                "se remémorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 14:16:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "être capable de se rappeler de mémoire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λοιπὸν οὐκ οἶδα εἴ τινα ἄλλον ἐβάπτισα",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "29.6",
+              "ILLReferences": [
+                "04600101600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the rest, I do not remember if I baptized any other person’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003511001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087002",
+              "Domain": "Honor or Respect in Relation to Status",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200400500022",
+            "05200501200010",
+            "05300100800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "honorer",
+                "montrer du respect",
+                "respecter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-28 14:18:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "reconnaître le statut élevé d'une personne ou d'un événement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐρωτῶμεν δὲ ὑμᾶς, ἀδελφοί, εἰδέναι τοὺς κοπιῶντας ἐν ὑμῖν",
+              "ILLLemma": "οἶδα",
+              "ILLEntryCode": "87.12",
+              "ILLReferences": [
+                "05200501200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we beg you, Christian brothers, to respect those who work among you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003511001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003511001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σύνοιδα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οἶδα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

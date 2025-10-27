@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2175"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002188000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "εὐωδία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079009",
+              "Domain": "Fragrance, Odor",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700201500006",
+            "04900500200046",
+            "05000401800028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arôme",
+                "parfum"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque la référence dans {S:05000401800028} est à un sacrifice, l'utilisation de εὐωδία peut sembler étrange, sinon contradictoire, dans de nombreuses langues, puisque l'odeur de la chair brûlée n'est normalement pas considérée comme étant parfumée ou agréable. Il peut donc être nécessaire d'inclure une note en marge pour expliquer cet usage.",
+              "LastEdited": "2021-06-04 09:39:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "bonne ou agréable odeur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀσμὴν εὐωδίας, θυσίαν δεκτήν, εὐάρεστον τῷ θεῷ",
+              "ILLLemma": "εὐωδία",
+              "ILLEntryCode": "79.46",
+              "ILLReferences": [
+                "05000401800028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they are like a sweet-smelling fragrance, an offering acceptable to God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002188001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002188001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὄζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐωδία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

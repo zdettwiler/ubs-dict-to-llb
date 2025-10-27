@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2577"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002582000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κάμητε"
+          ],
+          "Form": "aor.subj.2pl.",
+          "Lemma": "κάμνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900501500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être malade",
+                "être très malade"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Comme dans le cas des expressions pour santé et vigor, il peut aussi être nécessaire dans diverses langues pour spécifier plus précisement la nature de maladie, faiblesse. Fréquement le contexte pourvoit une inserction, mais dans certaines circonstances cela n'est pas possible.  Dans le cas où il est important d'essayer d'employer un terme pour maladie que sera plus général. ",
+              "LastEdited": "2019-07-09 08:58:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "être malade, avec l'idée implicite probable d'être épuisé ou de dépérir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ εὐχὴ τῆς πίστεως σώσει τὸν κάμνοντα",
+              "ILLLemma": "κάμνω",
+              "ILLEntryCode": "23.142",
+              "ILLReferences": [
+                "05900501500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘prayer made in faith will make the sick man well’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002582001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.142",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "κάμνω τῇ ψυχῇ"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025024",
+              "Domain": "Discouragement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801200300028",
+            "05900501500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être découragé",
+                "être fatigué de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-06 09:04:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : être fatigué en esprit) perdre progressivement sa motivation pour atteindre un objectif donné"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ κάμητε ταῖς ψυχαῖς ὑμῶν ἐκλυόμενοι",
+              "ILLLemma": "κάμνω",
+              "ILLEntryCode": "25.291",
+              "ILLReferences": [
+                "05801200300028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not let yourselves become discouraged or give up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002582001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.291",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002582001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κάμνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

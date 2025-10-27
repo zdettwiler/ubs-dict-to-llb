@@ -1,0 +1,313 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G2990"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003008000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔλαθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "λανθάνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "λαθεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "λανθάνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028005",
+              "Domain": "Not Able To Be Known, Secret",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100702400038",
+            "04200804700014",
+            "04402602600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pour échapper à l'avis",
+                "rester caché"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, cette expression {S:04100702400038} peut être rendue par \"il n'était pas capable d'empêcher les gens de savoir où il était\" ou \"il n'était pas capable de garder secret le lieu où il se trouvait\".",
+              "LastEdited": "2021-08-23 10:42:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelque chose ne soit pas connue, avec l'implication de dissimulation et secret "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ οὐκ ἠδυνήθη λαθεῖν",
+              "ILLLemma": "λανθάνω",
+              "ILLEntryCode": "28.83",
+              "ILLReferences": [
+                "04100702400038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he was not able to escape notice’ or ‘... to remain unnoticed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003008001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029003",
+              "Domain": "Not Remembering, Forgetting",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100300500002",
+            "06100300800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "oublier, ne pas se souvenir, prendre de vue, ignorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, le fait d'\"oublier\" ou de \"ne pas se souvenir\" est exprimé de manière idiomatique, comme par exemple \"perdre de son cœur\", \"voir ses pensées s'éloigner\" ou \"voir des mots disparaître de son foie\".",
+              "LastEdited": "2022-03-09 08:09:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas se souvenir d'une information et ainsi perdre de vue son importance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λανθάνει γὰρ αὐτοὺς τοῦτο θέλοντας ὅτι οὐρανοὶ ἦσαν ἔκπαλαι ... τῷ τοῦ θεοῦ λόγῳ",
+              "ILLLemma": "λανθάνω",
+              "ILLEntryCode": "29.13",
+              "ILLReferences": [
+                "06100300500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for when they maintain this, they forget that ... by the word of God ... the heavens existed long ago’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἓν δὲ τοῦτο μὴ λανθανέτω ὑμᾶς, ἀγαπητοί",
+              "ILLLemma": "λανθάνω",
+              "ILLEntryCode": "29.13",
+              "ILLReferences": [
+                "06100300800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but do not forget this one thing, dear friends’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003008001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801300200016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être ignorant à propos de, ne pas savoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-02 08:53:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas avoir connaissance sur ou être ignorant sur un sujet, avec l'implication que quelque chose puisse échaper facilement à l'avis ou être caché"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ ταύτης γὰρ ἔλαθόν τινες ξενίσαντες ἀγγέλους",
+              "ILLLemma": "λανθάνω",
+              "ILLEntryCode": "28.14",
+              "ILLReferences": [
+                "05801300200016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there are some who did it and welcomed angels without knowing it’ (literally ‘for by this some welcomed ...’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003008001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003008001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀλήθεια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀληθεύω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀληθής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀληθινός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀληθῶς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκλανθάνομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιλησμονή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "λάθρᾳ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "λήθη"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λανθάνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

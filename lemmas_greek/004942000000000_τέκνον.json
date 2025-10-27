@@ -1,0 +1,630 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5043"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004942000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τέκνον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201800024",
+            "04000701100022",
+            "04001002100018",
+            "04001002100024",
+            "04001502600024",
+            "04001802500032",
+            "04001902900030",
+            "04002102800014",
+            "04002102800028",
+            "04002202400020",
+            "04100702700016",
+            "04100702700034",
+            "04101002900042",
+            "04101003000036",
+            "04101201900032",
+            "04101301200018",
+            "04101301200024",
+            "04200100700010",
+            "04200101700030",
+            "04200204800024",
+            "04201101300022",
+            "04201402600040",
+            "04201503100010",
+            "04201802900042",
+            "04202003100026",
+            "04202302800042",
+            "04400700500054",
+            "04402100500032",
+            "04402102100042",
+            "04600701400044",
+            "04701201400046",
+            "04701201400062",
+            "04800402700034",
+            "04900600100004",
+            "04900600400014",
+            "05000202200018",
+            "05100302000004",
+            "05100302100012",
+            "05200200700040",
+            "05200201100018",
+            "05400300400012",
+            "05400301200012",
+            "05400500400010",
+            "05600100600016",
+            "06200300100018",
+            "06200300200006",
+            "06300100100014",
+            "06300100400014",
+            "06300101300008",
+            "06601200400064",
+            "06601200500034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enfant",
+                "progéniture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les langues où il n'existe pas de terme générique pour \" enfant \" ou \" progéniture \", on peut utiliser \" fils \" ou \" fille \" ou \" fils et fille \", au singulier ou au pluriel, selon le contexte.",
+              "LastEdited": "2022-02-02 15:46:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "la propre descendance directe, mais sans référence précise au sexe ou à l'âge"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἦν αὐτοῖς τέκνον",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "10.36",
+              "ILLReferences": [
+                "04200100700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they had no children’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300900046",
+            "04002702500030",
+            "04200300800058",
+            "04201602500008",
+            "04300803900030",
+            "04400203900016",
+            "04401303300014",
+            "04500900800010",
+            "06000300600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "postérité",
+                "descendants",
+                "progéniture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le cas de {L:γενεά<SDBG:γενεά:000002>}[c], τέκνον[b], et {L:σπέρμα<SDBG:σπέρμα:000001>}[b] ({D:10.29}), la référence ne concerne pas les descendants ou la progéniture immédiate d'une personne (c'est-à-dire ses fils ou ses filles) mais une série successive de telles personnes, ses descendants. Dans certaines langues, ces descendants peuvent être appelés simplement \"les enfants de ses enfants\", et dans d'autres langues, on peut se référer aux descendants comme \"ceux qui suivent\" ou \"ceux qui viennent plus tard\".",
+              "LastEdited": "2022-02-02 15:47:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "les générations suivantes à venir de ceux qui sont biologiquement reliés à une personne de référence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑμῖν γάρ ἐστιν ἡ ἐπαγγελία καὶ τοῖς τέκνοις ὑμῶν",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "10.28",
+              "ILLReferences": [
+                "04400203900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the promise is to you and to your descendants’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011003",
+              "Domain": "Socio-Political",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002303700034",
+            "04201303400034",
+            "04201904400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "personnes de",
+                "gens de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce n'est que rarement que l'on peut préserver la signification figurative de τέκνον[c] comme désignation des habitants d'une région. Les lecteurs risquent trop de comprendre une telle référence comme s'appliquant uniquement aux enfants qui vivent dans un endroit particulier. Même l'emploi d'une comparaison n'est pas d'un grand secours, car elle serait interprétée comme assimilant les habitants d'une région à des enfants, probablement dans le sens de leur immaturité ou de leur incapacité. Par exemple, l'expression \"les habitants de Jérusalem comme des enfants\" entraînerait probablement un grave malentendu.",
+              "LastEdited": "2022-02-02 15:52:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de τέκνον[a] \"enfant\", {D:10.36}) habitants d'un endroit en particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰερουσαλὴμ ... ποσάκις ἠθέλησα ἐπισυνάξαι τὰ τέκνα σου ὃν τρόπον ὄρνις τὴν ἑαυτῆς νοσσιὰν",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "11.63",
+              "ILLReferences": [
+                "04201303400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jerusalem ... how many times I wanted to gather your people just as a hen does her chicks’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "009005",
+              "Domain": "Persons For Whom There Is Affectionate Concern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000900200040",
+            "04100200500022",
+            "04101002400032",
+            "04600401400016",
+            "04600401700018",
+            "04700601300012",
+            "04800401900002",
+            "04900500100014",
+            "05400101800012",
+            "05500100200006",
+            "05500200100006",
+            "05600100400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mon enfant",
+                "mon cher ami",
+                "cher monsieur",
+                "mon cher",
+                "mon cher garçon"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est impossible de traduire τέκνον dans {S:04000900200040} par \"enfant\", car cela pourrait immédiatement suggérer que Jésus se déclare être le père de cet homme. En outre, le paralytique était manifestement un homme adulte. Un équivalent plus satisfaisant serait \"mon cher homme\" ou \"mon cher compagnon\".",
+              "LastEdited": "2022-02-02 15:53:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi de {L:τέκνον<SDBG:τέκνον:000000>}[a] \"enfant, descendant\", {D:10.36}) une personne, quel que soit son âge, avec qui on a une relation particulière d'affection et d'intimité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶπεν τῷ παραλυτικῷ, Θάρσει, τέκνον",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "9.46",
+              "ILLReferences": [
+                "04000900200040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said to the paralyzed man, Courage, my dear man’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "009",
+              "Domain": "Les personnes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "9.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036004",
+              "Domain": "Follow, Be a Disciple",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500900700014",
+            "05400100200006",
+            "05600100400006",
+            "05700101000012",
+            "06400100400020",
+            "06600202300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "disciple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible que τέκνον dans {S:06400100400020} doive être compris simplement comme une manière affectueuse de parler de personnes qui, d'une manière ou d'une autre, sont en relation de dépendance avec quelqu'un (voir {D:9.46}).",
+              "LastEdited": "2022-02-02 15:54:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "une personne qui voit en quelqu'un d'autre une sorte de père dans la foi et devient alors disciple de cette personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀκούω τὰ ἐμὰ τέκνα ἐν ἀληθείᾳ περιπατοῦντα",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "36.40",
+              "ILLReferences": [
+                "06400100400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I hear that my disciples are walking in accordance with the truth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058004",
+              "Domain": "Class, Kind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200703500016",
+            "04300101200016",
+            "04301105200022",
+            "04500801600020",
+            "04500801700006",
+            "04500802100036",
+            "04500900800018",
+            "04500900800028",
+            "04800402500038",
+            "04800402800014",
+            "04800403100012",
+            "04900200300048",
+            "05000201500012",
+            "06000101400004",
+            "06100201400032",
+            "06200301000012",
+            "06200301000022",
+            "06200500200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fils de",
+                "progéniture de",
+                "enfant de",
+                "celui qui a les traits caractéristiques de",
+                "quelqu'un de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 12:49:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "genre ou catégorie de personnes, impliquant d'avoir un certain nombre de caractéristiques qui en dérivent"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τέκνα ὑπακοῆς",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "58.26",
+              "ILLReferences": [
+                "06000101400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘children of obedience (in the sense of the kind of people who obey)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τέκνα φωτός"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900500800022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fils de la lumière",
+                "enfants de la lumière",
+                "peuple de Dieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est difficile de parler de \"lumière\" dans le sens métaphorique de la vérité qui vient de Dieu. Cette vérité ne doit pas être assimilée à la connaissance, mais aux principes et pratiques d'un comportement moral correct. En raison de ces difficultés à parler de la 'vérité' comme de la 'lumière', un certain nombre de traducteurs ont préféré utiliser l'expression 'peuple de Dieu' pour les phrases υἱοὶ τοῦ φωτός, υἱοὶ τῆς ἡμέρας et τέκνα φωτός. Dans certains cas, cependant, il est possible d'employer \" lumière \", si celle-ci est décrite comme \" lumière qui vient de Dieu \" ou même \" la vraie lumière de Dieu \".",
+              "LastEdited": "2022-02-02 16:06:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : enfant de lumière) personnes à qui la vérité de Dieu a été révélée et qui sont supposées vivre conformément à cette vérité. Voir aussi {D:9.4} et {D:12.15}."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς τέκνα φωτὸς περιπατεῖτε",
+              "ILLLemma": "τέκνον",
+              "ILLEntryCode": "11.14",
+              "ILLReferences": [
+                "04900500800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you must live like people who belong to God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004942001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004942001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίκτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τέκνον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

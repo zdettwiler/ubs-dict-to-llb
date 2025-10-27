@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2149"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002162000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "εὐρύχωρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081004",
+              "Domain": "Narrow, Wide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "spacieux",
+                "vaste"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-25 09:37:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "qui est large et spacieux, avec l'idée d'agréable et plaisant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ εὐρύχωρος ἡ ὁδὸς",
+              "ILLLemma": "εὐρύχωρος",
+              "ILLEntryCode": "81.18",
+              "ILLReferences": [
+                "04000701300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the road is spacious’ or ‘... broad’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002162001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "wide, spacious"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "寬闊的，寬敞的"
+                }
+              ],
+              "Word": "εὐρύς"
+            },
+            {
+              "WordSenses": [],
+              "Word": "χωρέω"
+            }
+          ],
+          "Lemma": "εὐρύχωρος"
+        }
+      ],
+      "BaseFormID": "002162001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐρύχωρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

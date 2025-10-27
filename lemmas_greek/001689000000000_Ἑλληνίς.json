@@ -1,0 +1,183 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1674"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001689000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ίδος"
+          ],
+          "Form": "",
+          "Lemma": "Ἑλληνίς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011004",
+              "Domain": "Ethnic-Cultural",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100702600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une Grecque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:04100702600010} Ἑλληνίς doit être compris dans le sens de Gentil/païen (voir {D:11.41}), car le récit semble mettre l'accent sur le fait que cette femme qui n'était pas Juive, fasse preuve néanmoins d'une foi et d'une confiance remarquables en la capacité de Jésus à lui venir en aide.",
+              "LastEdited": "2021-05-06 07:41:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "une femme de langue et de culture grecques"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ δὲ γυνὴ ἦν Ἑλληνίς, Συροφοινίκισσα τῷ γένει",
+              "ILLLemma": "Ἑλληνίς",
+              "ILLEntryCode": "11.91",
+              "ILLReferences": [
+                "04100702600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the woman was Greek, but Syrophoenician in race’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001689001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "femme grecque",
+                "non-Juive",
+                "Grecque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien qu'on puisse traduire Ἑλληνίς dans {S:04401701200018} par \"Grec\", l'accent est probablement mis davantage sur le fait que ces femmes soient païennes plus que sur le fait qu'elles soient Grecques, car c'est leur statut païen qui semble poser un réel problème à certains Juifs de cette région.",
+              "LastEdited": "2021-05-06 07:45:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi de {L:Ἑλληνίς<SDBG:Ἑλληνίς:000000>}[a] \"femme grecque\", {D:11.91}) femme qui est une païenne du fait d'être grecque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πολλοὶ μὲν οὖν ἐξ αὐτῶν ἐπίστευσαν καὶ τῶν Ἑλληνίδων γυναικῶν τῶν εὐσχημόνων",
+              "ILLLemma": "Ἑλληνίς",
+              "ILLEntryCode": "11.41",
+              "ILLReferences": [
+                "04401701200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as a result many of them believed, including Greek women of high social standing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001689001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun-name, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001689001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "Ἑλληνίς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

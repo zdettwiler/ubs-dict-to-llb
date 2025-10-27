@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0831"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000827000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037001",
+              "Domain": "Contrôler, Restreindre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400201200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "contrôler",
+                "dominer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Contrôler d'une manière dominatrice\" est souvent exprimé de manière idiomatique, par exemple, \"crier des ordres\", \"agir comme un chef envers\" ou \"aboyer\".",
+              "LastEdited": "2021-03-26 10:38:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre le contrôle de façon dominatrice"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γυναικὶ οὐκ ἐπιτρέπω ... αὐθεντεῖν ἀνδρός",
+              "ILLLemma": "αὐθεντέω",
+              "ILLEntryCode": "37.21",
+              "ILLReferences": [
+                "05400201200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I do not allow women ... to dominate men’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000827001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "αὐτός"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "instruments, gear [of any kind]"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "工具，［任何種類的］裝置"
+                }
+              ],
+              "Word": "ἔντεα"
+            }
+          ],
+          "Lemma": "αὐθεντέω"
+        }
+      ],
+      "BaseFormID": "000827001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὐθεντέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

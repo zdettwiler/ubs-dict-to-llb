@@ -1,0 +1,136 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0105"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000105000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἀετός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004002",
+              "Domain": "Birds",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402800018",
+            "04201703700034",
+            "06600400700056",
+            "06600801300012",
+            "06601201400018"
+          ],
+          "LEXLinks": [
+            "fauna:3.8"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aigle",
+                "vautour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06601201400018}, l'accent est mis sur la force et la vitesse, et donc un terme signifiant \"aigle\" est probablement plus satisfaisant, mais dans {S:04002402800018} (et les passages parallèles de {S:04201703700034}), la référence est à la consommation de chair morte, et donc un mot signifiant \"vautours\" est plus approprié.|La distinction fondamentale entre les aigles et les vautours est que les premiers capturent leur proie ou se nourrissent de carcasses mortes, tandis que les vautours ne se nourrissent que de carcasses mortes. Il n'y a que dans l'hémisphère occidental qu'il existe deux familles distinctes d'oiseaux : (1) les oiseaux de proie, qui se nourrissent également de cadavres (aigles) et (2) les vautours, qui ne capturent jamais de proies vivantes, mais se nourrissent uniquement de carcasses.",
+              "LastEdited": "2020-10-16 14:43:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "terme générique désignant un grand oiseau de proie ; genre Aquila, mais peut en englober d'autres, en particulier le vautour"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπου ἐὰν ᾖ τὸ πτῶμα, ἐκεῖ συναχθήσονται οἱ ἀετοί",
+              "ILLLemma": "ἀετός",
+              "ILLEntryCode": "4.42",
+              "ILLReferences": [
+                "04002402800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘wherever there is a dead body, there the vultures will gather’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐδόθησαν τῇ γυναικὶ αἱ δύο πτέρυγες τοῦ ἀετοῦ τοῦ μεγάλου",
+              "ILLLemma": "ἀετός",
+              "ILLEntryCode": "4.42",
+              "ILLReferences": [
+                "06601201400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they gave the woman two wings of a large eagle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000105001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000105001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀετός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,967 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1487"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001511000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089010",
+              "Domain": "Condition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400300014",
+            "04000400600008",
+            "04000502900002",
+            "04000503000004",
+            "04000602300028",
+            "04000701100002",
+            "04000803100014",
+            "04001002500034",
+            "04001101400004",
+            "04001102100016",
+            "04001102300024",
+            "04001200700002",
+            "04001202600004",
+            "04001202700004",
+            "04001202800002",
+            "04001402800016",
+            "04001602400016",
+            "04001700400028",
+            "04001800800002",
+            "04001800900004",
+            "04001802800044",
+            "04001900300018",
+            "04001901000012",
+            "04001901700030",
+            "04001902100010",
+            "04002204500002",
+            "04002303000006",
+            "04002402400028",
+            "04002404300010",
+            "04002602400052",
+            "04002603300014",
+            "04002603900026",
+            "04002604200018",
+            "04002704000028",
+            "04002704300014",
+            "04100302600004",
+            "04100402300002",
+            "04100802300048",
+            "04100803400022",
+            "04100902200030",
+            "04100902300014",
+            "04100903500018",
+            "04100904200034",
+            "04101000200012",
+            "04101101300018",
+            "04101102500012",
+            "04101302200028",
+            "04101402100052",
+            "04101402900012",
+            "04101403500022",
+            "04200400300012",
+            "04200400900032",
+            "04200603200004",
+            "04200703900026",
+            "04200902300010",
+            "04201001300016",
+            "04201100800006",
+            "04201101300002",
+            "04201101800002",
+            "04201101900002",
+            "04201102000002",
+            "04201103600002",
+            "04201203900010",
+            "04201204900020",
+            "04201402600002",
+            "04201601100002",
+            "04201601200004",
+            "04201603100008",
+            "04201700200006",
+            "04201700600010",
+            "04201900800038",
+            "04201904200006",
+            "04202204200006",
+            "04202303100004",
+            "04202303500032",
+            "04202303700006",
+            "04300102500020",
+            "04300301200002",
+            "04300401000012",
+            "04300504600002",
+            "04300504700002",
+            "04300700400026",
+            "04300801900036",
+            "04300803900028",
+            "04300804200010",
+            "04300804600016",
+            "04300903300002",
+            "04300904100010",
+            "04301002400030",
+            "04301003500002",
+            "04301003700002",
+            "04301003800002",
+            "04301101200014",
+            "04301102100018",
+            "04301103200038",
+            "04301301700002",
+            "04301400700002",
+            "04301402800022",
+            "04301501800002",
+            "04301501900002",
+            "04301502000030",
+            "04301502000042",
+            "04301502200002",
+            "04301502400002",
+            "04301800800016",
+            "04301802300008",
+            "04301802300022",
+            "04301803600026",
+            "04302001500036",
+            "04400100600018",
+            "04400400900002",
+            "04400401900020",
+            "04400503900002",
+            "04400802200024",
+            "04401101700002",
+            "04401301500036",
+            "04401601500020",
+            "04401801400028",
+            "04401801500002",
+            "04401900200010",
+            "04401903800002",
+            "04401903900002",
+            "04402001600036",
+            "04402103700024",
+            "04402300900046",
+            "04402401900028",
+            "04402500500016",
+            "04402501100002",
+            "04402501100028",
+            "04402703900036",
+            "04500201700002",
+            "04500300300006",
+            "04500300500002",
+            "04500300700002",
+            "04500400200002",
+            "04500401400002",
+            "04500501000002",
+            "04500501500020",
+            "04500501700002",
+            "04500701600002",
+            "04500702000002",
+            "04500800900032",
+            "04500801000002",
+            "04500801100002",
+            "04500801300002",
+            "04500801300016",
+            "04500801700002",
+            "04500802500002",
+            "04501100600002",
+            "04501101200002",
+            "04501101400002",
+            "04501101500002",
+            "04501101600002",
+            "04501101600020",
+            "04501101700002",
+            "04501101800010",
+            "04501102100002",
+            "04501102400002",
+            "04501201800002",
+            "04501300900024",
+            "04501401500002",
+            "04600101600020",
+            "04600200800018",
+            "04600301200002",
+            "04600301400002",
+            "04600301500002",
+            "04600301700002",
+            "04600301800008",
+            "04600400700022",
+            "04600600200022",
+            "04600700900002",
+            "04600701200018",
+            "04600701300006",
+            "04600701500002",
+            "04600702100014",
+            "04600703600002",
+            "04600800200002",
+            "04600800300002",
+            "04600801300004",
+            "04600900200002",
+            "04600901100002",
+            "04600901100016",
+            "04600901200002",
+            "04600901700002",
+            "04600901700016",
+            "04601002700002",
+            "04601003000002",
+            "04601100600002",
+            "04601101600002",
+            "04601103100002",
+            "04601103400002",
+            "04601201700002",
+            "04601201700018",
+            "04601201900002",
+            "04601403500002",
+            "04601403700002",
+            "04601403800002",
+            "04601500200018",
+            "04601501200002",
+            "04601501300002",
+            "04601501400002",
+            "04601501600002",
+            "04601501700002",
+            "04601501900002",
+            "04601502900018",
+            "04601503200002",
+            "04601503200022",
+            "04601504400014",
+            "04601602200002",
+            "04700200200002",
+            "04700200500002",
+            "04700201000022",
+            "04700300700002",
+            "04700300900002",
+            "04700301100002",
+            "04700400300002",
+            "04700501700004",
+            "04700701400004",
+            "04700801200002",
+            "04701000700010",
+            "04701100400002",
+            "04701101500008",
+            "04701102000006",
+            "04701102000014",
+            "04701102000020",
+            "04701102000026",
+            "04701102000032",
+            "04701103000002",
+            "04701201500022",
+            "04800100900014",
+            "04800101000024",
+            "04800201400034",
+            "04800201700002",
+            "04800201800002",
+            "04800202100014",
+            "04800300400008",
+            "04800301800002",
+            "04800302100022",
+            "04800401500020",
+            "04800501100008",
+            "04800501500002",
+            "04800501800002",
+            "04800502500002",
+            "04800600300002",
+            "04900300200002",
+            "04900402100002",
+            "04900402900022",
+            "05000102200002",
+            "05000200100002",
+            "05000200100014",
+            "05000200100022",
+            "05000200100030",
+            "05000201700004",
+            "05000300400016",
+            "05000301500014",
+            "05000400800034",
+            "05000400800042",
+            "05100102300002",
+            "05100200500002",
+            "05200401400002",
+            "05600100600002",
+            "05800301100014",
+            "05800301800020",
+            "05800400300032",
+            "05800400500010",
+            "05800701500012",
+            "05900300300002",
+            "06000200300002",
+            "06000201900008",
+            "06000401400002",
+            "06200201900018",
+            "06200301300010",
+            "06300101000002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "si"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-24 08:27:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de condition, concrète ou hypothétique, réelle ou contraire aux faits"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εἰ υἱὸς εἶ τοῦ θεοῦ",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.65",
+              "ILLReferences": [
+                "04000400300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if you (really) are the Son of God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰ ἐν Τύρῳ καὶ Σιδῶνι ἐγένοντο αἱ δυνάμεις",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.65",
+              "ILLReferences": [
+                "04001102100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if these miracles had taken place in Tyre and Sidon’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰ οὐ δύναται τοῦτο παρελθεῖν",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.65",
+              "ILLReferences": [
+                "04002604200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if it is not possible for this to pass’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Εἰ ἔγνως ἐν τῇ ἡμέρᾳ ταύτῃ καὶ σὺ τὰ πρὸς εἰρήνην",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.65",
+              "ILLReferences": [
+                "04201904200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if you only knew in this day what is needed for peace’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001511001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089007",
+              "Domain": "Cause et/ou motif",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000603000002",
+            "04201202600002",
+            "04201202800002",
+            "04300702300002",
+            "04301301400002",
+            "04301303200002",
+            "04500600500002",
+            "04500600800002",
+            "04500803100012",
+            "04501502700014",
+            "04601100600016",
+            "04700500300002",
+            "04800302900002",
+            "04800400700014",
+            "05100202000002",
+            "05100300100002",
+            "05200401400002",
+            "05800701500012",
+            "05900300300002",
+            "06000101700004",
+            "06000200300002",
+            "06200401100004",
+            "06200500900002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puisque",
+                "parce que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En français, il est possible de traduire εἰ dans des passages tels que {S:04500600800002} et {S:04000603000002} par \" si \" ou \" depuis \", car la conjonction \" si \" peut aussi bien désigner un événement réel qu'une supposition. Dans un certain nombre de langues, cependant, il est impossible de traduire \" si Dieu habille ainsi l'herbe des champs \", car cela impliquerait un doute sérieux quant à la réalité de cette activité de Dieu. Il peut donc être nécessaire, dans ces langues, de traduire spécifiquement par \"parce que\" ou \"puisque\".",
+              "LastEdited": "2021-07-15 07:59:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de cause ou de motif établissant que le cas concret est formellement considéré comme une supposition"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ τὸν χόρτον τοῦ ἀγροῦ ... ὁ θεὸς οὕτως ἀμφιέννυσιν",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.30",
+              "ILLReferences": [
+                "04000603000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and since God clothes thus ... the grass of the field’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἰ δὲ ἀπεθάνομεν σὺν Χριστῷ, πιστεύομεν ὅτι καὶ συζήσομεν αὐτῷ",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.30",
+              "ILLReferences": [
+                "04500600800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and since we died with Christ, we believe that we shall also live with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001511001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090006",
+              "Domain": "Content",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001201000022",
+            "04002606300040",
+            "04002704900014",
+            "04100300200008",
+            "04101503600030",
+            "04101504400010",
+            "04101504400028",
+            "04200600700018",
+            "04200600900018",
+            "04201302300012",
+            "04201402800028",
+            "04201403100028",
+            "04202204900020",
+            "04202206700004",
+            "04202300600010",
+            "04300902500008",
+            "04400500800016",
+            "04400700100010",
+            "04401001800008",
+            "04401701100040",
+            "04401702700008",
+            "04401900200032",
+            "04402202500028",
+            "04402502000018",
+            "04402600800012",
+            "04402602300002",
+            "04402602300010",
+            "04402701200028",
+            "04500902200002",
+            "04501101400002",
+            "04600701600010",
+            "04600701600026",
+            "04700200900022",
+            "04701300500006",
+            "05000301200020",
+            "05800701500012",
+            "06200301300010",
+            "06200400100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "est-ce que",
+                "si",
+                ""
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-24 08:44:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de le teneur d'une question indirecte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ Πιλᾶτος ἐθαύμασεν εἰ ἤδη τέθνηκεν",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "90.26",
+              "ILLReferences": [
+                "04101504400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Pilate was amazed that he had already died’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Εἰ ἁμαρτωλός ἐστιν οὐκ οἶδα",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "90.26",
+              "ILLReferences": [
+                "04300902500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I do not know whether he is a sinner’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐδὲν ἐκτὸς λέγων ὧν τε οἱ προφῆται ἐλάλησαν μελλόντων γίνεσθαι καὶ Μωϋσῆς, εἰ παθητὸς ὁ Χριστός",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "90.26",
+              "ILLReferences": [
+                "04402602200000",
+                "04402602300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘saying nothing other than what the prophets and Moses said about what was going to happen, namely, that the Messiah would suffer’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001511001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰ μή"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089023",
+              "Domain": "Contrast",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000501300038",
+            "04001102700026",
+            "04001102700044",
+            "04001200400048",
+            "04001202400022",
+            "04001203900034",
+            "04001305700028",
+            "04001401700016",
+            "04001502400014",
+            "04001600400024",
+            "04001700800016",
+            "04002101900032",
+            "04002402200004",
+            "04002403600036",
+            "04100200700020",
+            "04100202600042",
+            "04100503700016",
+            "04100600400022",
+            "04100600500016",
+            "04100600800018",
+            "04100801400012",
+            "04100900900028",
+            "04100902900022",
+            "04101001800024",
+            "04101101300042",
+            "04101302000004",
+            "04101303200038",
+            "04200402600014",
+            "04200402700032",
+            "04200502100040",
+            "04200600400048",
+            "04200805100024",
+            "04201002200030",
+            "04201002200048",
+            "04201102900040",
+            "04201701800016",
+            "04201801900024",
+            "04300301300014",
+            "04300602200034",
+            "04300604600014",
+            "04301001000010",
+            "04301301000020",
+            "04301400600040",
+            "04301701200044",
+            "04301803000010",
+            "04301901100020",
+            "04301901500044",
+            "04401101900046",
+            "04402603200022",
+            "04500700700028",
+            "04500700700048",
+            "04500902900010",
+            "04501101500022",
+            "04501300100020",
+            "04501300800008",
+            "04501401400024",
+            "04600101400016",
+            "04600200200016",
+            "04600201100016",
+            "04600201100048",
+            "04600701700002",
+            "04600800400034",
+            "04601001300010",
+            "04601200300038",
+            "04601400500040",
+            "04601500200024",
+            "04700200200022",
+            "04701200500020",
+            "04701201300020",
+            "04800100700010",
+            "04800101900014",
+            "04800601400012",
+            "04900400900012",
+            "05000401500048",
+            "05800301800020",
+            "06200202200010",
+            "06200500500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hormis",
+                "mais",
+                "cependant",
+                "plutôt",
+                "sinon"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-24 08:48:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de comparaison en indiquant une exception"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἐξὸν ἦν αὐτῷ φαγεῖν οὐδὲ τοῖς μετ᾽ αὐτοῦ εἰ μὴ τοῖς ἱερεῦσιν μόνοις",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.131",
+              "ILLReferences": [
+                "04001200400048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it was not lawful for him or the ones with him to eat, but instead, for the priests only’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὃ οὐκ ἔστιν ἄλλο, εἰ μή τινές εἰσιν οἱ ταράσσοντες ὑμᾶς",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "89.131",
+              "ILLReferences": [
+                "04800100700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not that there is another (gospel), except that there are some who trouble you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001511001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.131",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰ μήν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "091002",
+              "Domain": "Markers of Emphasis",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800601400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "à coup sûr",
+                "vraiment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-24 09:02:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur d'accentuation significative (par comparaison avec {L:δήπου<SDBG:δήπου:000001>}[b], {D:91.7})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγων, Εἰ μὴν εὐλογῶν εὐλογήσω σε καὶ πληθύνων πληθυνῶ σε",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "91.8",
+              "ILLReferences": [
+                "05800601400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said, I will certainly bless you with blessings and multiply you abundantly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001511001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "091",
+              "Domain": "Marqueurs de discours",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "91.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰ τύχοι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071002",
+              "Domain": "Probable, Improbable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601401000004",
+            "04601503700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "peut-être"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-24 09:06:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement ; si ça doit se faire) marqueur de niveau de probabilité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοσαῦτα εἰ τύχοι γένη φωνῶν εἰσιν ἐν κόσμῳ",
+              "ILLLemma": "εἰ",
+              "ILLEntryCode": "71.13",
+              "ILLReferences": [
+                "04601401000004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as many different kinds of languages as there probably are in the world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001511001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001511001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἰ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

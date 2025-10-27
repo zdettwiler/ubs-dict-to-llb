@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4107"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004014000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "πλανήτης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015002",
+              "Domain": "Travel, Journey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06500101300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "errant, voyageur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06500101300018}, il semble y avoir un double sens dans la mesure où πλανήτης peut également suggérer le sens de {L:πλανάω<SDBG:πλανάω:000000>} 'tromper, faire se tromper' (voir {D:31.8}). Par conséquent, de telles personnes peuvent être décrites non seulement comme des 'vagabonds', mais aussi comme des 'trompeurs'. Pour une discussion plus approfondie de πλανήτης dans {S:06500101300018}, voir {D:1.30}.",
+              "LastEdited": "2021-12-24 10:33:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(mot dérivé de  {L:πλανάω<SDBG:πλανάω:000001>}[b] \" errer sur \", {D:15.24}) quelqu'un ou quelque chose qui erre ou rôde sur ou autour de quelque chose."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀστέρες πλανῆται οἷς ὁ ζόφος τοῦ σκότους εἰς αἰῶνα τετήρηται",
+              "ILLLemma": "πλανήτης",
+              "ILLEntryCode": "15.26",
+              "ILLReferences": [
+                "06500101300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they are like wandering stars, for whom God has reserved a place forever in the deepest darkness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004014001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004014001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πλανάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλανήτης",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

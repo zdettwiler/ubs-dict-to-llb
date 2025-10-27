@@ -1,0 +1,202 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0377"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000379000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέπεσον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναπίπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017006",
+              "Domain": "Incliner [à manger]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001503500010",
+            "04100604000004",
+            "04100800600010",
+            "04201103700028",
+            "04201401000010",
+            "04201700700038",
+            "04202201400012",
+            "04300601000014",
+            "04300601000030",
+            "04301301200026",
+            "04302102000028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'allonger",
+                "manger",
+                "être à table",
+                "dîner",
+                "s'asseoir pour manger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 08:25:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "être en position allongée pour manger (en mettant l'accent soit sur la position soit sur le fait de manger)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰσελθὼν δὲ ἀνέπεσεν",
+              "ILLLemma": "ἀναπίπτω",
+              "ILLEntryCode": "17.23",
+              "ILLReferences": [
+                "04201103700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he came in and sat down to eat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000379001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀναπίπτω ἐπὶ τὸ στῆθος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017006",
+              "Domain": "Incliner [à manger]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301302500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger à la place d'honneur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ces expressions dans {S:04301302300004} et {S:04301302500002} signifieraient que le soi-disant disciple bien-aimé serait à la droite de Jésus, puisque les invités à un repas seraient couchés sur le côté gauche afin de libérer la main droite pour manger. Il se peut, bien sûr, que la même expression puisse être utilisée pour des personnes assises à une table plutôt que couchées sur des canapés.|Les traductions littérales de ἀνάκειμαι ἐν τῷ κόλπῳ et ἀναπίπτω ἐπὶ τὸ στῆθος peuvent entraîner de graves malentendus, car elles pourraient impliquer une homosexualité manifeste. Il n'est pas justifié de lire dans ces expressions idiomatiques ce type d'implication.|Cette expression (ἀναπεσὼν ... ἐπὶ τὸ στῆθος) dans {S:04301302500002} (faisant suite à ἀνακείμενος ... ἐν τῷ κόλπῳ dans {S:04301302300004}) semble être typique de la tendance de l'Évangile de Jean à employer des synonymes relativement proches ayant essentiellement le même sens. Il est toutefois possible, compte tenu du participe aoriste dans {S:04301302500002}, que la phrase ἀναπεσὼν ἐπὶ τὸ στῆθος puisse également être comprise dans un sens plus littéral pour signifier \" se rapprocher du côté (de Jésus) \".",
+              "LastEdited": "2021-06-17 14:48:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : s'allonger sur le sein) prendre la place d'honneur lors d'un repas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναπεσὼν οὖν ἐκεῖνος οὕτως ἐπὶ τὸ στῆθος τοῦ Ἰησοῦ",
+              "ILLLemma": "ἀναπίπτω",
+              "ILLEntryCode": "17.25",
+              "ILLReferences": [
+                "04301302500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who was dining in the place of honor next to Jesus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000379001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000379001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναπίπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

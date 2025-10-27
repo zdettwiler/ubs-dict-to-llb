@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0790"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000787000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015002",
+              "Domain": "Travel, Journey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600401100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être un sans-abri",
+                "errer de lieu en lieu",
+                "aller sans cesse d'un endroit à un autre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἀστατέω dans {S:04600401100028}, voir {D:85.80}.",
+              "LastEdited": "2021-03-26 10:19:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "être sans domicile fixe et donc devoir aller d'un endroit à un autre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κολαφιζόμεθα καὶ ἀστατοῦμεν",
+              "ILLLemma": "ἀστατέω",
+              "ILLEntryCode": "15.25",
+              "ILLReferences": [
+                "04600401100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we are beaten and we wander from place to place’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000787001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085005",
+              "Domain": "Habiter, résider",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600401100028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être un sans-abri",
+                "être sans domicile"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ἀστατέω dans {S:04600401100028}, voir {L:ἀστατέω<SDBG:ἀστατέω:000000>}[a] {D:15.25}.",
+              "LastEdited": "2021-03-26 10:19:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas avoir de lieu de résidence"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κολαφιζόμεθα καὶ ἀστατοῦμεν",
+              "ILLLemma": "ἀστατέω",
+              "ILLEntryCode": "85.80",
+              "ILLReferences": [
+                "04600401100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we are buffeted about and have no place of residence’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000787001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.80",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἵστημι"
+            }
+          ],
+          "Lemma": "ἀστατέω"
+        }
+      ],
+      "BaseFormID": "000787001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀστατέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0665"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000659000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034004",
+              "Domain": "Limit or Avoid Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500300500022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fuir",
+                "éviter",
+                "se tenir éloigné de",
+                "ne rien avoir à faire avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-20 09:39:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "éviter délibérément toute relation avec quelqu'un{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "ἀποτρέπομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔχοντες μόρφωσιν εὐσεβείας τὴν δὲ δύναμιν αὐτῆς ἠρνημένοι· καὶ τούτους ἀποτρέπου",
+              "ILLLemma": "ἀποτρέπω",
+              "ILLEntryCode": "34.41",
+              "ILLReferences": [
+                "05500300500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will hold to the outward form of our religion but reject its (real) power. Keep away from these men’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000659001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000659001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τροπή"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποτρέπω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il y a probablement certaines différences de sens dans les termes de {D:34.41}, mais sans contextes plus distincts, il est difficile de déterminer les domaines précis de signification."
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀποτρέπομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

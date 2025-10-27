@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3491"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003396000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ναῦν"
+          ],
+          "Form": "acc.",
+          "Lemma": "ναῦς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006008",
+              "Domain": "Boats and Parts of Boats",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402704100016"
+          ],
+          "LEXLinks": [
+            "realia:8.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "navire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le terme ναῦς apparaït dans le Nouveau Testament seulement dans {S:04402704100016}, où on trouve la référence au navire naufragé à Malte. Voir {D:6.42}.<br>",
+              "LastEdited": "2021-09-15 15:38:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "vaisseau de haute mer servant à transporter des cargaisons et des gens"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπέκειλαν τὴν ναῦν",
+              "ILLLemma": "ναῦς",
+              "ILLEntryCode": "6.43",
+              "ILLReferences": [
+                "04402704100016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they ran the ship aground’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003396001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003396001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ναυαγέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ναύκληρος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ναῦτης"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ναῦς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

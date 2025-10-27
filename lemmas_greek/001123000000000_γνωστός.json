@@ -1,0 +1,489 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1110"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001123000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "γνωστός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028002",
+              "Domain": "Known [the content of knowledge]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400101900004",
+            "04400201400048",
+            "04400401000002",
+            "04400904200002",
+            "04401303800002",
+            "04401501800002",
+            "04401901700008",
+            "04402802200028",
+            "04402802800002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qui est connu",
+                "information"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 09:14:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est connu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει κύριος ποιῶν ταῦτα γνωστὰ ἀπ᾽ αἰῶνος",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "28.21",
+              "ILLReferences": [
+                "04401501700000",
+                "04401501800002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so says the Lord, who made this known long ago’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "περὶ μὲν γὰρ τῆς αἱρέσεως ταύτης γνωστὸν ἡμῖν ἐστιν ὅτι πανταχοῦ ἀντιλέγεται",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "28.21",
+              "ILLReferences": [
+                "04402802200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is known to us that everywhere people speak against this party’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001123001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200204400038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connaissance",
+                "connu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:γνωστός<SDBG:γνωστός:000000>} dans {S:04200204400038} comme signifiant \"ami\" (voir {D:34.17}).",
+              "LastEdited": "2021-04-21 09:23:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est bien connu ou avec qui on est familiarisé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνεζήτουν αὐτὸν ἐν τοῖς συγγενεῦσιν καὶ τοῖς γνωστοῖς",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "28.30",
+              "ILLReferences": [
+                "04200204400038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then they started looking for him among relatives and acquaintances’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001123001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400401600020",
+            "04400904200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "connu",
+                "remarqué"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de γνωστός dans {S:04400401600020}, voir {L:γνωστός<SDBG:γνωστός:000005>}[f] {D:58.55}.",
+              "LastEdited": "2021-04-21 09:24:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est réputé ou célèbre à cause d'une certaine qualité exceptionnelle"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι μὲν γὰρ γνωστὸν σημεῖον γέγονεν δι᾽ αὐτῶν πᾶσιν τοῖς κατοικοῦσιν Ἰερουσαλὴμ φανερὸν",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "28.32",
+              "ILLReferences": [
+                "04400401600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is clear to everyone living in Jerusalem that this remarkable miracle has been performed by them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001123001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028004",
+              "Domain": "Able To Be Known",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500101900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qui peut être connu",
+                "ce qui est évident",
+                "ce qui est clairement visible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'expression \"peut être connu\", qui formule une capacité relative à un état passif, doit être restructurée sous une forme active. Cela peut souvent être fait en rendant {S:04500101900006} par \" car ce que les gens peuvent savoir de Dieu est clairement évident pour ces personnes \" ou \" ils peuvent clairement comprendre ce qu'ils peuvent savoir de Dieu \" ou \" car ils peuvent clairement voir ce que les gens peuvent savoir de Dieu \".",
+              "LastEdited": "2021-04-21 13:33:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui peut être connu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διότι τὸ γνωστὸν τοῦ θεοῦ φανερόν ἐστιν ἐν αὐτοῖς",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "28.57",
+              "ILLReferences": [
+                "04500101900006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because what can be known about God is plain to them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001123001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034001",
+              "Domain": "Associé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200204400038",
+            "04202304900010",
+            "04301801500030",
+            "04301801600032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ami",
+                "connaissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est clair que dans {S:04301801500030}, γνωστός implique beaucoup plus que le simple fait d'être \" bien connu par \". Le fait d'être simplement bien connu du Grand Prêtre aurait pu être une source de danger pour le disciple. C'est le fait d'une relation d'amitié qui a permis au disciple d'assister aux débats.",
+              "LastEdited": "2021-04-21 13:34:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait d'être l'ami ou un familier de quelqu'un et donc de jouir de certains avantages du fait de cette relation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ μαθητὴς ἐκεῖνος ἦν γνωστὸς τῷ ἀρχιερεῖ",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "34.17",
+              "ILLReferences": [
+                "04301801500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that disciple was a friend of the High Priest’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001123001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "058008",
+              "Domain": "Unusual, Different From the Ordinary",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400401600020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inhabituel",
+                "extraordinaire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {S:04400401600020}, voir γνωστός[c] {D:28.32}.",
+              "LastEdited": "2021-04-21 13:35:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est inhabituel dans le sens d'extraordinaire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γνωστὸν σημεῖον γέγονεν δι᾽ αὐτῶν πᾶσιν τοῖς κατοικοῦσιν Ἰερουσαλὴμ φανερὸν",
+              "ILLLemma": "γνωστός",
+              "ILLEntryCode": "58.55",
+              "ILLReferences": [
+                "04400401600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the inhabitants of Jerusalem know that this extraordinary miracle has taken place as a result of what they did’ or ‘... they performed this extraordinary miracle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001123001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "058",
+              "Domain": "Nature, Class, Example",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "58.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001123001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γινώσκω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γνωστός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1363"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001380000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059007",
+              "Domain": "Increase, Decrease",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06601800600016{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "doubler",
+                "faire deux fois plus"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-17 13:53:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une quantité soit deux fois plus grande"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διπλώσατε τὰ διπλᾶ κατὰ τὰ ἔργα αὐτῆς",
+              "ILLLemma": "διπλόω",
+              "ILLEntryCode": "59.70",
+              "ILLReferences": [
+                "06601800600016{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘pay her back twice as much as she has done’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001380001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001380001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δύο"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διπλοῦς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διπλόω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "06601800600016"
+      ],
+      "Content": "Il serait possible d'interpréter διπλόω avec τὰ διπλᾶ comme indiquant l'intensité plutôt que l'étendue soit de la punition soit des instances de punition."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

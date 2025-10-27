@@ -1,0 +1,193 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5137"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005025000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τράχηλος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001800600042",
+            "04100904200046",
+            "04201502000050",
+            "04201700200018",
+            "04401501000022",
+            "04402003700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cou"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "τράχηλος apparaît également dans le NT dans certaines expressions idiomatiques, comme par exemple 'tomber sur le cou de quelqu'un' ({S:04201502000050} et {S:04402003700020}) dans le sens de 'embrasser' ({D:34.64}), et \" mettre son cou à terre \" ({S:04501600400016}) dans le sens de \" risquer sa vie \" ({D:21.8}). Il est en effet rare que l'on puisse traduire littéralement de tels idiomes, car \"tomber sur le cou de quelqu'un\" peut facilement suggérer une attaque meurtrière, et \"risquer son cou\" peut être simplement dépourvu de sens, puisque la coutume de la décapitation comme moyen d'exécution peut être relativement inconnue.",
+              "LastEdited": "2022-02-03 13:49:33",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κρεμασθῇ μύλος ὀνικὸς περὶ τὸν τράχηλον αὐτοῦ",
+              "ILLLemma": "τράχηλος",
+              "ILLEntryCode": "8.25",
+              "ILLReferences": [
+                "04001800600042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a great millstone fastened around his neck’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005025001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τράχηλον ὑποτίθημι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021002",
+              "Domain": "Expose Oneself to Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501600400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "risquer sa vie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains cas, on peut traduire cette expression dans {S:04501600400016} par \"qui ont montré qu'ils étaient prêts à mourir pour que je puisse vivre\" ou \"pour m'aider à continuer à vivre, ils ont failli mourir\".",
+              "LastEdited": "2022-02-03 13:49:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une locution, littéralement : faire pencher le cou) acte volontaire de se mettre en extrême danger et risque "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵτινες ὑπὲρ τῆς ψυχῆς μου τὸν ἑαυτῶν τράχηλον ὑπέθηκαν",
+              "ILLLemma": "τράχηλος",
+              "ILLEntryCode": "21.8",
+              "ILLReferences": [
+                "04501600400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who risked their lives on my behalf’ or ‘who risked their necks to save my life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005025001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005025001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τραχηλίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τράχηλος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

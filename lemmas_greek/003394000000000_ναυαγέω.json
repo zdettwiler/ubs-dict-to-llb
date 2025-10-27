@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3489"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003394000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04701102500012",
+            "05400101900024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être naufragé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est nécessaire de préciser la cause particulière d'un naufrage, comme par exemple : \"le navire a heurté un rocher ou un récif\", \"le navire a coulé à cause d'une tempête\" ou \"le navire a heurté un autre navire et a coulé\". Compte tenu du contexte de {S:04701102500012}, il est probablement préférable de choisir une expression qui se réfère à un navire coulant à cause d'une tempête, bien que l'on ne puisse évidemment pas en être certain.",
+              "LastEdited": "2021-09-15 15:37:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "expériencer ou subir un naufrage "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τρὶς ἐναυάγησα",
+              "ILLLemma": "ναυαγέω",
+              "ILLEntryCode": "54.26",
+              "ILLReferences": [
+                "04701102500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘three times I suffered shipwreck’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003394001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ναῦς"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "break"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "打破"
+                }
+              ],
+              "Word": "ἄγνυμι"
+            }
+          ],
+          "Lemma": "ναυαγέω"
+        }
+      ],
+      "BaseFormID": "003394001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ναυαγέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,299 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3930"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003832000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρέξῃ"
+          ],
+          "Form": "fut.midd.2sg.",
+          "Lemma": "παρέχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρέσχον"
+          ],
+          "Form": "aor.",
+          "Lemma": "παρέχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρασχών"
+          ],
+          "Form": "ptc.",
+          "Lemma": "παρέχω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402200200020",
+            "05600200700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "continuer d'être, rester le même"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-09-20 11:13:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "maintenir un état ou condition "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρέσχον ἡσυχίαν",
+              "ILLLemma": "παρέχω",
+              "ILLEntryCode": "13.26",
+              "ILLReferences": [
+                "04402200200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they kept silent’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003832001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002601000018",
+            "04200602900014",
+            "04200700400030",
+            "04201100700016",
+            "04201800500008",
+            "04401601600036",
+            "04401902400020",
+            "05400100400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire arriver à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans {S:04200700400030}, dans certaines langues, il peut être plus approprié de traduire \"il mérite cette faveur de votre part\" ou \"il mérite votre aide\". Voir aussi {D:90.91}.<br>",
+              "LastEdited": "2019-09-20 11:16:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "fare que quelque chose arrive à quelqu'un, provoquer une situation à quelqu'un "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τί κόπους παρέχετε τῇ γυναικί;",
+              "ILLLemma": "παρέχω",
+              "ILLEntryCode": "13.127",
+              "ILLReferences": [
+                "04002601000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why do you cause the woman trouble?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἄξιός ἐστιν ᾧ παρέξῃ τοῦτο",
+              "ILLLemma": "παρέχω",
+              "ILLEntryCode": "13.127",
+              "ILLReferences": [
+                "04200700400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is worthy to have you do this for him’ (literally ‘... to have you cause this to happen for him’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003832001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.127",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090014",
+              "Domain": "To Cause To Experience",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101400600020",
+            "04401703100034",
+            "04402800200008",
+            "04800601700012",
+            "05100400100020",
+            "05400601700038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire que, provoquer une expérience, donner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Vois aussi {D:13.127}.<br>",
+              "LastEdited": "2019-09-20 11:18:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire en sorte que quelqu'un éprouve une certaine expérience, avec la possible implication d'une durée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κόπους μοι μηδεὶς παρεχέτω",
+              "ILLLemma": "παρέχω",
+              "ILLEntryCode": "90.91",
+              "ILLReferences": [
+                "04800601700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let no one give me trouble’ or ‘... cause me trouble’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003832001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.91",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003832001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παρέχω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

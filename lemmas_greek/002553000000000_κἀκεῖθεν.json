@@ -1,0 +1,210 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2547"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002553000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "084001",
+              "Domain": "Extension From a Source",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100903000002",
+            "04201105300002",
+            "04400700400018",
+            "04401402600002",
+            "04401601200002",
+            "04402001500002",
+            "04402100100040",
+            "04402700400002",
+            "04402801500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "de là",
+                "depuis cet endroit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-12 12:31:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "progression qui a son origine loin du locuteur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Καὶ προβὰς ἐκεῖθεν",
+              "ILLLemma": "κἀκεῖθεν",
+              "ILLEntryCode": "84.10",
+              "ILLReferences": [
+                "04000402100006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and going on from there’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "κἀκεῖθεν ἀπέπλευσαν",
+              "ILLLemma": "κἀκεῖθεν",
+              "ILLEntryCode": "84.10",
+              "ILLReferences": [
+                "04401402600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and from there they sailed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002553001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "084",
+              "Domain": "Extensions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "84.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401302100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "alors"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-12 12:38:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "moment qui vient après un autre moment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κἀκεῖθεν ᾐτήσαντο βασιλέα καὶ ἔδωκεν αὐτοῖς ὁ θεὸς τὸν Σαοὺλ",
+              "ILLLemma": "κἀκεῖθεν",
+              "ILLEntryCode": "67.47",
+              "ILLReferences": [
+                "04401302100002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then they asked for a king, and God gave them Saul’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002553001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "καί"
+            },
+            {
+              "WordSenses": [],
+              "Word": "εκεῖθεν"
+            }
+          ],
+          "Lemma": "κἀκεῖθεν"
+        }
+      ],
+      "BaseFormID": "002553001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κἀκεῖθεν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

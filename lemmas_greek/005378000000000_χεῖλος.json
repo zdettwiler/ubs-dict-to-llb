@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5491"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005378000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "χεῖλος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001009",
+              "Domain": "Land in Contrast With the Sea",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801101200046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rive"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les contextes du NT dans lesquels {L:παράλιος<SDBG:παράλιος:000000>} ({D:1.61}), χεῖλος, et {L:αἰγιαλός<SDBG:αἰγιαλός:000000>}. ({D:1.63}), il est possible de dire que χεῖλος 'le rivage' implique probablement une bande de terre un peu plus étroite que {L:παράλιος<SDBG:παράλιος:000000>}. 'une région côtière', mais χεῖλος désigne évidemment une zone un peu plus large que {L:αἰγιαλός<SDBG:αἰγιαλός:000000>}. \"plage, rivage\".",
+              "LastEdited": "2022-02-11 07:43:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de χεῖλος \"lèvre\", qui ne figure pas dans le NT, à part comme métonymie pour parole ; voir {D:33.74}) la bande de terre le long d'une masse d'eau"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς ἡ ἄμμος ἡ παρὰ τὸ χεῖλος τῆς θαλάσσης ἡ ἀναρίθμητος",
+              "ILLLemma": "χεῖλος",
+              "ILLEntryCode": "1.62",
+              "ILLReferences": [
+                "05801101200046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as innumerable as the sand on the shore of the sea’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005378001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.62",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001500800010",
+            "04100700600038",
+            "04500301300028",
+            "04601402100020",
+            "05801301500028",
+            "06000301000032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parole",
+                "parler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 08:17:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de χεῖλος \"lèvre\", qui ne figure pas dans le NT) communiquer oralement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦτ᾽ ἔστιν καρπὸν χειλέων ὁμολογούντων τῷ ὀνόματι αὐτοῦ",
+              "ILLLemma": "χεῖλος",
+              "ILLEntryCode": "33.74",
+              "ILLReferences": [
+                "05801301500028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which is the offering of our lips confessing his name’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005378001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005378001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χεῖλος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

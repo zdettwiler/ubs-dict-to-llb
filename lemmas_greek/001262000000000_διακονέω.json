@@ -1,0 +1,417 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1247"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001262000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035002",
+              "Domain": "Serve",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002002800016",
+            "04002002800020",
+            "04101004500018",
+            "04101004500022",
+            "04201004000044",
+            "04201203700042",
+            "04201700800020",
+            "04202202600038",
+            "04202202700016",
+            "04202202700040",
+            "04301202600008",
+            "04301202600042",
+            "04401902200016",
+            "04501502500012",
+            "05500101800034",
+            "05700101300022",
+            "05800601000038",
+            "05800601000046",
+            "06000101200016",
+            "06000401000016",
+            "06000401100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "servir",
+                "rendre service",
+                "aider",
+                "service",
+                "aide"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est essentiel, pour communiquer le concept de 'service', d'introduire une référence spécifique à 'un serviteur', par exemple, 'aider comme un serviteur' ou 'assister comme quelqu'un qui doit', et dans certains contextes, il peut être utile d'employer une expression telle que 'aider dans les petites choses' ou 'faire les petites tâches'.|En traduisant {S:04002002800020}, il peut être nécessaire d'être un peu plus spécifique au sujet de ceux qui servent ou sont servis, par exemple, \"le Fils de l'homme n'est pas venu pour que les gens le servent mais pour servir les gens\".",
+              "LastEdited": "2021-04-22 15:14:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "prêter assistance ou aider en accomplissant certaines tâches, souvent d'un caractère modeste ou subalterne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ υἱὸς τοῦ ἀνθρώπου οὐκ ἦλθεν διακονηθῆναι ἀλλὰ διακονῆσαι",
+              "ILLLemma": "διακονέω",
+              "ILLEntryCode": "35.19",
+              "ILLReferences": [
+                "04002002800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Son of Man did not come to be served, but to serve’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001262001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035004",
+              "Domain": "Prendre soin de, s'occuper de",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000401100022",
+            "04002504400048",
+            "04002705500032",
+            "04100101300040",
+            "04101504100020",
+            "04200800300026",
+            "04700300300012",
+            "04700801900034",
+            "04700802000024",
+            "05800601000038",
+            "05800601000046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prendre soin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04002504400048}, il est possible de traduire \" et nous n'avons pas pris soin de vous \" par \" et nous ne vous avons pas donné ce dont vous aviez besoin \".",
+              "LastEdited": "2021-04-22 15:15:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre soin de, en fournissant un service modeste"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πότε σε εἴδομεν πεινῶντα ἢ διψῶντα ... ἢ ἐν φυλακῇ καὶ οὐ διηκονήσαμέν σοι;",
+              "ILLLemma": "διακονέω",
+              "ILLEntryCode": "35.37",
+              "ILLReferences": [
+                "04002504400048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when did we see you hungry or thirsty ... or in prison, and we did not take care of you?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001262001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.37",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000801500028",
+            "04002705500032",
+            "04100103100028",
+            "04200403900028",
+            "04301200200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "servir",
+                "faire le service"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-26 07:46:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "servir à manger et à boire à ceux qui sont en train de manger"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀφῆκεν αὐτὴν ὁ πυρετός, καὶ διηκόνει αὐτοῖς",
+              "ILLLemma": "διακονέω",
+              "ILLEntryCode": "46.13",
+              "ILLReferences": [
+                "04100103100028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the fever left her and she began to serve them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001262001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400301000014",
+            "05400301300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être diacre",
+                "assurer le service"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il semble tout à fait évident que διακονέω[d] impliquait un certain nombre de fonctions différentes en tant que personnes au service des autres, en particulier en ce qui concerne le secours aux pauvres. Dans certains cas, il peut être préférable de traduire διακονέω[d] par \" avoir la responsabilité d'aider les autres \" ou \" être responsable de prendre soin des besoins des croyants \".",
+              "LastEdited": "2021-04-22 15:16:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "servir Dieu d'une façon toute particulière, comme diacre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὗτοι δὲ δοκιμαζέσθωσαν πρῶτον, εἶτα διακονείτωσαν ἀνέγκλητοι ὄντες",
+              "ILLLemma": "διακονέω",
+              "ILLEntryCode": "53.66",
+              "ILLReferences": [
+                "05400301000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they should be tested first, and then, if they prove blameless, they should serve as deacons’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001262001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.66",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "διακονέω τραπέζαις"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057020",
+              "Domain": "Keep Records",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400600200038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tenir les finances"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter la phrase διακονέω τραπέζαις non pas comme un terme idiomatique mais simplement comme \" servir les tables, servir les repas \" (voir {D:23.26} et {D:46.13}), mais même dans ce cas, le contexte se rapporte à la prise en charge des besoins.",
+              "LastEdited": "2021-04-22 15:18:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : servir aux tables) être en charge des aspects financiers d'une entreprise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἀρεστόν ἐστιν ἡμᾶς καταλείψαντας τὸν λόγον τοῦ θεοῦ διακονεῖν τραπέζαις",
+              "ILLLemma": "διακονέω",
+              "ILLEntryCode": "57.230",
+              "ILLReferences": [
+                "04400600200038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is not right that we should give up preaching the word of God to handle finances’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001262001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.230",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001262001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "διακονία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διάκονος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διακονέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

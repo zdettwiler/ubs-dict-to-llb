@@ -1,0 +1,161 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0713"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000708000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "ἀρκετός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059005",
+              "Domain": "Enough, Sufficient",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000603400024",
+            "04001002500002",
+            "06000400300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "suffisant",
+                "convenable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-25 11:51:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est suffisant à certaines fins et qui est par conséquent satisfaisant{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀρκετὸν τῇ ἡμέρᾳ ἡ κακία αὐτῆς",
+              "ILLLemma": "ἀρκετός",
+              "ILLEntryCode": "59.45",
+              "ILLReferences": [
+                "04000603400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘sufficient for the day are its troubles’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀρκετὸν τῷ μαθητῇ ἵνα γένηται ὡς ὁ διδάσκαλος αὐτοῦ",
+              "ILLLemma": "ἀρκετός",
+              "ILLEntryCode": "59.45",
+              "ILLReferences": [
+                "04001002500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is sufficient for a pupil to be like his teacher’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀρκετὸς γὰρ ὁ παρεληλυθὼς χρόνος",
+              "ILLLemma": "ἀρκετός",
+              "ILLEntryCode": "59.45",
+              "ILLReferences": [
+                "06000400300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the time in the past is sufficient’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000708001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000708001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀρκέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀρκετός",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible de comprendre ἀρκετός à partir du verbe ἀρκέω être suffisant ({D:59.46}), et ἀρκετός pourrait alors être défini comme ce qui devrait être suffisant et donc conduire à la satisfaction."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

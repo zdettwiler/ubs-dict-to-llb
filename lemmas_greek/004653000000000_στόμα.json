@@ -1,0 +1,751 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4750"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004653000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "στόμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008002",
+              "Domain": "Parties du corps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001501100012",
+            "04001501100030",
+            "04001501700018",
+            "04001501800012",
+            "04001702700040",
+            "04200604500056",
+            "04301902900030",
+            "04401100800026",
+            "04402300200024",
+            "05300200800028",
+            "05500401700046",
+            "05801103300022",
+            "05900300300018",
+            "05900301000008",
+            "06600101600026",
+            "06600201600034",
+            "06600301600030",
+            "06600901700064",
+            "06600901800048",
+            "06600901900016",
+            "06601000900054",
+            "06601001000034",
+            "06601100500022",
+            "06601201500014",
+            "06601201600024",
+            "06601201600048",
+            "06601300200034",
+            "06601300200040",
+            "06601601300010",
+            "06601601300022",
+            "06601601300034",
+            "06601901500008",
+            "06601902100034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bouche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, une distinction est faite entre les termes utilisés pour la bouche ouverte et celle fermée. Dans {S:04402300200024}, on peut supposer que la bouche était fermée.|Le terme στόμα apparaît également dans un certain nombre de phrases associées à la parole, mais si dans certaines langues on peut dire \" parler avec la bouche \", il peut être plus approprié de dire \" parler avec les lèvres \" ou \" parler avec la langue \". Dans un certain nombre de contextes, cependant, il peut être préférable de dire simplement \" parler \", car l'ajout de \" avec les lèvres \" ou \" avec la langue \" ou \" avec la bouche \" peut sembler inutilement redondant.",
+              "LastEdited": "2022-01-25 12:15:34",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπέταξεν τοῖς παρεστῶσιν αὐτῷ τύπτειν αὐτοῦ τὸ στόμα",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "8.19",
+              "ILLReferences": [
+                "04402300200024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he ordered the one's standing there to strike him on the mouth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400400038",
+            "04000500200008",
+            "04001203400032",
+            "04001303500026",
+            "04002101600036",
+            "04200107000008",
+            "04201105400014",
+            "04400101600028",
+            "04400803200054",
+            "04400803500012",
+            "04401003400010",
+            "04401801400014",
+            "04402201400048",
+            "04501000800022",
+            "04501000900012",
+            "04501001000012",
+            "04501500600010",
+            "04900601900022",
+            "05100300800030",
+            "06000202200020",
+            "06500101600024",
+            "06601300600008",
+            "06601400500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parole",
+                "parler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 08:16:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:στόμα<SDBG:στόμα:000000>}[a] \"bouche\", {D:8.19}) communiquer oralement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἣν προεῖπεν τὸ πνεῦμα τὸ ἅγιον διὰ στόματος Δαυὶδ",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "33.74",
+              "ILLReferences": [
+                "04400101600028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘which the Holy Spirit spoke beforehand by means of what David said’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200106400008",
+            "06601300500008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parole",
+                "faculté de parler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04200106400008}, στόμα et {L:γλῶσσα<SDBG:γλῶσσα:000004>}[e] semblent avoir le même référent et peuvent donc être considérés comme fondamentalement synonymes.",
+              "LastEdited": "2022-01-25 12:16:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:στόμα<SDBG:στόμα:000000>}[a] \"bouche\", {D:8.19}) la faculté ou la capacité de parler"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνεῴχθη δὲ τὸ στόμα αὐτοῦ παραχρῆμα καὶ ἡ γλῶσσα αὐτοῦ",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "33.75",
+              "ILLReferences": [
+                "04200106400008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and immediately his speech was restored’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.75",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001801600028",
+            "04200402200032",
+            "04201902200010",
+            "04202101500010",
+            "04202207100028",
+            "04400301800014",
+            "04400302100030",
+            "04400402500016",
+            "04401500700050",
+            "04500301400006",
+            "04701300100014",
+            "04900402900012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ce qui est dit",
+                "exposé",
+                "paroles"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-30 08:24:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui a été dit ou prononcé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει αὐτῷ, Ἐκ τοῦ στόματός σου κρινῶ σε, πονηρὲ δοῦλε",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "33.101",
+              "ILLReferences": [
+                "04201902200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said to him, You bad servant! I will condemn you by your own words’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079023",
+              "Domain": "Shapes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102400006",
+            "05801103400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coté tranchant, coté aiguisé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une discussion sur στόμα μαχαίρης, voir {D:6.33}.",
+              "LastEdited": "2022-01-25 12:17:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une extension du sens au figuré de {L:στόμα<SDBG:στόμα:000000>}[a] \"bouche\", {D:8.19}) le coté tranchant d'une épée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πεσοῦνται στόματι μαχαίρης",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "79.109",
+              "ILLReferences": [
+                "04202102400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they died by the sword’ or literally ‘they fell by the edge of the sword’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.109",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "στόμα πρὸς στόμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "083006",
+              "Domain": "In Front Of, Face To Face, In Back Of, Behind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06300101200034",
+            "06300101200038",
+            "06400101400014",
+            "06400101400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "face à face, de personne à personne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-20 10:15:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: bouche à bouche) la position dans laquelle des personnes sont face l'une à l'autre, engagées dans une discussion"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γενέσθαι πρὸς ὑμᾶς καὶ στόμα πρὸς στόμα λαλῆσαι",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "83.39",
+              "ILLReferences": [
+                "06300101200034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to visit you and talk to you face to face’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "083",
+              "Domain": "Positions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "83.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τὸ στόμα ἀνοίγω πρός"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033018",
+              "Domain": "Speak Truth, Speak Falsehood",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700601100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "parler librement",
+                "être complètement ouvert avec",
+                "dire toute la vérité à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-20 10:15:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : ouvrir la bouche à) dire toute la vérité à quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τὸ στόμα ἡμῶν ἀνέῳγεν πρὸς ὑμᾶς",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "33.252",
+              "ILLReferences": [
+                "04700601100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we spoke the complete truth to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.252",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "φράσσω στόμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033008",
+              "Domain": "Keep Silent",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500301900030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "silencier, supprimer toute raison de parole"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-20 10:18:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: bloquer la bouche) faire en sorte que quelqu'un n'ait rien à dire "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα πᾶν στόμα φραγῇ",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "33.125",
+              "ILLReferences": [
+                "04500301900030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order to stop everyone from having anything to say’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.125",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "φράσσω στόμα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020002",
+              "Domain": "Harm, Wound",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801103300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fermer la bouche de, se tenir loin des nuisances"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La référence historique particulière de cette phrase dans {S:05801103300022} n'est pas claire. Dans le récit de {S:02700602200000}, c'est l'ange de Dieu qui ferme la gueule des lions.",
+              "LastEdited": "2022-01-25 12:17:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "(une expression, littéralement: taire la bouche) prévenir la nuisance ou injure ( dans le contexte du NT, {S:05801103300022}, une référence aux lions) "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔφραξαν στόματα λεόντων",
+              "ILLLemma": "στόμα",
+              "ILLEntryCode": "20.30",
+              "ILLReferences": [
+                "05801103300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they shut the mouths of lions’ or ‘they kept lions from doing harm’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004653001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004653001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀποστοματίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "δίστομος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιστομίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "στόμαχος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στόμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,684 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4100"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004007000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402300026",
+            "04002402600034",
+            "04101103100030",
+            "04101302100028",
+            "04101503200028",
+            "04101601300016",
+            "04101601400042",
+            "04200102000034",
+            "04200104500008",
+            "04200801300044",
+            "04202000500032",
+            "04202206700034",
+            "04202402500026",
+            "04300202200028",
+            "04300301200016",
+            "04300301200030",
+            "04300402100010",
+            "04300405000020",
+            "04300504600006",
+            "04300504700014",
+            "04300504700024",
+            "04300603000024",
+            "04300802400026",
+            "04300901800004",
+            "04301002500018",
+            "04301002600008",
+            "04301104200032",
+            "04301203800024",
+            "04301301900018",
+            "04301401000004",
+            "04301401100002",
+            "04301401100040",
+            "04301402900020",
+            "04301603000032",
+            "04301603100010",
+            "04301700800040",
+            "04301702100044",
+            "04302002500092",
+            "04302002900016",
+            "04302002900028",
+            "04302003100010",
+            "04302003100034",
+            "04400400400014",
+            "04400902600028",
+            "04401304100040",
+            "04402401400034",
+            "04402602700002",
+            "04402602700016",
+            "04500600800012",
+            "04501000900022",
+            "04501001600024",
+            "04601101800032",
+            "04601300700008",
+            "04700401300022",
+            "04700401300032",
+            "05200401400006",
+            "05300101000030",
+            "05300201100024",
+            "05300201200012",
+            "05801100600012",
+            "05900201900004",
+            "05900201900026",
+            "06200400100010",
+            "06200401600010",
+            "06200500100006",
+            "06200500500022",
+            "06200501000030",
+            "06200501000046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "croire",
+                "penser que c'est vrai",
+                "considérer comme digne de confiance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de πιστεύω[a] revient simplement à penser être vrai ou à considérer comme vrai, mais dans certaines langues, on emploie une expression idiomatique, telle que penser au cœur ou penser au foie ou tenir au cœur.",
+              "LastEdited": "2021-12-24 09:35:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "croire qu'une chose est vraie et par conséquent, digne de confiance{N:001}\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ πιστεύσητε ἐάν τις ὑμῖν εἴπῃ, Ἰδοὺ ὧδε ὁ Χριστός ..",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.35",
+              "ILLReferences": [
+                "04002402300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone says to you, Here is the Christ, ... do not believe them’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀνθ᾽ ὧν οὐκ ἐπίστευσας τοῖς λόγοις μου",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.35",
+              "ILLReferences": [
+                "04200102000034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but you have not believed my message’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀκούω σχίσματα ἐν ὑμῖν ὑπάρχειν καὶ μέρος τι πιστεύω",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.35",
+              "ILLReferences": [
+                "04601101800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have been told that there are opposing groups among you, and this I believe is partly true’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σὺ πιστεύεις ὅτι εἷς ἐστιν ὁ θεός",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.35",
+              "ILLReferences": [
+                "05900201900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do you believe that there is only one God?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004007001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801300018",
+            "04000902800030",
+            "04001800600020",
+            "04002102200018",
+            "04002102500056",
+            "04002103200022",
+            "04002103200038",
+            "04002103200056",
+            "04002704200032",
+            "04100101500030",
+            "04100503600028",
+            "04100902300024",
+            "04100902400016",
+            "04101102300050",
+            "04101102400020",
+            "04200805000020",
+            "04300202300028",
+            "04300502400024",
+            "04300700500012",
+            "04300704800012",
+            "04300803000010",
+            "04300803100014",
+            "04300804500016",
+            "04300804600030",
+            "04301003700020",
+            "04301003800014",
+            "04301003800020",
+            "04301102500026",
+            "04301104500030",
+            "04301104800012",
+            "04301201100018",
+            "04301203600010",
+            "04301203700018",
+            "04301203900010",
+            "04301204200016",
+            "04301204400014",
+            "04301204400022",
+            "04301204600020",
+            "04301400100012",
+            "04301400100026",
+            "04301401200012",
+            "04400801200006",
+            "04400904200018",
+            "04401501100016",
+            "04401603100008",
+            "04401603400024",
+            "04402201900032",
+            "04402702500008",
+            "04500400300012",
+            "04500400500010",
+            "04500401100042",
+            "04500401700022",
+            "04500401800012",
+            "04500402400018",
+            "04500903300028",
+            "04501400200006",
+            "04600102100054",
+            "04800201600042",
+            "04800300600006",
+            "05300101000026",
+            "05400101600038",
+            "05400301600042",
+            "05500101200026",
+            "05800400300014",
+            "05900202300014",
+            "06000100800020",
+            "06000200600030",
+            "06200302300016",
+            "06200501300022",
+            "06500100500040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "croire en",
+                "être assuré de",
+                "avoir foi en",
+                "faire confiance",
+                "foi",
+                "confiance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant πιστεύω[b] et πίστις[b], il serait erroné de choisir un terme qui signifierait simplement \"confiance\" ou \"dépendance\" ou même \"confiance\", car il devrait également y avoir une mesure significative de \"croyance\", puisque la confiance réelle, la certitude et la foi ne peuvent être placées que dans une personne dont on croit qu'elle a les qualités attribuées à une telle personne.",
+              "LastEdited": "2021-12-24 09:37:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "croire au point d'être complètement confiant et dépendant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὃς δ᾽ ἂν σκανδαλίσῃ ἕνα τῶν μικρῶν τούτων τῶν πιστευόντων εἰς ἐμέ",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "04001800600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if anyone should cause one of these little ones to turn away from his faith in me’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἐπίστευσεν δὲ Ἀβραὰμ τῷ θεῷ",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "04500400300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Abraham trusted in God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ πιστεύων ἐπ᾽ αὐτῷ οὐ μὴ καταισχυνθῇ",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.85",
+              "ILLReferences": [
+                "06000200600030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever believes in him will not be disappointed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004007001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.85",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031010",
+              "Domain": "Etre croyant, la foi chrétienne",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100904200020",
+            "04101601600004",
+            "04101601700008",
+            "04200801200046",
+            "04300100700024",
+            "04300101200024",
+            "04300105000030",
+            "04300201100036",
+            "04300301500008",
+            "04300301600034",
+            "04300301800004",
+            "04300301800020",
+            "04300301800030",
+            "04300303600004",
+            "04300403900014",
+            "04300404100008",
+            "04300404200022",
+            "04300404800030",
+            "04300405300042",
+            "04300503800034",
+            "04300504400008",
+            "04300504600010",
+            "04300602900028",
+            "04300603500040",
+            "04300603600020",
+            "04300604000032",
+            "04300604700012",
+            "04300606400016",
+            "04300606400038",
+            "04300606900006",
+            "04300703100012",
+            "04300703800004",
+            "04300703900022",
+            "04300903500024",
+            "04300903600020",
+            "04300903800008",
+            "04301002600008",
+            "04301004200006",
+            "04301101500012",
+            "04301102600012",
+            "04301102600030",
+            "04301102700012",
+            "04301104000020",
+            "04301600900012",
+            "04301602700024",
+            "04301702000022",
+            "04301903500040",
+            "04302000800034",
+            "04400204400008",
+            "04400400400014",
+            "04400403200010",
+            "04400501400008",
+            "04400801300012",
+            "04401004300030",
+            "04401101700026",
+            "04401102100022",
+            "04401301200014",
+            "04401303900010",
+            "04401304800026",
+            "04401400100038",
+            "04401402300032",
+            "04401500500020",
+            "04401500700070",
+            "04401501100016",
+            "04401701200012",
+            "04401703400012",
+            "04401800800010",
+            "04401800800036",
+            "04401802700042",
+            "04401900200018",
+            "04401900400034",
+            "04401901800008",
+            "04402102000038",
+            "04402102500008",
+            "04500101600028",
+            "04500302200022",
+            "04501000400018",
+            "04501001000006",
+            "04501001100014",
+            "04501001400014",
+            "04501001400020",
+            "04501301100042",
+            "04501501300028",
+            "04600102100054",
+            "04600300500024",
+            "04601402200018",
+            "04601402200042",
+            "04601500200030",
+            "04601501100020",
+            "04800302200036",
+            "04900101300036",
+            "04900101900024",
+            "05000102900024",
+            "05200100700014",
+            "05200201000028",
+            "05200201300068",
+            "05600300800032",
+            "05800400300014",
+            "06000200700012",
+            "06200501000004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être croyant",
+                "être chrétien",
+                "foi chrétienne"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-10 08:09:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "croire en la Bonne Nouvelle de Jésus-Christ et se mettre à sa suite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τοῦ δὲ πλήθους τῶν πιστευσάντων ἦν καρδία καὶ ψυχὴ μία",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.102",
+              "ILLReferences": [
+                "04400403200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the group of those who were believers was one in heart and mind’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "δύναμις γὰρ θεοῦ ἐστιν εἰς σωτηρίαν παντὶ τῷ πιστεύοντι",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "31.102",
+              "ILLReferences": [
+                "04500101600028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for it is God's power to save everyone who is a believer’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004007001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.102",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035005",
+              "Domain": "Entrust To the Care Of",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201601100028",
+            "04300202400010",
+            "04500300200018",
+            "04600901700024",
+            "04800200700010",
+            "05200200400014",
+            "05400101100020",
+            "05600100300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "confier",
+                "remettre aux soins de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est possible de rendre cette expression dans {S:04500300200018} par \"parce que Dieu leur a donné son message pour qu'ils en prennent soin\" ou \"... pour qu'ils le gardent\", toutefois il faut éviter de laisser entendre que le message devait simplement être gardé par les Juifs pour eux-mêmes.",
+              "LastEdited": "2021-12-24 09:38:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "confier une chose aux soins de quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἐπιστεύθησαν τὰ λόγια τοῦ θεοῦ",
+              "ILLLemma": "πιστεύω",
+              "ILLEntryCode": "35.50",
+              "ILLReferences": [
+                "04500300200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because they were entrusted with God's message’ or ‘... with God's promises’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004007001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004007001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀπιστέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀπιστία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄπιστος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀλιγοπιστία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀλιγόπιστος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πιστικός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πίστις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πιστόομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πιστός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πιστεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

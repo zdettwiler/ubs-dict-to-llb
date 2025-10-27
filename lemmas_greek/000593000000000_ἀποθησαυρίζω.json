@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0597"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000593000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065001",
+              "Domain": "Précieux, sans valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400601900002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garder en réserve",
+                "mettre à l'abri"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La combinaison de ἀποθησαυρίζοντας et θεμέλιον pose certains problèmes, car cela constituerait un type de métaphore mixte. Dans certaines langues, il peut donc être utile de parler de θεμέλιον en {S:05400601900002} comme d'\" une aide \" ou même comme de \" quelque chose de précieux \".",
+              "LastEdited": "2021-06-28 10:38:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre en sécurité ce qui est d'une grande importance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποθησαυρίζοντας ἑαυτοῖς θεμέλιον καλὸν εἰς τὸ μέλλον",
+              "ILLLemma": "ἀποθησαυρίζω",
+              "ILLEntryCode": "65.11",
+              "ILLReferences": [
+                "05400601900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘treasuring up for yourselves a good foundation for the future’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000593001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000593001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θησαυρίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποθησαυρίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

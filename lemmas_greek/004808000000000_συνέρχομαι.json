@@ -1,0 +1,307 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4905"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004808000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "συνέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνελθεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "συνέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνελήλυθα"
+          ],
+          "Form": "pf.",
+          "Lemma": "συνέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015013",
+              "Domain": "Gather, Cause To Come Together",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100302000012",
+            "04101405300018",
+            "04200501500018",
+            "04301802000044",
+            "04400100600008",
+            "04400200600012",
+            "04400501600002",
+            "04401002700014",
+            "04401601300040",
+            "04401903200038",
+            "04402203000036",
+            "04402501700002",
+            "04402801700026",
+            "04601101700030",
+            "04601101800008",
+            "04601102000002",
+            "04601103300008",
+            "04601103400022",
+            "04601402300006",
+            "04601402600012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se rassembler, venir ensemble, se retrouver, s'assembler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, des distinctions importantes sont faites dans les termes se référant au rassemblement ou à la réunion de personnes. Ces distinctions sont généralement fondées sur le nombre d'individus, la distance parcourue et le fait que les individus en question constituent ou non un groupe de membres ou une simple agrégation. Compte tenu de ces distinctions, il est probable que des termes très différents seront nécessaires dans les divers contextes énumérés pour cet ensemble de significations connexes.",
+              "LastEdited": "2022-01-27 14:39:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "le mouvement de deux objets ou plusieurs vers une même direction{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν τῷ ἱερῷ, ὅπου πάντες οἱ Ἰουδαῖοι συνέρχονται",
+              "ILLLemma": "συνέρχομαι",
+              "ILLEntryCode": "15.123",
+              "ILLReferences": [
+                "04301802000044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the Temple where all the Jews assemble’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004808001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.123",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015019",
+              "Domain": "Come/Go With, Travel With",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202305500014",
+            "04301103300018",
+            "04400102100008",
+            "04400903900008",
+            "04401002300038",
+            "04401004500016",
+            "04401101200012",
+            "04401503800024",
+            "04402101600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venir avec, aller avec, accompagner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-01-23 13:26:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "venir ou aller avec une ou plusieurs autres personnes "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰησοῦς οὖν ὡς εἶδεν αὐτὴν κλαίουσαν καὶ τοὺς συνελθόντας αὐτῇ Ἰουδαίους κλαίοντας",
+              "ILLLemma": "συνέρχομαι",
+              "ILLEntryCode": "15.148",
+              "ILLReferences": [
+                "04301103300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when Jesus saw her crying and the Jews who were accompanying her also crying’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004808001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.148",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023004",
+              "Domain": "Relations sexuelles",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000101800036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir des relations (sexuelles) avec"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans presque toutes les langues, il est possible de parler des rapports sexuels de manière euphémique, et l'utilisation de γινώσκω[f] et de συνέρχομαι[c] en est une illustration dans le NT grec. Il est possible de traduire γινώσκω dans {S:04200103400026} par simplement \" car je ne suis pas mariée à un homme \", et de même, συνέρχομαι dans {S:04000101800036} peut être rendu par \" avant qu'ils ne soient mariés \". Dans certaines langues, on peut utiliser des expressions telles que 'avant qu'ils ne soient unis' ou 'avant qu'ils ne couchent ensemble' ou 'avant qu'ils ne se découvrent mutuellement.'",
+              "LastEdited": "2022-01-27 14:42:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "sens élargi au figuré de {L:συνέρχομαι<SDBG:συνέρχομαι:000000>}[a] \"aller ensemble\", {D:15.123}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρὶν ἢ συνελθεῖν αὐτοὺς εὑρέθη ἐν γαστρὶ ἔχουσα",
+              "ILLLemma": "συνέρχομαι",
+              "ILLEntryCode": "23.61",
+              "ILLReferences": [
+                "04000101800036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘before they had sexual intercourse, she was found to be pregnant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004808001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004808001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συνέρχομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

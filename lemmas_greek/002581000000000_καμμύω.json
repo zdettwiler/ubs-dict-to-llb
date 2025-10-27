@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2576"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002581000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "καμμύω τοὺς ὀφθαλμούς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027005",
+              "Domain": "Be Willing To Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001301500034",
+            "04402802700034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "refuser de reconnaître",
+                "se boucher les yeux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'interprétation littérale de l'expression \"fermer les yeux\" pose un problème, car elle peut être comprise dans un sens strictement littéral ou comme signifiant la mort.",
+              "LastEdited": "2021-08-17 07:52:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "(expression, littéralement: fermer les yeux) ne pas vouloir apprendre et évaluer quelque chose équitablement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοὺς ὀφθαλμοὺς αὐτῶν ἐκάμμυσαν· μήποτε ἴδωσιν τοῖς ὀφθαλμοῖς",
+              "ILLLemma": "καμμύω",
+              "ILLEntryCode": "27.50",
+              "ILLReferences": [
+                "04402802700034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they have closed their eyes; otherwise, their eyes would see’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002581001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κατά"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "be shut"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "被關上"
+                }
+              ],
+              "Word": "μύω"
+            }
+          ],
+          "Lemma": "καμμύω"
+        }
+      ],
+      "BaseFormID": "002581001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καμμύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

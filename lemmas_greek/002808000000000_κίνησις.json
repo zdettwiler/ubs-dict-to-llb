@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002808000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "κίνησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04300500300018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être en mouvement, bouger, mouvement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Ce mot n’est trouvé qu’en variante: ἐκδεχομένων τὴν τοῦ δατος κίνησιν 'en attente du mouvement de l’eau' {S:04300500300018} (apparat).|Dans plusieurs langues, il peut être nécessaire d'indiquer clairement le type de mouvement qui serait impliqué dans {S:04300500300018}. Le rendu le plus satisfaisant serait peut-être le type de mouvement résultant du bouillonnement d’eau, mais pas l’implication d’être provoqué par la chaleur. Il serait inapproprié d’utiliser un terme qui signifie simplement «secouer», car cela pourrait laisser penser à un séisme.",
+              "LastEdited": "2019-07-26 12:53:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "le mouvement d'un objet solide ou d'une masse, sans indication d'un mouvement en espace "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκδεχομένων τὴν τοῦ ὕδατος κίνησιν",
+              "ILLLemma": "κίνησις",
+              "ILLEntryCode": "16.1",
+              "ILLReferences": [
+                "04300500300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘waiting for the water to move’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "002808001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002808001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κινέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κίνησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

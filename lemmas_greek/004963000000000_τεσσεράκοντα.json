@@ -1,0 +1,304 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5062a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004963000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060002",
+              "Domain": "One, Two, Three, Etc. [Cardinals]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300202000010",
+            "04400402200010",
+            "04400703000008",
+            "04400704200052",
+            "04402301300008",
+            "04402302100026",
+            "04701102400008",
+            "06600700400016",
+            "06601100200050",
+            "06601300500030",
+            "06601400100032",
+            "06601400300054",
+            "06602101700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quarante"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-06-03 07:30:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "nombre cardinal, où il y a quarante instances d'une entité dénombrable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τεσσεράκοντα καὶ ἓξ ἔτεσιν οἰκοδομήθη ὁ ναὸς οὗτος",
+              "ILLLemma": "τεσσεράκοντα",
+              "ILLEntryCode": "60.27",
+              "ILLReferences": [
+                "04300202000010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it has taken forty-six years to build this Temple’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004963001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἔτη τεσσεράκοντα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400703000008",
+            "04400703600040",
+            "04400704200052",
+            "04401302100036",
+            "05800301000002",
+            "05800301700008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "très longtemps"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que la plupart des traductions rendent ἔτη τεσσεράκοντα par \" quarante ans \", l'expression doit probablement être comprise comme signifiant une période de temps exceptionnellement longue. Voir aussi la discussion à {D:67.93}.",
+              "LastEdited": "2022-02-02 16:42:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "peut-être expression temporelle symbolique indiquant une durée de temps très longue"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ποιήσας τέρατα καὶ σημεῖα ... ἐν τῇ ἐρήμῳ ἔτη τεσσεράκοντα",
+              "ILLLemma": "τεσσεράκοντα",
+              "ILLEntryCode": "67.94",
+              "ILLReferences": [
+                "04400703600040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘performing miracles and wonders ... in the desert for a very long time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004963001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.94",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400200008",
+            "04000400200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "un long moment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La plupart des traductions rendent ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα soit par \" quarante jours et quarante nuits \", soit par \" quarante jours \", bien qu'il soit possible, compte tenu de la signification symbolique du nombre \" quarante \", que cette expression doive être comprise comme signifiant une longue période de temps.",
+              "LastEdited": "2022-02-02 16:42:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "([forme abrégée de (3)] littéralement : quarante jours) peut-être expression de temps symbolique indiquant une durée assez longue"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "004963001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἡμέρας τεσσεράκοντα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100101300012",
+            "04200400200004",
+            "04400100300030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "un long moment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La plupart des traductions rendent ἡμέρας τεσσεράκοντα καὶ νύκτας τεσσεράκοντα soit par \" quarante jours et quarante nuits \", soit par \" quarante jours \", bien qu'il soit possible, compte tenu de la signification symbolique du nombre \" quarante \", que cette expression doive être comprise comme signifiant une longue période de temps.",
+              "LastEdited": "2022-02-02 16:43:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "([forme abrégée de (3)] littéralement : quarante jours) peut-être expression de temps symbolique indiquant une durée assez longue"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "004963001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.93",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004963001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τέσσαρες"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τεσσεράκοντα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

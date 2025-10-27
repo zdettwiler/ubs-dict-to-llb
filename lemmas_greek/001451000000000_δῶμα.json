@@ -1,0 +1,227 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1430"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001451000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "δῶμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002700040",
+            "04002401700008",
+            "04101301500010",
+            "04200501900026",
+            "04201200300048",
+            "04201703100018",
+            "04401000900028"
+          ],
+          "LEXLinks": [
+            "realia:3.1.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "toit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase κηρύξατε ἐπὶ τῶν δωμάτων 'proclamer sur les toits' ({S:04001002700040}) est un locution signifiant 'proclamer publiquement' (voir {D:28.64}). Voir {D:7.50} pour les commentaires relatifs aux problèmes de traduction.",
+              "LastEdited": "2021-04-23 15:52:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'espace qui est au-dessus d'une maison à toit plat"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἐπὶ τοῦ δώματος μὴ καταβάτω",
+              "ILLLemma": "δῶμα",
+              "ILLEntryCode": "7.51",
+              "ILLReferences": [
+                "04002401700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘one who is on top of the house must not go down’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001451001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐπὶ τῶν δωμάτων"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028004",
+              "Domain": "Able To Be Known",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002700040",
+            "04201200300048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en public",
+                "publiquement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 09:36:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : sur les toits) relatif à ce qui est largement connu du fait que l'événement en question a eu lieu en public{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃ εἰς τὸ οὖς ἀκούετε κηρύξατε ἐπὶ τῶν δωμάτων",
+              "ILLLemma": "δῶμα",
+              "ILLEntryCode": "28.64",
+              "ILLReferences": [
+                "04001002700040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what you hear in private, proclaim publicly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001451001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001451001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐνδώμησις"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐποικοδομέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "οἰκοδομέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "οἰκοδομή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "οἰκοδόμος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συνοικοδομέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δῶμα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est très possible que les deux expressions de {D:28.64} diffèrent quelque peu dans leur sens, ou du moins dans leur connotation, mais il est difficile, voire impossible, de le démontrer à partir des contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

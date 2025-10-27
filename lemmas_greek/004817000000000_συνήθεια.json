@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4914"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004817000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "συνήθεια",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "041002",
+              "Domain": "Custom, Tradition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301803900006",
+            "04600800700020",
+            "04601101600018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "coutume",
+                "usage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de substantif pour \"coutume\" ou \"habitude\", mais le même sens est communiqué par des aspects verbaux ou des locutions adverbiales indiquant une action habituelle. Par exemple, dans le cas de {S:04301904000030}, on peut traduire dans certaines langues \"comme c'est la façon dont les Juifs enterrent toujours les gens\", et pour {S:04601101600018}, on peut traduire \"ce n'est pas ce que nous faisons habituellement\".",
+              "LastEdited": "2022-01-27 15:00:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "schéma de conduite plus ou moins déterminé par la tradition et en général validé par la société"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμεῖς τοιαύτην συνήθειαν οὐκ ἔχομεν",
+              "ILLLemma": "συνήθεια",
+              "ILLEntryCode": "41.25",
+              "ILLReferences": [
+                "04601101600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we do not have such a custom’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004817001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "041",
+              "Domain": "Comportement et États associés",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "41.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004817001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐθίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "συνήθεια",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

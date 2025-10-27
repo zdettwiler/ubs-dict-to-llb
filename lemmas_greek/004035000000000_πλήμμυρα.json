@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4132"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004035000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "πλήμμυρα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200604800032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inondation",
+                "crue"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On pourrait très bien rendre {S:04200604800032} par \"lorsque la rivière a débordé de son lit, elle a fait irruption dans la maison\". Dans certains cas, il n'est pas possible d'utiliser un terme qui serait plus ou moins littéralement \"éclater contre\", mais on peut dire \"a essayé de faire s'effondrer la maison\" ou \"a essayé de détruire la maison\".",
+              "LastEdited": "2021-12-24 11:16:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "un fleuve ou un courant qui déborde de ses rives"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πλημμύρης δὲ γενομένης προσέρηξεν ὁ ποταμὸς τῇ οἰκίᾳ ἐκείνῃ",
+              "ILLLemma": "πλήμμυρα",
+              "ILLEntryCode": "14.33",
+              "ILLReferences": [
+                "04200604800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when a flood came, the river broke against that house’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004035001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "πίμπλημι"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "flow, stream"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "流，河流"
+                }
+              ],
+              "Word": "μύρω"
+            }
+          ],
+          "Lemma": "πλήμμυρα"
+        }
+      ],
+      "BaseFormID": "004035001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλήμμυρα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

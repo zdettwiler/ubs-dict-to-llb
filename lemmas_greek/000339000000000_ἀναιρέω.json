@@ -1,0 +1,339 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0337"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000339000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνελῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνελεῖ"
+          ],
+          "Form": "3sg.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνεῖλα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέλω"
+          ],
+          "Form": "subj.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνελεῖν"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέλοι"
+          ],
+          "Form": "opt.3sg.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνῃρέθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἀναιρέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201600026",
+            "04202200200020",
+            "04202303200018",
+            "04400202300028",
+            "04400503300014",
+            "04400503600038",
+            "04400702800004",
+            "04400702800016",
+            "04400902300018",
+            "04400902400038",
+            "04400902900022",
+            "04401003900036",
+            "04401200200002",
+            "04401302800016",
+            "04401602700036",
+            "04402202000042",
+            "04402301500062",
+            "04402302100046",
+            "04402302700020",
+            "04402500300024",
+            "04402601000042",
+            "05300200800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tuer",
+                "exécuter",
+                "mise à mort"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-04 09:23:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "se débarasser de quelqu'un par exécution, souvent par des procédures légales ou presque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐθυμώθη λίαν, καὶ ἀποστείλας ἀνεῖλεν πάντας τοὺς παῖδας τοὺς ἐν Βηθλέεμ",
+              "ILLLemma": "ἀναιρέω",
+              "ILLEntryCode": "20.71",
+              "ILLReferences": [
+                "04000201600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was furious and gave orders to kill all the boys in Bethlehem’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000339001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.71",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05801000900020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "abolir",
+                "invalider",
+                "supprimer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir {D:76.21}.",
+              "LastEdited": "2021-03-05 16:57:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "éliminer ou retirer la validité d'une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναιρεῖ τὸ πρῶτον ἵνα τὸ δεύτερον στήσῃ",
+              "ILLLemma": "ἀναιρέω",
+              "ILLEntryCode": "76.22",
+              "ILLReferences": [
+                "05801000900020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he does away with the first in order to establish the second’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000339001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "076",
+              "Domain": "Power, Force",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "76.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀναιρέομαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035007",
+              "Domain": "Adopter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400702100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "adopter",
+                "adoption"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'adoption est considérée comme \"faire d'un enfant un fils\" ou \"faire en sorte qu'un enfant devienne une fille\". Dans certains cas, l'expression équivalente est simplement \"traiter quelqu'un comme un fils\" ou \"... une fille\".",
+              "LastEdited": "2021-03-05 16:59:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "déclarer officiellement et légalement que celui qui n'est pas notre propre enfant doit désormais être traité et soigner comme s'il l'était, ce qui inclut les pleins droits à l'héritage"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκτεθέντος δὲ αὐτοῦ ἀνείλατο αὐτὸν ἡ θυγάτηρ Φαραὼ",
+              "ILLLemma": "ἀναιρέω",
+              "ILLEntryCode": "35.53",
+              "ILLReferences": [
+                "04400702100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when he was put out of his home, the daughter of Pharaoh adopted him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000339001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000339001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "grab, kill"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "抓住，殺死"
+            }
+          ],
+          "Word": "αἱρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναιρέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀναιρέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

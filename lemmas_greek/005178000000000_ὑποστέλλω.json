@@ -1,0 +1,213 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5288"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005178000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπεστειλάμην"
+          ],
+          "Form": "aor.midd.",
+          "Lemma": "ὑποστέλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑποστείληται"
+          ],
+          "Form": "subj.3sg.",
+          "Lemma": "ὑποστέλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402002000006",
+            "04402002700006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se retenir de, se rétrécir, éviter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ὑποστέλλω<SDBG:ὑποστέλλω:000000>} dans {S:04402002700006}, voir {D:68.53}.",
+              "LastEdited": "2022-02-07 08:17:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "se retenir de faire quelque chose, avec l'implication d'un sentiment d'inquiétude effrayante "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ ὑπεστειλάμην τοῦ μὴ ἀναγγεῖλαι πᾶσαν τὴν βουλὴν τοῦ θεοῦ ὑμῖν",
+              "ILLLemma": "ὑποστέλλω",
+              "ILLEntryCode": "13.160",
+              "ILLReferences": [
+                "04402002700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I have not held back from announcing to you the whole purpose of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005178001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.160",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068004",
+              "Domain": "Cease, Stop",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402002700006",
+            "04800201200030",
+            "05801003800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cesser, arrêter, désister de faire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de traduire cette phrase dans {S:04800201200030} par \" il se retira et se sépara \". Pour une autre interprétation de {L:ὑποστέλλω<SDBG:ὑποστέλλω:000000>} dans {S:04402002700006}, voir {D:13.160}.",
+              "LastEdited": "2022-02-07 08:18:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "cesser de faire quelque chose de valeur positive présumée à cause de circonstances adverses ou la peur "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ ὑπεστειλάμην τοῦ μὴ ἀναγγεῖλαι πᾶσαν τὴν βουλὴν τοῦ θεοῦ ὑμῖν",
+              "ILLLemma": "ὑποστέλλω",
+              "ILLEntryCode": "68.53",
+              "ILLReferences": [
+                "04402002700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I have not ceased to announce to you the whole purpose of God’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὑπέστελλεν καὶ ἀφώριζεν ἑαυτὸν",
+              "ILLLemma": "ὑποστέλλω",
+              "ILLEntryCode": "68.53",
+              "ILLReferences": [
+                "04800201200030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he stopped and held himself aloof’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005178001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005178001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στέλλομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑποστέλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

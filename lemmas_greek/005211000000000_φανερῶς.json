@@ -1,0 +1,177 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5320"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005211000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028004",
+              "Domain": "Able To Be Known",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100104500030",
+            "04300701000030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "publiquement, ouvertement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression \"il n'allait pas au grand jour\" ({S:04300701000030}) peut souvent être rendue par \"il n'allait pas là où les gens pouvaient le voir\" ou \"les gens ne voyaient pas où il était\".",
+              "LastEdited": "2022-02-07 16:29:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à la manière dont quelque chose peut facilement être connu par le public, avec l'implication que les événements connexes se déroulent en plein air"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τότε καὶ αὐτὸς ἀνέβη οὐ φανερῶς ἀλλ᾽ [ὡς] ἐν κρυπτῷ",
+              "ILLLemma": "φανερῶς",
+              "ILLEntryCode": "28.63",
+              "ILLReferences": [
+                "04300701000030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he also went; however, he did not go openly, but secretly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005211001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.63",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401000300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "clair, évident, clairement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-16 12:55:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de la racine φαν- \"paraître\", {D:24.18}, {D:24.19}) relatif à ce qui paraît clair et évident.\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶδεν ἐν ὁράματι φανερῶς",
+              "ILLLemma": "φανερῶς",
+              "ILLEntryCode": "24.20",
+              "ILLReferences": [
+                "04401000300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he saw clearly in a vision’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005211001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005211001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φανερῶς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

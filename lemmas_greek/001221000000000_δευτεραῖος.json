@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1206"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001221000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "δευτεραῖος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402801300024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "le lendemain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines personnes ont interprété δευτεραῖος comme une période de deux jours, de sorte que l'on peut traduire 'après deux jours nous sommes arrivés à Puteoli'. Bien que l'usage général du grec ne semble pas corroborer ce sens pour δευτεραῖος, le contexte de {S:04402801300024} peut impliquer un intervalle de deux jours.",
+              "LastEdited": "2021-04-21 16:00:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au second jour sur deux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δευτεραῖοι ἤλθομεν εἰς Ποτιόλους",
+              "ILLLemma": "δευτεραῖος",
+              "ILLEntryCode": "67.180",
+              "ILLReferences": [
+                "04402801300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘on the second day we came to Puteoli’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001221001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.180",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001221001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δύο"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δευτεραῖος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

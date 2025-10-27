@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3400"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003307000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "μίλιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "081006",
+              "Domain": "Specific Measures of Length",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504100010"
+          ],
+          "LEXLinks": [
+            "realia:11.4.2.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mile, kilomètre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant {S:04000504100010} dans le système métrique, il serait préférable de dire simplement \"celui qui vous oblige à porter son sac sur un kilomètre\" plutôt que de proposer une distance plus précise, à savoir \"un kilomètre et demi\".",
+              "LastEdited": "2021-09-03 09:36:24",
+              "DefinitionLong": "",
+              "DefinitionShort": "un mile romain, composé de mille (1000) pas et équivalent à un peu moins d'un mile anglais mais égal à environ un kilomètre et demi"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅστις σε ἀγγαρεύσει μίλιον ἕν",
+              "ILLLemma": "μίλιον",
+              "ILLEntryCode": "81.29",
+              "ILLReferences": [
+                "04000504100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever forces you to carry his pack one mile’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003307001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "081",
+              "Domain": "Spacial Dimensions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "81.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003307001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μίλιον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

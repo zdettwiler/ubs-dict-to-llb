@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2330"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002335000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "θέρος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002403200046",
+            "04101302800046",
+            "04202103000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "été"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines régions des Tropiques, il est difficile de trouver un terme satisfaisant pour θέρος. Il n'est pas toujours possible, par exemple, d'utiliser l'expression \" la saison chaude \", car elle peut désigner la fin d'une saison sèche juste avant le début des pluies. Normalement, on peut donc associer θέρος à la \"saison des pluies\", mais un contexte tel que {S:04202103000024} peut s'avérer difficile, car on ne dirait pas normalement \"lorsque vous voyez que les arbres sortent leurs feuilles, vous savez que la saison des pluies est proche\", car les arbres ne sortent normalement leurs feuilles qu'après le début de la saison des pluies. Il peut donc être nécessaire de rendre {S:04202103000024} par \"quand tu vois les arbres faire des feuilles, tu sais que le temps de la croissance est proche\" ou \"... le temps pour les arbres de produire des fruits\".",
+              "LastEdited": "2021-08-12 09:55:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "la période la plus chaude de l'année et la principale saison pour la croissance de la végétation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅταν προβάλωσιν ἤδη, βλέποντες ἀφ᾽ ἑαυτῶν γινώσκετε ὅτι ἤδη ἐγγὺς τὸ θέρος ἐστίν",
+              "ILLLemma": "θέρος",
+              "ILLEntryCode": "67.163",
+              "ILLReferences": [
+                "04202103000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when you see that (the trees) are putting out leaves, you know that summer is near’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002335001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.163",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002335001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θερμαίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "θέρος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

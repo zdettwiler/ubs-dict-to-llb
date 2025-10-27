@@ -1,0 +1,141 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0564"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000562000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀπερίτμητος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "ἀπερίτμητος καρδίᾳ καὶ τοῖς ὠσίν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088028",
+              "Domain": "Stubbornness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400705100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "têtu",
+                "totalement inflexible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les contextes illustrés par σκληροτράχηλος, ἀπερίτμητος καρδίᾳ καὶ τοῖς ὠσίν, et σκληροκαρδία, le point central de l'entêtement et de l'obstination est le refus d'être enseigné ou de comprendre.",
+              "LastEdited": "2021-06-23 14:03:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : incirconcis du cœur et des oreilles) relatif au fait d'être entêté et obstiné{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Σκληροτράχηλοι καὶ ἀπερίτμητοι καρδίαις καὶ τοῖς ὠσίν",
+              "ILLLemma": "ἀπερίτμητος",
+              "ILLEntryCode": "88.224",
+              "ILLReferences": [
+                "04400705100006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘stubborn and obstinate in your thinking and understanding’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000562001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.224",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τομός"
+            }
+          ],
+          "Lemma": "ἀπερίτμητος"
+        }
+      ],
+      "BaseFormID": "000562001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπερίτμητος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "La série d'expressions de {D:88.224} semble différer quelque peu en intensité de l'obstination de σκληρότης ({D:88.223})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

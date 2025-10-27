@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0307"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000308000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015025",
+              "Domain": "Tirer, Extraire, Traîner/Glisser",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001304800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "remonter",
+                "tirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, des distinctions claires sont faites en fonction de la manière dont on tire ou dessine quelque chose. Par exemple, tirer quelque chose au moyen d'une corde peut être totalement différent d'un terme indiquant que l'objet lui-même a été saisi et qu'il est tiré ou traîné. ",
+              "LastEdited": "2021-03-05 15:38:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "tirer ou extraire une chose vers le haut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἣν ὅτε ἐπληρώθη ἀναβιβάσαντες ἐπὶ τὸν αἰγιαλὸν",
+              "ILLLemma": "ἀναβιβάζω",
+              "ILLEntryCode": "15.213",
+              "ILLReferences": [
+                "04001304800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when it was full, they pulled it up onto the shore’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000308001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.213",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000308001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "lift up"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "舉起"
+            }
+          ],
+          "Word": "βιβάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναβιβάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

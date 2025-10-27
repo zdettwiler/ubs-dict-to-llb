@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2341"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002346000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039005",
+              "Domain": "Strife, Struggle",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601503200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être aux prises avec",
+                "devoir affronter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certaines personnes ont supposé que θηριομαχέω dans {S:04601503200008} doit être compris dans un sens littéral, mais cela est très peu probable. On peut cependant préserver quelque chose de la force figurative de cette expression en rendant cette question dans {S:04601503200008} par \"si j'ai, pour ainsi dire, combattu des \"bêtes sauvages\" ici à Éphèse simplement pour des motifs humains, qu'ai-je gagné ?\". (TEV). En transformant une métaphore en un style imagé, on peut préserver quelque chose de la valeur figurative de la phrase, tout en évitant d'introduire un éventuel malentendu.",
+              "LastEdited": "2021-08-12 10:02:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de θηριομαχέω \"être forcé à se battre avec des bêtes sauvages\", ne figurant pas dans le NT) être en conflit avec une opposition forte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ κατὰ ἄνθρωπον ἐθηριομάχησα ἐν Ἐφέσῳ, τί μοι τὸ ὄφελος;",
+              "ILLLemma": "θηριομαχέω",
+              "ILLEntryCode": "39.28",
+              "ILLReferences": [
+                "04601503200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if I was in serious conflict in Ephesus simply from human motives, what advantage have I gained?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002346001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "θηρεύω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "μάχομαι"
+            }
+          ],
+          "Lemma": "θηριομαχέω"
+        }
+      ],
+      "BaseFormID": "002346001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θηριομαχέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

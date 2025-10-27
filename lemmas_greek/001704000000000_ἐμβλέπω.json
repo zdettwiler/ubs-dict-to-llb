@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1689"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001704000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602600002",
+            "04001902600002",
+            "04100802500030",
+            "04101002100008",
+            "04101002700002",
+            "04101406700012",
+            "04202001700006",
+            "04202206100010",
+            "04300103600004",
+            "04300104200012",
+            "04400101100016",
+            "04402201100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "regarder en face",
+                "fixer du regard",
+                "scruter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04300103600004}, le sens de ἐμβλέπω peut ne pas différer de façon significative du sens de {L:βλέπω<SDBG:βλέπω:000000>} dans {S:04300102900006} (voir {D:24.7}).",
+              "LastEdited": "2021-05-06 08:59:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "diriger son regard et son attention vers un objet particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "στραφεὶς ὁ κύριος ἐνέβλεψεν τῷ Πέτρῳ",
+              "ILLLemma": "ἐμβλέπω",
+              "ILLEntryCode": "24.9",
+              "ILLReferences": [
+                "04202206100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the Lord turned around and looked straight at Peter’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001704001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000602600002{N:002}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réfléchir à",
+                "considérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans de nombreuses langues, le concept de penser est étroitement lié aux termes se référant à la perception. Par exemple, dans certaines langues, on peut parler de penser en terme de\"voir avec le coeur\" ou \"regarder avec le foie\".",
+              "LastEdited": "2021-05-06 09:01:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "traiter une information en prenant en considération les divers aspects{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐμβλέψατε εἰς τὰ πετεινὰ τοῦ οὐρανοῦ",
+              "ILLLemma": "ἐμβλέπω",
+              "ILLEntryCode": "30.1",
+              "ILLReferences": [
+                "04000602600002{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘consider the birds which fly in the sky’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001704001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001704001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βλέπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμβλέπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

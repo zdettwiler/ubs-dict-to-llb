@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1180"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001196000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060002",
+              "Domain": "One, Two, Three, Etc. [Cardinals]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000101700020",
+            "04000101700038",
+            "04000101700058",
+            "04701200200014",
+            "04800200100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quatorze"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que δεκατέσσαρες dans {S:04000101700058} ait une signification symbolique étant donné qu'il équivaut à deux fois sept. D'autres ont suggéré que le nombre quatorze est dérivé de la valeur du nom de David basée sur les valeurs numériques des consonnes dans la forme hébraïque du nom. Cela pourrait expliquer certaines irrégularités dans l'énumération des générations. ",
+              "LastEdited": "2021-04-21 15:38:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "nombre cardinal, où il existe quatorze instances d'une entité dénombrable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπὸ Ἀβραὰμ ἕως Δαυὶδ γενεαὶ δεκατέσσαρες",
+              "ILLLemma": "δεκατέσσαρες",
+              "ILLEntryCode": "60.22",
+              "ILLReferences": [
+                "04000101700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘from Abraham to David, fourteen generations’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001196001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.22",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δέκα"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τέσσαρες"
+            }
+          ],
+          "Lemma": "δεκατέσσαρες"
+        }
+      ],
+      "BaseFormID": "001196001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δεκατέσσαρες",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

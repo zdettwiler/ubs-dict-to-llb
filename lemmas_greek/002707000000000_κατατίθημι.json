@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2698"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002707000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατέθηκα"
+          ],
+          "Form": "aor.",
+          "Lemma": "κατατίθημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "καταθέσθαι"
+          ],
+          "Form": "aor.midd.inf.",
+          "Lemma": "κατατίθημι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090013",
+              "Domain": "Expérienceur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402402700026",
+            "04402500900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gagner",
+                "obtenir",
+                "se faire une réserve de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il serait plus naturel de traduire par \"et souhaitant que les Juifs lui témoignent de la sympathie\" ou \"et espérant que les Juifs l'apprécient\".",
+              "LastEdited": "2021-08-18 06:09:21",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": [
+            "κατατίθεμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θέλων τε χάριτα καταθέσθαι τοῖς Ἰουδαίοις",
+              "ILLLemma": "κατατίθημι",
+              "ILLEntryCode": "90.62",
+              "ILLReferences": [
+                "04402402700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and wanting to gain favor with the Jews’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002707001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.62",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002707001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τίθημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κατατίθημι",
+  "Notes": [],
+  "AlternateLemmas": [
+    "κατατίθεμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

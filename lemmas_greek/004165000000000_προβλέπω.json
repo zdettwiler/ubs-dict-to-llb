@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4265"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004165000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035003",
+              "Domain": "Provide For, Support",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801104000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pourvoir à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est peut-être possible de traduire προβλέπομαι dans {S:05801104000014} par \" pourvoir en prévoyant \" ou \" ... en déterminant à l'avance \" (voir {D:30.100}).",
+              "LastEdited": "2022-01-06 10:04:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "pourvoir aux besoins des autres, avec l'implication d'anticipation du besoin en question. "
+            }
+          ],
+          "LEXForms": [
+            "προβλέπομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ θεοῦ περὶ ἡμῶν κρεῖττόν τι προβλεψαμένου",
+              "ILLLemma": "προβλέπω",
+              "ILLEntryCode": "35.35",
+              "ILLReferences": [
+                "05801104000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for God had provided something better for us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004165001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.35",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030006",
+              "Domain": "To Choose, To Select, To Prefer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801104000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "choisir préalablement, sélectionner en avance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre προβλέπομαι dans {S:05801104000014} comme signifiant \" décider à l'avance \" (comparer les significations dans {D:30.84}) ou \" prévoir \" ({D:35.35}).",
+              "LastEdited": "2022-01-06 10:05:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "choisir ou sélectionner en avance par rapport à un autre événement. "
+            }
+          ],
+          "LEXForms": [
+            "προβλέπομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῦ θεοῦ περὶ ἡμῶν κρεῖττόν τι προβλεψαμένου",
+              "ILLLemma": "προβλέπω",
+              "ILLEntryCode": "30.100",
+              "ILLReferences": [
+                "05801104000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because God had chosen ahead of time an even better plan for us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004165001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.100",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004165001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βλέπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "προβλέπω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "προβλέπομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1012"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001019000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῆς"
+          ],
+          "Form": "",
+          "Lemma": "βουλή",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030004",
+              "Domain": "To Intend, To Purpose, To Plan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200703000016",
+            "04202305100012",
+            "04400202300008",
+            "04400402800016",
+            "04400503800040",
+            "04401303600020",
+            "04402002700018",
+            "04402704200008",
+            "04600400500044",
+            "04900101100028",
+            "05800601700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "plan",
+                "intention",
+                "but"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-26 07:37:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:βούλομαι<SDBG:βούλομαι:000001>}[b] et βουλεύομαι[a] \"avoir l'intention de, prévoir, compter\", {D:30.56}) ce qui a été résolu et prévu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῶν δὲ στρατιωτῶν βουλὴ ἐγένετο ἵνα τοὺς δεσμώτας ἀποκτείνωσιν",
+              "ILLLemma": "βουλή",
+              "ILLEntryCode": "30.57",
+              "ILLReferences": [
+                "04402704200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a plan by the soldiers to kill the prisoners’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001019001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τίθημι βουλήν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033027",
+              "Domain": "Conseiller",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402701200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conseiller",
+                "recommander"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-26 07:31:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : mettre un plan) proposer un plan d'action"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ πλείονες ἔθεντο βουλὴν ἀναχθῆναι ἐκεῖθεν",
+              "ILLLemma": "βουλή",
+              "ILLEntryCode": "33.296",
+              "ILLReferences": [
+                "04402701200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘most of the men advised putting out to sea from there’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001019001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.296",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001019001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βούλομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βουλή",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

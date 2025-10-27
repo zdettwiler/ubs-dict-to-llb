@@ -1,0 +1,394 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1392"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001412000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033037",
+              "Domain": "Praise",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600200042",
+            "04000900800014",
+            "04001503100034",
+            "04100201200030",
+            "04200202000010",
+            "04200401500016",
+            "04200502500030",
+            "04200502600012",
+            "04200701600012",
+            "04201301300020",
+            "04201701500024",
+            "04201804300014",
+            "04202304700014",
+            "04401101800012",
+            "04401304800014",
+            "04402102000008",
+            "04500102100016",
+            "04501101300034",
+            "04501500600012",
+            "04501500900012",
+            "04601202600022",
+            "04700901300014",
+            "04800102400004",
+            "05300300100028",
+            "06000401600014",
+            "06601500400014",
+            "06601800700004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "louer",
+                "rendre gloire",
+                "louange"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-28 09:41:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "parler d'une chose comme étant particulièrement belle et méritant d'être honorée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὥσπερ οἱ ὑποκριταὶ ποιοῦσιν ... ὅπως δοξασθῶσιν ὑπὸ τῶν ἀνθρώπων",
+              "ILLLemma": "δοξάζω",
+              "ILLEntryCode": "33.357",
+              "ILLReferences": [
+                "04000600200042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘like the show-offs do ... so that people will praise them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001412001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.357",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087002",
+              "Domain": "Honor or Respect in Relation to Status",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000600200042",
+            "04300805400010",
+            "04300805400034",
+            "04302101900014",
+            "04600602000008",
+            "04601202600022",
+            "05800500500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "honorer",
+                "estimer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-28 10:16:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "attribuer une position élevée à quelqu'un en l'honorant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπως δοξασθῶσιν ὑπὸ τῶν ἀνθρώπων",
+              "ILLLemma": "δοξάζω",
+              "ILLEntryCode": "87.8",
+              "ILLReferences": [
+                "04000600200042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that they may be honored by the people’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔστιν ὁ πατήρ μου ὁ δοξάζων με",
+              "ILLLemma": "δοξάζω",
+              "ILLEntryCode": "87.8",
+              "ILLReferences": [
+                "04300805400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who honors me is my Father’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001412001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087003",
+              "Domain": "High Status or Rank [including persons of high status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000501600032",
+            "04300703900042",
+            "04301100400040",
+            "04301201600022",
+            "04301202300022",
+            "04301202800004",
+            "04301202800026",
+            "04301202800032",
+            "04301303100014",
+            "04301303100030",
+            "04301303200008",
+            "04301303200020",
+            "04301303200032",
+            "04301401300026",
+            "04301500800006",
+            "04301601400006",
+            "04301700100034",
+            "04301700100048",
+            "04301700400006",
+            "04301700500006",
+            "04301701000024",
+            "04400301300034",
+            "04400402100034",
+            "04500803000036",
+            "04600602000008",
+            "04700301000008",
+            "04700301000012",
+            "06000201200042",
+            "06000401100040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre glorieusement grand",
+                "glorifier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, l'équivalent de cette expression dans {S:04301700500006} peut être \"élève-moi haut\" ou \"donne-moi une grande gloire aux yeux de\".",
+              "LastEdited": "2021-04-23 15:24:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un ait une glorieuse grandeur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ νῦν δόξασόν με σύ, πάτερ",
+              "ILLLemma": "δοξάζω",
+              "ILLEntryCode": "87.24",
+              "ILLReferences": [
+                "04301700500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and now, Father, glorify me’ or ‘... give me that glorious greatness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001412001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "065001",
+              "Domain": "Précieux, sans valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06000100800032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être merveilleux",
+                "être glorieux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 09:35:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "être d'une valeur exceptionnelle, impliquant d'être particulièrement digne d'éloges"
+            }
+          ],
+          "LEXForms": [
+            "δοξάζομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀγαλλιᾶσθε χαρᾷ ἀνεκλαλήτῳ καὶ δεδοξασμένῃ",
+              "ILLLemma": "δοξάζω",
+              "ILLEntryCode": "65.5",
+              "ILLReferences": [
+                "06000100800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘rejoice with glorious joy which cannot be put into words’ or ‘rejoice with unspeakable and glorious joy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001412001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "065",
+              "Domain": "Valeur",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "65.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001412001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δοκέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δοξάζω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "δοξάζομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

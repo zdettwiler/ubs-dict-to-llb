@@ -1,0 +1,144 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0705"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000700000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060001",
+              "Domain": "Number, Countless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001003000018",
+            "04201200700018",
+            "06600700900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "compter",
+                "dénombrer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-25 11:50:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀριθμός<SDBG:ἀριθμός:000000>}[a] \"nombre\", {D:60.1}) utiliser des nombres pour déterminer une quantité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αἱ τρίχες τῆς κεφαλῆς πᾶσαι ἠριθμημέναι εἰσίν",
+              "ILLLemma": "ἀριθμέω",
+              "ILLEntryCode": "60.3",
+              "ILLReferences": [
+                "04001003000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the hairs of the head are numbered’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο",
+              "ILLLemma": "ἀριθμέω",
+              "ILLEntryCode": "60.3",
+              "ILLReferences": [
+                "06600700900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a great multitude which no one was able to count’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000700001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000700001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀναρίθμητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀριθμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καταριθμέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀριθμέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "ἀριθμέω pourrait être classé comme un type d'activité mentale, mais comme sa base dérivationnelle se trouve dans ce domaine du Nombre, il semble préférable de le conserver ici, comme c'est normalement le cas pour les dérivés sémantiques."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

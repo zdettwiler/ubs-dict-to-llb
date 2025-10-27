@@ -1,0 +1,196 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5186"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005077000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700400400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire que quelqu'un ne comprenne pas",
+                "obscurcir l'intelligence de quelqu'un"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 13:12:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé au sens causatif de  {L:τυφλός<SDBG:τυφλός:000001>}[b] \"incapable de comprendre\", {D:32.42}) faire que quelqu'un ne puisse pas comprendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐτύφλωσεν τὰ νοήματα τῶν ἀπίστων",
+              "ILLLemma": "τυφλόω",
+              "ILLEntryCode": "32.43",
+              "ILLReferences": [
+                "04700400400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he made unbelievers unable to understand’ or ‘he made unbelievers minds unable to comprehend’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005077001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τυφλόω τοὺς ὀφθαλμούς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032004",
+              "Domain": "Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301204000002",
+            "06200201100048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre incompréhensible",
+                "rendre incapable de comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans certaines langues, il existe une relation étroite entre les yeux et la compréhension, dans de nombreuses langues, il est tout simplement impossible d'utiliser l'idiome \"aveugler les yeux\" pour parler de \"faire en sorte que quelqu'un ne comprenne pas\". Le problème devient particulièrement difficile lorsqu'on parle de \" l'obscurité qui aveugle les yeux \", comme dans {S:06200201100048}. On peut comprendre qu'une \" lumière vive puisse aveugler les yeux \", mais il serait étrange de penser que les \" ténèbres \" puissent avoir un tel effet. Dans le contexte de {S:06200201100048}, les ténèbres ne sont évidemment pas des ténèbres au sens propre, mais un état de péché. C'est pourquoi, dans certaines langues, il peut être nécessaire de traduire \"leur péché les a empêchés de comprendre\" ou \"parce qu'ils pèchent, ils ne peuvent pas comprendre\".",
+              "LastEdited": "2022-02-05 17:50:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : aveugler les yeux) faire que quelqu'un n'a plus la faculté de comprendre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τετύφλωκεν αὐτῶν τοὺς ὀφθαλμοὺς",
+              "ILLLemma": "τυφλόω",
+              "ILLEntryCode": "32.25",
+              "ILLReferences": [
+                "04301204000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he has made it impossible for them to understand’ (literally ‘he has blinded their eyes’)"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἡ σκοτία ἐτύφλωσεν τοὺς ὀφθαλμοὺς αὐτοῦ",
+              "ILLLemma": "τυφλόω",
+              "ILLEntryCode": "32.25",
+              "ILLReferences": [
+                "06200201100048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the darkness has made it impossible for him to understand’ (literally ‘the darkness has blinded his eyes’)"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005077001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005077001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τυφλός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τυφλόω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

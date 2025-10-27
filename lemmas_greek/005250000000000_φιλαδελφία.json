@@ -1,0 +1,150 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5360"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005250000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "φιλαδελφία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025003",
+              "Domain": "Love, Affection, Compassion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501201000004",
+            "05200400900008",
+            "05801300100004",
+            "06000102200022",
+            "06100100700012",
+            "06100100700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "amour pour un compagnon croyant",
+                "tendresse pour un ami croyant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le NT, les termes {L:φιλαδελφία<SDBG:φιλαδελφία:000000>} et {L:φιλάδελφος<SDBG:φιλάδελφος:000000>} ({D:25.35}) ont acquis des significations hautement spécialisées qui limitent la portée de la référence aux autres croyants. Dans des contextes non bibliques, ces termes feraient référence à l'affection ou à l'amour pour des personnes appartenant à ce qu'on appelle un \" groupe interne \", mais dans le NT, ce groupe interne est défini en termes de foi chrétienne.",
+              "LastEdited": "2022-02-09 13:43:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "sentiment affectueux envers un compagnon croyant en Christ"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Περὶ δὲ τῆς φιλαδελφίας οὐ χρείαν ἔχετε γράφειν ὑμῖν",
+              "ILLLemma": "φιλαδελφία",
+              "ILLEntryCode": "25.34",
+              "ILLReferences": [
+                "05200400900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there is no need to write you about affection for your fellow believers’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἡ φιλαδελφία μενέτω",
+              "ILLLemma": "φιλαδελφία",
+              "ILLEntryCode": "25.34",
+              "ILLReferences": [
+                "05801300100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘keep on loving one another as fellow believers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005250001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "φιλέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἀδελφός"
+            }
+          ],
+          "Lemma": "φιλαδελφία"
+        }
+      ],
+      "BaseFormID": "005250001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φιλαδελφία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

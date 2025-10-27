@@ -1,0 +1,358 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4281"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004178000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προελεύσομαι"
+          ],
+          "Form": "fut.",
+          "Lemma": "προέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προῆλθον"
+          ],
+          "Form": "aor.",
+          "Lemma": "προέρχομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "προελθών"
+          ],
+          "Form": "ptc.",
+          "Lemma": "προέρχομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015001",
+              "Domain": "Move, Come/Go",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002603900004",
+            "04101403500004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avancer, aller en avant, aller devant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-12 15:38:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer de bouger en avant{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προελθὼν μικρὸν ἔπεσεν ἐπὶ πρόσωπον αὐτοῦ",
+              "ILLLemma": "προέρχομαι",
+              "ILLEntryCode": "15.16",
+              "ILLReferences": [
+                "04002603900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he went a little farther on and fell face down to the ground’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004178001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015003",
+              "Domain": "Passer, traverser, contourner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401201000048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'avancer, poursuivre son chemin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter ῥύμην μίαν dans {S:04401201000048} comme faisant référence à une section ou un bloc particulier d'une rue ; on peut donc traduire \" ils sont allés une rue plus loin \".",
+              "LastEdited": "2022-01-06 10:12:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "bouger continuellement sur un chemin ou trajet précis. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξελθόντες προῆλθον ῥύμην μίαν",
+              "ILLLemma": "προέρχομαι",
+              "ILLEntryCode": "15.27",
+              "ILLReferences": [
+                "04401201000048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they went out and passed along a street’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004178001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015015",
+              "Domain": "Come/Go Prior To",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100603300034",
+            "04200101700006",
+            "04402000500006",
+            "04402001300006",
+            "04700900500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venir/aller devant, venir/aller préalablement, précéder"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que le mouvement auquel se réfèrent φθάνω[b] et προέρχομαι[c] puisse impliquer un mouvement qui est spatialement devant quelqu'un d'autre, il n'en reste pas moins que le sens principal n'est pas une relation spatiale mais une relation temporelle.",
+              "LastEdited": "2022-01-06 10:13:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "venir/aller avant un autre événement, d'habitude cela implique un type similaire de mouvement "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς προελεύσεται ἐνώπιον αὐτοῦ ἐν πνεύματι καὶ δυνάμει Ἠλίου",
+              "ILLLemma": "προέρχομαι",
+              "ILLEntryCode": "15.141",
+              "ILLReferences": [
+                "04200101700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he will go ahead of him in the spirit and power of Elijah’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀναγκαῖον οὖν ἡγησάμην παρακαλέσαι τοὺς ἀδελφούς, ἵνα προέλθωσιν εἰς ὑμᾶς",
+              "ILLLemma": "προέρχομαι",
+              "ILLEntryCode": "15.141",
+              "ILLReferences": [
+                "04700900500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘thus I thought it necessary to urge the fellow believers to come to you beforehand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004178001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.141",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015023",
+              "Domain": "Diriger, Apporter, Prendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202204700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mener, montrer le chemin à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-12 15:50:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "aller devant afin de montrer le chemin "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ λεγόμενος Ἰούδας εἷς τῶν δώδεκα προήρχετο αὐτοὺς",
+              "ILLLemma": "προέρχομαι",
+              "ILLEntryCode": "15.181",
+              "ILLReferences": [
+                "04202204700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Judas, one of the twelve (disciples), was leading them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004178001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.181",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004178001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔρχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "προέρχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

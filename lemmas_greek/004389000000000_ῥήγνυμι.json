@@ -1,0 +1,369 @@
+{
+  "AlphaPos": "ρ",
+  "StrongCodes": [
+    "G4486"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004389000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ῥήξω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ῥήγνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔρρηξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ῥήγνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ῥῆξον"
+          ],
+          "Form": "impv.",
+          "Lemma": "ῥήγνυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019003",
+              "Domain": "Split, Tear",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000700600048",
+            "04000901700024",
+            "04100202200024",
+            "04200503700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déchirer, rompre, éclater"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-03 14:33:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "déchirer, rompre, éclater, autant par la force interne que la force externe, avec l'impliquation d'action soudaine et efficace"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ῥήξει ὁ οἶνος ὁ νέος τοὺς ἀσκοὺς",
+              "ILLLemma": "ῥήγνυμι",
+              "ILLEntryCode": "19.31",
+              "ILLReferences": [
+                "04200503700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the new wine will burst the skins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004389001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033006",
+              "Domain": "Speak, Talk",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800402700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commencer à crier, crier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04800402700016}, la combinaison ῥῆξον καὶ βόησον peut être analysée soit comme deux expressions pour crier, comme par exemple 'éclater en criant et crier', soit ῥῆξον peut fonctionner principalement comme un qualificatif aspectuel de βόησον, de sorte que le sens de l'expression ῥῆξον καὶ βόησον peut être \"se mettre à crier\" ou \"commencer à crier\", mais le début des cris impliquerait une énergie, une spontanéité et une soudaineté considérables. Pour cette interprétation de ῥήγνυμι dans {S:04800402700016}, voir {D:68.81}.",
+              "LastEdited": "2022-01-18 17:07:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "soudainement rompre en cri"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ῥῆξον καὶ βόησον",
+              "ILLLemma": "ῥήγνυμι",
+              "ILLEntryCode": "33.85",
+              "ILLReferences": [
+                "04800402700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘shout and cry (with joy)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004389001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.85",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068007",
+              "Domain": "Rapidity, Suddenness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800402700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire irruption avec, faire irruption de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de ῥήγνυμι dans {S:04800402700016}, voir {D:33.85}.",
+              "LastEdited": "2022-01-18 17:08:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire quelque chose rapidement et avec énergie ou effort considérable. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ῥῆξον καὶ βόησον, ἡ οὐκ ὠδίνουσα",
+              "ILLLemma": "ῥήγνυμι",
+              "ILLEntryCode": "68.81",
+              "ILLReferences": [
+                "04800402700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘break forth with shouts, you who never felt the pains of childbirth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004389001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.81",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100901800012",
+            "04200904200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jeter par terre en convulsion, jeter dans une crise"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-12-03 14:30:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer une chute en convulsion"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅπου ἐὰν αὐτὸν καταλάβῃ ῥήσσει αὐτόν",
+              "ILLLemma": "ῥήγνυμι",
+              "ILLEntryCode": "23.168",
+              "ILLReferences": [
+                "04100901800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whenever (the spirit) attacks him, it throws him to the ground in convulsions’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔρρηξεν αὐτὸν τὸ δαιμόνιον καὶ συνεσπάραξεν",
+              "ILLLemma": "ῥήγνυμι",
+              "ILLEntryCode": "23.168",
+              "ILLReferences": [
+                "04200904200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the demon threw him down to the ground and convulsed him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004389001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.168",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004389001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "διαρρήγνυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περιρήγνυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προσρήγνυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ῥῆγμα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ῥήγνυμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

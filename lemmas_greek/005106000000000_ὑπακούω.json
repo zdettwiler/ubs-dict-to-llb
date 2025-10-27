@@ -1,0 +1,189 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5219"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005106000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036003",
+              "Domain": "Obey, Disobey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802700034",
+            "04100102700046",
+            "04100404100040",
+            "04200802500054",
+            "04201700600046",
+            "04400600700042",
+            "04500601200026",
+            "04500601600026",
+            "04500601700020",
+            "04501001600008",
+            "04900600100006",
+            "04900600500006",
+            "05000201200012",
+            "05100302000006",
+            "05100302200006",
+            "05300100800026",
+            "05300301400010",
+            "05800500900012",
+            "05801100800008",
+            "06000300600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "obéir",
+                "obéissance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les termes exprimant le concept d'\"obéissance\" peuvent être fréquemment traduits dans certaines langues par \"faire ce que l'on dit\" ou \"exécuter les ordres de quelqu'un\".",
+              "LastEdited": "2022-02-05 18:53:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "obéir du fait d'avoir été à l'écoute{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοῖς πνεύμασιν τοῖς ἀκαθάρτοις ἐπιτάσσει, καὶ ὑπακούουσιν αὐτῷ",
+              "ILLLemma": "ὑπακούω",
+              "ILLEntryCode": "36.15",
+              "ILLReferences": [
+                "04100102700046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he gives orders to the evil spirits and they obey him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005106001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04401201300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aller répondre à la porte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-03 11:47:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "répondre à quelqu'un frappant ou appelant à la porte "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κρούσαντος δὲ αὐτοῦ τὴν θύραν τοῦ πυλῶνος προσῆλθεν παιδίσκη ὑπακοῦσαι ὀνόματι Ῥόδη",
+              "ILLLemma": "ὑπακούω",
+              "ILLEntryCode": "46.11",
+              "ILLReferences": [
+                "04401201300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he knocked at the outside door and a servant girl named Rhoda came to answer it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005106001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "046",
+              "Domain": "Household Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "46.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005106001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀκούω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ὑπακούω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

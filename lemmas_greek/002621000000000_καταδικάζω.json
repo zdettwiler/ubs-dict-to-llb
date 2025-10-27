@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2613"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002621000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056005",
+              "Domain": "Judge, Condemn, Acquit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001200700026",
+            "04001203700024",
+            "04200603700020",
+            "04200603700028",
+            "05900500600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "condamner",
+                "rendre un verdict de culpabilité",
+                "condamnation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-07 07:44:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "juger qu'une personne est assurément coupable et doit donc faire l'objet d'un châtiment{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἂν κατεδικάσατε τοὺς ἀναιτίους",
+              "ILLLemma": "καταδικάζω",
+              "ILLEntryCode": "56.31",
+              "ILLReferences": [
+                "04001200700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you would not condemn people who are not guilty’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002621001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002621001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "judge"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "審判"
+            }
+          ],
+          "Word": "δικάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "δικαιόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καταδικάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

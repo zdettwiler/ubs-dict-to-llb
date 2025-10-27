@@ -1,0 +1,208 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1702"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001715000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνέπαιξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐμπαίζω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνεπαίχθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐμπαίζω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033044",
+              "Domain": "Mock, Ridicule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002001900016",
+            "04002702900042",
+            "04002703100006",
+            "04002704100010",
+            "04101003400004",
+            "04101502000006",
+            "04101503100010",
+            "04201402900030",
+            "04201803200012",
+            "04202206300014",
+            "04202301100024",
+            "04202303600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se moquer",
+                "ridiculiser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-03 13:02:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "tourner quelqu'un en ridicule en prétendant qu'il n'est pas ce qu'il est ou en l'imitant par déformation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐνέπαιξαν δὲ αὐτῷ καὶ οἱ στρατιῶται",
+              "ILLLemma": "ἐμπαίζω",
+              "ILLEntryCode": "33.406",
+              "ILLReferences": [
+                "04202303600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and even the soldiers mocked him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001715001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.406",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088021",
+              "Domain": "Duper, égarer, tromper",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201600010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rouler",
+                "se moquer de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04000201600010} ἐμπαίζω semblerait porter deux sens étroitement liés, à savoir \"tromper\" et aussi \"ridiculiser\", et il pourrait donc être tout à fait approprié de traduire cette partie de {S:04000201600010} par \"quand Hérode s'est rendu compte que les sages l'avaient trompé et ridiculisé\".",
+              "LastEdited": "2021-05-10 15:53:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "rouler quelqu'un en lui faisant croire ou faire quelque chose et ainsi tourner en ridicule cette personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τότε Ἡρῴδης ἰδὼν ὅτι ἐνεπαίχθη ὑπὸ τῶν μάγων",
+              "ILLLemma": "ἐμπαίζω",
+              "ILLEntryCode": "88.156",
+              "ILLReferences": [
+                "04000201600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when Herod realized that the wise men had tricked him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001715001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.156",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001715001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "παίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμπαίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

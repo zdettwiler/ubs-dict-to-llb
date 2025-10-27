@@ -1,0 +1,212 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3798"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003703000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "ὄψιος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067004",
+              "Domain": "A Point of Time with Reference to Units of Time: Daybreak, Midday, Midnight, Late",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101101100022",
+            "04302001900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tard",
+                "tombée du jour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-03 07:23:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un moment proche de la fin de la journée (généralement après le coucher du soleil mais avant la nuit)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀψίας ἤδη οὔσης τῆς ὥρας, ἐξῆλθεν εἰς Βηθανίαν",
+              "ILLLemma": "ὄψιος",
+              "ILLEntryCode": "67.76",
+              "ILLReferences": [
+                "04101101100022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘since it was already late, he went out to Bethany’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003703001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.76",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ὀψία"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801600002",
+            "04001401500002",
+            "04001402300024",
+            "04001600200012",
+            "04002000800002",
+            "04002602000002",
+            "04002705700002",
+            "04100103200002",
+            "04100403500016",
+            "04100604700004",
+            "04101401700004",
+            "04101504200006",
+            "04300601600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "soir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-03 07:26:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "le moment après de coucher du soleil et avant l'obscurité (comparer {D:67.191})"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὀψίας δὲ γενομένης, ὅτε ἔδυ ὁ ἥλιος",
+              "ILLLemma": "ὄψιος",
+              "ILLEntryCode": "67.197",
+              "ILLReferences": [
+                "04100103200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when evening came, after the sun had set’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003703001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.197",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003703001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὀψέ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀψία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὄψιμος"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὄψιος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ὀψία"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

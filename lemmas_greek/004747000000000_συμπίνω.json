@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4844"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004747000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συνέπιον"
+          ],
+          "Form": "aor.",
+          "Lemma": "συμπίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401004100032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "boire ensemble"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant {S:04401004100032}, il peut être nécessaire de modifier quelque peu l'expression de l'activité conjointe, comme par exemple \"nous et lui avons bu ensemble\" ou \"il était un avec nous en buvant ensemble\". Dans certaines langues, il peut sembler étrange de parler de \"manger et boire\", car ces deux activités sont souvent regroupées sous le terme de \"repas\". Il peut donc être préférable, dans certaines langues, de traduire \"nous avons dîné avec lui\" ou \"nous avons pris nos repas avec lui\".",
+              "LastEdited": "2022-01-26 14:10:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "boire ensemble avec d'autres "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵτινες συνεφάγομεν καὶ συνεπίομεν αὐτῷ",
+              "ILLLemma": "συμπίνω",
+              "ILLEntryCode": "23.36",
+              "ILLReferences": [
+                "04401004100032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we who ate and drank with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004747001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.36",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004747001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμπίνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

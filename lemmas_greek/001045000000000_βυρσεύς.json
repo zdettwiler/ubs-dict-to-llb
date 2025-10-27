@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1038"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001045000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-έως"
+          ],
+          "Form": "",
+          "Lemma": "βυρσεύς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006017",
+              "Domain": "Cloth, Leather, and Objects Made of Such Materials",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400904300022{N:001}",
+            "04401000600012",
+            "04401003200032"
+          ],
+          "LEXLinks": [
+            "realia:1.13"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tanneur",
+                "artisant du cuir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-29 07:34:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui tanne les peaux pour en faire du cuir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγένετο δὲ ἡμέρας ἱκανὰς μεῖναι ἐν Ἰόππῃ παρά τινι Σίμωνι βυρσεῖ",
+              "ILLLemma": "βυρσεύς",
+              "ILLEntryCode": "6.186",
+              "ILLReferences": [
+                "04400904300022{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he stayed in Joppa many days with a tanner named Simon’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001045001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.186",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001045001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βυρσεύς",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04400904300022"
+      ],
+      "Content": " Il est possible que βυρσεύς dans {S:04400904300022} soit interprété comme le nom de famille de Simon, un chrétien de Joppé, c'est-à-dire que le nom de Simon serait Simon Berseus ou Simon Tanner."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

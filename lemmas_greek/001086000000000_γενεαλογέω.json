@@ -1,0 +1,124 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1075"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001086000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800700600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être de la lignée de",
+                "être de la descendance de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le sens de {S:05800700600008} peut aussi être formulé comme \"ils n'étaient pas ses ancêtres\".",
+              "LastEdited": "2021-04-15 15:19:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "descendre d'une certaine lignée"
+            }
+          ],
+          "LEXForms": [
+            "γενεαλογέομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ δὲ μὴ γενεαλογούμενος ἐξ αὐτῶν",
+              "ILLLemma": "γενεαλογέω",
+              "ILLEntryCode": "10.25",
+              "ILLReferences": [
+                "05800700600008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who was not descended from them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001086001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "γίνομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "γενεαλογέω"
+        }
+      ],
+      "BaseFormID": "001086001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "γενεαλογέω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "γενεαλογέομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

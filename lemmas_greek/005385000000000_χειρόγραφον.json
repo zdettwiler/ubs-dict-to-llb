@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5498"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005385000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "χειρόγραφον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100201400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "compte",
+                "registre des dettes"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-17 15:53:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "relevé manuscrit, en particulier registre des comptes financiers (signification semblable à {L:γράμμα<SDBG:γράμμα:000003>}[d] \"compte\", {D:33.39}, mais en mettant peut-être l'accent sur la nature manuscrite du document)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξαλείψας τὸ καθ᾽ ἡμῶν χειρόγραφον",
+              "ILLLemma": "χειρόγραφον",
+              "ILLEntryCode": "33.40",
+              "ILLReferences": [
+                "05100201400010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he cancelled the record of our debts’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005385001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "χείρ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γράφω"
+            }
+          ],
+          "Lemma": "χειρόγραφον"
+        }
+      ],
+      "BaseFormID": "005385001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "χειρόγραφον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

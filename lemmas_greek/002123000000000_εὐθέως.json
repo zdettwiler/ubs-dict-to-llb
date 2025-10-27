@@ -1,0 +1,163 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2112"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002123000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000402000006",
+            "04000402200006",
+            "04000800300022",
+            "04001300500026",
+            "04001402200004",
+            "04001403100002",
+            "04002003400020",
+            "04002100200022",
+            "04002402900002",
+            "04002501500040",
+            "04002604900004",
+            "04002607400024",
+            "04002704800004",
+            "04100703500004",
+            "04200501300022",
+            "04201203600036",
+            "04201205400026",
+            "04201400500030",
+            "04201700700034",
+            "04202100900032",
+            "04300500900004",
+            "04300602100018",
+            "04301802700012",
+            "04400901800004",
+            "04400902000004",
+            "04400903400032",
+            "04401201000056",
+            "04401601000012",
+            "04401701000008",
+            "04401701400002",
+            "04402103000042",
+            "04402202900002",
+            "04800101600026",
+            "05900102400014",
+            "06400101400006",
+            "06600400200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "immédiatement",
+                "aussitôt",
+                "tout de suite",
+                "tout droit",
+                "directement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est impossible de déterminer à partir du contexte si εὐθέως dans {S:06400101400006} doit être compris comme faisant référence à un laps de temps très court et doit donc être rendu par \" très bientôt \", ou s'il fait référence à un très prochain événement qui est important pour le contexte général.",
+              "LastEdited": "2021-06-04 08:07:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "un point de temps immédiatement consécutif à un précédent point de temps (l'intervalle de temps effectif diffère de façon appréciable, selon la nature des événements et la manière dont la succession est interprétée par l'écrivain)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Εὐθέως δὲ μετὰ τὴν θλῖψιν τῶν ἡμερῶν ἐκείνων ὁ ἥλιος σκοτισθήσεται",
+              "ILLLemma": "εὐθέως",
+              "ILLEntryCode": "67.53",
+              "ILLReferences": [
+                "04002402900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘immediately after the trouble of those days, the sun will grow dark’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐλπίζω δὲ εὐθέως σε ἰδεῖν",
+              "ILLLemma": "εὐθέως",
+              "ILLEntryCode": "67.53",
+              "ILLReferences": [
+                "06400101400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I hope to see you right away’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002123001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002123001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "εὐθύς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐθέως",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

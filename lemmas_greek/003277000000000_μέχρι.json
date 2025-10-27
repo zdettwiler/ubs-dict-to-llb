@@ -1,0 +1,290 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3360"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003277000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067006",
+              "Domain": "Duration of Time with Reference to Some Point of Time: Until, Delay, Still, From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001102300048",
+            "04002801500032",
+            "04101303000022",
+            "04201601600012",
+            "04401003000016",
+            "04402000700046",
+            "04500501400014",
+            "04800401900012",
+            "04900401300002",
+            "05400601400014",
+            "05800301400022",
+            "05800901000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jusqu'à",
+                "pour",
+                "à la fin",
+                "au long de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'expression εἰ μὴ ὅταν est souvent traduite par \" jusqu'à \" (par exemple, μηδενὶ ἅ εἶδον διηγήσωνταιεἰ μὴ ὅταν ὁ υἱὸς τοῦ ἀνθρώπου ἐκ νεκρῶν ἀναστῇ 'de ne dire à personne ce qu'ils ont vu jusqu'à ce que le Fils de l'homme soit ressuscité de la mort' {S:04100900900028}), mais cette phrase peut être analysée comme signifiant 'si ce n'est pas quand', expression sémantiquement équivalente à 'jusqu'à'.",
+              "LastEdited": "2021-09-03 09:11:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "durée ininterrompue qui s'étend jusqu'à un certain point{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διεφημίσθη ὁ λόγος οὗτος παρὰ Ἰουδαίοις μέχρι τῆς σήμερον",
+              "ILLLemma": "μέχρι",
+              "ILLEntryCode": "67.119",
+              "ILLReferences": [
+                "04002801500032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that report was spread around by the Jews until this day’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐ μὴ παρέλθῃ ἡ γενεὰ αὕτη μέχρις οὗ ταῦτα πάντα γένηται",
+              "ILLLemma": "μέχρι",
+              "ILLEntryCode": "67.119",
+              "ILLReferences": [
+                "04101303000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘this generation will not pass away until all these things take place’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003277001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.119",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "084002",
+              "Domain": "Extension To a Goal",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501501900032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "à",
+                "jusqu'à",
+                "aussi loin que"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 08:41:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "prolongation jusqu'à un but ou aussi loin{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπὸ Ἰερουσαλὴμ ... μέχρι τοῦ Ἰλλυρικοῦ",
+              "ILLLemma": "μέχρι",
+              "ILLEntryCode": "84.19",
+              "ILLReferences": [
+                "04501501900032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(travelled) from Jerusalem ... to Illyricum’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003277001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "084",
+              "Domain": "Extensions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "84.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078005",
+              "Domain": "Up To, As Much As, To the Degree That [Marked Extent of Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000200800010",
+            "05000203000012",
+            "05500200900008",
+            "05801200400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "au point de",
+                "à la mesure de",
+                "au niveau",
+                "jusqu'à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-28 12:40:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "un niveau qui s'étend jusqu'à un certain point qui est signalé par le contexte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κακοπαθῶ μέχρι δεσμῶν ὡς κακοῦργος",
+              "ILLLemma": "μέχρι",
+              "ILLEntryCode": "78.51",
+              "ILLReferences": [
+                "05500200900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am suffering to the point of being chained like a criminal’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Οὔπω μέχρις αἵματος ἀντικατέστητε",
+              "ILLLemma": "μέχρι",
+              "ILLEntryCode": "78.51",
+              "ILLReferences": [
+                "05801200400004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have not yet resisted to the point of death’ or ‘... of shedding your blood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003277001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "prep. (with gen.), conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003277001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μέχρι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

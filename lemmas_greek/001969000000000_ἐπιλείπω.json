@@ -1,0 +1,110 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1952"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001969000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801103200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manquer",
+                "s'épuiser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, cette référence au temps dans {S:05801103200010} doit être déplacée vers une référence à l'espace, par exemple, \"il n'y a pas assez d'espace pour que je puisse écrire sur Gédéon\". ",
+              "LastEdited": "2021-05-28 08:29:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "commencer à cesser"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιλείψει με γὰρ διηγούμενον ὁ χρόνος περὶ Γεδεών",
+              "ILLLemma": "ἐπιλείπω",
+              "ILLEntryCode": "13.41",
+              "ILLReferences": [
+                "05801103200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘time is running out for me to speak of Gideon’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001969001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001969001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λείπω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιλείπω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

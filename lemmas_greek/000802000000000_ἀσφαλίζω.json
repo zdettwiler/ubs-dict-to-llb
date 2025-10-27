@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0805"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000802000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021003",
+              "Domain": "Safe, Free from Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002706400006",
+            "04002706500016",
+            "04002706600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sécuriser",
+                "être protégé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-10 09:44:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "sécuriser quelque chose, pour qu'il ne soit pas forcé ou ouvert"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κέλευσον οὖν ἀσφαλισθῆναι τὸν τάφον ἕως τῆς τρίτης ἡμέρας",
+              "ILLLemma": "ἀσφαλίζω",
+              "ILLEntryCode": "21.11",
+              "ILLReferences": [
+                "04002706400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore command the tomb to be made secure until the third day’ or ‘then command the tomb to be guarded until the third day’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000802001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "018002",
+              "Domain": "Fasten, Stick To",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401602400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fixer",
+                "attacher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:04401602400028}, τὸ ξύλον désigne des \" ceps \", à savoir deux pièces de bois dans lesquelles on pouvait passer les pieds afin de rendre un prisonnier immobile (voir {D:6.21}).",
+              "LastEdited": "2021-03-26 10:29:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "attacher solidement quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τοὺς πόδας ἠσφαλίσατο αὐτῶν εἰς τὸ ξύλον",
+              "ILLLemma": "ἀσφαλίζω",
+              "ILLEntryCode": "18.12",
+              "ILLReferences": [
+                "04401602400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they fastened their feet to a block of wood’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000802001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "018",
+              "Domain": "Attachment",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "18.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000802001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "cause to fall"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "使……跌倒"
+            }
+          ],
+          "Word": "σφάλλω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀσφάλεια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀσφαλής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀσφαλῶς"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀσφαλίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,151 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1543"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001555000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἑκατοντάρχης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055004",
+              "Domain": "Soldiers, Officers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000800500016",
+            "04000800800008",
+            "04000801300012",
+            "04002705400006",
+            "04200700200002",
+            "04200700600038",
+            "04202304700008",
+            "04401000100016",
+            "04401002200010",
+            "04402103200012",
+            "04402202500022",
+            "04402202600008",
+            "04402301700014",
+            "04402302300012",
+            "04402402300006",
+            "04402700100036",
+            "04402700600008",
+            "04402701100006",
+            "04402703100010",
+            "04402704300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "centurion",
+                "capitaine"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, le mot centurion peut très facilement être rendu par une expression telle que \"un commandant de cent soldats\", mais dans de nombreux cas, l'équivalent naturel le plus proche est simplement \"capitaine\".",
+              "LastEdited": "2021-04-28 17:22:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "officier romain qui a une centaine d'hommes sous ses ordres"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσῆλθεν αὐτῷ ἑκατόνταρχος παρακαλῶν αὐτὸν",
+              "ILLLemma": "ἑκατοντάρχης",
+              "ILLEntryCode": "55.16",
+              "ILLReferences": [
+                "04000800500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a centurion met him and begged for help’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001555001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἑκατόν"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἄρχω"
+            }
+          ],
+          "Lemma": "ἑκατοντάρχης"
+        }
+      ],
+      "BaseFormID": "001555001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἑκατοντάρχης",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἑκατόνταρχος"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

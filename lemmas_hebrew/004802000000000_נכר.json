@@ -1,0 +1,536 @@
+{
+  "AlphaPos": "נ",
+  "StrongCodes": [
+    "H5234"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004802000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00102702300006",
+            "00103103200020",
+            "00103703200030",
+            "00103703300004",
+            "00103802500038",
+            "00103802600004",
+            "00104200700014",
+            "00104200800004",
+            "00104200800018",
+            "00701800300014",
+            "00800301400028",
+            "00902601700004",
+            "01000303600010",
+            "01101800700026",
+            "01102004100028",
+            "01500301300010",
+            "01600601200004",
+            "01800201200018",
+            "01800401600008",
+            "01800701000016",
+            "01802401300014",
+            "01802401700014",
+            "01803402500004",
+            "01910301600018",
+            "02002001100008",
+            "02500400800012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître",
+                "identifier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:08:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "= processus par lequel des humains comprennent l'identité ou la nature d'(autres) humains, objets ou événements"
+            }
+          ],
+          "LEXForms": [
+            "verb hif",
+            "verb hit",
+            "verb nif"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [],
+          "LEXID": "004802001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002004002007",
+              "Domain": "Savoir/connaître",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00502101700016",
+            "00503300900028",
+            "00800201000034",
+            "00800201900026",
+            "01802102900018",
+            "01803401900016",
+            "01914200500016",
+            "02306100900030",
+            "02306301600022",
+            "02402400500028",
+            "02701103900020{N:001}",
+            "02701103900022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "198",
+              "Domain": "Willingness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "reconnaître",
+                "remarquer (quelqu'un)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:10:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action par laquelle humains ou divinités montrent une attitude favorable à (d'autres) humains"
+            }
+          ],
+          "LEXForms": [
+            "verb hif",
+            "verb pi"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002028",
+              "Domain": "Volontaire",
+              "DomainSource": "Savoir/connaître",
+              "DomainSourceCode": "002004002007"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "נכר פָּנִים"
+          ],
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00500101700004",
+            "00501601900010",
+            "02002402300010",
+            "02002802100002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se montrer partial"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:12:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action avec laquelle des humains favorisent un côté par rapport à l'autre dans un conflit"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002004002011",
+              "Domain": "Partiel",
+              "DomainSource": "Savoir/connaître",
+              "DomainSourceCode": "002004002007"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01601302400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Ability",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "savoir",
+                "être capable"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:13:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "= état dans lequel des humains savent faire quelque chose"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001001",
+              "Domain": "Capacité",
+              "DomainSource": "Savoir/connaître",
+              "DomainSourceCode": "002004002007"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004802001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "הַכָּרָה"
+        },
+        {
+          "WordSenses": [],
+          "Word": "מַכָּר"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00104200700018",
+            "01101400500066",
+            "01101400600042",
+            "02002602400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "160",
+              "Domain": "Similarity and Difference",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se faire passer pour un inconnu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:18:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action par laquelle des humains se comportent comme des inconnus envers d'autres humains ► pour cacher leur identité"
+            }
+          ],
+          "LEXForms": [
+            "verb hit",
+            "verb nif"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001020",
+              "Domain": "Différent",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00503202700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "méconnaître",
+                "se méprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:21:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "= état dans lequel des humains sont incapables d'identifier quelqu'un ou évaluent une situation incorrectement"
+            }
+          ],
+          "LEXForms": [
+            "verb pi"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802002002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002004002008",
+              "Domain": "Non-savoir",
+              "DomainSource": "Différent",
+              "DomainSourceCode": "002001001020"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02401900400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "profaner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:32:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative par laquelle des humains amènent un lieu à être associé à des pratiques religieuses étrangères"
+            }
+          ],
+          "LEXForms": [
+            "verb pi"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802002003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001001062",
+              "Domain": "Impur",
+              "DomainSource": "Différent",
+              "DomainSourceCode": "002001001020"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004802002000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "נֵכָר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "נֶכֶר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "נָכְרִי"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00902300700024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "livrer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-03-25 10:33:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative par laquelle des divinités donnent à des humains le contrôle sur d'autres humains"
+            }
+          ],
+          "LEXForms": [
+            "verb pi"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "004802003001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003002008",
+              "Domain": "Contrôle",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004802003000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "נכר",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "4",
+  "ContributorNote": ""
+}

@@ -1,0 +1,193 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1534"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001546000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100401700020",
+            "04100402800014",
+            "04100402800018",
+            "04100802500002",
+            "04200801200018",
+            "04301300500002",
+            "04301902700002",
+            "04302002700002",
+            "04601500500010",
+            "04601500700008",
+            "04601502400002",
+            "05400201300010",
+            "05400301000012",
+            "05801200900002",
+            "05900101500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puis",
+                "ensuite",
+                "après"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-06 07:31:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "moment qui vient après un autre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἀδὰμ γὰρ πρῶτος ἐπλάσθη, εἶτα Εὕα",
+              "ILLLemma": "εἶτα",
+              "ILLEntryCode": "67.44",
+              "ILLReferences": [
+                "05400201300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Adam was created first, and then Eve’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001546001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089017",
+              "Domain": "Addition",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801200900002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en plus de cela",
+                "par ailleurs"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-06 07:38:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "marque un ajout à ce qui vient juste d'être précisé dans le contexte "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἶτα τοὺς μὲν τῆς σαρκὸς ἡμῶν πατέρας εἴχομεν παιδευτὰς",
+              "ILLLemma": "εἶτα",
+              "ILLEntryCode": "89.100",
+              "ILLReferences": [
+                "05801200900002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘besides this, we have earthly fathers to discipline us’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001546001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.100",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001546001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μετέπειτα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἶτα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

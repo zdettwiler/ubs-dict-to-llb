@@ -1,0 +1,112 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1523"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001537000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034007",
+              "Domain": "Welcome, Receive",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700601700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accueillir",
+                "recevoir",
+                "accepter",
+                "avoir un invité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Étant donné que la εἰσδέχομαι dans {S:04700601700030} fait référence au peuple de Dieu qui reçoit, il peut être nécessaire de formuler une expression tout à fait différente de celle que l'on emploie normalement pour désigner l'accueil d'un invité dans la maison. Dans certains cas, on peut utiliser une expression plutôt générique telle que \"accepter\", et cela peut être formulé de manière idiomatique dans certaines langues comme \"te tendre la main\" ou \"te compter comme m'appartenant\". C'est l'usage figuré de εἰσδέχομαι dans ce type de contexte qui peut conduire à un type de rendu quelque peu différent.",
+              "LastEdited": "2021-04-28 16:08:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "accepter la présence d'une personne avec convivialité{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀκαθάρτου μὴ ἅπτεσθε· κἀγὼ εἰσδέξομαι ὑμᾶς",
+              "ILLLemma": "εἰσδέχομαι",
+              "ILLEntryCode": "34.53",
+              "ILLReferences": [
+                "04700601700030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have nothing to do with what is unclean, and I will receive you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001537001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.53",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001537001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δέχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἰσδέχομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

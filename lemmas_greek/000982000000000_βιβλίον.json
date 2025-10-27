@@ -1,0 +1,301 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0975"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000982000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "βιβλίον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006010",
+              "Domain": "Instruments Used in Marking and Writing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001900700016",
+            "04200401700008",
+            "04200401700022",
+            "04200402000008",
+            "04302102500046",
+            "05500401300026",
+            "05801000700014",
+            "06600101100012",
+            "06600500100022",
+            "06600500200026",
+            "06600500300034",
+            "06600500400020",
+            "06600500500048",
+            "06600500800010",
+            "06600500900020",
+            "06600601400012",
+            "06601000800036",
+            "06601300800036",
+            "06601700800066",
+            "06602001200030",
+            "06602001200038",
+            "06602001200068",
+            "06602102700042",
+            "06602200700026",
+            "06602200900042",
+            "06602201000022",
+            "06602201800022",
+            "06602201800058",
+            "06602201900018",
+            "06602201900068"
+          ],
+          "LEXLinks": [
+            "realia:1.7.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rouleau",
+                "liste",
+                "livre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-25 07:30:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "document composé d'un rouleau ou d'un livre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπεδόθη αὐτῷ βιβλίον τοῦ προφήτου Ἠσαΐου καὶ ἀναπτύξας τὸ βιβλίον εὗρεν τὸν τόπον οὗ ἦν γεγραμμένον",
+              "ILLLemma": "βιβλίον",
+              "ILLEntryCode": "6.64",
+              "ILLReferences": [
+                "04200401700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he was handed the book of the prophet Isaiah. He unrolled the scroll and found the passage where it is written’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000982001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302003000040",
+            "04800301000046",
+            "05800901900062",
+            "05801000700014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "livre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-14 08:25:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "le contenu d'un livre{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πολλὰ μὲν οὖν καὶ ἄλλα σημεῖα ἐποίησεν ὁ Ἰησοῦς ... ἃ οὐκ ἔστιν γεγραμμένα ἐν τῷ βιβλίῳ τούτῳ",
+              "ILLLemma": "βιβλίον",
+              "ILLEntryCode": "33.52",
+              "ILLReferences": [
+                "04302003000040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus did many other works ... which are not written down in this book’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000982001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033005",
+              "Domain": "Written Language",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101000400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déclaration écrite",
+                "certificat",
+                "publication",
+                "rapport"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-14 08:26:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "communiqué assez bref sous forme écrite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐπέτρεψεν Μωϋσῆς βιβλίον ἀποστασίου γράψαι καὶ ἀπολῦσαι",
+              "ILLLemma": "βιβλίον",
+              "ILLEntryCode": "33.38",
+              "ILLReferences": [
+                "04101000400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Moses allowed (a man) to write a divorce notice and to send (his wife) away’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000982001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000982001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βίβλος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βιβλίον",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Comme on l'a noté dans le cas de ἐπιστολή[b] ({D:33.48}), il existe une relation sémantique intime entre lettre, document et livre en tant qu'objets physiques et le contenu de ces écrits. Pour le livre comme objet, voir βίβλος[a] et βιβλίον[b] ({D:6.64})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

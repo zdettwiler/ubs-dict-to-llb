@@ -1,0 +1,142 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4969"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004873000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06200301200018",
+            "06200301200032",
+            "06600500600038",
+            "06600500900034",
+            "06600501200018",
+            "06600600400044",
+            "06600600900028",
+            "06601300300016",
+            "06601300800048",
+            "06601802400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "abattre",
+                "tuer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-31 07:13:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "abattre, tant animaux que personnes ; dans le cadre faisant référence aux personnes, violence et absence de pitié sont implicites{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον",
+              "ILLLemma": "σφάζω",
+              "ILLEntryCode": "20.72",
+              "ILLReferences": [
+                "06600500600038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the lamb appeared to have been killed’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "αἷμα ... πάντων τῶν ἐσφαγμένων ἐπὶ τῆς γῆς",
+              "ILLLemma": "σφάζω",
+              "ILLEntryCode": "20.72",
+              "ILLReferences": [
+                "06601802400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the blood ... of all those who have been slaughtered on earth’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004873001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004873001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κατασφάζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σφαγή"
+        },
+        {
+          "WordSenses": [],
+          "Word": "σφάγιον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σφάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

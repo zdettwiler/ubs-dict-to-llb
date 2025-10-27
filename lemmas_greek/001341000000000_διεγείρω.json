@@ -1,0 +1,341 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1326"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001341000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διήγειρα"
+          ],
+          "Form": "aor.",
+          "Lemma": "διεγείρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διεγερθείς"
+          ],
+          "Form": "aor.pass.ptc.",
+          "Lemma": "διεγείρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200802400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire se réveiller",
+                "réveiller quelqu'un",
+                "faire se lever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 12:35:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer le réveil d'une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "προσελθόντες δὲ διήγειραν αὐτὸν",
+              "ILLLemma": "διεγείρω",
+              "ILLEntryCode": "23.77",
+              "ILLReferences": [
+                "04200802400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they came to him and woke him up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001341001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.77",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "090012",
+              "Domain": "Agent dans un rôle causal marqué par des verbes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06100101300022",
+            "06100300100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "susciter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 13:13:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de lien causal, impliquant un changement de situation significatif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διεγείρειν ὑμᾶς ἐν ὑπομνήσει",
+              "ILLLemma": "διεγείρω",
+              "ILLEntryCode": "90.52",
+              "ILLReferences": [
+                "06100101300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to cause you to remember’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001341001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "090",
+              "Domain": "Case",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "90.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023005",
+              "Domain": "Sleep, Waking",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100403900004",
+            "04200802400022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se réveiller",
+                "être en éveil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 12:36:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "être éveillé après avoir dormi"
+            }
+          ],
+          "LEXForms": [
+            "διεγείρομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διεγερθεὶς ἐπετίμησεν τῷ ἀνέμῳ",
+              "ILLLemma": "διεγείρω",
+              "ILLEntryCode": "23.74",
+              "ILLReferences": [
+                "04100403900004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he woke up and commanded the wind’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001341001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300601800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "devenir agité",
+                "devenir houleux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour décrire la surface rugueuse d'un plan d'eau, on peut dire dans certaines langues \"il y avait beaucoup de vagues\" ou \"les vagues étaient très grosses\". Dans d'autres langues, on peut parler d'une surface rugueuse d'un plan d'eau par une expression idiomatique, par exemple, \"le visage de l'eau était écumeux\" ou \"l'eau était en colère\".",
+              "LastEdited": "2021-04-23 09:12:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de διεγείρομαι[a] \"s'éveiller du sommeil\", {D:23.74}) devenir agité, en référence à la surface de l'eau"
+            }
+          ],
+          "LEXForms": [
+            "διεγείρομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἥ τε θάλασσα ἀνέμου μεγάλου πνέοντος διεγείρετο",
+              "ILLLemma": "διεγείρω",
+              "ILLEntryCode": "14.20",
+              "ILLReferences": [
+                "04300601800014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by now a strong wind was blowing and the sea was getting rough’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001341001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001341001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐγείρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διεγείρω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "διεγείρομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

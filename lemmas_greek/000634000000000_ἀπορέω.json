@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0639"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000634000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032001",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100602000040",
+            "04202400400010",
+            "04301302200012",
+            "04402502000002",
+            "04700400800014",
+            "04800402000026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être perdu",
+                "être indéci",
+                "être inquiet",
+                "être dans le doute",
+                "désarroi"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-15 08:31:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "être perplexe, impliquant une sérieuse inquiétude"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ μαθηταὶ ἀπορούμενοι περὶ τίνος λέγει",
+              "ILLLemma": "ἀπορέω",
+              "ILLEntryCode": "32.9",
+              "ILLReferences": [
+                "04301302200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the disciples were at a loss to understand what he meant’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000634001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πορεύομαι"
+            }
+          ],
+          "Lemma": "ἀπορέω"
+        }
+      ],
+      "BaseFormID": "000634001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπορέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,233 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1299"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001314000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "Διαταγείς"
+          ],
+          "Form": "1aor.pass.ptc.",
+          "Lemma": "διατάσσω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διαταχθείς"
+          ],
+          "Form": "2aor.pass.",
+          "Lemma": "διατάσσω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "διατέταγμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "διατάσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033032",
+              "Domain": "Command, Order",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001100100014",
+            "04200301300020",
+            "04200805500020",
+            "04201700900018",
+            "04201701000016",
+            "04400704400026",
+            "04401800200042",
+            "04402303100014",
+            "04402402300002",
+            "04600701700042",
+            "04600901400010",
+            "04601103400036",
+            "04601600100020",
+            "04800301900032",
+            "05600100500038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ordonner",
+                "donner des instructions",
+                "indiquer",
+                "commander"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-14 12:22:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "donner des instructions précises à propos de ce qui doit être fait{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διέταξεν αὐτῇ δοθῆναι φαγεῖν",
+              "ILLLemma": "διατάσσω",
+              "ILLEntryCode": "33.325",
+              "ILLReferences": [
+                "04200805500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he ordered them to give her something to eat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001314001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.325",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "062002",
+              "Domain": "Organize [of events and states]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402001300036",
+            "04601103400036",
+            "04601600100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "organiser",
+                "prévoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-14 12:26:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "organiser les choses d'une certaine façon"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὕτως γὰρ διατεταγμένος ἦν μέλλων αὐτὸς πεζεύειν",
+              "ILLLemma": "διατάσσω",
+              "ILLEntryCode": "62.8",
+              "ILLReferences": [
+                "04402001300036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for he had arranged matters in this way since he was going there by foot’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001314001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "062",
+              "Domain": "Arrange, Organize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "62.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001314001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τάσσω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διατάσσω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les sens de τάσσω[c], συντάσσω, προστάσω[a], ἐπιτάσω, et διατάσσω[a] diffèrent sans doute quelque peu, notamment au niveau de la connotation, mais il n'est pas possible de le déterminer à partir des contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

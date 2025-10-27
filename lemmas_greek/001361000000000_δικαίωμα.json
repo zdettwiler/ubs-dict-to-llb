@@ -1,0 +1,273 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1345"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001361000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "δικαίωμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033033",
+              "Domain": "Law, Regulation, Ordinance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200100600028",
+            "04500103200006",
+            "04500202600012",
+            "04500800400006",
+            "05800900100014",
+            "05800901000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "règle",
+                "exigence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-17 09:44:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de δικαιόω \"agir justement\", qui ne figure pas dans le NT) réglementation à propos des actions justes et bonnes{N:001}\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἵτινες τὸ δικαίωμα τοῦ θεοῦ ἐπιγνόντες",
+              "ILLLemma": "δικαίωμα",
+              "ILLEntryCode": "33.334",
+              "ILLReferences": [
+                "04500103200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who know the requirements imposed by God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001361001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.334",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088002",
+              "Domain": "Just, Righteous",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500501800032",
+            "06601500400050",
+            "06601900800026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "action juste"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-27 12:13:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "une action qui est conforme à ce que Dieu exige"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὕτως καὶ δι᾽ ἑνὸς δικαιώματος εἰς πάντας ἀνθρώπους εἰς δικαίωσιν ζωῆς",
+              "ILLLemma": "δικαίωμα",
+              "ILLEntryCode": "88.14",
+              "ILLReferences": [
+                "04500501800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the same way the one righteous act sets all people free and gives them life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001361001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056005",
+              "Domain": "Judge, Condemn, Acquit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500501600048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "acquitter",
+                "rendre libre",
+                "supprimer la faute",
+                "acquittement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, le processus d'acquittement prend la forme d'une déclaration directe, par exemple, \"pour dire, tu n'es pas coupable\" ou \"..., tu n'as plus de péché\" ou, comme formulé idiomatiquement dans certains cas, \"..., le péché n'est plus sur ta tête\" ou \"..., tes péchés te sont maintenant rendus\".",
+              "LastEdited": "2021-04-23 14:34:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'acte d'effacer la transgression de quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸ δὲ χάρισμα ἐκ πολλῶν παραπτωμάτων εἰς δικαίωμα",
+              "ILLLemma": "δικαίωμα",
+              "ILLEntryCode": "56.34",
+              "ILLReferences": [
+                "04500501600048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the gift after so many sins is acquittal’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001361001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001361001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δικαιόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δικαίωμα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que l'élément de juste dans la définition de δικαίωμα[a] soit essentiellement connotatif plutôt que dénotatif."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

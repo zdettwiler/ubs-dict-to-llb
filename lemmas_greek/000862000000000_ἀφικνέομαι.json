@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0864"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000862000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀφικόμην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀφικνέομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028002",
+              "Domain": "Known [the content of knowledge]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501601900014{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être connu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-16 09:39:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἀφικνέομαι \"arriver jusqu'à un endroit\", qui ne figure pas dans le NT) être connu du fait que l'information est arrivée à destination"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ γὰρ ὑμῶν ὑπακοὴ εἰς πάντας ἀφίκετο",
+              "ILLLemma": "ἀφικνέομαι",
+              "ILLEntryCode": "28.23",
+              "ILLReferences": [
+                "04501601900014{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for (the report of) your obedience has become known to everyone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000862001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000862001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "come to"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "來到"
+            }
+          ],
+          "Word": "ἱκνέομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἱκανόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀφικνέομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

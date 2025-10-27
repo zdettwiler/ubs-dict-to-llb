@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "ι",
+  "StrongCodes": [
+    "G2438"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002441000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-άντος"
+          ],
+          "Form": "",
+          "Lemma": "ἱμάς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006004",
+              "Domain": "Instruments Used in Binding and Fastening",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100100700034",
+            "04200301600044",
+            "04300102700028",
+            "04402202500012"
+          ],
+          "LEXLinks": [
+            "realia:6.13.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bande",
+                "lanière"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, {L:ἱμάς<SDBG:ἱμάς:000000>}[a] peut être traduit par \" ficelle de cuir \" ou \" bande de cuir \". Dans {S:04300102700028}, le terme peut être absorbé par l'expression tout entière, comme par exemple, \" digne de délier ses sandales \" (impliquant le déliement des lanières avec lesquelles les sandales étaient liées). |Dans {S:04402202500012}, la phrase ὡς δὲ προέτειναν αὐτὸν τοῖς ἱμᾶσιν peut être interprétée comme \" ils l'ont attaché avec des lanières \" ou comme \" ils l'ont attaché pour le fouetter \", auquel cas ἱμᾶσιν se rapporterait à un événement et non à un objet (voir {D:19.9}).",
+              "LastEdited": "2021-08-13 05:18:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "sangle ou courroie de cuir (utilisée pour attacher les sandales ou les chaussures et comme lanière de fouet)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λύσω αὐτοῦ τὸν ἱμάντα τοῦ ὑποδήματος",
+              "ILLLemma": "ἱμάς",
+              "ILLEntryCode": "6.20",
+              "ILLReferences": [
+                "04300102700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I might untie his sandal straps’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002441001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019001",
+              "Domain": "Hit, Strike",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402202500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fouetter",
+                "frapper à coup de fouet",
+                "donner le fouet",
+                "flageller"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:ἱμάς<SDBG:ἱμάς:000000>} dans {S:04402202500012} comme les lanières avec lesquelles Paul était attaché (voir {D:6.20}).",
+              "LastEdited": "2021-08-13 05:19:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "frapper durement avec un fouet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς δὲ προέτειναν αὐτὸν τοῖς ἱμᾶσιν",
+              "ILLLemma": "ἱμάς",
+              "ILLEntryCode": "19.9",
+              "ILLReferences": [
+                "04402202500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but when they had tied him up to be whipped’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002441001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002441001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἱμάς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

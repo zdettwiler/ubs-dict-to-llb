@@ -1,0 +1,125 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4142"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004045000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "πλοιάριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006008",
+              "Domain": "Boats and Parts of Boats",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100300900014",
+            "04300602200024",
+            "04300602300006",
+            "04300602400038",
+            "04302100800012"
+          ],
+          "LEXLinks": [
+            "realia:8.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "petite barque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Termes linguistiques du récepteur à employer pour {L:πλοιάριον<SDBG:πλοιάριον:000000>}, {L:πλοῖον<SDBG:πλοῖον:000000>}. ({D:6.41}), et {L:ναῦς<SDBG:ναῦς:000000>} ({D:6.43}) dépendent largement des équivalents contextuels de chaque langue réceptrice.",
+              "LastEdited": "2021-12-24 11:35:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "(forme diminutive de {L:πλοῖον<SDBG:πλοῖον:000000>} \"barque, bateau\", {D:6.41}, mais il est possible que dans certains cas le caractère diminutif de πλοιάριον ne soit pas pertinent) petite barque de pêche"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα πλοιάριον προσκαρτερῇ αὐτῷ διὰ τὸν ὄχλον",
+              "ILLLemma": "πλοιάριον",
+              "ILLEntryCode": "6.42",
+              "ILLReferences": [
+                "04100300900014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that a small boat could be made ready for him on account of the crowd’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004045001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004045001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλοιάριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

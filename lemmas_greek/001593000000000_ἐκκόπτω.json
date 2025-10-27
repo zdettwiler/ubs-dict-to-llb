@@ -1,0 +1,206 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1581"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001593000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξεκόπην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐκκόπτω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκκοπήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ἐκκόπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019002",
+              "Domain": "Pierce, Cut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301000036",
+            "04000503000018",
+            "04000701900014",
+            "04001800800024",
+            "04200300900038",
+            "04201300700042",
+            "04201300900024",
+            "04501102200048",
+            "04501102400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "trancher",
+                "couper",
+                "couper en deux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-13 12:32:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "couper de façon à créer une séparation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν οὖν δένδρον μὴ ποιοῦν καρπὸν καλὸν ἐκκόπτεται καὶ εἰς πῦρ βάλλεται",
+              "ILLLemma": "ἐκκόπτω",
+              "ILLEntryCode": "19.18",
+              "ILLReferences": [
+                "04000301000036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every tree that does not bear good fruit will be cut down and thrown in the fire’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001593001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701101200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en finir avec",
+                "éliminer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-14 07:27:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἐκκόπτω<SDBG:ἐκκόπτω:000000>}[a] \"couper\", {D:19.18}) faire cesser en enlevant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα ἐκκόψω τὴν ἀφορμὴν ... ἐν ᾧ καυχῶνται",
+              "ILLLemma": "ἐκκόπτω",
+              "ILLEntryCode": "13.101",
+              "ILLReferences": [
+                "04701101200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to do away with any opportunity ... for them to boast’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001593001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001593001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κόπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκκόπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

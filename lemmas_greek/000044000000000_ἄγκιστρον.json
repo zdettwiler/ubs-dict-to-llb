@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0044"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000044000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ἄγκιστρον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006003",
+              "Domain": "Instruments Used in Fishing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001702700020"
+          ],
+          "LEXLinks": [
+            "realia:1.3.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hameçon"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une interprétation littérale de {S:04001702700020} pourrait être assez trompeuse, car elle impliquerait que seul l'hameçon a été jeté à l'eau. Ce qui a été jeté à l'eau était une ligne avec un hameçon appâté au bout, et il peut être nécessaire d'être explicite dans certaines langues afin d'éviter tout malentendu.",
+              "LastEdited": "2020-10-09 15:40:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "petite pièce de métal ou d'os incurvée ou même robuste épine, avec un bout pointu d'un côté, ayant normalement un ardillon juste après la pointe, et une boucle ou un coude à l'autre bout auquel on peut attacher le fil de pêche ; utilisé avec un peu d'appât fixé dessus pour attirer le poisson"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βάλε ἄγκιστρον καὶ τὸν ἀναβάντα πρῶτον ἰχθὺν ἆρον",
+              "ILLLemma": "ἄγκιστρον",
+              "ILLEntryCode": "6.10",
+              "ILLReferences": [
+                "04001702700020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘throw a hook and take the first fish that comes up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000044001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000044001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγκυρα"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄγκιστρον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

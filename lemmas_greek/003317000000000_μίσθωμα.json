@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3410"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003317000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "μίσθωμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057013",
+              "Domain": "Hire, Rent Out",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402803000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "embauché, loué, signé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut parler de \"loyer\" comme de \"l'argent payé pour rester dans un endroit\". Cela peut être nécessaire pour distinguer ce type de paiement d'un paiement effectué pour acheter quelque chose.",
+              "LastEdited": "2021-09-07 14:11:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivatif de μισθόομαι \"embaucher\", {D:57.172}) ce qui a été signé ou loué (mais dans le NT se produisant uniquement en référence à un logement loué)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐνέμεινεν δὲ διετίαν ὅλην ἐν ἰδίῳ μισθώματι",
+              "ILLLemma": "μίσθωμα",
+              "ILLEntryCode": "57.175",
+              "ILLReferences": [
+                "04402803000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for two years he lived there in a place he rented for himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003317001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.175",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003317001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μισθόομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μίσθωμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

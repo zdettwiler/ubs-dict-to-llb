@@ -1,0 +1,200 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1287"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001302000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015014",
+              "Domain": "Disperse, Scatter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002502400050",
+            "04002502600044",
+            "04002603100042",
+            "04101402700034",
+            "04200105100012",
+            "04301105200030",
+            "04400503700048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "disperser",
+                "provoquer la dissémination"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04002502400050}, il est peut-être important d'indiquer clairement ce qui a été dispersé. Il ne peut s'agir d'une référence aux semailles, puisque celles-ci ont déjà été mentionnées dans la déclaration précédente. La référence dans ce verset peut donc être la paille ou le fumier.",
+              "LastEdited": "2021-04-23 08:14:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la dispersion ou la dissémination d'un groupe ou d'un rassemblement, pouvant insister sur le caractère dispersé de la dissémination (c'est-à-dire que chacun prend une direction différente)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συνάγων ὅθεν οὐ διεσκόρπισας",
+              "ILLLemma": "διασκορπίζω",
+              "ILLEntryCode": "15.136",
+              "ILLReferences": [
+                "04002502400050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘gathering where you have not scattered’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Πατάξω τὸν ποιμένα, καὶ τὰ πρόβατα διασκορπισθήσονται",
+              "ILLLemma": "διασκορπίζω",
+              "ILLEntryCode": "15.136",
+              "ILLReferences": [
+                "04101402700034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will strike the shepherd and the flock will be scattered’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001302001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.136",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057011",
+              "Domain": "Spend, Waste",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201501300034",
+            "04201600100038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "gaspiller",
+                "dilapider"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-14 09:08:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:διασκορπίζω<SDBG:διασκορπίζω:000000>}[a] \"disperser\", {D:15.136}) dépenser bêtement et de façon inutile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκεῖ διεσκόρπισεν τὴν οὐσίαν αὐτοῦ ζῶν ἀσώτως",
+              "ILLLemma": "διασκορπίζω",
+              "ILLEntryCode": "57.151",
+              "ILLReferences": [
+                "04201501300034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there he wasted his money in reckless living’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001302001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.151",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001302001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σκορπίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διασκορπίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0264"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000262000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἥμαρτον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἁμαρτάνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἡμάρτηκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἁμαρτάνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088038",
+              "Domain": "Péché, actes répréhensibles, culpabilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001801500006",
+            "04001802100018",
+            "04002700400004",
+            "04201501800022",
+            "04201502100014",
+            "04201700300008",
+            "04201700400012",
+            "04300501400034",
+            "04300801100040",
+            "04300900200020",
+            "04300900300010",
+            "04402500800038",
+            "04500201200008",
+            "04500201200024",
+            "04500302300006",
+            "04500501200060",
+            "04500501400026",
+            "04500501600012",
+            "04500601500006",
+            "04600601800042",
+            "04600702800012",
+            "04600702800026",
+            "04600703600042",
+            "04600801200006",
+            "04600801200030",
+            "04601503400010",
+            "04900402600008",
+            "05400502000004",
+            "05600301100014",
+            "05800301700016",
+            "05801002600006",
+            "06000202000010",
+            "06100200400012",
+            "06200101000010",
+            "06200200100016",
+            "06200200100024",
+            "06200300600014",
+            "06200300600020",
+            "06200300800028",
+            "06200300900038",
+            "06200501600014",
+            "06200501600036",
+            "06200501800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pécher",
+                "commettre un méfait",
+                "péché"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 09:10:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "agir contrairement à la volonté et la loi de Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πορεύσομαι πρὸς τὸν πατέρα μου καὶ ἐρῶ αὐτῷ, Πάτερ, ἥμαρτον εἰς τὸν οὐρανὸν καὶ ἐνώπιόν σου",
+              "ILLLemma": "ἁμαρτάνω",
+              "ILLEntryCode": "88.289",
+              "ILLReferences": [
+                "04201501800022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will get up and go to my father and say, “Father, I have sinned against God and against you”’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000262001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.289",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000262001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁμάρτημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἁμαρτία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἁμαρτωλός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀναμάρτητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προαμαρτάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἁμαρτάνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

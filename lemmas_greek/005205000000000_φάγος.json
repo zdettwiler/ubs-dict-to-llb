@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5314"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005205000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "φάγος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001101900026",
+            "04200703400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "glouton"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On parle souvent d'un glouton de manière idiomatique, en disant par exemple \"un gros ventre\" ou \"une personne qui n'est qu'un estomac\" ou \"un mangeur professionnel\".",
+              "LastEdited": "2022-02-07 16:07:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de la racine φαγ- \"manger\", aoriste de {L:ἐσθίω<SDBG:ἐσθίω:000000>}[a], {D:23.1}) une personne qui d'ordinaire mange avec excès"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄνθρωπος φάγος καὶ οἰνοπότης",
+              "ILLLemma": "φάγος",
+              "ILLEntryCode": "23.19",
+              "ILLReferences": [
+                "04001101900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is a glutton and drunkard’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005205001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005205001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "προσφάγιον"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φάγος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

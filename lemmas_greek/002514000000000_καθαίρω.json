@@ -1,0 +1,188 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2508"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002514000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079010",
+              "Domain": "Clean, Dirty",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301500200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre propre",
+                "nettoyer",
+                "purifier"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04301500200030}, le sens de {L:καθαίρω<SDBG:καθαίρω:000000>} peut également être compris comme \"tailler les branches\" (voir {D:43.12}), jouant ainsi sur deux sens distincts de {L:καθαίρω<SDBG:καθαίρω:000000>}.",
+              "LastEdited": "2021-08-13 07:12:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelque chose soit propre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν τὸ καρπὸν φέρον καθαίρει αὐτὸ",
+              "ILLLemma": "καθαίρω",
+              "ILLEntryCode": "79.49",
+              "ILLReferences": [
+                "04301500200030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every (branch) that bears fruit he cleanses’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002514001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04301500200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enlever",
+                "élaguer",
+                "tailler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-02 07:55:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "couper ou réduire les branches improductive ou réduire les branches productives pour qu'elles produisent plus"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν τὸ καρπὸν φέρον καθαίρει αὐτὸ",
+              "ILLLemma": "καθαίρω",
+              "ILLEntryCode": "43.12",
+              "ILLReferences": [
+                "04301500200030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘every (branch) that bears fruit, he prunes it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002514001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κατά"
+            },
+            {
+              "WordSenses": [],
+              "Word": "αἴρω"
+            }
+          ],
+          "Lemma": "καθαίρω"
+        }
+      ],
+      "BaseFormID": "002514001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καθαρός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "καθαίρω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

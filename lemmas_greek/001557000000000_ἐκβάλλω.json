@@ -1,0 +1,712 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1544"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001557000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκβαλῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐκβάλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξέβαλον"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐκβάλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκβεβλήκειν"
+          ],
+          "Form": "plpf.",
+          "Lemma": "ἐκβάλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξεβλήθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐκβάλλω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκβληθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "ἐκβάλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015026",
+              "Domain": "Lancer, Jeter, Projeter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002103900008",
+            "04100904700016",
+            "04101200800012",
+            "04200402900006",
+            "04201302800056",
+            "04202001200020",
+            "04202001500004",
+            "04402703800014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jeter",
+                "jeter par-dessus bord"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il se peut que ἐκβάλλω dans {S:04002103900008} soit un type d'hyperbole pour faire sortir, mais en même temps il est possible que le terme ἐκβάλλω soit à comprendre dans un sens littéral. ",
+              "LastEdited": "2021-04-30 16:10:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "jeter depuis un domaine ou une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸν ἐξέβαλον ἔξω τοῦ ἀμπελῶνος",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.220",
+              "ILLReferences": [
+                "04002103900008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they threw him out of the vineyard’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.220",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000700400016",
+            "04000700500004",
+            "04000700500026",
+            "04000801200012",
+            "04000801600018",
+            "04000902500006",
+            "04001501700034",
+            "04002101200016",
+            "04002201300024",
+            "04002503000010",
+            "04100504000012",
+            "04101101500022",
+            "04200604200018",
+            "04200604200054",
+            "04200604200094",
+            "04201904500014",
+            "04300201500014",
+            "04300603700034",
+            "04300903400030",
+            "04300903500008",
+            "04301203100026",
+            "04400705800004",
+            "04401305000048",
+            "04401603700042",
+            "04800403000012",
+            "06400101000066"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "renvoyer",
+                "chasser",
+                "expulser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour parler de l'exorcisme des mauvais esprits, il peut être nécessaire, dans certaines langues, d'utiliser des expressions figuratives, par exemple, \"tirer\", \"faire descendre\", ou \"faire revenir le cœur\".",
+              "LastEdited": "2021-04-30 16:11:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire sortir ou quitter, souvent de force mais pas toujours"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξέβαλεν τὰ πνεύματα λόγῳ",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.44",
+              "ILLReferences": [
+                "04000801600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he drove out the (evil) spirits with a word’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἤρξατο ἐκβάλλειν τοὺς πωλοῦντας καὶ τοὺς ἀγοράζοντας ἐν τῷ ἱερῷ",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.44",
+              "ILLReferences": [
+                "04101101500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he began to drive out all those who bought and sold in the Temple’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ νῦν λάθρᾳ ἡμᾶς ἐκβάλλουσιν",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.44",
+              "ILLReferences": [
+                "04401603700042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and now they want to send us away secretly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000903800016",
+            "04001203500016",
+            "04001203500036",
+            "04100104300010",
+            "04201000200042",
+            "04201003500010",
+            "04400904000002",
+            "05900202500034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "envoyer",
+                "renvoyer",
+                "faire sortir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-17 09:49:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "envoyer ou renvoyer, vraisemblablement pour une raison donnée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δεήθητε οὖν τοῦ κυρίου τοῦ θερισμοῦ ὅπως ἐκβάλῃ ἐργάτας εἰς τὸν θερισμὸν αὐτοῦ",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.68",
+              "ILLReferences": [
+                "04000903800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘pray to the owner of the harvest that he will send out workers to gather his harvest’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015023",
+              "Domain": "Diriger, Apporter, Prendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001305200038",
+            "04100101200012{N:001}",
+            "04301000400010{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mener hors de",
+                "faire sortir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-20 12:29:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire sortir ou retirer d'une structure ou d'une zone"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐθὺς τὸ πνεῦμα αὐτὸν ἐκβάλλει εἰς τὴν ἔρημον",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.174",
+              "ILLReferences": [
+                "04100101200012{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘immediately, the Spirit led him out into the desert’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὅταν τὰ ἴδια πάντα ἐκβάλῃ",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "15.174",
+              "ILLReferences": [
+                "04301000400010{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when he has led all of his own people out’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.174",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053011",
+              "Domain": "Exorcism",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000702200040",
+            "04000801600018",
+            "04000803100016",
+            "04000903300004",
+            "04000903400020",
+            "04001000100026",
+            "04001000800016",
+            "04001202400016",
+            "04001202600014",
+            "04001202700012",
+            "04001202700028",
+            "04001202800014",
+            "04001701900030",
+            "04100103400022",
+            "04100103900030",
+            "04100301500008",
+            "04100302200038",
+            "04100302300024",
+            "04100601300008",
+            "04100702600030",
+            "04100901800046",
+            "04100902800034",
+            "04100903800024",
+            "04101600900026",
+            "04101601700024",
+            "04200904000014",
+            "04200904900024",
+            "04201101400006",
+            "04201101500024",
+            "04201101800036",
+            "04201101900012",
+            "04201101900028",
+            "04201102000014",
+            "04201303200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chasser",
+                "faire sortir",
+                "exorciser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le processus d'exorcisme est formulé dans différentes langues de diverses manières, par exemple, \"faire partir\", \"chasser\", \"forcer à courir\", \"détruire\", \"maîtriser\" ou \"tuer\".",
+              "LastEdited": "2021-04-30 16:12:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'un démon n'exerce plus de possession ou de domination sur une personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ δὲ Φαρισαῖοι ἔλεγον, Ἐν τῷ ἄρχοντι τῶν δαιμονίων ἐκβάλλει τὰ δαιμόνια",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "53.102",
+              "ILLReferences": [
+                "04000903400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the Pharisees said, By the prince of the demons he casts out demons’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ δαιμόνια πολλὰ ἐξέβαλεν",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "53.102",
+              "ILLReferences": [
+                "04100103400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he cast out many demons’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.102",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013002",
+              "Domain": "Change of State",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001202000024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire être",
+                "avoir fait"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, cependant, il peut être extrêmement difficile de parler de \"justice qui prévaut\". L'équivalent le plus proche peut être \"jusqu'à ce qu'il fasse en sorte que tous les gens soient traités de manière juste\" ou \"jusqu'à ce que les autorités traitent tous les gens de manière juste\".",
+              "LastEdited": "2021-04-30 16:13:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "produire un changement d'état significatif par une action décisive"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἕως ἂν ἐκβάλῃ εἰς νῖκος τὴν κρίσιν",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "13.68",
+              "ILLReferences": [
+                "04001202000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘until he makes justice to triumph’ or ‘until he causes justice to prevail’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐκβάλλω τὸ ὄνομα"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033042",
+              "Domain": "Insult, Slander",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200602200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "insulter",
+                "diffamer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 09:41:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : jeter le nom) insulter ou diffamer, impliquant une sorte d'ostracisme psychologique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ὀνειδίσωσιν καὶ ἐκβάλωσιν τὸ ὄνομα ὑμῶν",
+              "ILLLemma": "ἐκβάλλω",
+              "ILLEntryCode": "33.396",
+              "ILLReferences": [
+                "04200602200030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they will insult and slander you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001557001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.396",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001557001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκβάλλω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

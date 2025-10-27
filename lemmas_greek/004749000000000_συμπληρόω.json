@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4845"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004749000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04200802300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être submergé",
+                "avoir une barque qui se remplit vite d'eau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 13:16:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "(terme technique nautique) être submergé par l'eau alors qu'on navigue en bateau"
+            }
+          ],
+          "LEXForms": [
+            "συμπληρόομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ συνεπληροῦντο καὶ ἐκινδύνευον",
+              "ILLLemma": "συμπληρόω",
+              "ILLEntryCode": "54.14",
+              "ILLReferences": [
+                "04200802300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and they were being swamped with water and were in danger’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004749001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "054",
+              "Domain": "Activités maritimes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "54.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067003",
+              "Domain": "A Point of Time with Reference to Duration of Time: Beginning, End",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200905100010",
+            "04400200100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "achever",
+                "prendre fin"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être difficile de dire qu'une période de temps est \"terminée\". Dans {S:04200102300008}, on peut souvent traduire par \"lorsqu'il a terminé sa période de service\" ou même \"lorsqu'il a terminé son travail\". Dans le cas de {S:04400703000004}, l'expression \"après que quarante ans se soient écoulés\" peut être rendue dans certaines langues par \"après que quarante ans se soient écoulés\" ou \"lorsque quarante ans se sont écoulés\".",
+              "LastEdited": "2022-01-26 15:39:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "arriver au terme d'un laps de temps, impliquant l'achèvement d'une raison ou d'un plan présumé{N:001}"
+            }
+          ],
+          "LEXForms": [
+            "συμπληρόομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγένετο δὲ ἐν τῷ συμπληροῦσθαι τὰς ἡμέρας τῆς ἀναλήμψεως αὐτοῦ",
+              "ILLLemma": "συμπληρόω",
+              "ILLEntryCode": "67.70",
+              "ILLReferences": [
+                "04200905100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as the days were completed for him to be taken up (to heaven)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004749001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004749001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πληρόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμπληρόω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "συμπληρόομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

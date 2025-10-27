@@ -1,0 +1,308 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0050"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000050000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028001",
+              "Domain": "Know",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702300036",
+            "04500101300010",
+            "04500200400028",
+            "04500600300004",
+            "04500700100004",
+            "04501000300002",
+            "04501102500010",
+            "04601000100010",
+            "04601200100018",
+            "04700100800010",
+            "04700201100024",
+            "04700600900004",
+            "04800102200006",
+            "05200401300010",
+            "05400101300024",
+            "05800500200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas savoir",
+                "ne pas être au courant",
+                "être ignorant de",
+                "ignorance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-22 14:54:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas avoir d'information à propos de"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ αὐτοῦ τὰ νοήματα ἀγνοοῦμεν",
+              "ILLLemma": "ἀγνοέω",
+              "ILLEntryCode": "28.13",
+              "ILLReferences": [
+                "04700201100024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for we are not ignorant of what his plans are’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Οὐ θέλομεν δὲ ὑμᾶς ἀγνοεῖν, ἀδελφοί",
+              "ILLLemma": "ἀγνοέω",
+              "ILLEntryCode": "28.13",
+              "ILLReferences": [
+                "05200401300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I do not wish for you to be unaware, fellow believers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000050001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401302700022",
+            "04601403800008",
+            "04601403800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas prêter attention à",
+                "ignorer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-23 07:04:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de réfléchir ou de faire attention à"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δέ τις ἀγνοεῖ, ἀγνοεῖται",
+              "ILLLemma": "ἀγνοέω",
+              "ILLEntryCode": "30.38",
+              "ILLReferences": [
+                "04601403800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but if he does not pay attention to this, pay no attention to him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000050001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032001",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100903200006",
+            "04200904500006",
+            "04601000100010",
+            "06100201200028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas comprendre",
+                "ne pas réussir à comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-22 14:55:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas comprendre, impliquant un manque de capacité ou de faculté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ δὲ ἠγνόουν τὸ ῥῆμα",
+              "ILLLemma": "ἀγνοέω",
+              "ILLEntryCode": "32.7",
+              "ILLReferences": [
+                "04100903200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but they did not understand what he said’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν οἷς ἀγνοοῦσιν βλασφημοῦντες",
+              "ILLLemma": "ἀγνοέω",
+              "ILLEntryCode": "32.7",
+              "ILLReferences": [
+                "06100201200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but they speak against God in matters they do not understand’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000050001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γινώσκω"
+            }
+          ],
+          "Lemma": "ἀγνοέω"
+        }
+      ],
+      "BaseFormID": "000050001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγνοέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3448"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003352000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "μόσχος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201502300008",
+            "04201502700032",
+            "04201503000038",
+            "05800901200012",
+            "05800901900034",
+            "06600400700026"
+          ],
+          "LEXLinks": [
+            "fauna:2.10"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "veau",
+                "taurillon"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En grec, en dehors du NT, μόσχος est soit masculin, soit féminin, mais dans le NT, les formes sont soit masculines ({S:04201502300008}), soit la distinction n'est pas indiquée par les formes grammaticales qui l'accompagnent ({S:05800901200012}).|Dans les langues parlées par les peuples éleveurs, la difficulté majeure est de trouver une expression satisfaisante et générique, car la tendance est d'être très spécifique en matière d'âge, de sexe, de couleur, de taille, etc. Dans ces conditions, on ne peut que choisir des termes plus ou moins génériques ou employer des expressions plus spécifiques qui semblent s'adapter à des contextes particuliers.",
+              "LastEdited": "2021-09-07 14:58:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "jeune bovin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φέρετε τὸν μόσχον τὸν σιτευτόν",
+              "ILLLemma": "μόσχος",
+              "ILLEntryCode": "4.17",
+              "ILLReferences": [
+                "04201502300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘bring the fatted calf’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003352001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003352001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μοσχοποιέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μόσχος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0709"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000704000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201103700018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger un repas",
+                "prendre un repas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il est impossible de parler de \"prendre un repas\" sans indiquer le moment de la journée ou la nature de la nourriture consommée.",
+              "LastEdited": "2021-03-26 09:02:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre un repas, sans référence à un moment particulier de la journée ou au genre de nourriture concernée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐρωτᾷ αὐτὸν Φαρισαῖος ὅπως ἀριστήσῃ παρ᾽ αὐτῷ",
+              "ILLLemma": "ἀριστάω",
+              "ILLEntryCode": "23.20",
+              "ILLReferences": [
+                "04201103700018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a Pharisee invited him to have a meal with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000704001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04302101200012",
+            "04302101500006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déjeuner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains spécialistes, cependant, interprètent ἀριστάω dans {S:04302101200012} comme signifiant toute sorte de repas (voir {L:ἀριστάω<SDBG:ἀριστάω:000000>}[a], {D:23.20}), et on traduirait donc par \" Jésus leur dit : Venez manger quelque chose \" ou \" ... prenez un repas \". | Dans un certain nombre de langues, le premier repas de la journée peut être appelé \" le repas du matin \" ou \" le premier repas \". Dans certaines langues, il est en fait appelé \" le repas des restes \", mais à voir la discussion sur les repas à différents moments de la journée au point {D:23.25}.",
+              "LastEdited": "2021-03-26 09:04:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre le premier repas de la journée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λέγει αὐτοῖς ὁ Ἰησοῦς, Δεῦτε ἀριστήσατε",
+              "ILLLemma": "ἀριστάω",
+              "ILLEntryCode": "23.24",
+              "ILLReferences": [
+                "04302101200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus said to them, “Come, have breakfast”’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000704001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000704001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄριστον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀριστάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

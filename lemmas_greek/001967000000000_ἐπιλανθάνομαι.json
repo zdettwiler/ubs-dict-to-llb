@@ -1,0 +1,215 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1950"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001967000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπελαθόμην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐπιλανθάνομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιλαθέσθαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἐπιλανθάνομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπιλέλησμαι"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἐπιλανθάνομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029003",
+              "Domain": "Not Remembering, Forgetting",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000301300024",
+            "05800601000012",
+            "05801301600014",
+            "05900102400016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "oublier",
+                "ne pas se rappeler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 13:00:51",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas se rappeler une information concernant un sujet particulier"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἓν δέ, τὰ μὲν ὀπίσω ἐπιλανθανόμενος",
+              "ILLLemma": "ἐπιλανθάνομαι",
+              "ILLEntryCode": "29.14",
+              "ILLReferences": [
+                "05000301300024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one thing (I do), however, is to forget what is behind me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001967001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029004",
+              "Domain": "Recalling and Responding with Appropriate Action",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001600500016",
+            "04100801400004",
+            "04201200600026",
+            "05800601000012",
+            "05801300200008",
+            "05801301600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "oublier de faire",
+                "négliger",
+                "omettre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-15 13:02:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas se rappeler, et manquer ainsi à faire quelque chose "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐχὶ πέντε στρουθία πωλοῦνται ἀσσαρίων δύο; καὶ ἓν ἐξ αὐτῶν οὐκ ἔστιν ἐπιλελησμένον ἐνώπιον τοῦ θεοῦ",
+              "ILLLemma": "ἐπιλανθάνομαι",
+              "ILLEntryCode": "29.17",
+              "ILLReferences": [
+                "04201200600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘aren't five sparrows sold for two pennies? Yet, not a single one of them is forgotten by God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001967001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001967001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λανθάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπιλανθάνομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

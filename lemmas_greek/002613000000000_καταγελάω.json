@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2606"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002613000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατεγέλων"
+          ],
+          "Form": "impf.",
+          "Lemma": "καταγελάω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033044",
+              "Domain": "Mock, Ridicule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000902400022",
+            "04100504000004",
+            "04200805300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ridiculiser",
+                "rire de",
+                "se moquer de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-26 07:28:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "se moquer ou tourner en dérision en riant, mais en impliquant aussi évidemment la communication verbale"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατεγέλων αὐτοῦ εἰδότες ὅτι ἀπέθανεν",
+              "ILLLemma": "καταγελάω",
+              "ILLEntryCode": "33.410",
+              "ILLReferences": [
+                "04200805300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they ridiculed him, knowing that she had died’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002613001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.410",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002613001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γελάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καταγελάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,269 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1598"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001610000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027004",
+              "Domain": "Try To Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201002500012",
+            "04200401200020",
+            "04601000900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "éprouver",
+                "examiner",
+                "mettre à l'épreuve",
+                "examen",
+                "essais"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:πειράζω<SDBG:πειράζω:000000>} et {L:ἐκπειράζω<SDBG:ἐκπειράζω:000000>} dans {S:04001600100014} et {S:04201002500012} comme signifiant 'essayer de piéger' (voir {D:27.31}). Voir aussi {D:88.308}.",
+              "LastEdited": "2021-05-04 07:51:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "chercher à connaître la nature ou les caractéristiques de quelqu'un ou quelque chose en le soumettant à un examen complet et varié"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἐκπειράσεις κύριον τὸν θεόν σου",
+              "ILLLemma": "ἐκπειράζω",
+              "ILLEntryCode": "27.46",
+              "ILLReferences": [
+                "04200401200020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you shall not put the Lord your God to the test’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "νομικός τις ἀνέστη ἐκπειράζων αὐτὸν",
+              "ILLLemma": "ἐκπειράζω",
+              "ILLEntryCode": "27.46",
+              "ILLReferences": [
+                "04201002500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an expert in the Law stood up to test him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001610001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027003",
+              "Domain": "Learn Something Against Someone",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201002500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tendre un piège",
+                "essayer de pousser à la faute"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:πειράζω<SDBG:πειράζω:000000>} et {L:ἐκπειράζω<SDBG:ἐκπειράζω:000000>} dans {S:04001600100014} et {S:04201002500012} comme \" le processus de test ou d'examen \" (voir {D:27.46}). Voir également {D:88.308}.",
+              "LastEdited": "2021-05-04 07:52:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "obtenir des renseignements qui seront utilisés contre une personne, en poussant quelqu'un à la faute"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νομικός τις ἀνέστη ἐκπειράζων αὐτὸν",
+              "ILLLemma": "ἐκπειράζω",
+              "ILLEntryCode": "27.31",
+              "ILLReferences": [
+                "04201002500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an expert in the Law stood up to try and trap him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001610001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088038",
+              "Domain": "Péché, actes répréhensibles, culpabilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400700016",
+            "04201002500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tenter",
+                "piéger",
+                "conduire en tentation",
+                "tentation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre {L:ἐκπειράζω<SDBG:ἐκπειράζω:000000>} dans {S:04201002500012} comme un simple processus de test (voir {D:27.46}) ou de tentative de piège (voir {D:27.31}).",
+              "LastEdited": "2021-05-04 07:52:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'efforcer ou essayer de faire pécher quelqu'un"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νομικός τις ἀνέστη ἐκπειράζων αὐτὸν",
+              "ILLLemma": "ἐκπειράζω",
+              "ILLEntryCode": "88.308",
+              "ILLReferences": [
+                "04201002500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a certain teacher of the Law came up and tried to catch him (saying something wrong)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001610001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.308",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001610001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πειράζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκπειράζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

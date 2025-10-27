@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1253"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001268000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "διάκρισις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030007",
+              "Domain": "Distinguer, Évaluer, Juger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601201000020",
+            "05800501400032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être capable de juger",
+                "capacité à porter un jugement",
+                "capacité à décider"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En restituant {S:04601201000020}, il est essentiel de reconnaître que le processus de jugement doit avoir des aspects positifs et négatifs, de sorte que πνευμάτων doit impliquer les dons qui sont véritablement de l'Esprit de Dieu et ceux qui ne le sont pas.",
+              "LastEdited": "2021-04-22 15:46:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:διακρίνω<SDBG:διακρίνω:000000>}[a] \"évaluer attentivement\", {D:30.109}) la capacité à évaluer et porter un jugement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἄλλῳ [δὲ] διακρίσεις πνευμάτων",
+              "ILLLemma": "διάκρισις",
+              "ILLEntryCode": "30.112",
+              "ILLReferences": [
+                "04601201000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to another is given the ability to judge the genuineness of gifts that come from the Spirit and those that do not’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001268001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.112",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033050",
+              "Domain": "Dispute, Débat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501400100018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "contester",
+                "discuter de",
+                "discorde",
+                "conflit"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-10 09:25:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "être en conflit avec quelqu'un sur la base d'opinions différentes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ εἰς διακρίσεις διαλογισμῶν",
+              "ILLLemma": "διάκρισις",
+              "ILLEntryCode": "33.444",
+              "ILLReferences": [
+                "04501400100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not argue about his personal opinions’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001268001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.444",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001268001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κρίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διάκρισις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

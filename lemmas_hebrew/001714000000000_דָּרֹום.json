@@ -1,0 +1,235 @@
+{
+  "AlphaPos": "ד",
+  "StrongCodes": [
+    "H1864"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001714000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00503302300028",
+            "02100100600006",
+            "02101100300032",
+            "02602100200020{N:001}",
+            "02604002400010",
+            "02604002400022",
+            "02604002700020",
+            "02604002700040",
+            "02604002800020",
+            "02604002800034",
+            "02604004400052",
+            "02604004500022",
+            "02604101100036",
+            "02604201200018",
+            "02604201300018",
+            "02604201800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "166",
+              "Domain": "Space",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "073",
+              "Domain": "Geography",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": [
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "02604002400010",
+                "02604002400022",
+                "02604002700020",
+                "02604002700040",
+                "02604004400052",
+                "02604004500022",
+                "02604201200018"
+              ],
+              "CONValencies": null,
+              "CONID": "001714001001001",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "דֶּרֶךְ דָּרֹום"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            },
+            {
+              "CONAntonyms": null,
+              "CONLinks": null,
+              "CONReferences": [
+                "02604201800008"
+              ],
+              "CONValencies": null,
+              "CONID": "001714001001002",
+              "CONIsBiblicalTerm": "",
+              "CONSynonyms": null,
+              "CONForms": null,
+              "CONCollocations": [
+                "רוּחַ דָּרֹום"
+              ],
+              "CONImages": null,
+              "CONIndent": 0,
+              "CONCrossReferences": null,
+              "CONSenses": [],
+              "CONDomains": [
+                {
+                  "DomainCode": "",
+                  "Domain": "-",
+                  "DomainSource": null,
+                  "DomainSourceCode": null
+                }
+              ],
+              "CONType": "COL"
+            }
+          ],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sud"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-28 13:30:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "= point cardinal à la droite d'une personne qui fait face au soleil levant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "001714001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001014",
+              "Domain": "Orientation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": [
+            "תֵּימָן"
+          ],
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01803701700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": [
+            "תֵּימָן"
+          ],
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "194",
+              "Domain": "Weather",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            },
+            {
+              "DomainCode": "199",
+              "Domain": "Wind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vent du sud"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-10-28 13:31:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "= vent venant du sud"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "001714001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001006001",
+              "Domain": "Air",
+              "DomainSource": "Orientation",
+              "DomainSourceCode": "002002001014"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun m"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001714001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "דָּרֹום",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [
+    "Enio R. Mueller"
+  ],
+  "Version": "5",
+  "ContributorNote": "",
+  "Contributors": []
+}

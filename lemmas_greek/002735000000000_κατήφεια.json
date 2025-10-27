@@ -1,0 +1,144 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2726"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002735000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "κατήφεια",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025024",
+              "Domain": "Discouragement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900400900032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "morosité",
+                "déprime"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être extrêmement difficile de parler de \"changer\" une activité en une autre ou un état en un autre, et c'est pourquoi cette expression dans {S:05900400900032} doit souvent être rendue par \"au lieu de rire, se lamenter, et au lieu d'être heureux, devenir triste\".",
+              "LastEdited": "2021-08-18 06:50:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "état de morosité mentale et d'abattement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ γέλως ὑμῶν εἰς πένθος μετατραπήτω καὶ ἡ χαρὰ εἰς κατήφειαν",
+              "ILLLemma": "κατήφεια",
+              "ILLEntryCode": "25.296",
+              "ILLReferences": [
+                "05900400900032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘change your laughter into mourning and your joy into gloom’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002735001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.296",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "κατά"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "light"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "光"
+                }
+              ],
+              "Word": "φάς"
+            }
+          ],
+          "Lemma": "κατήφεια"
+        }
+      ],
+      "BaseFormID": "002735001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "φαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατήφεια",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

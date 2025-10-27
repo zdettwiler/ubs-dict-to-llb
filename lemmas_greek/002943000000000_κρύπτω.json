@@ -1,0 +1,412 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2928"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002943000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κέκρυμμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "κρύπτω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκρύβην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "κρύπτω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κρυβῆναι"
+          ],
+          "Form": "inf.",
+          "Lemma": "κρύπτω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021003",
+              "Domain": "Safe, Free from Danger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001304400016",
+            "04002501800020",
+            "04002502500008",
+            "04300805900020",
+            "04301203600036",
+            "05100300300014",
+            "05801102300008",
+            "06600601500046",
+            "06600601600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "garder sauve, faire protéger, proteger, cacher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque κρύπτω  peut aussi \" rendre invisible\", certains chercheurs croient que cette phrase dans {S:05100300300014} veut dire \"ta vie est cachée en Christ\" ou \" ... caché de la vue ... \" (voir {D:24.30}). Pour une autre interprétation de κρύπτω dans {S:04001304400016}, voir {D:24.29}.",
+              "LastEdited": "2022-03-08 17:25:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "mettre en sécurité ou protéger en cachant, dans certaines contextes avec l'intention de ne pas trouver "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θησαυρῷ κεκρυμμένῳ ἐν τῷ ἀγρῷ",
+              "ILLLemma": "κρύπτω",
+              "ILLEntryCode": "21.12",
+              "ILLReferences": [
+                "04001304400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a treasure hidden in the field’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἔκρυψεν τὸ ἀργύριον τοῦ κυρίου αὐτοῦ",
+              "ILLLemma": "κρύπτω",
+              "ILLEntryCode": "21.12",
+              "ILLReferences": [
+                "04002501800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he hid his masters money’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ ἡ ζωὴ ὑμῶν κέκρυπται σὺν τῷ Χριστῷ",
+              "ILLLemma": "κρύπτω",
+              "ILLEntryCode": "21.12",
+              "ILLReferences": [
+                "05100300300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your life is kept safe with Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002943001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000501400020",
+            "04001304400016",
+            "05400502500024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre invisible, cacher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:κρύπτω<SDBG:κρύπτω:000000>} dans {S:04001304400016}, voir {D:21.12}.<br>",
+              "LastEdited": "2022-03-08 17:25:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre quelque chose invisible, avec l'intention que cela ne soit pas trouvé "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θησαυρῷ κεκρυμμένῳ ἐν τῷ ἀγρῷ",
+              "ILLLemma": "κρύπτω",
+              "ILLEntryCode": "24.29",
+              "ILLReferences": [
+                "04001304400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a treasure hidden in a field’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002943001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024001",
+              "Domain": "Voir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001304400030",
+            "05100300300014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cacher, rendre invisible, faire cacher et sauver"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "L'implication évidente de cette affirmation dans {S:05100300300014} est de souligner le fait que la vraie vie du croyant n'est pas un objet matériel ou visible ou un événement en cours, mais quelque chose de spirituel et n'est donc visible que pour les personnes spirituellement éclairées ou concernées. Pour une autre interprétation de {L:κρύπτω<SDBG:κρύπτω:000000>} dans {S:05100300300014}, voir {D:21.12}.",
+              "LastEdited": "2019-07-31 08:19:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire quelque chose être invisible, (dans le sens d'être caché), mais pour le but de garde et protection. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ ζωὴ ὑμῶν κέκρυπται σὺν τῷ Χριστῷ ἐν τῷ θεῷ",
+              "ILLLemma": "κρύπτω",
+              "ILLEntryCode": "24.30",
+              "ILLReferences": [
+                "05100300300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘your life has been hidden with Christ in God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002943001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028005",
+              "Domain": "Not Able To Be Known, Secret",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001102500038",
+            "04001303500032",
+            "04201803400022",
+            "04201904200032",
+            "04301903800030",
+            "06600201700036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cacher, garder en secret, dissimuler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans un certain nombre de langues, les relations de cause à effet impliquées dans {S:04001102500038} doivent être quelque peu plus explicites, par exemple, \"parce que vous avez empêché les personnes sages et instruites de savoir et a fait savoir à ceux qui n'étaient pas appris.\" Dans {S:04001102500038} νήπιος est utilisé au sens figuré en référence à des personnes non apprises.",
+              "LastEdited": "2019-07-31 08:22:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre quelque chose non connu{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἔκρυψας ταῦτα ἀπὸ σοφῶν καὶ συνετῶν καὶ ἀπεκάλυψας αὐτὰ νηπίοις",
+              "ILLLemma": "κρύπτω",
+              "ILLEntryCode": "28.79",
+              "ILLReferences": [
+                "04001102500038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because you have hidden these things from the wise and learned and have revealed them to the unlearned’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002943001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.79",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002943001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀποκρύπτω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀπόκρυφος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐγκρύπτω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κρύπτη"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κρυπτός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κρυφαῖος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κρυφῇ"
+        },
+        {
+          "WordSenses": [],
+          "Word": "περικρύβω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κρύπτω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

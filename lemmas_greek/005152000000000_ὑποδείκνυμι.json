@@ -1,0 +1,204 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5263"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005152000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑποδείξω"
+          ],
+          "Form": "fut.",
+          "Lemma": "ὑποδείκνυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ὑπέδειξα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ὑποδείκνυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300700036",
+            "04200300700024",
+            "04201200500002",
+            "04400901600006",
+            "04402003500004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire voir",
+                "montrer",
+                "faire connaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être utile de traduire ὑποδείκνυμι dans {S:04402003500004} par \" Je vous ai montré par l'exemple \" ou \" J'ai démontré par l'exemple \" ou \" Je vous ai montré par ce que j'ai fait \".",
+              "LastEdited": "2022-02-05 20:06:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire connaître la nature ou la significaiton d'une chose par des moyens visuel, auditif, gestuel ou linguistique{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάντα ὑπέδειξα ὑμῖν ὅτι οὕτως κοπιῶντας",
+              "ILLLemma": "ὑποδείκνυμι",
+              "ILLEntryCode": "28.47",
+              "ILLReferences": [
+                "04402003500004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in everything I did, I showed you that by working hard in this way ...’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005152001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033010",
+              "Domain": "Interpréter, Signifier, Expliquer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200604700028",
+            "04400901600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "montrer",
+                "expliquer",
+                "rendre clair"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-06 07:29:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire connaître la signification ou la portée d'une chose par une démonstration{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑποδείξω ὑμῖν τίνι ἐστὶν ὅμοιος",
+              "ILLLemma": "ὑποδείκνυμι",
+              "ILLEntryCode": "33.150",
+              "ILLReferences": [
+                "04200604700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will show you what he is like’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005152001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.150",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005152001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δείκνυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑποδείκνυμι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

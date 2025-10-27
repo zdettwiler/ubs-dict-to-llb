@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2327"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002332000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "θεριστής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04001303000028",
+            "04001303900036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "moissonneur",
+                "cueilleur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de terme spécifique pour désigner les \"moissonneurs\", et il peut donc être nécessaire de dire dans {S:04001303000028} \"... je dirai à ceux qui travaillent dans les champs\" ou \"... qui coupent le grain\".",
+              "LastEdited": "2021-08-12 09:53:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dériver de {L:θερίζω<SDBG:θερίζω:000000>} \"récolter\", {D:43.14}) personne qui recueille le produit d'une culture"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν καιρῷ τοῦ θερισμοῦ ἐρῶ τοῖς θερισταῖς",
+              "ILLLemma": "θεριστής",
+              "ILLEntryCode": "43.16",
+              "ILLReferences": [
+                "04001303000028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when the time of harvest comes, I will say to the reapers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002332001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002332001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θερμαίνομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "θεριστής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

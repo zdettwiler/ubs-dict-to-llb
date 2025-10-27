@@ -1,0 +1,211 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4386"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004290000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-α, -ον"
+          ],
+          "Form": "",
+          "Lemma": "πρότερος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300606200024",
+            "04300705000020",
+            "04300900800018",
+            "04700101500012",
+            "04900402200010",
+            "05400101300004",
+            "05800400600020",
+            "05801003200008",
+            "06000101400014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avant, premier, premièrement, auparavant, antérieurment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-25 14:04:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un moment dans le temps antérieur dans une séquence{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑμᾶς κατὰ τὴν προτέραν ἀναστροφὴν",
+              "ILLLemma": "πρότερος",
+              "ILLEntryCode": "67.18",
+              "ILLReferences": [
+                "04900402200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you live as (you did) formerly’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μὴ συσχηματιζόμενοι ταῖς πρότερον ... ἐπιθυμίαις",
+              "ILLLemma": "πρότερος",
+              "ILLEntryCode": "67.18",
+              "ILLReferences": [
+                "06000101400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not be shaped by those desires you had formerly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004290001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060003",
+              "Domain": "Premier, Deuxième, Troisième, Etc. [Ordinaux]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700101500012",
+            "04800401300022",
+            "05800702700020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "la première fois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre πρότερος dans {S:04800401300022} comme signifiant 'plus tôt, autrefois' (voir {D:67.18}).",
+              "LastEdited": "2022-01-14 11:01:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "premier, avec l'implication d'emphase, souvent en référence au temps. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐηγγελισάμην ὑμῖν τὸ πρότερον",
+              "ILLLemma": "πρότερος",
+              "ILLEntryCode": "60.47",
+              "ILLReferences": [
+                "04800401300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I announced to you the good news the first time’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004290001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004290001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πρό"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "πρότερος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1274"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001289000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068003",
+              "Domain": "Complete, Finish, Succeed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402100700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "achever",
+                "terminer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Pour une autre interprétation de διανύω en {S:04402100700010}, voir {D:68.18}.",
+              "LastEdited": "2019-05-13 11:42:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "achever une activité, impliquant normalement un déplacement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἡμεῖς δὲ τὸν πλοῦν διανύσαντες ἀπὸ Τύρου κατηντήσαμεν εἰς Πτολεμαΐδα",
+              "ILLLemma": "διανύω",
+              "ILLEntryCode": "68.25",
+              "ILLReferences": [
+                "04402100700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but after completing the voyage from Tyre, we arrived at Ptolemais’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001289001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068002",
+              "Domain": "Continue",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402100700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "continuer",
+                "poursuivre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Pour une autre interprétation de {L:διανύω<SDBG:διανύω:000000>} en {S:04402100700010}, voir {D:68.25}.",
+              "LastEdited": "2019-05-13 11:44:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "continuer, impliquant un déplacement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἡμεῖς δὲ τὸν πλοῦν διανύσαντες ἀπὸ Τύρου",
+              "ILLLemma": "διανύω",
+              "ILLEntryCode": "68.18",
+              "ILLReferences": [
+                "04402100700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and we continued our voyage from Tyre’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001289001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001289001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "accomplish, complete"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "實現，完成"
+            }
+          ],
+          "Word": "ἀνύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διανύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

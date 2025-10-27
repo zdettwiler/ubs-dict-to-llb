@@ -1,0 +1,375 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G1024"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001031000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εῖα, -ύ"
+          ],
+          "Form": "",
+          "Lemma": "βραχύς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059001",
+              "Domain": "Many, Few [Countables]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801302200026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "peu",
+                "nombre réduit de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent d'un nombre restreint ou limité d'objets est exprimé par une attribution négative à une expression de grande quantité, de sorte que \" peu \" devient \" pas beaucoup \". Pour une autre interprétation de διὰ βραχέων dans {S:05801302200026}, voir {D:67.106}. ",
+              "LastEdited": "2021-04-06 14:18:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "un assez petit nombre de choses ou d'événements, insinuant probablement que c'est moins que prévu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ βραχέων ἐπέστειλα ὑμῖν",
+              "ILLLemma": "βραχύς",
+              "ILLEntryCode": "59.4",
+              "ILLReferences": [
+                "05801302200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have written to you a few words’ (literally ‘... by means of a few words)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001031001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059002",
+              "Domain": "Much, Little [Masses, Collectives, Extensions]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202205800006",
+            "04300600700026",
+            "04400503400034",
+            "04402702800012",
+            "05800200700006",
+            "05800200900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "petit",
+                "petite quantité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour βραχύ τι dans {S:05800200700006}, voir {D:78.43}.",
+              "LastEdited": "2021-04-06 14:19:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "une assez petit quantité ou ampleur, insinuant probablement que c'est moins que prévu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μετὰ βραχὺ ἕτερος ἰδὼν αὐτὸν",
+              "ILLLemma": "βραχύς",
+              "ILLEntryCode": "59.14",
+              "ILLReferences": [
+                "04202205800006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after a little (while), another noticed him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἵνα ἕκαστος βραχύ [τι] λάβῃ",
+              "ILLLemma": "βραχύς",
+              "ILLEntryCode": "59.14",
+              "ILLReferences": [
+                "04300600700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for everyone to have even a little’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "βραχὺ δὲ διαστήσαντες",
+              "ILLLemma": "βραχύς",
+              "ILLEntryCode": "59.14",
+              "ILLReferences": [
+                "04402702800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having gone a little further’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001031001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.14",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "βραχύ τι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078003",
+              "Domain": "About, Approximately, Almost, Hardly [Approximate Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800200700006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "quelque peu",
+                "à peu près"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05800200700006} (une citation du Psaume {D:8.6}), l'expression βραχύ τι en tant qu'unité lexicale se réfère au rang. Cependant, {S:05800200800000} suggère que le rédacteur des Hébreux a probablement interprété βραχύ comme signifiant une petite quantité (voir {D:59.14}) et comme se référant au temps dans le sens de \" un peu (de temps) \". Pour cette interprétation de τι, voir {D:92.12}.",
+              "LastEdited": "2021-04-06 14:22:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "un niveau d'approximation vague"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἠλάττωσας αὐτὸν βραχύ τι παρ᾽ ἀγγέλους",
+              "ILLLemma": "βραχύς",
+              "ILLEntryCode": "78.43",
+              "ILLReferences": [
+                "05800200700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘having caused him to be somewhat less than the angels’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001031001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.43",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "διὰ βραχέων"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801302200026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "peu de temps",
+                "un court moment",
+                "instant",
+                "bref",
+                "brièvement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05801302200026}, l'expression διὰ βραχέων peut faire référence à l'acte de transmettre la déclaration ou au temps nécessaire pour recevoir la déclaration, c'est-à-dire pour lire la déclaration ou l'entendre lire. Pour une autre interprétation de διὰ βραχέων dans {S:05801302200026}, voir {D:59.4}. ",
+              "LastEdited": "2021-04-06 14:28:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à un laps de temps assez court{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ βραχέων ἐπέστειλα ὑμῖν",
+              "ILLLemma": "βραχύς",
+              "ILLEntryCode": "67.106",
+              "ILLReferences": [
+                "05801302200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I have written to you briefly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001031001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001031001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βραχίων"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βραχύς",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "La série d'expressions indiquant une relative brièveté du temps peut très bien différer légèrement, au moins dans le sens connotatif. Mais sur la base des contextes NT existants, il n'est pas possible de déterminer des différences dénotatives significatives. Les phrases de cette série peuvent être considérées techniquement comme des locutions, mais fonctionnellement elles sont mieux qualifiées de phrases figées, qui agissent essentiellement comme des unités morphologiques. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

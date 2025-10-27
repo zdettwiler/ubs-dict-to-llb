@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3344"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003260000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μεταστραφήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "μεταστρέφω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013002",
+              "Domain": "Change of State",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400202000006",
+            "04800100700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "changer en, se transformer en",
+                "faire en sorte d'être différent de",
+                "transformer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-08 12:37:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "entraîner un changement d'état, en insistant sur la différence d'état résultant {N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἥλιος μεταστραφήσεται εἰς σκότος",
+              "ILLLemma": "μεταστρέφω",
+              "ILLEntryCode": "13.64",
+              "ILLReferences": [
+                "04400202000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sun will be changed to darkness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003260001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.64",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003260001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στρέφω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μεταστρέφω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

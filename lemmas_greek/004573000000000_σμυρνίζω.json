@@ -1,0 +1,113 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4669"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004573000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "ἐσμυρνισμένος οἶνος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006020",
+              "Domain": "Medicines",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101502300008"
+          ],
+          "LEXLinks": [
+            "realia:1.15.5"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vin myrrhe"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En général, ἐσμυρνισμένος οἶνος doit être traduit au moyen d'une phrase ou d'une expression, comme, par exemple, 'vin qui a été mélangé avec un médicament appelé myrrhe' ou 'vin mélangé avec un médicament pour réduire la douleur'. Il est bien sûr également possible d'utiliser une formule abrégée telle que 'vin mélangé à la myrrhe' et de placer ensuite l'explication de sa fonction dans une note annexe.",
+              "LastEdited": "2022-01-20 16:34:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "melange de vin et myrrhe utilisé comme une boisson stupéfiante{N:001}\n. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδίδουν αὐτῷ ἐσμυρνισμένον οἶνον",
+              "ILLLemma": "σμυρνίζω",
+              "ILLEntryCode": "6.204",
+              "ILLReferences": [
+                "04101502300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they gave him myrrhed wine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004573001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.204",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004573001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σμύρνα"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σμυρνίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

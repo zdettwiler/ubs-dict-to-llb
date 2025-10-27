@@ -1,0 +1,136 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5106"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005005000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089008",
+              "Domain": "Résultat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202002500012",
+            "04600902600004",
+            "05801301300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pour cette raison, de ce fait, ainsi donc, dès lors"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-02 11:51:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur emphatique de résultat, souvent associé à un discours d'exhortation \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τοίνυν ἀπόδοτε τὰ Καίσαρος Καίσαρι",
+              "ILLLemma": "τοίνυν",
+              "ILLEntryCode": "89.51",
+              "ILLReferences": [
+                "04202002500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘therefore give to Caesar the things that belong to Caesar’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τοίνυν ἐξερχώμεθα πρὸς αὐτὸν ἔξω τῆς παρεμβολῆς",
+              "ILLLemma": "τοίνυν",
+              "ILLEntryCode": "89.51",
+              "ILLReferences": [
+                "05801301300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so then, let us go out to him outside the camp’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005005001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.51",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τοί"
+            },
+            {
+              "WordSenses": [],
+              "Word": "νῦν"
+            }
+          ],
+          "Lemma": "τοίνυν"
+        }
+      ],
+      "BaseFormID": "005005001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τοίνυν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

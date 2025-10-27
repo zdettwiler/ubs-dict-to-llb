@@ -1,0 +1,131 @@
+{
+  "AlphaPos": "ψ",
+  "StrongCodes": [
+    "G5580"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005464000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ψευδόχριστος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053009",
+              "Domain": "Roles and Functions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402400006",
+            "04101302200006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faux Christ",
+                "faux messie"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-17 10:14:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui affirme être le Christ ou le Messie, mais qui ne l'est pas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγερθήσονται γὰρ ψευδόχριστοι καὶ ψευδοπροφῆται ... ὥστε πλανῆσαι ... τοὺς ἐκλεκτούς",
+              "ILLLemma": "ψευδόχριστος",
+              "ILLEntryCode": "53.84",
+              "ILLReferences": [
+                "04002402400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘false Messiahs and false prophets will appear ... to deceive ... God's chosen people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005464001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.84",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ψεύδομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "χρίω"
+            }
+          ],
+          "Lemma": "ψευδόχριστος"
+        }
+      ],
+      "BaseFormID": "005464001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ψευδόχριστος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

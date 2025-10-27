@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5189"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005080000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή",
+            "-όν"
+          ],
+          "Form": "",
+          "Lemma": "τυφωνικός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014002",
+              "Domain": "Wind",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402701400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "violent, vent fort"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Les expressions relatives aux vents forts diffèrent souvent sur la base de deux caractéristiques importantes : (1) la force ou la violence du vent et (2) la durée du phénomène. Par exemple, en français, des termes tels que rafale et tornade indiquent des épisodes de vent violent mais de courte durée, tandis que ouragan ou typhon indiquent une tempête qui met beaucoup plus de temps à passer. Dans {S:04402701400018}, il est évidemment fait référence à ce dernier type de tempête, appelée typhon, ouragan ou mousson, selon la région où se produisent ces tempêtes violentes et prolongées.",
+              "LastEdited": "2022-02-05 17:54:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de  τυφῶν \"Typhon\" le père legendaire des vents, sans occurrence dans le NT) relatif à un vent très fort."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔβαλεν κατ᾽ αὐτῆς ἄνεμος τυφωνικὸς",
+              "ILLLemma": "τυφωνικός",
+              "ILLEntryCode": "14.7",
+              "ILLReferences": [
+                "04402701400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a violent wind blew down from it (the island)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005080001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005080001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "Τυφῶν"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τυφωνικός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

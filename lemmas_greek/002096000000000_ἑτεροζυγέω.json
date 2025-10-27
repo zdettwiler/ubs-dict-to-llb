@@ -1,0 +1,121 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2086"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002096000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034001",
+              "Domain": "Associé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700601400006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être mal apparié",
+                "former un couple mal assorti",
+                "former un attelage disparate"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est souvent nécessaire d'indiquer un peu plus précisément la manière dont on peut s'associer à tort avec d'autres. Ainsi, on peut traduire {S:04700601400006} par \"n'essayez pas de travailler avec ceux qui ne croient pas\" ou \"ne vous associez pas à ceux qui ne croient pas\".",
+              "LastEdited": "2021-06-04 07:43:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "être apparié de façon bancale ou déséquilibrée dans un couple"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μὴ γίνεσθε ἑτεροζυγοῦντες ἀπίστοις",
+              "ILLLemma": "ἑτεροζυγέω",
+              "ILLEntryCode": "34.9",
+              "ILLReferences": [
+                "04700601400006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not be wrongly matched with unbelievers’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002096001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἕτερος"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ζυγός"
+            }
+          ],
+          "Lemma": "ἑτεροζυγέω"
+        }
+      ],
+      "BaseFormID": "002096001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἑτεροζυγέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

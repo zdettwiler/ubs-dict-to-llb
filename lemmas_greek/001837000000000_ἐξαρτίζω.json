@@ -1,0 +1,185 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1822"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001837000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067003",
+              "Domain": "A Point of Time with Reference to Duration of Time: Beginning, End",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402100500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mener à sa fin",
+                "finir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 13:15:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une durée vienne à sa fin"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτε δὲ ἐγένετο ἡμᾶς ἐξαρτίσαι τὰς ἡμέρας",
+              "ILLLemma": "ἐξαρτίζω",
+              "ILLEntryCode": "67.71",
+              "ILLReferences": [
+                "04402100500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when we brought that time to an end’ or ‘when our time with them was over’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001837001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.71",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05500301700024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rendre adéquat",
+                "munir complètement",
+                "qualifier complètement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-04 13:18:29",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre une personne complètement adéquate ou suffisante pour quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πρὸς πᾶν ἔργον ἀγαθὸν ἐξηρτισμένος",
+              "ILLLemma": "ἐξαρτίζω",
+              "ILLEntryCode": "75.5",
+              "ILLReferences": [
+                "05500301700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘completely qualified for every good deed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001837001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "075",
+              "Domain": "Adéquat, qualifié",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "75.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001837001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "get ready"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "準備好"
+            }
+          ],
+          "Word": "ἀρτίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄρτι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξαρτίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,156 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2934"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002950000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ους"
+          ],
+          "Form": "",
+          "Lemma": "κτῆνος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201003400034",
+            "04402302400002",
+            "04601503900028",
+            "06601801300040"
+          ],
+          "LEXLinks": [
+            "fauna:1.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bête de somme",
+                "monture",
+                "bétail"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04601503900028} (ἄλλη δὲ σὰρξ κτηνῶν, ἄλλη δὲ σὰρξ πτηνῶν, ἄλλη δὲ ἰχθύων 'un autre est la chair des animaux, un autre la chair des oiseaux, et une autre la chair des poissons') on pourrait soutenir que κτηνῶν est simplement une expression hautement générique pour toutes sortes d'animaux, mais compte tenu de sa signification dans tant d'autres contextes, elle s'applique probablement même dans {S:04601503900028} aux grands animaux domestiques. |Comme dans de nombreux cas, le traducteur doit rendre les passages en termes d'expressions qui conviennent à des contextes particuliers. Par exemple, dans {S:04402302400002}, une traduction telle que 'chevaux' serait appropriée, tandis que dans {S:04201003400034}, le terme 'âne' conviendrait, et dans {S:06601801300040}, κτήνη (dans lequel κτῆνος contraste avec πρόβατα 'mouton') serait peut-être mieux traduit par 'bétail'.<br>",
+              "LastEdited": "2022-03-09 07:35:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "large catégorie d'animaux domestiques, principalement ceux qui sont montés ou qui portent des charges"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιβιβάσας δὲ αὐτὸν ἐπὶ τὸ ἴδιον κτῆνος",
+              "ILLLemma": "κτῆνος",
+              "ILLEntryCode": "4.6",
+              "ILLReferences": [
+                "04201003400034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he put the man on his own riding animal’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "κτήνη τε παραστῆσαι",
+              "ILLLemma": "κτῆνος",
+              "ILLEntryCode": "4.6",
+              "ILLReferences": [
+                "04402302400002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and provided riding animals’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "κτήνη καὶ πρόβατα",
+              "ILLLemma": "κτῆνος",
+              "ILLEntryCode": "4.6",
+              "ILLReferences": [
+                "06601801300040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘cattle and sheep’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002950001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002950001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κτάομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κτῆνος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

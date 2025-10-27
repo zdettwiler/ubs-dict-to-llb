@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4441"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004344000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπυθόμην"
+          ],
+          "Form": "aor.",
+          "Lemma": "πυνθάνομαι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "πυθόμενος"
+          ],
+          "Form": "ptc.",
+          "Lemma": "πυνθάνομαι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033014",
+              "Domain": "Question, Answer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000200400020",
+            "04201502600012",
+            "04201803600010",
+            "04300405200002",
+            "04301302400012",
+            "04400400700014",
+            "04401001800006",
+            "04401002900012",
+            "04402103300026",
+            "04402301900024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'enquerir de, se renseigner, demander"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-11-27 14:59:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "se renseigner sur un sujet "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπύθετο οὖν τὴν ὥραν παρ᾽ αὐτῶν ἐν ᾗ κομψότερον ἔσχεν",
+              "ILLLemma": "πυνθάνομαι",
+              "ILLEntryCode": "33.181",
+              "ILLReferences": [
+                "04300405200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he inquired of them what time it was when (his son) got better’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004344001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.181",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402302000044",
+            "04402303400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se renseigner",
+                "découvrir en demandant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque πυνθάνομαι[b] et διερωτάω impliquent des composantes sémantiques bien distinctes, à savoir 'acquérir des informations' et 'par le processus de questionnement', il peut être approprié dans de nombreuses langues d'utiliser deux verbes signifiant 'demander' et 'découvrir'. En conséquence, cette expression dans {S:04401001700046} peut être rendue par 'pendant ce temps, des hommes envoyés par Corneille demandèrent et apprirent où était la maison de Simon'.",
+              "LastEdited": "2022-01-17 11:36:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "obtenir des informations en posant des questions"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πυθόμενος ὅτι ἀπὸ Κιλικίας",
+              "ILLLemma": "πυνθάνομαι",
+              "ILLEntryCode": "27.11",
+              "ILLReferences": [
+                "04402303400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when he found out he was from Cilicia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004344001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004344001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πυνθάνομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,677 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5117"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005016000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τόπος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "080001",
+              "Domain": "Space, Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001204300026",
+            "04001401300022",
+            "04001401500024",
+            "04001403500014",
+            "04002400700032",
+            "04002401500032",
+            "04002605200024",
+            "04002703300008",
+            "04002703300020",
+            "04002800600022",
+            "04100103500022",
+            "04100104500046",
+            "04100603100022",
+            "04100603200016",
+            "04100603500032",
+            "04101300800026",
+            "04101502200014",
+            "04101502200024",
+            "04101600600038",
+            "04200200700040",
+            "04200403700016",
+            "04200404200016",
+            "04200601700014",
+            "04200901200062",
+            "04201000100046",
+            "04201003200016",
+            "04201100100016",
+            "04201102400024",
+            "04201400900024",
+            "04201400900040",
+            "04201401000018",
+            "04201402200022",
+            "04201602800030",
+            "04201900500012",
+            "04202101100012",
+            "04202204000010",
+            "04202303300012",
+            "04300402000034",
+            "04300501300032",
+            "04300601000028",
+            "04300602300016",
+            "04301004000018",
+            "04301100600024",
+            "04301103000028",
+            "04301104800036",
+            "04301400200038",
+            "04301400300012",
+            "04301800200018",
+            "04301901300034",
+            "04301901700022",
+            "04301902000026",
+            "04301904100010",
+            "04302000700040",
+            "04400102500032",
+            "04400403100012",
+            "04400601300030",
+            "04400601400024",
+            "04400700700042",
+            "04400703300028",
+            "04400704900040",
+            "04401201700060",
+            "04401600300038",
+            "04402102800036",
+            "04402102800070",
+            "04402700200024",
+            "04402700800014",
+            "04402702900014",
+            "04402800700012",
+            "04500902600010",
+            "04600100200056",
+            "04700201400046",
+            "05200100800042",
+            "05400200800016",
+            "05800800700024",
+            "05801100800014",
+            "05801201700026",
+            "06100101900032",
+            "06600200500048",
+            "06600601400030",
+            "06601200600022",
+            "06601200800010",
+            "06601201400038",
+            "06601601600012",
+            "06602001100044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "espace, lieu, salle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04301104800036}, l'expression τὸν τόπον fait référence au Temple de Jérusalem.",
+              "LastEdited": "2022-02-03 13:36:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "une superficie de n'importe quelle taille, perçue dans certains contextes comme un point dans le espace. "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἱ ἄνδρες τοῦ τόπου ἐκείνου ἀπέστειλαν εἰς ὅλην τὴν περίχωρον ἐκείνην",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "80.1",
+              "ILLReferences": [
+                "04001403500014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the men of that place sent into all the surrounding area’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διότι οὐκ ἦν αὐτοῖς τόπος ἐν τῷ καταλύματι",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "80.1",
+              "ILLReferences": [
+                "04200200700040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because there was no space for them in the inn’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "καὶ ἔτι τόπος ἐστίν",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "80.1",
+              "ILLReferences": [
+                "04201402200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and there is still space’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐν τῷ τόπῳ οὗ ἐρρέθη αὐτοῖς, Οὐ λαός μου ὑμεῖς",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "80.1",
+              "ILLReferences": [
+                "04500902600010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in the place where it was said to them, You are not my people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "080",
+              "Domain": "Space",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "80.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033002",
+              "Domain": "Word, Passage",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200401700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passage, la partie d'un document, une partie des Ecritures"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour traduire τόπος[b], περιοχή, ou γραφή[a], il est souvent possible d'utiliser un terme assez général comme le lieu ou la partie. Dans d'autres cas, on peut souhaiter utiliser un terme signifiant les mots. Ainsi, {S:04200402100020} peut être rendu par \"ces paroles se sont réalisées aujourd'hui, comme vous les avez entendues lues\".",
+              "LastEdited": "2022-02-03 13:36:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "une portion particulière ou unité de discours "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναπτύξας τὸ βιβλίον εὗρεν τὸν τόπον οὗ ἦν γεγραμμένον",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "33.10",
+              "ILLReferences": [
+                "04200401700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he unrolled the scroll and found the passage where it is written’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042002",
+              "Domain": "Do, Perform",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400102500006",
+            "06601801700030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une fonction, tâche"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, la dernière partie de cette expression dans {S:04400102500006} peut être rendue par \" aider de cette manière et être un apôtre \" ou \" aider de cette manière en tant qu'apôtre \". Pour une autre interprétation de τόπος dans {S:04400102500006}, voir {D:87.1}.",
+              "LastEdited": "2022-02-03 13:37:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "un rôle engageant activité et responsabilité "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαβεῖν τὸν τόπον τῆς διακονίας ταύτης καὶ ἀποστολῆς",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "42.21",
+              "ILLReferences": [
+                "04400102500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to assume the task of this service and apostleship’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.21",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087001",
+              "Domain": "Position, Rank",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400102500006",
+            "04601401600018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "position, rôle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de cette expression dans {S:04400102500006} peut être simplement \" entreprendre le travail d'un apôtre \" ou \" être un apôtre en servant \". Pour une autre interprétation de τόπος dans {S:04400102500006}, impliquant un changement de point de vue, voir {D:42.21}.",
+              "LastEdited": "2022-02-03 13:38:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "la position d'une personne dans un groupe, impliquant un rôle particulier ou type d'activité "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λαβεῖν τὸν τόπον τῆς διακονίας ταύτης καὶ ἀποστολῆς",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "87.1",
+              "ILLReferences": [
+                "04400102500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to take this position of service (literally ‘the position of this service’) as an apostle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "071001",
+              "Domain": "Possible, Impossible",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402501600042",
+            "04501201900014",
+            "04501502300008",
+            "04900402700006",
+            "05801201700026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "possibilité, chance, opportunité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-02 14:20:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "la possibilité d'une certaine occasion ou opportunité "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τόπον τε ἀπολογίας λάβοι περὶ τοῦ ἐγκλήματος",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "71.6",
+              "ILLReferences": [
+                "04402501600042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to receive the possibility of defending oneself concerning the accusation’ or ‘to have the opportunity of defense with regard to the accusation’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "μετανοίας γὰρ τόπον οὐχ εὗρεν",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "71.6",
+              "ILLReferences": [
+                "05801201700026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for he did not find the possibility of repenting (of what he had done)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "071",
+              "Domain": "Mode",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "71.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011003",
+              "Domain": "Socio-Political",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100601100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "lieu, peuple"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est impossible d'utiliser un terme signifiant \"lieu\" pour désigner les habitants de ce lieu.",
+              "LastEdited": "2022-02-03 13:38:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "les habitants d'un endroit{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἂν τόπος μὴ δέξηται ὑμᾶς",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "11.59",
+              "ILLReferences": [
+                "04100601100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whatever place does not welcome you’ or ‘whatever people do not welcome you’ or ‘if the people of any town do not welcome you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τόπος διθάλασσος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001009",
+              "Domain": "Land in Contrast With the Sea",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402704100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "banc de sable",
+                "récif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre τόπος {L:διθάλασσος<SDBG:διθάλασσος:000000>} dans {S:04402704100010} comme un lieu de remous ; voir {D:14.32}. Dans certaines langues, il peut être nécessaire de trouver un équivalent descriptif pour \" banc de sable \", comme par exemple \" une colline de sable juste sous la surface de l'eau \" ou \" une crête de sable cachée par l'eau \".",
+              "LastEdited": "2022-02-03 13:39:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "un banc ou un récif produit à l'endroit où deux courants se rencontrent"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περιπεσόντες δὲ εἰς τόπον διθάλασσον ἐπέκειλαν τὴν ναῦν",
+              "ILLLemma": "τόπος",
+              "ILLEntryCode": "1.68",
+              "ILLReferences": [
+                "04402704100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the ship ran into a sandbank and went aground’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005016001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005016001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄτοπος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐντόπιος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τόπος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

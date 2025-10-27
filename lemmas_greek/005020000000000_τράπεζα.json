@@ -1,0 +1,431 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5132"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005020000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "τράπεζα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006015",
+              "Domain": "Furniture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001502700036",
+            "04002101200038",
+            "04100702800026",
+            "04101101500044",
+            "04201602100018",
+            "04202202100024",
+            "04202203000014",
+            "04300201500050",
+            "04501100900012",
+            "04601002100022",
+            "04601002100030",
+            "05800900200026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "table"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-28 07:44:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "terme générique pour toute sorte de table"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπιθυμῶν χορτασθῆναι ἀπὸ τῶν πιπτόντων ἀπὸ τῆς τραπέζης τοῦ πλουσίου",
+              "ILLLemma": "τράπεζα",
+              "ILLEntryCode": "6.113",
+              "ILLReferences": [
+                "04201602100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he hoped to fill himself with the bits of food that fell from the rich man's table’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὰς τραπέζας ἀνέτρεψεν",
+              "ILLLemma": "τράπεζα",
+              "ILLEntryCode": "6.113",
+              "ILLReferences": [
+                "04300201500050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he overturned the tables’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005020001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.113",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401603400016",
+            "04601002100022",
+            "04601002100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "repas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 13:10:49",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:τράπεζα<SDBG:τράπεζα:000000>}[a] \"table\", {D:6.113}) repas, avec un accent probable sur sa relative abondance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναγαγών τε αὐτοὺς εἰς τὸν οἶκον παρέθηκεν τράπεζαν",
+              "ILLLemma": "τράπεζα",
+              "ILLEntryCode": "23.26",
+              "ILLReferences": [
+                "04401603400016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he invited them into his house and served them a meal’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005020001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057017",
+              "Domain": "Lend, Loan, Interest, Borrow, Bank",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201902300020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "banque"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-28 07:51:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "endroit où on garde ou on gère l'argent, ou bien où les crédits sont constitués"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ τί οὐκ ἔδωκάς μου τὸ ἀργύριον ἐπὶ τράπεζαν;",
+              "ILLLemma": "τράπεζα",
+              "ILLEntryCode": "57.215",
+              "ILLReferences": [
+                "04201902300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why didn't you put my money in the bank?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005020001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.215",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τραπέζης μετέχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034003",
+              "Domain": "Belong To, Be Included in the Membership of, Be Excluded From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601002100022",
+            "04601002100030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appartenir à (un groupe religieux)",
+                "manger à la table de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-23 13:14:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : partager la table) faire partie d'un groupe religieux donné comme le repas rituel l'atteste{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ δύνασθε τραπέζης κυρίου μετέχειν καὶ τραπέζης δαιμονίων",
+              "ILLLemma": "τράπεζα",
+              "ILLEntryCode": "34.32",
+              "ILLReferences": [
+                "04601002100022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you cannot belong to the Lord and belong to demons’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005020001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "διακονέω τραπέζαις"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057020",
+              "Domain": "Keep Records",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400600200040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tenir les finances"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter la phrase διακονέω τραπέζαις non pas comme une expression idiomatique mais simplement comme \" servir les tables, servir les repas \" (voir {D:23.26} et {D:46.13}), mais même dans ce cas, le contexte se rapporte à la prise en charge des besoins.",
+              "LastEdited": "2022-02-03 13:47:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : servir aux tables) être en charge des aspects financiers d'une entreprise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκ ἀρεστόν ἐστιν ἡμᾶς καταλείψαντας τὸν λόγον τοῦ θεοῦ διακονεῖν τραπέζαις",
+              "ILLLemma": "τράπεζα",
+              "ILLEntryCode": "57.230",
+              "ILLReferences": [
+                "04400600200040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it is not right that we should give up preaching the word of God to handle finances’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005020001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.230",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τέσσαρες"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πεζεύω"
+            }
+          ],
+          "Lemma": "τράπεζα"
+        }
+      ],
+      "BaseFormID": "005020001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τράπεζα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

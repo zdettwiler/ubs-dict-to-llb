@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2319"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002324000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ές"
+          ],
+          "Form": "",
+          "Lemma": "θεοστυγής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088026",
+              "Domain": "Hate, Hateful",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500103000004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "haïsseur de Dieu",
+                "haïssant Dieu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible, bien que peu probable, que θεοστυγής dans {S:04500103000004} puisse être interprété comme \" ceux que Dieu déteste \".",
+              "LastEdited": "2021-08-12 09:48:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à une haine contre Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θεοστυγεῖς",
+              "ILLLemma": "θεοστυγής",
+              "ILLEntryCode": "88.205",
+              "ILLReferences": [
+                "04500103000004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘haters of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002324001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.205",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "θεός"
+            },
+            {
+              "WordSenses": [],
+              "Word": "στυγητός"
+            }
+          ],
+          "Lemma": "θεοστυγής"
+        }
+      ],
+      "BaseFormID": "002324001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θεοστυγής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

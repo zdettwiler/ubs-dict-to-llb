@@ -1,0 +1,141 @@
+{
+  "AlphaPos": "ι",
+  "StrongCodes": [
+    "G2486"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002486000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ύος"
+          ],
+          "Form": "",
+          "Lemma": "ἰχθύς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004005",
+              "Domain": "Fishes and Other Sea Creatures",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000701000006",
+            "04001401700028",
+            "04001401900032",
+            "04001503600014",
+            "04001702700030",
+            "04100603800032",
+            "04100604100018",
+            "04100604100060",
+            "04100604300020",
+            "04200500600012",
+            "04200500900028",
+            "04200901300040",
+            "04200901600018",
+            "04201101100020",
+            "04201101100026",
+            "04202404200010",
+            "04302100600054",
+            "04302100800048",
+            "04302101100026",
+            "04601503900042"
+          ],
+          "LEXLinks": [
+            "fauna:5.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "créature des mers",
+                "poisson"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que toutes les langues disposent de termes pour désigner au moins certaines espèces de poissons, il existe souvent des distinctions importantes entre les variétés. Dans un certain nombre de cas, des distinctions sont faites entre les poissons qui ont des écailles et ceux qui n'en ont pas (une distinction importante dans l'Ancien Testament, car elle constituait la base de la distinction entre les variétés \" pures \" ou \" impures \"). Dans d'autres langues, la distinction peut être faite entre les poissons d'eau douce et les poissons d'eau salée, tandis que dans d'autres langues encore, une distinction claire est faite entre les poissons comestibles et les poissons non comestibles.|Certaines langues font également la distinction entre les poissons qui sont encore vivants dans l'eau et ceux qui ont été pêchés et sont à différents stades de préparation pour être mangés. Dans {S:04000701000006} ἰχθύς peut faire référence à un morceau de poisson prêt à être mangé.",
+              "LastEdited": "2021-08-13 06:55:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute créature vivant dans la mer"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἢ καὶ ἰχθὺν αἰτήσει",
+              "ILLLemma": "ἰχθύς",
+              "ILLEntryCode": "4.59",
+              "ILLReferences": [
+                "04000701000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if he asks for a fish’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002486001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002486001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἰχθύδιον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἰχθύς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5421"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005308000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ατος"
+          ],
+          "Form": "",
+          "Lemma": "φρέαρ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007005",
+              "Domain": "Constructions for Holding Water",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201400500022",
+            "04300401100022",
+            "04300401200026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puits"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "S'il y avait un écoulement relativement facile de l'eau, un puits pouvait très justement être appelé une {L:πηγή<SDBG:πηγή:000000>}[a] \"source\", {D:1.78} (et c'est peut-être la raison de {L:πηγή<SDBG:πηγή:000000>}[a] dans {S:04300400600036}). Cependant, les deux termes sont utilisés de manière interchangeable dans certains contextes ; comparez, par exemple, {L:πηγή<SDBG:πηγή:000000>} dans {S:04300400600036} et φρέαρ dans {S:04300401100022}, tous deux faisant référence au puits de Jacob à Sychar.",
+              "LastEdited": "2022-02-09 15:56:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "construction profonde, souvent renforcée avec des pierres, au fond de laquelle se trouvait une réserve d'eau"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βοῦς εἰς φρέαρ πεσεῖται",
+              "ILLLemma": "φρέαρ",
+              "ILLEntryCode": "7.57",
+              "ILLReferences": [
+                "04201400500022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an ox will fall into a well’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005308001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001008",
+              "Domain": "Depressions and Holes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600900100044",
+            "06600900200008",
+            "06600900200024",
+            "06600900200056"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "fosse profonde"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans cette occurrence de φρέαρ ({S:06600900100044}), la référence est essentiellement équivalente à celle de {L:ἄβυσσος<SDBG:ἄβυσσος:000000>}. abîme' ({D:1.20}).",
+              "LastEdited": "2022-02-09 15:57:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "fossée ou cavité dans le sol assez profonde"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐσκοτώθη ὁ ἥλιος καὶ ὁ ἀὴρ ἐκ τοῦ καπνοῦ τοῦ φρέατος",
+              "ILLLemma": "φρέαρ",
+              "ILLEntryCode": "1.58",
+              "ILLReferences": [
+                "06600900200008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the sunlight and air were made dark by the smoke from the pit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005308001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.58",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005308001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φρέαρ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

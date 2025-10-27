@@ -1,0 +1,531 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0305"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000306000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνέβην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀναβαίνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀναβέβηκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἀναβαίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015010",
+              "Domain": "Come/Go Up, Ascend",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301600012",
+            "04000500100010",
+            "04001402300010",
+            "04001502900026",
+            "04001702700026",
+            "04002001700004",
+            "04002001800004",
+            "04100101000006",
+            "04100301300004",
+            "04101003200012",
+            "04101003300006",
+            "04101500800004",
+            "04200200400002",
+            "04200204200012",
+            "04200501900020",
+            "04200902800034",
+            "04201801000006",
+            "04201803100018",
+            "04201900400012",
+            "04201902800012",
+            "04300105100034",
+            "04300201300018",
+            "04300301300006",
+            "04300500100016",
+            "04300606200016",
+            "04300700800004",
+            "04300700800016",
+            "04300701000006",
+            "04300701000026",
+            "04300701400012",
+            "04301000100034",
+            "04301105500018",
+            "04301202000014",
+            "04302001700018",
+            "04302001700044",
+            "04400101300014",
+            "04400203400008",
+            "04400300100010",
+            "04400803900006",
+            "04401000400044",
+            "04401000900020",
+            "04401100200006",
+            "04401500200032",
+            "04401802200010",
+            "04402001100002",
+            "04402101200026",
+            "04402101500014",
+            "04402103100010",
+            "04402401100026",
+            "04402500100018",
+            "04402500900032",
+            "04501000600030",
+            "04800200100012",
+            "04800200200002",
+            "04900400800006",
+            "04900400900006",
+            "04900401000014",
+            "06600400100048",
+            "06600700200010",
+            "06600800400004",
+            "06600900200016",
+            "06601100700020",
+            "06601101200020",
+            "06601101200026",
+            "06601300100014",
+            "06601301100010",
+            "06601401100020",
+            "06601700800022",
+            "06601900300018",
+            "06602000900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se lever",
+                "monter",
+                "gravir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le mouvement ascendant peut concerner n'importe quelle pente, par exemple, en remontant une route vers Jérusalem ({S:04800101700004}) ou en montant dans un arbre ({S:04201900400012}) ou en montant au ciel ({S:04400203400008}). ",
+              "LastEdited": "2021-03-05 15:36:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "aller vers le haut"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰδὼν δὲ τοὺς ὄχλους ἀνέβη εἰς τὸ ὄρος",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "15.101",
+              "ILLReferences": [
+                "04000500100010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he saw the crowds and went up a mountain’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἄνθρωποι δύο ἀνέβησαν εἰς τὸ ἱερὸν προσεύξασθαι",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "15.101",
+              "ILLReferences": [
+                "04201801000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘two men went up into the Temple to pray’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὅτε εἰσῆλθον, εἰς τὸ ὑπερῷον ἀνέβησαν",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "15.101",
+              "ILLReferences": [
+                "04400101300014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they entered, they went up into the upper room’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000306001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.101",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015009",
+              "Domain": "Come/Go Onto",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001403200004",
+            "04100605100004",
+            "04302101100002",
+            "04400803100034",
+            "04402100600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "monter à bord",
+                "embarquer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-01 11:53:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "monter sur une chose, avec un sens spécial en lien avec les bateaux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναβάντων αὐτῶν εἰς τὸ πλοῖον ἐκόπασεν ὁ ἄνεμος",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "15.99",
+              "ILLReferences": [
+                "04001403200004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when they got up into the boat, the wind died down’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000306001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.99",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023011",
+              "Domain": "Grow, Growth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001300700016",
+            "04100400700016{N:001}",
+            "04100400800024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "germer et pousser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-01 14:54:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "pousser, en tant que plante, depuis la germination jusqu'à la taille adulte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀνέβησαν αἱ ἄκανθαι καὶ συνέπνιξαν αὐτό",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "23.196",
+              "ILLReferences": [
+                "04100400700016{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the thorn bushes sprouted and grew and choked the plants’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000306001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.196",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023011",
+              "Domain": "Grow, Growth",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001300700016",
+            "04100403200008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "grandir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-01 14:56:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "grandir (réservé dans le NT à la croissance des plantes)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἀνέβησαν αἱ ἄκανθαι",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "23.189",
+              "ILLReferences": [
+                "04001300700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the thorn plants grew up’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000306001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.189",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀναβαίνω ἐπὶ καρδίαν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202403800022",
+            "04400702300014",
+            "04600200900034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "commencer à penser",
+                "penser",
+                "une pensée vient à quelqu'un"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-01 15:01:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : surgir dans le coeur) commencer à penser à une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπὶ καρδίαν ἀνθρώπου οὐκ ἀνέβη",
+              "ILLLemma": "ἀναβαίνω",
+              "ILLEntryCode": "30.17",
+              "ILLReferences": [
+                "04600200900034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what no one ever thought could happen’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000306001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000306001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "go, walk"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "走，走路"
+            }
+          ],
+          "Word": "βαίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀναβαίνω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04100400700016"
+      ],
+      "Content": "Il serait possible de considérer la signification de ἀναβαίνω dans {S:04100400700016} comme étant un peu plus générique, c'est-à-dire \"à monter\" ou \"à augmenter\" par extension, mais compte tenu de l'utilisation absolue de ἀναβαίνω avec le sujet αἱ ἄκανθαι \"buissons épineux\", il semble justifié d'attribuer à ἀναβαίνω une signification plus spécifique dans ce contexte. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

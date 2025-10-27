@@ -1,0 +1,113 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4689"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004591000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053002",
+              "Domain": "Offering, Sacrifice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000201700008",
+            "05500400600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "répandre en libation",
+                "verser une offrande"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être presque dénué de sens de parler d'\"une personne qui est versée\", et il peut donc être plus approprié de traduire cette expression dans {S:05000201700008} par \"mais si mon sang doit être versé lors du sacrifice\". Dans {S:05000201700008} et dans {S:05500400600008} (l'autre occurrence de σπένδω dans le NT), les contextes sont hautement figuratifs.",
+              "LastEdited": "2022-01-20 16:42:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "verser une offrande comme acte d'adoration ou rite révérencieux"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλ᾽ εἰ καὶ σπένδομαι ἐπὶ τῇ θυσίᾳ",
+              "ILLLemma": "σπένδω",
+              "ILLEntryCode": "53.27",
+              "ILLReferences": [
+                "05000201700008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but if I am to be poured out as an offering upon the sacrifice’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004591001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.27",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004591001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄσπονδος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σπένδω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σπένδομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

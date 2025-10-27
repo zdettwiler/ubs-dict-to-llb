@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0202"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000198000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἀκροατής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024002",
+              "Domain": "Entendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500201300008",
+            "05900102200016",
+            "05900102300008",
+            "05900102500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui écoute",
+                "auditeur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant {S:04500201300008}, il peut être nécessaire de préciser certaines limitations concernant le fait d'être \"auditeur\", comme par exemple, \"car ceux qui écoutent la Loi ne sont pas les seuls justes aux yeux de Dieu\" ou \"car ceux qui écoutent simplement la Loi ne sont pas les seuls justes aux yeux de Dieu\".",
+              "LastEdited": "2022-03-12 17:53:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de ἀκροάομαι \"entendre\", qui ne figure pas dans le NT) celui qui écoute"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ γὰρ οἱ ἀκροαταὶ νόμου δίκαιοι παρὰ [τῷ] θεῷ",
+              "ILLLemma": "ἀκροατής",
+              "ILLEntryCode": "24.56",
+              "ILLReferences": [
+                "04500201300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for not the hearers of the Law are righteous in God's sight’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000198001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.56",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000198001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀκροατήριον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπακροάομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκροατής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

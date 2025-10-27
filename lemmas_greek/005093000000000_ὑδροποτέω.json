@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "υ",
+  "StrongCodes": [
+    "G5202"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005093000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05400502300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "boire de l'eau"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, \"boire de l'eau\" est exprimé par un terme unique qui combine à la fois boire et eau. Dans d'autres cas, un verbe signifiant simplement \"boire\" signifie normalement boire de l'eau, sauf indication contraire. En grec, la situation est presque inverse. Par exemple, {S:04001101800014} (ἦλθεν γὰρ Ἰωάννης μήτε ἐσθίων μήτε πίνων 'car Jean ne vint ni manger ni boire') implique une référence à la consommation de boissons alcoolisées.",
+              "LastEdited": "2022-02-05 18:03:31",
+              "DefinitionLong": "",
+              "DefinitionShort": ""
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Μηκέτι ὑδροπότει",
+              "ILLLemma": "ὑδροποτέω",
+              "ILLEntryCode": "23.38",
+              "ILLReferences": [
+                "05400502300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not drink water only’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005093001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.38",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὕδωρ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πίνω"
+            }
+          ],
+          "Lemma": "ὑδροποτέω"
+        }
+      ],
+      "BaseFormID": "005093001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὑδροποτέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

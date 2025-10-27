@@ -1,0 +1,406 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0571"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000567000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄπιστος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031006",
+              "Domain": "Believe To Be True",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402600800004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "incroyable",
+                "impossible à croire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:29:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀπιστέω<SDBG:ἀπιστέω:000000>}[a] \"ne pas croire\", {D:31.39}) relatif au fait de ne pas être crédible"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τί ἄπιστον κρίνεται παρ᾽ ὑμῖν εἰ ὁ θεὸς νεκροὺς ἐγείρει;",
+              "ILLLemma": "ἄπιστος",
+              "ILLEntryCode": "31.40",
+              "ILLReferences": [
+                "04402600800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why do you consider it impossible to believe that God raises the dead?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000567001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.40",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001701700016",
+            "04100901900016",
+            "04200904100016",
+            "04201204600054",
+            "04302002700058",
+            "05600101500018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être incrédule",
+                "manquer de confiance"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:29:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀπιστέω<SDBG:ἀπιστέω:000001>}[b] \"ne pas croire (en)\", {D:31.97}) relatif au fait de ne pas croire, impliquant un refus de croire"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὦ γενεὰ ἄπιστος, ἕως πότε πρὸς ὑμᾶς ἔσομαι;",
+              "ILLLemma": "ἄπιστος",
+              "ILLEntryCode": "31.98",
+              "ILLReferences": [
+                "04100901900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘how unbelieving you people are; how long must I stay with you?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000567001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.98",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πιστεύω"
+            }
+          ],
+          "Lemma": "ἄπιστος"
+        }
+      ],
+      "BaseFormID": "000567001000000",
+      "RelatedLemmas": null
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 2,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἄπιστος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031010",
+              "Domain": "Etre croyant, la foi chrétienne",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100901900016",
+            "04600600600018",
+            "04601002700012",
+            "04601402200024",
+            "04601402200036",
+            "04700400400024",
+            "04700601500024",
+            "05400500800032",
+            "06602100800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "celui qui n'est pas croyant",
+                "incroyant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il ne suffit manifestement pas, dans la plupart des langues, de rendre {L:ἄπιστος<SDBG:ἄπιστος:000001>}[b] dans {S:04100901900016}. (voir {D:31.98}).",
+              "LastEdited": "2021-06-28 09:33:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "celui qui ne croit pas à la bonne nouvelle à propos de Jésus-Christ"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔστιν ἀπίστου χείρων",
+              "ILLLemma": "ἄπιστος",
+              "ILLEntryCode": "31.106",
+              "ILLReferences": [
+                "05400500800032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is worse than an unbeliever’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000567002001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011002",
+              "Domain": "Socio-Religious",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600701200028",
+            "04600701300014",
+            "04600701400012",
+            "04600701400030",
+            "04600701500008",
+            "04601002700012",
+            "04601402200024",
+            "04601402200036",
+            "04601402300036",
+            "04601402400016",
+            "04700601400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "non-chrétien"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04600701500008}, il peut être nécessaire d'indiquer ce que l'on appelle le but de la croyance ou de la confiance, en disant par exemple : \"si celui qui n'est pas croyant en Christ\" ou \"si celui qui n'est pas adepte du Christ\".",
+              "LastEdited": "2021-06-28 09:34:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "une personne qui ne fait pas partie du groupe de ceux qui croient en Christ{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ δὲ ὁ ἄπιστος χωρίζεται, χωριζέσθω",
+              "ILLLemma": "ἄπιστος",
+              "ILLEntryCode": "11.19",
+              "ILLReferences": [
+                "04600701500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if the one who is not a Christian wants to leave, let him do so’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000567002002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 2,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πιστεύω"
+            }
+          ],
+          "Lemma": "ἄπιστος"
+        }
+      ],
+      "BaseFormID": "000567002000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἄπιστος",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les problèmes de classification de ἄπιστος sont essentiellement similaires à ceux qui concernent πιστή[b] (= {πιστός}[e]; {D:11.17} et note de bas de page)"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

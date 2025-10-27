@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5494"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005381000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ῶνος"
+          ],
+          "Form": "",
+          "Lemma": "χειμών",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002402000018",
+            "04101301800012",
+            "04301002200016",
+            "05500402100006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hiver"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il peut être important de traduire {L:χειμών<SDBG:χειμών:000000>}[a] par simplement \" le temps des pluies froides \". Ces pluies peuvent en fait se produire pendant la saison de culture ou dans le cadre de la saison des pluies. Dans les régions semi-tropicales, cependant, les pluies froides se produisent normalement pendant ce qui est considéré comme l'hiver, tandis que les pluies chaudes se produisent en été. Voir également la discussion à {D:67.163}.",
+              "LastEdited": "2022-02-11 07:47:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "saison la plus froide de l'année"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Σπούδασον πρὸ χειμῶνος ἐλθεῖν",
+              "ILLLemma": "χειμών",
+              "ILLEntryCode": "67.165",
+              "ILLReferences": [
+                "05500402100006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do your best to come before winter’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005381001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.165",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014001",
+              "Domain": "Conditions météorologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001600300008",
+            "04402702000020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mauvais temps",
+                "temps orageux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La principale difficulté liée à la traduction du terme χειμών[b] tient au fait que dans de nombreuses langues, il existe des termes bien distincts pour désigner divers types d'intempéries ou de tempêtes. En outre, la localisation de ces intempéries influencera également de manière significative les termes qui peuvent être utilisés. Par exemple, un temps orageux en haute mer peut nécessiter un terme tout à fait différent de celui qui serait utilisé pour parler de la même tempête sur la terre ferme. En outre, les tempêtes accompagnées de pluie peuvent également être désignées par des termes différents de celles qui impliquent un vent sans pluie. Par conséquent, il faut examiner attentivement chaque contexte biblique dans lequel le terme χειμών[b] est employé et déterminer quelle serait l'expression la plus satisfaisante dans la langue réceptrice. Par exemple, dans {S:04001600300008}, il est question d'une tempête de vent accompagnée de nuages et se déplaçant sur la terre ferme, tandis que dans {S:04402702000020}, il est question d'une tempête dont la durée est longue et qui se déroule au-dessus d'une étendue d'eau.",
+              "LastEdited": "2022-02-11 07:49:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "temps orageux comportant du vent fort, un ciel couvert et souvent une température basse ; tonnerre et éclairs peuvent aussi être présents"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χειμῶνός τε οὐκ ὀλίγου ἐπικειμένου",
+              "ILLLemma": "χειμών",
+              "ILLEntryCode": "14.2",
+              "ILLReferences": [
+                "04402702000020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the stormy weather did not abate in the least’ or ‘the violent storm continued’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005381001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005381001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "χειμάζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χειμών",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

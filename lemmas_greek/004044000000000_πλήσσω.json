@@ -1,0 +1,127 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4141"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004044000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐπλήγην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "πλήσσω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019001",
+              "Domain": "Hit, Strike",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600801200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "heurter, frapper, battre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06600801200014}, l'accent semble être mis sur les dommages causés au soleil plutôt que sur le fait même d'un coup, mais l'utilisation de πλήσσω semble indiquer que les dommages sont le résultat d'un certain type de coup.",
+              "LastEdited": "2021-12-24 11:34:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "heurter ou frapper un objet, une ou plusieurs fois "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐπλήγη τὸ τρίτον τοῦ ἡλίου",
+              "ILLLemma": "πλήσσω",
+              "ILLEntryCode": "19.1",
+              "ILLReferences": [
+                "06600801200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and a third of the sun was struck’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004044001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004044001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐκπλήσσομαι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπιπλήσσω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πληγή"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πλήσσω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

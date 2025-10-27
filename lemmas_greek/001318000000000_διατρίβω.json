@@ -1,0 +1,146 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1304"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001318000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085003",
+              "Domain": "Remain, Stay",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300302200032",
+            "04401201900040",
+            "04401400300010",
+            "04401402800002",
+            "04401503500010",
+            "04401601200036",
+            "04402000600044",
+            "04402500600002",
+            "04402501400010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rester",
+                "séjourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-16 07:34:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "séjourner ou rester à un endroit, impliquant une activité d'un certain genre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἱκανὸν μὲν οὖν χρόνον διέτριψαν",
+              "ILLLemma": "διατρίβω",
+              "ILLEntryCode": "85.61",
+              "ILLReferences": [
+                "04401400300010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they stayed (there) for a long time’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἦμεν δὲ ἐν ταύτῃ τῇ πόλει διατρίβοντες ἡμέρας τινάς",
+              "ILLLemma": "διατρίβω",
+              "ILLEntryCode": "85.61",
+              "ILLReferences": [
+                "04401601200036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘we spent several days in that city’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001318001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001318001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "rub, spend [of time]"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "擦，消磨［時間］"
+            }
+          ],
+          "Word": "τρίβω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "τρίβος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διατρίβω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

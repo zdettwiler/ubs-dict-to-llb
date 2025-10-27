@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3618a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003524000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "οἰκοδόμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04400401100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "constructeur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Se réfère normalement aux constructeurs de maisons et d’autres types de constructions relativement grandes.",
+              "LastEdited": "2021-10-04 17:55:22",
+              "DefinitionLong": "",
+              "DefinitionShort": "dérivé de {L:οἰκοδομέω<SDBG:οἰκοδομέω:000000>}[a] \"construire\", {D:45.1}) celui qui construit"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ λίθος, ὁ ἐξουθενηθεὶς ὑφ᾽ ὑμῶν τῶν οἰκοδόμων, ὁ γενόμενος εἰς κεφαλὴν γωνίας",
+              "ILLLemma": "οἰκοδόμος",
+              "ILLEntryCode": "45.7",
+              "ILLReferences": [
+                "04400401100020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the stone that you builders despised turned out to be the most important stone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003524001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "045",
+              "Domain": "Building, Constructing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "45.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οἰκέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "δῶμα"
+            }
+          ],
+          "Lemma": "οἰκοδόμος"
+        }
+      ],
+      "BaseFormID": "003524001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "οἰκοδόμος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

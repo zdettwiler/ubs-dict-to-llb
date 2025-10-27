@@ -1,0 +1,182 @@
+{
+  "AlphaPos": "ι",
+  "StrongCodes": [
+    "G2433"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002436000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "040002",
+              "Domain": "Forgiveness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800201700040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "pardonner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-08-29 08:36:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "pardonner, avec l'accent sur l'instrument ou le moyen par lequel le pardon est accompli"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰς τὸ ἱλάσκεσθαι τὰς ἁμαρτίας τοῦ λαοῦ",
+              "ILLLemma": "ἱλάσκομαι",
+              "ILLEntryCode": "40.9",
+              "ILLReferences": [
+                "05800201700040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that the people's sins would be forgiven’ or ‘so that God would forgive the people's sins’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002436001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "040",
+              "Domain": "Réconciliation, pardon",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "40.9",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088010",
+              "Domain": "Mercy, Merciless",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201801300046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "montrer de la miséricorde",
+                "montrer de la compassion",
+                "prendre pitié"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En rendant ἱλάσκομι dans {S:04201801300046}, il est inadéquat d'indiquer simplement une attitude de la part de Dieu. Avoir pitié ou faire preuve de compassion doit impliquer un acte de bonté ou de sollicitude.",
+              "LastEdited": "2021-08-12 14:59:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "montrer compassion et sollicitude pour une personne en difficulté, en dépit d'une offense morale commise par cette personne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ θεός, ἱλάσθητί μοι τῷ ἁμαρτωλῷ",
+              "ILLLemma": "ἱλάσκομαι",
+              "ILLEntryCode": "88.75",
+              "ILLReferences": [
+                "04201801300046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘O, God, have mercy on me, a sinner’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002436001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.75",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002436001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἱλασμός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἱλαστήριον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἱλάσκομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2097"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002107000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001100500032",
+            "04200101900042",
+            "04200201000020",
+            "04200301800014",
+            "04200401800018",
+            "04200404300022",
+            "04200702200048",
+            "04200800100030",
+            "04200900600014",
+            "04201601600028",
+            "04202000100030",
+            "04400504200028",
+            "04400800400012",
+            "04400801200012",
+            "04400802500038",
+            "04400803500028",
+            "04400804000016",
+            "04401003600016",
+            "04401102000038",
+            "04401303200008",
+            "04401400700004",
+            "04401401500026",
+            "04401402100002",
+            "04401503500020",
+            "04401601000034",
+            "04401701800068",
+            "04500101500022",
+            "04501001500028",
+            "04501502000008",
+            "04600101700016",
+            "04600901600006",
+            "04600901600036",
+            "04600901800016",
+            "04601500100016",
+            "04601500200014",
+            "04701001600010",
+            "04701100700030",
+            "04800100800018",
+            "04800100800026",
+            "04800100900020",
+            "04800101100016",
+            "04800101600016",
+            "04800102300022",
+            "04800401300016",
+            "04900201700006",
+            "04900300800024",
+            "05200300600020",
+            "05800400200008",
+            "05800400600022",
+            "06000101200032",
+            "06000102500030",
+            "06000400600012",
+            "06601000700040",
+            "06601400600022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "annoncer la bonne nouvelle",
+                "annoncer l'Évangile"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En revanche, dans {S:04200101900042}, il est question de la naissance de Jean le Baptiste.",
+              "LastEdited": "2021-06-04 07:57:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "transmettre de bonnes nouvelles à propos de quelque chose (renvoie en particulier dans le NT au message de l'évangile concernant Jésus)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπεστάλην λαλῆσαι πρὸς σὲ καὶ εὐαγγελίσασθαί σοι ταῦτα",
+              "ILLLemma": "εὐαγγελίζω",
+              "ILLEntryCode": "33.215",
+              "ILLReferences": [
+                "04200101900042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have been sent to speak to you and tell you this good news’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀρξάμενος ἀπὸ τῆς γραφῆς ταύτης εὐηγγελίσατο αὐτῷ τὸν Ἰησοῦν",
+              "ILLLemma": "εὐαγγελίζω",
+              "ILLEntryCode": "33.215",
+              "ILLReferences": [
+                "04400803500028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘starting from this very passage of Scripture, he told him the good news about Jesus’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002107001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.215",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002107001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγγέλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐαγγελίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

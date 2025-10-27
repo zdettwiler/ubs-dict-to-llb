@@ -1,0 +1,192 @@
+{
+  "AlphaPos": "ζ",
+  "StrongCodes": [
+    "G2214"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002227000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ζήτησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027004",
+              "Domain": "Try To Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402502000014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "recherche",
+                "investigation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "La phrase \"sur la façon dont je pourrais obtenir des informations sur ces questions\" ({S:04402502000014}) peut également être rendue par \"sur la façon dont je devrais essayer de me renseigner sur ces questions\" ou \"sur la façon dont je pourrais me renseigner sur ces questions\".",
+              "LastEdited": "2021-08-04 10:35:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "tentative d'apprendre quelque chose par investigation ou recherche approfondie"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπορούμενος δὲ ἐγὼ τὴν περὶ τούτων ζήτησιν",
+              "ILLLemma": "ζήτησις",
+              "ILLEntryCode": "27.34",
+              "ILLReferences": [
+                "04402502000014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I was undecided about how I could get information on these matters’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002227001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033050",
+              "Domain": "Dispute, Débat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300302500006",
+            "04401500200010",
+            "04401500700006",
+            "05400600400014",
+            "05500202300012",
+            "05600300900006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dispute"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-01-16 15:12:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "exprimer de façon détérminée différentes opinions sans nécessairement avoir un objectif ou chercher une solution "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἐγένετο οὖν ζήτησις ἐκ τῶν μαθητῶν Ἰωάννου μετὰ Ἰουδαίου περὶ καθαρισμοῦ",
+              "ILLLemma": "ζήτησις",
+              "ILLEntryCode": "33.440",
+              "ILLReferences": [
+                "04300302500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some of John's disciples began disputing with a Jew about the matter of religious washing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002227001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.440",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002227001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ζητέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ζήτησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

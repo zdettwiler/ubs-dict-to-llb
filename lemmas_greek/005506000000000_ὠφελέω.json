@@ -1,0 +1,202 @@
+{
+  "AlphaPos": "ω",
+  "StrongCodes": [
+    "G5623"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005506000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035001",
+              "Domain": "Help",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001500500034",
+            "04100502600030",
+            "04100701100040",
+            "04100803600006",
+            "04200902500006",
+            "04300606300018",
+            "04500202500008",
+            "04601300300040",
+            "04601400600024",
+            "04800500200024",
+            "05800400200018",
+            "05801300900036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "aider"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-17 13:09:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "fournir une assistance, en mettant en avant l'avantage qui en résulte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡ σὰρξ οὐκ ὠφελεῖ οὐδέν",
+              "ILLLemma": "ὠφελέω",
+              "ILLEntryCode": "35.2",
+              "ILLReferences": [
+                "04300606300018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘human nature is of no help’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005506001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "068003",
+              "Domain": "Complete, Finish, Succeed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001602600006",
+            "04002702400014",
+            "04301201900020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "accomplir",
+                "arriver"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-10-17 13:13:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "réussir à réaliser un certain objectif, impliquant que cela pourra être utile"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδὼν δὲ ὁ Πιλᾶτος ὅτι οὐδὲν ὠφελεῖ",
+              "ILLLemma": "ὠφελέω",
+              "ILLEntryCode": "68.33",
+              "ILLReferences": [
+                "04002702400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when Pilate saw that he was accomplishing nothing’ or, idiomatically, ‘... getting nowhere’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005506001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "068",
+              "Domain": "Aspect",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "68.33",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005506001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνωφελής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὄφελος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὠφέλεια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὠφέλιμος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὠφελέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

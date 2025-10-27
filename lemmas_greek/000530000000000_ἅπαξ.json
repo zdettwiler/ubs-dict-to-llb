@@ -1,0 +1,286 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0530"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000530000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060005",
+              "Domain": "Une fois, deux fois, trois fois, etc. [Cardinaux du temps]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701102500006",
+            "05800900700010",
+            "05800902700014",
+            "05800902800010",
+            "05801000200030",
+            "05801202600026",
+            "05801202700008",
+            "06000301800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une fois",
+                "à la fois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-21 13:41:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "événement unique{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἅπαξ ἐλιθάσθην",
+              "ILLLemma": "ἅπαξ",
+              "ILLEntryCode": "60.67",
+              "ILLReferences": [
+                "04701102500006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I was stoned once’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000530001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.67",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060005",
+              "Domain": "Une fois, deux fois, trois fois, etc. [Cardinaux du temps]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800600400008",
+            "05800902600022",
+            "05801000200030",
+            "05801202600026",
+            "06000301800008",
+            "06500100300038",
+            "06500100500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "une fois pour toute",
+                "toute dernière fois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de \"une fois pour toutes\" est simplement \"une fois et pas encore\" ou \"une fois et pas deux\".",
+              "LastEdited": "2021-06-23 13:50:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "événement unique à l'exclusion de tout autre événement semblable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "νυνὶ δὲ ἅπαξ ἐπὶ συντελείᾳ τῶν αἰώνων",
+              "ILLLemma": "ἅπαξ",
+              "ILLEntryCode": "60.68",
+              "ILLReferences": [
+                "05800902600022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and now once and for all at the end of the ages’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει",
+              "ILLLemma": "ἅπαξ",
+              "ILLEntryCode": "60.68",
+              "ILLReferences": [
+                "06500100300038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the faith given once and for all to God's people’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000530001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἅπαξ καὶ δίς"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "060005",
+              "Domain": "Une fois, deux fois, trois fois, etc. [Cardinaux du temps]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000401600012",
+            "05200201800020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "plus d'une fois",
+                "plusieurs fois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-21 13:41:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : une fois et deux) un nombre réduit indéterminé, mais plus d'une fois"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἅπαξ καὶ δὶς εἰς τὴν χρείαν μοι ἐπέμψατε",
+              "ILLLemma": "ἅπαξ",
+              "ILLEntryCode": "60.70",
+              "ILLReferences": [
+                "05000401600012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you provided for my need several times’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000530001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "060",
+              "Domain": "Nombre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "60.70",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000530001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐφάπαξ"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἅπαξ",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que ἐφάπαξ ait une signification un peu plus forte que ἅπαξ, mais cela ne peut être déterminé à partir des contextes NT existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0674"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000668000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "défaillir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que ἀποψύχω dans {S:04202102600002} fasse principalement référence à une expérience psychologique plutôt que physiologique. Certains chercheurs, cependant, ont interprété ἀποψύχω dans ce contexte comme signifiant \" mourir \". Pour une autre interprétation de ἀποψύχω dans {S:04202102600002}, voir ἀποψύχω[b] {D:25.293}..",
+              "LastEdited": "2021-03-26 08:25:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "perdre connaissance momentanément"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποψυχόντων ἀνθρώπων ἀπὸ φόβου",
+              "ILLLemma": "ἀποψύχω",
+              "ILLEntryCode": "23.184",
+              "ILLReferences": [
+                "04202102600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘people fainting from fear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000668001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.184",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025024",
+              "Domain": "Discouragement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202102600002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être entièrement découragé",
+                "être complètement désespéré",
+                "perdre courage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Pour une autre interprétation de ἀποψύχω en {S:04202102600002}, voir {L:ἀποψύχω<SDBG:ἀποψύχω:000000>}[a] {D:23.184}.",
+              "LastEdited": "2019-03-21 09:27:55",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀποψύχω<SDBG:ἀποψύχω:000000>}[a] \"défaillir\", {D:23.184}) être complètement découragé et du coup prêt à abandonner"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποψυχόντων ἀνθρώπων ἀπὸ φόβου",
+              "ILLLemma": "ἀποψύχω",
+              "ILLEntryCode": "25.293",
+              "ILLReferences": [
+                "04202102600002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘people giving up because of fear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000668001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.293",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000668001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ψύχομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποψύχω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,183 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1834"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001848000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033015",
+              "Domain": "Informer, annoncer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202403500006",
+            "04300101800030",
+            "04401000800004",
+            "04401501200022",
+            "04402101900008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "informer",
+                "raconter",
+                "exposer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "Pour une autre interprétation de ἐξηγέομαι en {S:04300101800030}, voir {D:28.41}.",
+              "LastEdited": "2019-05-17 09:00:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "fournir des informations détaillées de façon méthodique{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μονογενὴς θεὸς ... ἐκεῖνος ἐξηγήσατο",
+              "ILLLemma": "ἐξηγέομαι",
+              "ILLEntryCode": "33.201",
+              "ILLReferences": [
+                "04300101800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the only One who is the same as God ... he told (us) everything (about him)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001848001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.201",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300101800030",
+            "04401501400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire connaître pleinement et clairement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ἐξηγέομαι<SDBG:ἐξηγέομαι:000000>} dans {S:04300101800030}, voir {D:33.201}.",
+              "LastEdited": "2021-05-27 13:53:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire connaître quelque chose pleinement par explication soignée ou par claire révélation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μονογενὴς θεὸς ... ἐκεῖνος ἐξηγήσατο",
+              "ILLLemma": "ἐξηγέομαι",
+              "ILLEntryCode": "28.41",
+              "ILLReferences": [
+                "04300101800030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the only One who is the same as God ... has made him fully and clearly known’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001848001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001848001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐξηγέομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

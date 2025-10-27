@@ -1,0 +1,129 @@
+{
+  "AlphaPos": "φ",
+  "StrongCodes": [
+    "G5386"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005276000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "φιλόσοφος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032004",
+              "Domain": "Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401701800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "philosophe, savant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains cas, φιλόσοφος dans {S:04401701800016} peut être traduit simplement par \" enseignant \", car un tel mot devrait normalement désigner une personne professionnelle ou semi-professionnelle impliquée dans des activités savantes.",
+              "LastEdited": "2022-02-09 13:52:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "une personne de status professionnel ou semi-professionnel perçue comme ayant une capacité particulière ou compétence dans la compréhension du sens et de la signification de l'expérience humaine "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τινὲς δὲ καὶ τῶν Ἐπικουρείων καὶ Στοϊκῶν φιλοσόφων συνέβαλλον αὐτῷ",
+              "ILLLemma": "φιλόσοφος",
+              "ILLEntryCode": "32.39",
+              "ILLReferences": [
+                "04401701800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘certain Epicurean and Stoic philosophers also debated with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005276001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "φιλέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "σοφίζω"
+            }
+          ],
+          "Lemma": "φιλόσοφος"
+        }
+      ],
+      "BaseFormID": "005276001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "φιλόσοφος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

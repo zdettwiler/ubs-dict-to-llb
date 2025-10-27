@@ -1,0 +1,194 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0818"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000815000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088016",
+              "Domain": "Maltraiter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101200400022",
+            "04202001100022",
+            "04300804900028",
+            "05900200600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "traîter de façon honteuse",
+                "maltraîter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est souvent possible de traduire ἀτιμάζω dans {S:04101200400022} par \" le faire souffrir comme il ne le devrait pas \".",
+              "LastEdited": "2021-03-26 10:35:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "traiter quelqu'un de façon indigne et honteuse"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κἀκεῖνον ἐκεφαλίωσαν καὶ ἠτίμασαν",
+              "ILLLemma": "ἀτιμάζω",
+              "ILLEntryCode": "88.127",
+              "ILLReferences": [
+                "04101200400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they beat him over the head and treated him shamefully’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000815001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.127",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "087004",
+              "Domain": "Low Status or Rank [including persons of low status]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400504100030",
+            "04500102400030",
+            "04500202300024",
+            "05900200600006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "causer le déshonneur",
+                "faire subir l'outrage"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de \"déshonorer quelqu'un\" est exprimé de manière idiomatique, par exemple, \"faire rire de quelqu'un\" ou \"faire en sorte que les gens se moquent de quelqu'un\" ou \"faire en sorte que les gens se détournent de quelqu'un\".",
+              "LastEdited": "2021-03-26 10:36:11",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une personne se retrouve dans une situation rabaissante impliquant infamie et mépris"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χαίροντες ... ὅτι κατηξιώθησαν ὑπὲρ τοῦ ὀνόματος ἀτιμασθῆναι",
+              "ILLLemma": "ἀτιμάζω",
+              "ILLEntryCode": "87.74",
+              "ILLReferences": [
+                "04400504100030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘full of joy ... that he had considered them worthy to suffer dishonor for the name (of Jesus)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000815001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "087",
+              "Domain": "Statut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "87.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τιμάω"
+            }
+          ],
+          "Lemma": "ἀτιμάζω"
+        }
+      ],
+      "BaseFormID": "000815001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀτιμάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

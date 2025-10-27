@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3766"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003671000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "069004",
+              "Domain": "Marqueurs pour une réponse affirmative aux questions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04301803700012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "certainement ne ... pas, certes ne ... pas, pourtant ne ... pas, donc ne ... pas"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-22 14:17:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "un marqueur d'une réponse affirmative un peu plus emphatique."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Οὐκοῦν βασιλεὺς εἶ σύ;",
+              "ILLLemma": "οὐκοῦν",
+              "ILLEntryCode": "69.12",
+              "ILLReferences": [
+                "04301803700012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘are you not a king?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003671001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "069",
+              "Domain": "Affirmation, négation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "69.12",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "οὐ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "οὖν"
+            }
+          ],
+          "Lemma": "οὐκοῦν"
+        }
+      ],
+      "BaseFormID": "003671001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "οὐκοῦν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

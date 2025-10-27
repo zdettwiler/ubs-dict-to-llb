@@ -1,0 +1,373 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3348"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003265000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μετέσχον"
+          ],
+          "Form": "aor.",
+          "Lemma": "μετέχω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μετέσχηκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "μετέχω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057001",
+              "Domain": "Have, Possess, Property, Owner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600901000046",
+            "04600901200012",
+            "04601001700032",
+            "04601002100026",
+            "05800201400024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "participer à",
+                "avoir part à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-23 12:57:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "avoir part à la détention d'une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἀλοῶν ἐπ᾽ ἐλπίδι τοῦ μετέχειν",
+              "ILLLemma": "μετέχω",
+              "ILLEntryCode": "57.6",
+              "ILLReferences": [
+                "04600901000046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the one who reaps does so in hope of having a share (of the crop)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003265001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601001700032",
+            "04601003000008",
+            "05800501300008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se nourrir",
+                "manger",
+                "boire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans les contextes où apparaît μετέχω, il peut être important de choisir un terme désignant la restauration qui ira spécifiquement avec le type de nourriture en question. Pour les différents types de distinctions faites dans les termes pour manger, voir la discussion à {D:23.1} et sa note de bas de page.<br>",
+              "LastEdited": "2021-09-03 08:51:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "(figure normalement avec un terme qui précise de quel aliment il est question, mais apparaît aussi parfaitement dans les cas en lien avec la nourriture ; μετέχω[b] est sans doute plus formel que {L:ἐσθίω<SDBG:ἐσθίω:000000>}[a], {D:23.1}) prendre part ou manger de la nourriture, aussi bien solide que liquide{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰ ἐγὼ χάριτι μετέχω",
+              "ILLLemma": "μετέχω",
+              "ILLEntryCode": "23.2",
+              "ILLReferences": [
+                "04601003000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if I give thanks for the food I eat’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πᾶς γὰρ ὁ μετέχων γάλακτος",
+              "ILLLemma": "μετέχω",
+              "ILLEntryCode": "23.2",
+              "ILLReferences": [
+                "05800501300008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘everyone who drinks milk’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003265001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034003",
+              "Domain": "Belong To, Be Included in the Membership of, Be Excluded From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800701300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appartenir à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour exprimer le sens de \"appartenait à une tribu différente\", il peut être nécessaire de dire \"il avait un nom de tribu différent\" ou \"sa tribu était différente\" ou \"il était compté comme un membre d'une autre tribu\".",
+              "LastEdited": "2021-09-03 08:52:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "être compté parmi les membres d'un groupe"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐφ᾽ ὃν γὰρ λέγεται ταῦτα, φυλῆς ἑτέρας μετέσχηκεν",
+              "ILLLemma": "μετέχω",
+              "ILLEntryCode": "34.31",
+              "ILLReferences": [
+                "05800701300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(our Lord), of whom these things are said, belonged to a different tribe’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003265001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "τραπέζης μετέχω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034003",
+              "Domain": "Belong To, Be Included in the Membership of, Be Excluded From",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601002100026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "appartenir à (un groupe religieux)",
+                "manger à la table de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 08:54:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : partager la table) faire partie d'un groupe religieux donné comme le repas rituel l'atteste{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ δύνασθε τραπέζης κυρίου μετέχειν καὶ τραπέζης δαιμονίων",
+              "ILLLemma": "μετέχω",
+              "ILLEntryCode": "34.32",
+              "ILLReferences": [
+                "04601002100026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you cannot belong to the Lord and belong to demons’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003265001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003265001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἔχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μετέχω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

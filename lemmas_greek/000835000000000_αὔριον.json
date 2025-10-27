@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0839"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000835000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067010",
+              "Domain": "Units of Time with Reference to Other Units or Points of Time: Yesterday, Today, Next Day",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000603000020",
+            "04000603400012",
+            "04000603400018",
+            "04201003500008",
+            "04201202800020",
+            "04201303200034",
+            "04201303300012",
+            "04400400300024",
+            "04400400500010",
+            "04402302000022",
+            "04402502200024",
+            "04601503200036",
+            "05900401300014",
+            "05900401400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "demain",
+                "lendemain"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-12 08:03:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "jour qui fait suite au jour de la conversation"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ οὖν μεριμνήσητε εἰς τὴν αὔριον",
+              "ILLLemma": "αὔριον",
+              "ILLEntryCode": "67.207",
+              "ILLReferences": [
+                "04000603400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘do not worry about tomorrow’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000835001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.207",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04601503200036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sous peu",
+                "incessamment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-12 08:14:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "moment qui fait suite à un autre moment signalant une imminence, à savoir qu'on considère que l'événement suivant a presque commencé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Φάγωμεν καὶ πίωμεν, αὔριον γὰρ ἀποθνῄσκομεν",
+              "ILLLemma": "αὔριον",
+              "ILLEntryCode": "67.58",
+              "ILLReferences": [
+                "04601503200036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let us eat and drink for soon we (will) die’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000835001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.58",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000835001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐπαύριον"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αὔριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

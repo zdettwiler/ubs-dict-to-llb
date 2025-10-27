@@ -1,0 +1,147 @@
+{
+  "AlphaPos": "λ",
+  "StrongCodes": [
+    "G2991"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003009000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ή, -όν"
+          ],
+          "Form": "",
+          "Lemma": "λαξευτός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019002",
+              "Domain": "Pierce, Cut",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202305300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "creusé dans le roché ou taillé dans le roc"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04202305300022}, le mot \"roche\" doit être compris comme un simple affleurement rocheux, de sorte que la tombe aurait été une structure ressemblant à une grotte taillée dans un affleurement rocheux.",
+              "LastEdited": "2021-08-23 10:44:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à avoir été taillé dans le roc ou créusé dans le rocher "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔθηκεν αὐτὸν ἐν μνήματι λαξευτῷ",
+              "ILLLemma": "λαξευτός",
+              "ILLEntryCode": "19.26",
+              "ILLReferences": [
+                "04202305300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he placed him in a grave which had been hewn out of rock’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003009001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.26",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "a rock"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "岩石"
+                }
+              ],
+              "Word": "λᾶς"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "work [in wood or stone]"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "工作［用木頭或石頭〕"
+                }
+              ],
+              "Word": "ξέω"
+            }
+          ],
+          "Lemma": "λαξευτός"
+        }
+      ],
+      "BaseFormID": "003009001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "λαξευτός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

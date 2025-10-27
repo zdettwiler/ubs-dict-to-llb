@@ -1,0 +1,157 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1194"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001210000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἔδειρα"
+          ],
+          "Form": "aor.",
+          "Lemma": "δέρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "δείρας"
+          ],
+          "Form": "ptc.",
+          "Lemma": "δέρω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "δαρήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "δέρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "019001",
+              "Domain": "Hit, Strike",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002103500020",
+            "04101200300008",
+            "04101200500022",
+            "04101300900024",
+            "04201204700042",
+            "04201204800018",
+            "04202001000042",
+            "04202001100018",
+            "04202206300018",
+            "04301802300032",
+            "04400504000010",
+            "04401603700014",
+            "04402201900022",
+            "04600902600026",
+            "04701102000042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "frapper",
+                "battre",
+                "taper"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-22 08:01:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "frapper ou battre de façon répétée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκεῖνος δὲ ὁ δοῦλος ὁ γνοὺς τὸ θέλημα τοῦ κυρίου αὐτοῦ καὶ μὴ ἑτοιμάσας ἢ ποιήσας πρὸς τὸ θέλημα αὐτοῦ δαρήσεται πολλάς",
+              "ILLLemma": "δέρω",
+              "ILLEntryCode": "19.2",
+              "ILLReferences": [
+                "04201204700042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the servant who knows what his master wants him to do, but does not get himself ready and do what his master wants, will be punished with a hard beating’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001210001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "019",
+              "Domain": "Impact physique",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "19.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001210001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δέρμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "δερμάτινος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δέρω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

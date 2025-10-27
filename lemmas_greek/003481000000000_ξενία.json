@@ -1,0 +1,204 @@
+{
+  "AlphaPos": "ξ",
+  "StrongCodes": [
+    "G3578"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003481000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ξενία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "007003",
+              "Domain": "Parts and Areas of Buildings",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402802300020{N:001}",
+            "05700102200012{N:001}"
+          ],
+          "LEXLinks": [
+            "realia:3.1.6.9"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "chambre d'invité, hébérgement pour invité, endroit où loger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-16 13:34:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "un lieu de logement temporaire pour une personne éloigné de la maison "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἡμέραν ἦλθον πρὸς αὐτὸν εἰς τὴν ξενίαν πλείονες",
+              "ILLLemma": "ξενία",
+              "ILLEntryCode": "7.31",
+              "ILLReferences": [
+                "04402802300020{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a large number of them came that day to him where he was staying’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἑτοίμαζέ μοι ξενίαν",
+              "ILLLemma": "ξενία",
+              "ILLEntryCode": "7.31",
+              "ILLReferences": [
+                "05700102200012{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘prepare a room for me to stay in’ or ‘... a place for me to stay in’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003481001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "007",
+              "Domain": "Constructions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "7.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "034008",
+              "Domain": "Show Hospitality",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05700102200012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "hospitalité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Recevoir un étranger en tant qu'invité est parfois exprimé de manière imagée en disant \" laisser un étranger s'asseoir à sa table \", \" offrir un lit à un étranger \" ou \" laisser un étranger entrer dans sa maison \". |Pour une autre interprétation de ξενία dans {S:05700102200012}, voir {D:7.31}.",
+              "LastEdited": "2021-10-04 16:56:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'hospitalité envers un étranger, c'est-à-dire une personne qui n'est pas considérée comme un membre de la famille élargie ou un ami proche."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἑτοίμαζέ μοι ξενίαν",
+              "ILLLemma": "ξενία",
+              "ILLEntryCode": "34.57",
+              "ILLReferences": [
+                "05700102200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘prepare hospitality for me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003481001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "034",
+              "Domain": "Association",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "34.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003481001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ξενίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ξενία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

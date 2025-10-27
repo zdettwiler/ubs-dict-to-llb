@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1517"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001531000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "040001",
+              "Domain": "Reconciliation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100102000018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire la paix",
+                "rétablir la situation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{L:εἰρηνοποιέω<SDBG:εἰρηνοποιέω:000000>} est étroitement liée en termes de signification à la série de {D:40.1}, dans la mesure où le fait de faire la paix ou de rétablir la paix entre des personnes est une caractéristique distinctive de la réconciliation, mais l'accent mis dans {L:εἰρηνοποιέω<SDBG:εἰρηνοποιέω:000000>} semble porter sur l'état résultant plutôt que sur le processus.",
+              "LastEdited": "2021-04-28 15:10:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "susciter un état de paix et de réconciliation entre des personnes"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰρηνοποιήσας διὰ τοῦ αἵματος τοῦ σταυροῦ αὐτοῦ",
+              "ILLLemma": "εἰρηνοποιέω",
+              "ILLEntryCode": "40.4",
+              "ILLReferences": [
+                "05100102000018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(God) made things right between himself and people through (his Sons) death on the cross’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001531001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "040",
+              "Domain": "Réconciliation, pardon",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "40.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "εἰρηνεύω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιέω"
+            }
+          ],
+          "Lemma": "εἰρηνοποιέω"
+        }
+      ],
+      "BaseFormID": "001531001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εἰρηνοποιέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

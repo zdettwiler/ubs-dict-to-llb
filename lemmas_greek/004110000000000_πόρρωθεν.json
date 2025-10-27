@@ -1,0 +1,193 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G4207"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004110000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067002",
+              "Domain": "A Point of Time with Reference to Other Points of Time: Before, Long Ago, Now, At the Same Time, When, About, After",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801101300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "très en avance sur le temps, bien avant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:πόρρωθεν<SDBG:πόρρωθεν:000000>} dans {S:05801101300022} comme signifiant 'de loin' ou 'de très loin' (voir {D:83.31}).",
+              "LastEdited": "2022-01-04 09:48:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "à partir d'un moment considérablement antérieur à un autre moment"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ λαβόντες τὰς ἐπαγγελίας ἀλλὰ πόρρωθεν αὐτὰς ἰδόντες",
+              "ILLLemma": "πόρρωθεν",
+              "ILLEntryCode": "67.46",
+              "ILLReferences": [
+                "05801101300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘not having received those things that had been promised, but long before they recognized them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004110001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.46",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "083005",
+              "Domain": "At, Beside, Near, Far",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201701200028",
+            "05801101300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "loin, à une distance de, très loin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:05801101300022} {L:πόρρωθεν<SDBG:πόρωθεν:000000>} peut être traduit par le temps (voir {D:67.46}), mais il est peut-être plus judicieux de le comprendre comme une expérience visionnaire et donc une question d'espace.",
+              "LastEdited": "2022-01-04 09:50:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "une position à une distance relativement grande, avec la possible implication de la comparaison {N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οἳ ἔστησαν πόρρωθεν  καὶ αὐτοὶ ἦραν φωνὴν λέγοντες",
+              "ILLLemma": "πόρρωθεν",
+              "ILLEntryCode": "83.31",
+              "ILLReferences": [
+                "04201701200028",
+                "04201701300000"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they stood at a distance and shouted’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἀλλὰ πόρρωθεν αὐτὰς ἰδόντες καὶ ἀσπασάμενοι",
+              "ILLLemma": "πόρρωθεν",
+              "ILLEntryCode": "83.31",
+              "ILLReferences": [
+                "05801101300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but from a long way off they saw and welcomed them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004110001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "083",
+              "Domain": "Positions spatiales",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "83.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004110001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πρωτεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πόρρωθεν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

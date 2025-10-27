@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0064"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000064000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027003",
+              "Domain": "Learn Something Against Someone",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101201300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "piéger",
+                "prendre au dépourvu",
+                "prendre en faute"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est possible de conserver le sens figuré de \"piège\" ou \"prise\", mais dans un certain nombre de cas, d'autres expressions sont utilisées, comme par exemple \"faire trébucher\", \"faire tomber\", \"entendre de mauvais mots de sa bouche\" ou \"utiliser ses mots contre lui\". ",
+              "LastEdited": "2020-10-09 16:31:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἀγρεύω signifiant littéralement : 'chasser, pièger', qui ne figure pas dans le NT) obtenir une information concernant une erreur ou une faute, avec l'intention de nuire et de faire des difficultés"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποστέλλουσιν πρὸς αὐτόν τινας τῶν Φαρισαίων καὶ τῶν Ἡρῳδιανῶν ἵνα αὐτὸν ἀγρεύσωσιν λόγῳ",
+              "ILLLemma": "ἀγρεύω",
+              "ILLEntryCode": "27.30",
+              "ILLReferences": [
+                "04101201300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘some Pharisees and some members of Herod's party were sent to him to trap him with questions’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000064001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.30",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000064001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄγρα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀγρυπνέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀγρυπνία"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ζωγρέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγρεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

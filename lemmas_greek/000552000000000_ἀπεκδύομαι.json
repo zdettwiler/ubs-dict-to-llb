@@ -1,0 +1,105 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0554"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000552000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05100201500002",
+            "05100300900010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "déshabiller",
+                "dépouiller",
+                "dénuder"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "ἀπεκδύομαι dans {S:05100201500002} semble être un cas d'usage figuré, mais il peut faire référence au dépouillement des armes et donc à la suppression de l'autorité et du pouvoir.",
+              "LastEdited": "2021-06-23 14:01:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "se déshabiller ou ôter un vêtement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπεκδυσάμενος τὰς ἀρχὰς καὶ τὰς ἐξουσίας ἐδειγμάτισεν ἐν παρρησίᾳ",
+              "ILLLemma": "ἀπεκδύομαι",
+              "ILLEntryCode": "49.20",
+              "ILLReferences": [
+                "05100201500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he stripped off the clothing of the rulers and authorities and made them a public spectacle’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000552001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "049",
+              "Domain": "Activities Involving Clothing and Adorning",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "49.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000552001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δύνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπεκδύομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

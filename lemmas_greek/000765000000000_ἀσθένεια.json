@@ -1,0 +1,282 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0769"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000765000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἀσθένεια",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04500601900010",
+            "04500802600016",
+            "04601504300018",
+            "04701103000012",
+            "04701200500028",
+            "04701200900026",
+            "04701200900042",
+            "04701201000008",
+            "04701300400010",
+            "04800401300010",
+            "05800401500018",
+            "05800500200022",
+            "05800702800016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "incapacité",
+                "faiblesse",
+                "limitation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un rendu littéral de cette expression dans {S:04701200900042} peut ne pas être significatif, et en fait peut être assez trompeur. δύναμις est mieux interprété comme 'la puissance de Dieu' et ἀσθένεια comme la faiblesse que Paul a expérimentée. Par conséquent, on pourrait traduire par \" ma puissance est plus grande quand tu es faible \" (voir Today's English Version).",
+              "LastEdited": "2021-03-26 10:08:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "état d'incapacité à faire ou ressentir quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἥδιστα οὖν μᾶλλον καυχήσομαι ἐν ταῖς ἀσθενείαις μου",
+              "ILLLemma": "ἀσθένεια",
+              "ILLEntryCode": "74.23",
+              "ILLReferences": [
+                "04701200900026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am happy then to be proud of my weaknesses’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000765001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "074",
+              "Domain": "Able, Capable",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "74.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801700024",
+            "04200501500034",
+            "04200800200022",
+            "04201301100012",
+            "04201301200026",
+            "04300500500026",
+            "04301100400016",
+            "04402800900024",
+            "05400502300028",
+            "05801103400018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "maladie",
+                "infirmité",
+                "faiblesse"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être extrêmement difficile, dans certaines langues, de parler de \"prendre la maladie\" ou de \"transporter les maladies\". Une traduction strictement littérale d'une telle expression pourrait suggérer immédiatement que Jésus était une sorte d'homme-médecine qui guérissait les autres en prenant sur lui précisément les mêmes types de maladies (une pratique chamanique très répandue). Il peut donc être nécessaire, dans certaines langues, de traduire {S:04000801700024} par \"il a fait en sorte que nous n'ayons plus de maladie\". De cette façon, on peut éviter un type spécifique de pratique chamanique qui serait inapproprié dans ce contexte. ",
+              "LastEdited": "2021-03-26 10:09:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "le fait d'être malade et donc d'être d'une certaine façon en incapacité"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Αὐτὸς τὰς ἀσθενείας ἡμῶν ἔλαβεν καὶ τὰς νόσους ἐβάστασεν",
+              "ILLLemma": "ἀσθένεια",
+              "ILLEntryCode": "23.143",
+              "ILLReferences": [
+                "04000801700024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he took our illnesses and carried away our diseases’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000765001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.143",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025022",
+              "Domain": "Peur, Terreur, Alarme",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600200300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "timidité",
+                "être craintif"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-29 13:26:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀσθένεια<SDBG:ἀσθένεια:000000>}[a] \"faiblesse\", {D:74.23}) état de timidité qui résulte d'un manque de confiance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κἀγὼ ἐν ἀσθενείᾳ καὶ ἐν φόβῳ καὶ ἐν τρόμῳ πολλῷ ἐγενόμην πρὸς ὑμᾶς",
+              "ILLLemma": "ἀσθένεια",
+              "ILLEntryCode": "25.269",
+              "ILLReferences": [
+                "04600200300006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so when I came to you I was timid and trembling with fear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000765001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.269",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "σθενόω"
+            }
+          ],
+          "Lemma": "ἀσθένεια"
+        }
+      ],
+      "BaseFormID": "000765001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀσθένεια",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

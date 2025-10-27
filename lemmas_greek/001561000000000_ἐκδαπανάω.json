@@ -1,0 +1,112 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1550"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001561000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042002",
+              "Domain": "Do, Perform",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701201500012{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se donner entièrement à",
+                "faire tout ce qui est possible"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Si l'on veut conserver quelque chose du sens figuré sous-jacent de cette partie de {S:04701201500012}, on peut traduire \"Je dépenserai volontiers tout et me dépenserai complètement pour toi\".",
+              "LastEdited": "2021-04-30 16:21:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de ἐκδαπανάω \"dépenser complètement\", qui ne figure pas dans le NT) faire tout ce qui est possible et imaginable à la limite de ses capacités"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ δὲ ἥδιστα δαπανήσω καὶ ἐκδαπανηθήσομαι ὑπὲρ τῶν ψυχῶν ὑμῶν",
+              "ILLLemma": "ἐκδαπανάω",
+              "ILLEntryCode": "42.28",
+              "ILLReferences": [
+                "04701201500012{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will gladly do anything and even be completely exhausted on your behalf’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001561001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001561001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δαπανάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκδαπανάω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐκδαπανάομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

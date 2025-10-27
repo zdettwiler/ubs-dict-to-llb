@@ -1,0 +1,140 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0130"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000131000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "αἱματεκχυσία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800902200024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire saigner",
+                "fait couler le sang",
+                "répandre le sang"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut être important, dans la traduction de {S:05800902200024}, d'introduire une déclaration concernant le sacrifice, comme par exemple, \"si le sang du sacrifice n'a pas coulé\" ou \"s'il n'y a pas eu de sacrifice impliquant du sang\" ou simplement \"s'il n'y a pas eu de sacrifice\", mais en raison de la valeur symbolique du \"sang\" dans le rituel, il convient de conserver une certaine référence au sang. ",
+              "LastEdited": "2020-10-16 15:26:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "le processus de faire que le sang s'écoule"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "χωρὶς αἱματεκχυσίας οὐ γίνεται ἄφεσις",
+              "ILLLemma": "αἱματεκχυσία",
+              "ILLEntryCode": "23.183",
+              "ILLReferences": [
+                "05800902200024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘sins were forgiven only if blood was caused to flow’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000131001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.183",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "αἷμα"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "pour"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "倒"
+                }
+              ],
+              "Word": "χέω"
+            }
+          ],
+          "Lemma": "αἱματεκχυσία"
+        }
+      ],
+      "BaseFormID": "000131001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "αἱματεκχυσία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,155 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2579"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002584000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089011",
+              "Domain": "Concession",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002102100046",
+            "04002603500010",
+            "04100502800012",
+            "04100605600046",
+            "04101601800014",
+            "04201203800002",
+            "04201203800010",
+            "04201300900002",
+            "04300801400012",
+            "04300805500018",
+            "04301003800008",
+            "04301102500032",
+            "04400501500036",
+            "04601300300002",
+            "04701101600026",
+            "05801202000012",
+            "05900501500028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "si même",
+                "même si"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 09:04:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur emphatique de concession"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Κἂν ἐγὼ μαρτυρῶ περὶ ἐμαυτοῦ, ἀληθής ἐστιν ἡ μαρτυρία μου",
+              "ILLLemma": "κἄν",
+              "ILLEntryCode": "89.73",
+              "ILLReferences": [
+                "04300801400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘even if I do testify on my own behalf, what I say is true’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ πιστεύων εἰς ἐμὲ κἂν ἀποθάνῃ ζήσεται",
+              "ILLLemma": "κἄν",
+              "ILLEntryCode": "89.73",
+              "ILLReferences": [
+                "04301102500032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whoever believes in me will live even though he dies’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002584001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.73",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "καὶ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "εἰ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ἄν"
+            }
+          ],
+          "Lemma": "κἄν"
+        }
+      ],
+      "BaseFormID": "002584001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "κἄν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

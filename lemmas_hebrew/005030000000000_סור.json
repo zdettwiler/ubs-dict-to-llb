@@ -1,0 +1,900 @@
+{
+  "AlphaPos": "ס",
+  "StrongCodes": [
+    "H3249",
+    "H5493"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005030000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00101900200012",
+            "00101900300012",
+            "00200300300008",
+            "00200300400010",
+            "00500202700024",
+            "00700401800020",
+            "00700401800024",
+            "00700401800034",
+            "00701400800016",
+            "00701800300030",
+            "00701801500004",
+            "00701901100036",
+            "00701901200012",
+            "00701901500004",
+            "00702000800036",
+            "00800400100038",
+            "00800400100050",
+            "00900601200040",
+            "01000202100058",
+            "01000202200018",
+            "01000202300008",
+            "01102003900046",
+            "01102203200036",
+            "01200400800050",
+            "01200401000044",
+            "01200401100018",
+            "01402001000050",
+            "02000900400006",
+            "02000901600006",
+            "02401500500024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire un détour"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:36:40",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action par laquelle des humains quittent la route sur laquelle ils voyagent pour s'engager dans d'autres activités, souvent avec l'intention de continuer leur chemin plus tard"
+            }
+          ],
+          "LEXForms": [
+            "verb qal"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001020",
+              "Domain": "Tour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "02500301100004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire faire un détour",
+                "détourner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:40:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative par laquelle des animaux forcent des humains à quitter la route sur laquelle ils voyagent"
+            }
+          ],
+          "LEXForms": [
+            "verb pi"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001020",
+              "Domain": "Tour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00203200800002",
+            "00500503200024",
+            "00500901200034",
+            "00500901600026",
+            "00501101600014",
+            "00501102800024",
+            "00501701100032",
+            "00501701700016",
+            "00501702000020",
+            "00502801400006",
+            "00503102900018",
+            "00600100700038",
+            "00602300600038",
+            "00700201700030",
+            "00901202000038",
+            "00901202100006",
+            "01002202300020",
+            "01101500500024",
+            "01102204300018",
+            "01200300300026",
+            "01201002900022",
+            "01201003100032",
+            "01201300200040",
+            "01201300600006",
+            "01201301100018",
+            "01201402400018",
+            "01201500900026",
+            "01201501800018",
+            "01201502400018",
+            "01201502800018",
+            "01201702200024",
+            "01201800600012",
+            "01202200200034",
+            "01400801500006",
+            "01402003200018",
+            "01402502700010",
+            "01403400200032",
+            "01403403300064",
+            "01403501500060",
+            "01800100100042",
+            "01800100800052",
+            "01800200300052",
+            "01802802800024",
+            "01803402700008",
+            "01901400300006",
+            "01903401500002",
+            "01903702700002",
+            "01911910200008",
+            "02000300700020",
+            "02000402700012",
+            "02000500700016",
+            "02001301400012",
+            "02001301900018",
+            "02001401600008",
+            "02001402700012",
+            "02001502400016",
+            "02001600600022",
+            "02001601700006",
+            "02002200600024",
+            "02002800900002",
+            "02303001100002",
+            "02305901500014",
+            "02400502300024",
+            "02401700500038",
+            "02403204000044",
+            "02600600900036",
+            "02700900500018",
+            "02700901100016",
+            "02800701400032",
+            "03900200800006",
+            "03900300700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "061",
+              "Domain": "Faithfulness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se détourner de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:39:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action par laquelle des humains cessent de s'engager dans un certain type de comportement, et commencent à s'impliquer dans d'autres activités, ◄ décrite comme des gens quittant la route sur laquelle ils voyagent"
+            }
+          ],
+          "LEXForms": [
+            "verb qal",
+            "verb hif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002027",
+              "Domain": "Infidèle",
+              "DomainSource": "Tour",
+              "DomainSourceCode": "002002001020"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00500700400004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "061",
+              "Domain": "Faithfulness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "détourner de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:42:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative par laquelle des humains amènent d'autres humains à cesser de s'engager dans un certain type de comportement, et à commencer à s'impliquer dans d'autres activités, ◄ décrite comme des gens amenant d'autres gens à quitter la route sur laquelle ils voyagent \n"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002001002027",
+              "Domain": "Infidèle",
+              "DomainSource": "Tour",
+              "DomainSourceCode": "002002001020"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00104901000004",
+            "00200800700004",
+            "00200802500028",
+            "00202501500018",
+            "00401201000008",
+            "01101501400010",
+            "01102204400010",
+            "01201200400010",
+            "01201400400010",
+            "01201500400010",
+            "01201503500010",
+            "01401501700010",
+            "01402003300010",
+            "01600901900034",
+            "01801503000018",
+            "02301002700016",
+            "02301402500022",
+            "02301402500040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer",
+                "être enlevé",
+                "partir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:43:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "= processus par lequel un objet disparaît ou est enlevé de sa place"
+            }
+          ],
+          "LEXForms": [
+            "verb qal"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001017",
+              "Domain": "Espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00401602600016",
+            "00701602000050",
+            "00901500600016",
+            "00901500600058",
+            "00901601400008",
+            "00901602300054",
+            "00901801200032",
+            "00902801500046",
+            "00902801600018",
+            "01801503000004",
+            "01802101400012",
+            "01802201700012",
+            "01900600900002",
+            "01911911500002",
+            "01913901900016",
+            "02300701700036",
+            "02305201100002",
+            "02305201100004",
+            "02500401500002",
+            "02500401500010",
+            "02500401500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se retirer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:45:23",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action par laquelle humains ou divinités quittent un certain lieu"
+            }
+          ],
+          "LEXForms": [
+            "verb qal"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001017",
+              "Domain": "Espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00100801300050",
+            "00103003200014",
+            "00103003500004",
+            "00103500200022",
+            "00103801400004",
+            "00103801900012",
+            "00104104200004",
+            "00104801700042",
+            "00200800400030",
+            "00200802700016",
+            "00201402500004{N:001}",
+            "00203302300004",
+            "00203403400022",
+            "00300101600004",
+            "00300300400052",
+            "00300300900036",
+            "00300301000052",
+            "00300301500052",
+            "00300400900052",
+            "00300403100010",
+            "00300403100016",
+            "00300403500010",
+            "00300403500016",
+            "00300700400052",
+            "00402100700040",
+            "00502101300004",
+            "00600701300058",
+            "00602401400030",
+            "00602402300006",
+            "00700902900024",
+            "00701001600004",
+            "00900700300036",
+            "00900700400004",
+            "00901703900064",
+            "00901704600024",
+            "00901801300004",
+            "00902100700036",
+            "00902800300038",
+            "01000400700036",
+            "01000500600050",
+            "01000601000012",
+            "01000701500026",
+            "01001600900048",
+            "01101501200018",
+            "01102004100008",
+            "01200300200032",
+            "01200603200078",
+            "01201601700024",
+            "01201701800016",
+            "01201702300006",
+            "01201800400004",
+            "01201802200026",
+            "01202301900036",
+            "01202302700014",
+            "01202302700026",
+            "01202400300018",
+            "01301301300006",
+            "01401400200004",
+            "01401400400004",
+            "01401700600018",
+            "01403000900060",
+            "01403001400008",
+            "01403001400032",
+            "01403201200010",
+            "01403300800010",
+            "01403301500004",
+            "01403403300004",
+            "01403501200004",
+            "01700301000004",
+            "01700400400052",
+            "01700800200004",
+            "01800903400002",
+            "01801900900012",
+            "01803402000022",
+            "01908100700002",
+            "02300102500024",
+            "02300300100014",
+            "02300301800012",
+            "02300500500024",
+            "02301001300026",
+            "02301700100010",
+            "02301800500048",
+            "02303600700026",
+            "02400400100020",
+            "02400400400010",
+            "02400501000020",
+            "02403203100054",
+            "02601101800010",
+            "02601101900026",
+            "02601605000018",
+            "02602103100010",
+            "02602302500026",
+            "02602601600022",
+            "02603602600026",
+            "03600301100032",
+            "03800300400024",
+            "03800900700004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "enlever",
+                "emporter",
+                "ranger",
+                "retrancher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:48:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative par laquelle humains ou divinités retirent humains ou objets de leur place"
+            }
+          ],
+          "LEXForms": [
+            "verb hif",
+            "verb hof"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002001017",
+              "Domain": "Espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00301305800036",
+            "00401400900034",
+            "00500400900036",
+            "00701601700050",
+            "00701601900042",
+            "00900600300050",
+            "00901503200038",
+            "01000701500008",
+            "01001201000008",
+            "01910100400006",
+            "02001102200018",
+            "02002702200034",
+            "02300600700026",
+            "02301101300004",
+            "02601604200012",
+            "02800401800002",
+            "03000600700016",
+            "03801001100050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "168",
+              "Domain": "Stage",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "passer",
+                "être enlevé",
+                "partir",
+                "quitter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 09:57:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "= processus par lequel un événement prend fin, ◄ décrit comme s'il était retiré d'un lieu"
+            }
+          ],
+          "LEXForms": [
+            "verb qal"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003003009",
+              "Domain": "Fin",
+              "DomainSource": "Espace",
+              "DomainSourceCode": "002002001017"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00201001700030",
+            "00202302500028",
+            "00500701500004",
+            "00601101500036",
+            "00900101400016",
+            "00901702600050",
+            "01000701500016",
+            "01100203100032",
+            "01301701300030",
+            "01301701300040",
+            "01801202000002",
+            "01801202400002",
+            "01802700200006",
+            "01802700500018",
+            "01803301700004",
+            "01803400500014",
+            "01901802300018",
+            "01903901100002",
+            "01906602000010",
+            "01911902900006",
+            "02000402400002",
+            "02101101000004",
+            "02300101600006",
+            "02300502300016",
+            "02302500800036",
+            "02302700900022",
+            "02303100200024",
+            "02305800900022",
+            "02604500900024",
+            "02701103100024",
+            "02701201100008",
+            "02800200400028",
+            "02800201900004",
+            "03000502300002",
+            "03600301500002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": [
+            {
+              "DomainCode": "168",
+              "Domain": "Stage",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "retirer",
+                "enlever"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 10:00:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative processus par laquelle humains ou divinités mettent fin à un événement, ◄ décrit comme si quelqu'un les retirait de leur place"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": [
+            "[Images]"
+          ],
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001009000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002003003009",
+              "Domain": "Fin",
+              "DomainSource": "Espace",
+              "DomainSourceCode": "002002001017"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "01101501300014",
+            "01102002400016",
+            "01401501600016",
+            "01403600300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "destituer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 10:03:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "= action causative par laquelle des humains retirent d'autres humains d'une certains fonction ou position"
+            }
+          ],
+          "LEXForms": [
+            "verb hif"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [],
+          "LEXID": "005030001010000",
+          "LEXDomains": [
+            {
+              "DomainCode": "002002002008",
+              "Domain": "Rôle/fonction",
+              "DomainSource": "Espace",
+              "DomainSourceCode": "002002001017"
+            }
+          ],
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005030001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "סוּר"
+        },
+        {
+          "WordSenses": [],
+          "Word": "סָרָה"
+        }
+      ]
+    },
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "00902201400044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": null,
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "et chef"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2020-04-07 10:05:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "lire {L:וְשַׂר<SDBH:שַׂר>} au lieu de וְסָר"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "N",
+          "LEXIllustrations": [],
+          "LEXID": "005030002001000",
+          "LEXDomains": null,
+          "LEXEntryCode": "",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005030002000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "סור",
+  "Notes": [],
+  "AlternateLemmas": [
+    "יסור"
+  ],
+  "Authors": [
+    "Reinier de Blois"
+  ],
+  "Version": "3",
+  "ContributorNote": ""
+}

@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0233"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000228000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005002",
+              "Domain": "Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000501300028{N:001}",
+            "04100904900008{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mettre du sel sur une chose",
+                "rendre son goût au sel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04000501300028}, on peut utiliser un facteur causal tel que \"comment le sel sera-t-il rendu à nouveau salé\" ou \"comment peut-on faire revenir le sel\". Dans {S:04100904900008}, la signification est particulièrement obscure. Selon les prescriptions de l'AT, les sacrifices devaient être salés ({S:00300201300000}), et il se peut que dans {S:04100904900008}, le feu soit considéré comme l'équivalent du sel et comme un symbole de souffrance et de sacrifice par lequel le disciple est mis à l'épreuve.",
+              "LastEdited": "2021-03-05 08:34:33",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé causatif de {L:ἅλς<SDBG:ἅλς:000000>} \"sel\", {D:5.25}) donner un goût salé à une chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν δὲ τὸ ἅλας μωρανθῇ, ἐν τίνι ἁλισθήσεται;",
+              "ILLLemma": "ἁλίζω",
+              "ILLEntryCode": "5.28",
+              "ILLReferences": [
+                "04000501300028{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but if the salt becomes tasteless, how will it be made salty again?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πᾶς γὰρ πυρὶ ἁλισθήσεται",
+              "ILLLemma": "ἁλίζω",
+              "ILLEntryCode": "5.28",
+              "ILLReferences": [
+                "04100904900008{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for everyone will be salted with fire’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000228001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.28",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000228001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "αἰγιαλός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἅλας"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἁλιεύς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἁλιεύω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἅλς"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἁλυκός"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄναλος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διθάλασσος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐνάλιον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "θάλασσα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παραθαλάσσιος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "παράλιος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "συναλίζομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἁλίζω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [
+        "04000501300028",
+        "04100904900008"
+      ],
+      "Content": "Il serait possible d'analyser l'occurrence de ἁλίζω dans {S:04000501300028} et {S:04100904900008} comme représentant deux significations bien distinctes, dans le premier cas \"pour restaurer le goût du sel\" et dans le second cas \"pour donner un goût salé à quelque chose\". Toutefois, ce type de distinction ne semble pas nécessaire, car on peut définir la signification de ἁλίζω comme \"faire en sorte que quelque chose ait un goût salé\". Cela s'appliquerait alors soit au sel lui-même qui a perdu son goût salé auparavant, soit à un sacrifice qui doit être salé. Toutefois, comme nous l'avons déjà indiqué, la signification de ἁλίζω dans {S:04100904900008} est extrêmement obscure et ne peut être comprise que dans un sens très figuré. "
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,223 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3838"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003740000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ές"
+          ],
+          "Form": "",
+          "Lemma": "παντελής",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "εἰς τὸ παντελές"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201301100036",
+            "05800702500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "toujours",
+                "à jamais",
+                "perpétuellement",
+                "éternellement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de εἰς τὸ παντελές dans {S:05800702500012}, voir {D:78.47}.",
+              "LastEdited": "2021-11-15 14:31:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "durée de temps illimitée, avec une attention particulière sur l'avenir"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "σῴζειν εἰς τὸ παντελὲς δύναται",
+              "ILLLemma": "παντελής",
+              "ILLEntryCode": "67.95",
+              "ILLReferences": [
+                "05800702500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is able to save forever’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003740001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "εἰς τὸ παντελές"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "078004",
+              "Domain": "Completely, Enough [Completive Degree]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201301100036",
+            "05800702500012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "complètement",
+                "totalement",
+                "entièrement",
+                "absolument"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre la phrase εἰς τὸ παντελές comme signifiant 'pour toujours' (voir {D:67.95}).|Il est possible de traduire cette expression dans {S:04201301100036} par 'elle ne pouvait pas du tout se redresser'. La différence d'interprétation dans {S:04201301100036} dépend de la portée de la phrase εἰς τὸ παντελές. Si cette phrase qualifie la négation, alors le rendu est 'elle ne pouvait pas du tout se redresser', mais si la phrase εἰς τὸ παντελές qualifie juste ἀνακύψαι, alors le sens approprié serait 'elle ne pouvait pas se redresser complètement'.",
+              "LastEdited": "2021-11-15 14:32:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "un niveau de plénitude, impliquant éventuellement une raison ou un effet "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ δυναμένη ἀνακύψαι εἰς τὸ παντελές",
+              "ILLLemma": "παντελής",
+              "ILLEntryCode": "78.47",
+              "ILLReferences": [
+                "04201301100036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she could not straighten up completely’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "σῴζειν εἰς τὸ παντελὲς δύναται",
+              "ILLLemma": "παντελής",
+              "ILLEntryCode": "78.47",
+              "ILLReferences": [
+                "05800702500012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he is able to save completely’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003740001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "078",
+              "Domain": "Degré",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "78.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "πᾶς"
+            },
+            {
+              "WordSenses": [],
+              "Word": "τελέω"
+            }
+          ],
+          "Lemma": "παντελής"
+        }
+      ],
+      "BaseFormID": "003740001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παντελής",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

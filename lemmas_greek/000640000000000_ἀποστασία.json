@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0646"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000640000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἀποστασία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039007",
+              "Domain": "Rebellion",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402102100012",
+            "05300200300026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se rebeller contre",
+                "se révolter",
+                "entrer en insurrection",
+                "rébellion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible que l'ἀποστασία diffère légèrement en termes de sens de l'ἐπίστασις[b] en vertu des différences dans la formation du préfixe, mais les preuves contextuelles sont insuffisantes pour soutenir une telle opinion.",
+              "LastEdited": "2021-03-15 17:45:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "se soulever en défiant ouvertement l'autorité, avec l'intention supposée de la renverser ou d'agir en complète opposition avec ses exigences{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἐὰν μὴ ἔλθῃ ἡ ἀποστασία πρῶτον",
+              "ILLLemma": "ἀποστασία",
+              "ILLEntryCode": "39.34",
+              "ILLReferences": [
+                "05300200300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for not until the final rebellion takes place’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000640001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.34",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000640001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἵστημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποστασία",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que l'ἐπανίστημι et l'ἐπίστασις[b], avec le préfixe ἐπι, diffèrent dans une certaine mesure de l'ἀνίστημι[h] et de l'στάσις[a] en vertu de l'élément préfixal qui peut suggérer une action dirigée spécifiquement vers un certain objet, mais il n'y a pas suffisamment de preuves contextuelles pour soutenir de telles significations distinctes."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

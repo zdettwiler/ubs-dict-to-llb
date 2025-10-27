@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "γ",
+  "StrongCodes": [
+    "G1073"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001084000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "059004",
+              "Domain": "Plein, Vide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002302500036",
+            "04002302700036",
+            "04201103900046",
+            "04500301400014",
+            "06600400600042",
+            "06600400800032",
+            "06600500800048",
+            "06601500700028",
+            "06601700300030",
+            "06601700400048",
+            "06602100900028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être plein",
+                "contenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04201103900046}, il y a une figure de style mixte, et par conséquent, γέμω peut être interprété comme indiquant un degré d'intensité.",
+              "LastEdited": "2021-04-15 15:13:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "être rempli d'une certaine substance ou de choses"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἔσωθεν δὲ γέμουσιν ὀστέων νεκρῶν καὶ πάσης ἀκαθαρσίας",
+              "ILLLemma": "γέμω",
+              "ILLEntryCode": "59.41",
+              "ILLReferences": [
+                "04002302700036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but inside they are full of dead people's bones and all kinds of filth’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὸ δὲ ἔσωθεν ὑμῶν γέμει ἁρπαγῆς καὶ πονηρίας",
+              "ILLLemma": "γέμω",
+              "ILLEntryCode": "59.41",
+              "ILLReferences": [
+                "04201103900046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but within you are full of violence and evil’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001084001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "059",
+              "Domain": "Quantité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "59.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001084001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "γεμίζω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "γόμος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "γέμω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

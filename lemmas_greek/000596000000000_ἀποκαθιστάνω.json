@@ -1,0 +1,191 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0600"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000596000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013002",
+              "Domain": "Change of State",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001201300024",
+            "04001701100018",
+            "04100300500044",
+            "04100802500026",
+            "04100901200018",
+            "04200601000030",
+            "04400100600028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rétablir",
+                "refaire être",
+                "restauration"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Une restitution de ἀποκαθίστημι dans {S:04100300500044} comme a été guéri est justifiée par le fait qu'auparavant la main était infirme, mais ἀποκαθίστημι en soi ne signifie pas être guéri. Notons toutefois une situation contrastée avec {L:ἰάομαι<SDBG:ἰάομαι:000001>}[b] ({D:13.66}).",
+              "LastEdited": "2021-03-12 08:54:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "changer vers le bon-état précédent"
+            }
+          ],
+          "LEXForms": [
+            "ἀποκαθίστημι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξέτεινεν καὶ ἀπεκατεστάθη ἡ χεὶρ αὐτοῦ",
+              "ILLLemma": "ἀποκαθιστάνω",
+              "ILLEntryCode": "13.65",
+              "ILLReferences": [
+                "04100300500044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he stretched out his hand and it was restored’ or ‘... it was healed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000596001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.65",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801301900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "retourner",
+                "faire revenir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-11 09:33:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "renvoyer quelqu'un à l'endroit où il se trouvait précédemment"
+            }
+          ],
+          "LEXForms": [
+            "ἀποκαθίστημι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα τάχιον ἀποκατασταθῶ ὑμῖν",
+              "ILLLemma": "ἀποκαθιστάνω",
+              "ILLEntryCode": "15.74",
+              "ILLReferences": [
+                "05801301900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that I may quickly send back to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000596001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000596001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἵστημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποκαθιστάνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἀποκαθίστημι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0585"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000581000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ἀπόδειξις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600200400032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "preuve",
+                "indice",
+                "validation",
+                "indication"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-16 10:33:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἀποδείκνυμι<SDBG:ἀποδείκνυμι:000000>}[a] \"démontrer, montrer\", {D:28.50}) les moyens par lesquels on sait qu'une chose est établie.{N:001}{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀλλ᾽ ἐν ἀποδείξει πνεύματος καὶ δυνάμεως",
+              "ILLLemma": "ἀπόδειξις",
+              "ILLEntryCode": "28.52",
+              "ILLReferences": [
+                "04600200400032"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but with evidence of the Spirit and of power’ or ‘but with evidence of the power of the Spirit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000581001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.52",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000581001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "δείκνυμι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπόδειξις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est possible que l'ἀπόδειξις doive être classé comme ayant un sens quelque peu distinct de l'ἔνδειξις et de l'ἔνδειγμα et qu'il soit ainsi plus étroitement lié à l'ἀποδείκνυμι[a] ({D:28.50}), mais rien ne le prouve clairement dans les contextes existants."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Comme dans le cas de βέβαιος[c] ({D:28.43}), βέβαιοω[b] ({D:28.43}), et βεβαίωσις ({D:28.44}), il y a deux ensembles distincts de traits sémantiques dans la série ἔνδειξις, ἔνδειγμα, et ἀπόδειξις. L'élément consistant à montrer ou à démontrer implique de faire clairement connaître quelque chose, mais de manière claire, convaincante et corroborée et donc montré comme certain ou vrai. Ce double ensemble de traits sémantiques est contenu dans des termes tels que preuve, évidence et confirmation."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

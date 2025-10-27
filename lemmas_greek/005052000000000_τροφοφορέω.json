@@ -1,0 +1,117 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005052000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "035004",
+              "Domain": "Prendre soin de, s'occuper de",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401301800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prendre soin de"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Ce mot ne se trouve que comme variante de lecture : καὶ ὡς τεσσερακονταετῆ χρόνον ἐτροφοφόρησεν αὐτοὺς ἐν τῇ ἐρήμῳ 'et pendant quarante ans il prit soin d'eux dans le désert' {S:04401301800010}. (appareil).",
+              "LastEdited": "2022-02-03 16:16:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "prendre soin de, avec une référence particulière à ce qui relève du fait de pouvoir nourriture \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ὡς τεσσερακονταετῆ χρόνον ἐτροφοφόρησεν αὐτοὺς ἐν τῇ ἐρήμῳ",
+              "ILLLemma": "τροφοφορέω",
+              "ILLEntryCode": "35.45",
+              "ILLReferences": [
+                "04401301800010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and for forty years he took care of them in the desert’"
+                }
+              ],
+              "ILLSource": "apparatus"
+            }
+          ],
+          "LEXID": "005052001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "035",
+              "Domain": "Aide, Soins",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "35.45",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τρέφω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φέρω"
+            }
+          ],
+          "Lemma": "τροφοφορέω"
+        }
+      ],
+      "BaseFormID": "005052001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τροφοφορέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

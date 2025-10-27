@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0725"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000722000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "ἁρπαγμός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057021",
+              "Domain": "Voler, Dérober",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000200600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dérober",
+                "enlever",
+                "piller",
+                "s'emparer de force"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Cette interprétation de {S:05000200600014} reflète la position de Jésus après l'incarnation et le fait qu'il ne pensait pas à essayer de devenir égal à Dieu parce qu'il possédait déjà toutes les qualités de la divinité. Certaines traductions traditionnelles ont rendu la dernière partie de {S:05000200600014} par \"il n'a pas considéré comme un vol d'être égal à Dieu\", mais voir {D:57.236}.",
+              "LastEdited": "2021-03-26 09:26:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "enlever de force quelque chose à quelqu'un, impliquant souvent une attaque surprise"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ",
+              "ILLLemma": "ἁρπαγμός",
+              "ILLEntryCode": "57.235",
+              "ILLReferences": [
+                "05000200600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he always had the nature of God and did not think that becoming equal with God was something to be taken by force’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000722001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.235",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057021",
+              "Domain": "Voler, Dérober",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000200600014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "retenir quelque chose de force",
+                "conserver quelque chose avec vigueur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comparez le rendu de {L:ἁρπαγμός<SDBG:ἁρπαγμός:000000>}[a] dans {D:57.235}. Puisque ἁρπαγμός peut signifier non seulement \" saisir avec force quelque chose que l'on n'a pas \" ({D:57.235}) mais aussi \" retenir par la force ce que l'on possède \", il est possible de traduire {S:05000200600014} de deux manières bien différentes. Cette seconde interprétation de ἁρπαγμός présuppose la position de Jésus avant l'incarnation et donc sa volonté de faire l'expérience de la kénose ou du \" vidage \" de ses prérogatives divines. Dans toute traduction de {S:05000200600014}, il est important que les deux interprétations possibles soient clairement indiquées, l'une dans le texte et l'autre en note.",
+              "LastEdited": "2021-03-26 09:29:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "ce qui est retenu par la force"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἐν μορφῇ θεοῦ ὑπάρχων οὐχ ἁρπαγμὸν ἡγήσατο τὸ εἶναι ἴσα θεῷ",
+              "ILLLemma": "ἁρπαγμός",
+              "ILLEntryCode": "57.236",
+              "ILLReferences": [
+                "05000200600014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he always had the nature of God and did not consider that remaining equal with God was something to be held on to forcibly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000722001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.236",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000722001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἁρπάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἁρπαγμός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

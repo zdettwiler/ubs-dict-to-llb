@@ -1,0 +1,178 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G2125"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002137000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053001",
+              "Domain": "Religious Practice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801100700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vénérer",
+                "respect révérencieux",
+                "déférence"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {L:εὐλαβέομαι<SDBG:εὐλαβέομαι:000000>}[a] et {L:εὐλάβεια<SDBG:εὐλάβεια:000000>, il y a également un certain sentiment de crainte, qui peut être interprété dans certains cas comme impliquant même la peur. Cette peur ou crainte respectueuse implique bien sûr l'obéissance, et certains spécialistes préfèrent interpréter ces termes dans {S:05801100700016} et {S:05800500700058} comme signifiant \"obéir\" (voir {D:36.13}) ou \"obéissance\".",
+              "LastEdited": "2021-06-04 08:30:58",
+              "DefinitionLong": "",
+              "DefinitionShort": "montrer des égards respectueux envers"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐλαβηθεὶς κατεσκεύασεν κιβωτὸν",
+              "ILLLemma": "εὐλαβέομαι",
+              "ILLEntryCode": "53.7",
+              "ILLReferences": [
+                "05801100700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘with reverent regard for (God), he built an ark’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002137001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "036003",
+              "Domain": "Obey, Disobey",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05801100700016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "obéir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de εὐλαβέομαι dans {S:05801100700016}, voir {L:εὐλαβέομαι<SDBG:εὐλαβέομαι:000000>}[a] {D:53.7}.",
+              "LastEdited": "2021-06-04 08:31:25",
+              "DefinitionLong": "",
+              "DefinitionShort": "obéir, impliquant un respect admiratif et révérencieux pour la source de l'ordre"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εὐλαβηθεὶς κατεσκεύασεν κιβωτὸν",
+              "ILLLemma": "εὐλαβέομαι",
+              "ILLEntryCode": "36.13",
+              "ILLReferences": [
+                "05801100700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he obeyed (God) and built an ark’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002137001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "036",
+              "Domain": "Guide, Discipline, Follow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "36.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002137001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λαμβάνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "εὐλαβέομαι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

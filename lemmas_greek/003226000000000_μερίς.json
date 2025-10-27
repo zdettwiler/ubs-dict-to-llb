@@ -1,0 +1,220 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3310"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003226000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ίδος"
+          ],
+          "Form": "",
+          "Lemma": "μερίς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "063004",
+              "Domain": "Part",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201004200018",
+            "04400802100008",
+            "04700601500018",
+            "05100101200018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "part",
+                "portion"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 12:08:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "part ou section, impliquant éventuellement une répartition ou d'une distinction importante"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἔστιν σοι μερὶς οὐδὲ κλῆρος ἐν τῷ λόγῳ τούτῳ",
+              "ILLLemma": "μερίς",
+              "ILLEntryCode": "63.13",
+              "ILLReferences": [
+                "04400802100008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you have no share or part in this matter’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τίς μερὶς πιστῷ μετὰ ἀπίστου;",
+              "ILLLemma": "μερίς",
+              "ILLEntryCode": "63.13",
+              "ILLReferences": [
+                "04700601500018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what does a believer share with an unbeliever?’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "τὴν μερίδα τοῦ κλήρου τῶν ἁγίων",
+              "ILLLemma": "μερίς",
+              "ILLEntryCode": "63.13",
+              "ILLReferences": [
+                "05100101200018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a share in the inheritance of the people of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003226001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "063",
+              "Domain": "Whole, Unite, Part, Divide",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "63.13",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "001012",
+              "Domain": "Governmental Administrative Areas",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401601200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "district"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04401601200014} (la seule occurrence de μερίς[b] dans le NT), le Nouveau Testament grec publié par les United Bible Societies a adopté un amendement de conjecture, car le texte plus traditionnel, πρώτη τῆς μερίδος, littéralement \" premier du district \", est non seulement trompeur dans son sens mais ne reflète pas le fait historique que Philippes était une ville dans l'un des quatre districts de Macédoine sans en être la capitale.",
+              "LastEdited": "2021-09-02 14:21:14",
+              "DefinitionLong": "",
+              "DefinitionShort": "division administrative"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κἀκεῖθεν εἰς Φιλίππους, ἥτις ἐστὶν πρώτη[ς] μερίδος τῆς Μακεδονίας πόλις",
+              "ILLLemma": "μερίς",
+              "ILLEntryCode": "1.85",
+              "ILLReferences": [
+                "04401601200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and from there into Philippi which is a city in the first district of Macedonia’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003226001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "001",
+              "Domain": "Objets et caractéristiques géographiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "1.85",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003226001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μερίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μερίς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

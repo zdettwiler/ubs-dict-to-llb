@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3792"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003697000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011001",
+              "Domain": "Généralités",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401700500026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rassembler une foule ou faire en sorte qu'une foule se forme"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Le contexte de {S:04401700500026} indique clairement que la foule était un rassemblement de personnes indisciplinées, c'est pourquoi on peut souvent employer une expression équivalente à \"ils ont rassemblé une foule\".",
+              "LastEdited": "2021-11-12 12:00:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que la foule se rassemble "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὀχλοποιήσαντες ἐθορύβουν τὴν πόλιν",
+              "ILLLemma": "ὀχλοποιέω",
+              "ILLEntryCode": "11.2",
+              "ILLReferences": [
+                "04401700500026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they gathered a crowd and set the whole city in an uproar’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003697001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ὀχλέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ποιέω"
+            }
+          ],
+          "Lemma": "ὀχλοποιέω"
+        }
+      ],
+      "BaseFormID": "003697001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὀχλοποιέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

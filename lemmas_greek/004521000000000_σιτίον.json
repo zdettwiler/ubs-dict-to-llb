@@ -1,0 +1,190 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4621a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004521000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "σιτίον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "003004",
+              "Domain": "Fruit Parts of Plants",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400701200010"
+          ],
+          "LEXLinks": [
+            "flora:3.1.4"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "grain",
+                "vivres"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "(Voir aussi {D:5.2}.) Sur la base de cette seule occurrence NT, il est impossible de savoir si le sens de σιτία est 'grain' ou 'nourriture', puisque dans la phrase σιτία καὶ ποτά 'nourriture et boisson' (une expression apparaissant dans un certain nombre de contextes extrabibliques), le terme {L:σιτίον<SDBG:σιτίον:000000>} oppose la nourriture solide à la nourriture liquide.",
+              "LastEdited": "2022-01-19 11:15:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "(forme diminutive de {L:σῖτος<SDBG:σῖτος:000000>} \"grain\", {D:3.41}, mais n'ayant pas le sens diminutif) toute graine, mais impliquant clairement son intérêt en tant qu'aliment "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀκούσας δὲ Ἰακὼβ ὄντα σιτία εἰς Αἴγυπτον",
+              "ILLLemma": "σιτίον",
+              "ILLEntryCode": "3.42",
+              "ILLReferences": [
+                "04400701200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when Jacob heard that there was grain in Egypt’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004521001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "003",
+              "Domain": "Plantes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "3.42",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400701200010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "vivres",
+                "blé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est, bien sûr, possible dans {S:04400701200010} de comprendre la forme plurielle comme 'grain' (voir {D:3.42}), mais la référence est probablement à la nourriture faite de grain, une signification commune de ce terme en grec classique.",
+              "LastEdited": "2022-01-19 11:16:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(forme diminutive de {L:σῖτος<SDBG:σῖτος:000000>}[a] blé, grain, {D:3.41}, mais n'ayant pas le sens diminutif et figurant surtout au pluriel) nourriture composée essentiellement de produits céraliers"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀκούσας δὲ Ἰακὼβ ὄντα σιτία εἰς Αἴγυπτον",
+              "ILLLemma": "σιτίον",
+              "ILLEntryCode": "5.2",
+              "ILLReferences": [
+                "04400701200010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when Jacob heard that there was food in Egypt’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004521001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004521001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σῖτος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σιτίον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

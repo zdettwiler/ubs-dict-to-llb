@@ -1,0 +1,148 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0951"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000947000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "βεβαίωσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "028003",
+              "Domain": "Well Known, Clearly Shown, Revealed",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000100700056",
+            "05800601600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "confirmer",
+                "valider",
+                "démontrer comme vrai et sûr",
+                "confirmation",
+                "validation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "{S:05000100700056} βεβαίωσις peut désigner soit le processus consistant à faire connaître quelque chose de manière à confirmer sa vérité, soit le processus consistant à amener les gens à réfléchir à quelque chose et à l'accepter comme digne de confiance, auquel cas la βεβαίωσις pourrait aussi être classée dans le domaine 31 Avoir une opinion, croire, faire confiance, sous-domaine G Accepter comme vrai.",
+              "LastEdited": "2021-04-02 09:24:57",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose soit reconnue comme certaine{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν τῇ ἀπολογίᾳ καὶ βεβαιώσει τοῦ εὐαγγελίου",
+              "ILLLemma": "βεβαίωσις",
+              "ILLEntryCode": "28.44",
+              "ILLReferences": [
+                "05000100700056"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for a defense and confirmation of the gospel’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "πάσης αὐτοῖς ἀντιλογίας πέρας εἰς βεβαίωσιν ὁ ὅρκος",
+              "ILLLemma": "βεβαίωσις",
+              "ILLEntryCode": "28.44",
+              "ILLReferences": [
+                "05800601600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘an oath, by making known that something is true and certain, brings an end to all disputes among them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000947001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "028",
+              "Domain": "Savoir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "28.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000947001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βεβαιόω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βεβαίωσις",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Les significations de βέβαιος[c] ({D:28.43}), βεβαιόω[b] et βεβαίωσις ({D:28.44}) impliquent deux ensembles bien distincts de caractéristiques sémantiques. Il y a l'élément évident de ce qui est confirmé, vérifié et vrai (significations qui pourraient être classées dans le Domaine 72 Vrai, Faux) ainsi que le processus de faire connaître une telle information. Ces significations pourraient donc être traitées dans l'un ou l'autre des domaines suivants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

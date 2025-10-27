@@ -1,0 +1,310 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0615"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000611000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀποκτενῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀποκτείνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπέκτεινα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀποκτείνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπεκτάνθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἀποκτείνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020004",
+              "Domain": "Kill",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001002800012",
+            "04001002800028",
+            "04001400500008",
+            "04001602100054",
+            "04001702300004",
+            "04002103500026",
+            "04002103800030",
+            "04002103900018",
+            "04002200600020",
+            "04002303400030",
+            "04002303700008",
+            "04002400900014",
+            "04002600400018",
+            "04100300400028",
+            "04100601900018",
+            "04100803100050",
+            "04100903100038",
+            "04100903100044",
+            "04101003400022",
+            "04101200500010",
+            "04101200500028",
+            "04101200700028",
+            "04101200800006",
+            "04101400100046",
+            "04200902200040",
+            "04201104700026",
+            "04201104800028",
+            "04201104900036",
+            "04201200400022",
+            "04201200500020",
+            "04201300400028",
+            "04201303100036",
+            "04201303400008",
+            "04201803300006",
+            "04202001400028",
+            "04202001500014",
+            "04300501800018",
+            "04300700100044",
+            "04300701900034",
+            "04300702000018",
+            "04300702500024",
+            "04300802200012",
+            "04300803700018",
+            "04300804000010",
+            "04301105300016",
+            "04301201000018",
+            "04301600200020",
+            "04301803100046",
+            "04400301500012",
+            "04400705200020",
+            "04402103100008",
+            "04402301200034",
+            "04402301400032",
+            "04402704200018",
+            "04500701100028",
+            "04501100300010",
+            "04700300600030",
+            "05200201500010",
+            "06600201300064",
+            "06600202300010",
+            "06600600800062",
+            "06600601100054",
+            "06600900500012",
+            "06600901500036",
+            "06600901800012",
+            "06600902000016",
+            "06601100500054",
+            "06601100700044",
+            "06601101300032",
+            "06601301000024",
+            "06601301000032",
+            "06601301500056",
+            "06601902100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "tuer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-12 10:15:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "provoquer la mort de quelqu'un, normallement par des méthodes violentes, avec ou sans intention, avec ou sans justification légale{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θέλων αὐτὸν ἀποκτεῖναι ἐφοβήθη τὸν ὄχλον",
+              "ILLLemma": "ἀποκτείνω",
+              "ILLEntryCode": "20.61",
+              "ILLReferences": [
+                "04001400500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘though he wanted to kill him, he was afraid of the people’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἢ ἐκεῖνοι οἱ δεκαοκτὼ ἐφ᾽ οὓς ἔπεσεν ὁ πύργος ἐν τῷ Σιλωὰμ καὶ ἀπέκτεινεν αὐτούς",
+              "ILLLemma": "ἀποκτείνω",
+              "ILLEntryCode": "20.61",
+              "ILLReferences": [
+                "04201300400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘what about those eighteen in Siloam who were killed when the tower fell on them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000611001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.61",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013001",
+              "Domain": "Etat",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900201600026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "en finir avec",
+                "éliminer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04900201600026}, un subtil procédé rhétorique est employé pour attribuer au Christ l'activité de \" tuer \", alors qu'en réalité c'est lui qui a été tué sur la croix afin de rendre la vie possible.",
+              "LastEdited": "2021-03-12 09:10:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:ἀποκτείνω<SDBG:ἀποκτείνω:000000>}[a] \"tuer\", {D:20.61}) provoquer une situation de cessation, impliquant une insistance forte et une action énergique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀποκτείνας τὴν ἔχθραν",
+              "ILLLemma": "ἀποκτείνω",
+              "ILLEntryCode": "13.44",
+              "ILLReferences": [
+                "04900201600026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘(Christ) did away with the hatred’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000611001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000611001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "kill"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "殺死"
+            }
+          ],
+          "Word": "κτείνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀποκτείνω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Bien que certains sémanticiens aient analysé les termes signifiant tuer comme étant simplement un causatif relatif à la mort, c'est-à-dire, faire mourir ou faire cesser de vivre, cela ne semble pas être une manière satisfaisante de traiter les composantes sémantiques essentielles des expressions signifiant tuer, assassiner, exécuter, etc. Bien que, du point de vue de la logique propositionnelle, les résultats des activités soient essentiellement les mêmes, la manière dont la mort est produite est certainement différente. Le sens de tuer implique une mort non naturelle, normalement un degré de violence, et souvent une mauvaise intention."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

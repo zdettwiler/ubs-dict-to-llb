@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3375",
+    "G3376"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003290000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "μηνός"
+          ],
+          "Form": "",
+          "Lemma": "μήν",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067009",
+              "Domain": "Definite Units of Time: Year, Month, Week, Day, Hour",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200102400028",
+            "04200102600008",
+            "04200103600032",
+            "04200105600014",
+            "04200402500048",
+            "04400702000026",
+            "04401801100010",
+            "04401900800016",
+            "04402000300006",
+            "04402801100008",
+            "04800401000008",
+            "05900501700042",
+            "06600900500022",
+            "06600901000038",
+            "06600901500028",
+            "06601100200048",
+            "06601300500028",
+            "06602200200036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mois"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, l'équivalent de \"mois\" est simplement \"lune\", de sorte que l'on pourrait traduire cette expression dans {S:04200102400028} par \"elle s'est isolée pendant cinq lunes\".",
+              "LastEdited": "2021-09-03 09:25:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "une periode de temps mésurée par un cycle complet sur les phases de la lune "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "περιέκρυβεν ἑαυτὴν μῆνας πέντε",
+              "ILLLemma": "μήν",
+              "ILLEntryCode": "67.174",
+              "ILLReferences": [
+                "04200102400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she kept herself in seclusion for five months’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003290001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.174",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003290001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "μήν",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

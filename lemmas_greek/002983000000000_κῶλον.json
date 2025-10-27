@@ -1,0 +1,114 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2966"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002983000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "κῶλον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "008001",
+              "Domain": "Body",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800301700022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "corps mort, cadaver"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans {S:05800301700022} le texte grec dise littéralement \"dont les cadavres sont tombés dans le désert\", ce serait normalement une erreur de traduire cette expression littéralement, car cela pourrait suggérer que les gens sont morts alors qu'ils étaient encore debout, et que seuls les cadavres sont tombés. Un équivalent plus approprié est \"ils sont morts dans le désert\" ou \"ils sont morts et leurs corps sont tombés dans le désert\".",
+              "LastEdited": "2021-08-23 09:21:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "le corps mort d'une personne, spéciallement celui de quelqu'un qui n'est pas encore enterré.{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὧν τὰ κῶλα ἔπεσεν ἐν τῇ ἐρήμῳ",
+              "ILLLemma": "κῶλον",
+              "ILLEntryCode": "8.8",
+              "ILLReferences": [
+                "05800301700022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘whose dead bodies fell in the wilderness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002983001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "008",
+              "Domain": "Body, Body Parts, and Body Products",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "8.8",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002983001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κῶλον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

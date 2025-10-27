@@ -1,0 +1,172 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2358"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002364000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039012",
+              "Domain": "Conquête",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05100201500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "triompher de",
+                "avoir une totale victoire sur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Étant donné que la conduite de prisonniers de guerre dans un cortège de victoire est à l'heure actuelle un phénomène culturel relativement rare, il peut être impossible d'employer une telle interprétation littérale de θριαμβεύω. On peut toutefois utiliser une note annexe pour indiquer le sens du mot θριαμβεύω dans ce contexte.",
+              "LastEdited": "2021-08-12 14:00:34",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de θριαμβεύω \"traîner des captifs de guerre dans une procession de victoire\", qui ne figure pas dans le NT) faire une démonstration de sa conquête réussie sur l'opposant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐδειγμάτισεν ἐν παρρησίᾳ, θριαμβεύσας αὐτοὺς",
+              "ILLLemma": "θριαμβεύω",
+              "ILLEntryCode": "39.59",
+              "ILLReferences": [
+                "05100201500020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he made a public spectacle of them by being completely victorious over them’ or ‘... by leading them as captives in his victory procession’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002364001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.59",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039012",
+              "Domain": "Conquête",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04700201400014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire triompher"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est difficile de parler de triomphe sans indiquer le but d'un tel événement, mais dans {S:04700201400014} il n'y a pas d'objet spécifique sur lequel le triomphe se produit. Il est possible d'introduire Satan comme celui sur lequel le croyant est victorieux (voir {S:04700201100000}). Cependant, il est également possible de comprendre θριαμβεύω dans {S:04700201400014} comme ayant un sens essentiellement similaire à {L:θριαμβεύω<SDBG:θριαμβεύω:000000>}[a] ({D:39.59}) et donc de traduire {S:04700201400014} par \" car, en union avec le Christ, nous sommes toujours conduits par Dieu comme des prisonniers du cortège victorieux du Christ.\"",
+              "LastEdited": "2021-08-12 14:01:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un triomphe totalement de"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τῷ δὲ θεῷ χάρις τῷ πάντοτε θριαμβεύοντι ἡμᾶς ἐν τῷ Χριστῷ",
+              "ILLLemma": "θριαμβεύω",
+              "ILLEntryCode": "39.60",
+              "ILLReferences": [
+                "04700201400014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but thanks be to God who always causes us to triumph in union with Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002364001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.60",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002364001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θριαμβεύω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

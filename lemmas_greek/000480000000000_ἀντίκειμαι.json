@@ -1,0 +1,128 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0480"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000480000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201301700016",
+            "04202101500032",
+            "04601600900018",
+            "04800501700034",
+            "05000102800016",
+            "05300200400004",
+            "05400101000026",
+            "05400501400022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'opposer",
+                "être hostile envers",
+                "faire preuve d'hostilité",
+                "être contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-18 13:19:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'opposer à quelqu'un, ne constituant pas uniquement une disposition psychologique mais aussi le comportement qui va avec{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ταῦτα λέγοντος αὐτοῦ κατῃσχύνοντο πάντες οἱ ἀντικείμενοι αὐτῷ",
+              "ILLLemma": "ἀντίκειμαι",
+              "ILLEntryCode": "39.1",
+              "ILLReferences": [
+                "04201301700016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘his answers made all those who opposed him ashamed of themselves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000480001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000480001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κεῖμαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀντίκειμαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il existe probablement certaines distinctions importantes de signification dans les différents verbes énumérés au point {D:39.1}, mais sur la base de l'usage du NT, il n'est pas possible de déterminer précisément quelles peuvent être ces distinctions."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,142 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5074"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004975000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ουν"
+          ],
+          "Form": "",
+          "Lemma": "τετράπους",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "τετράποδος"
+          ],
+          "Form": "gen.",
+          "Lemma": "τετράπους",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "004001",
+              "Domain": "Animals",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401001200012",
+            "04401100600016",
+            "04500102300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "animal, quadrupède"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Un pourcentage élevé de langues semble ne pas avoir de terme générique pour identifier toutes les sortes de quadrupèdes, qu'ils soient sauvages ou domestiqués. Au contraire, elles ont tendance à faire des distinctions assez claires entre les animaux sauvages et les animaux domestiques, et il peut donc être nécessaire d'indiquer les deux types dans les contextes où il est fait référence à la fois aux animaux sauvages et aux animaux domestiques. Par exemple, on peut parfois parler d'\"animaux de la prairie et d'animaux de la forêt\" ou d'\"animaux de l'étable et d'animaux de la montagne\".|Dans {S:04401001200012}, la référence concerne principalement les animaux sauvages, puisque la plupart des animaux sauvages étaient désignés comme impurs. Cependant, les porcs étaient également considérés comme impurs et ils étaient domestiqués.",
+              "LastEdited": "2022-02-02 16:46:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "un animal de quatre pattes, soit sauvage ou domestique"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν ᾧ ὑπῆρχεν πάντα τὰ τετράποδα",
+              "ILLLemma": "τετράπους",
+              "ILLEntryCode": "4.4",
+              "ILLReferences": [
+                "04401001200012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in it were all kinds of four-footed animals’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004975001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "004",
+              "Domain": "Animaux",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "4.4",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τέσσαρες"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πούς"
+            }
+          ],
+          "Lemma": "τετράπους"
+        }
+      ],
+      "BaseFormID": "004975001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τετράπους",
+  "Notes": [],
+  "AlternateLemmas": [
+    "τετράπουν"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

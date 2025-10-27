@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "ο",
+  "StrongCodes": [
+    "G3727"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003633000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "ὅρκος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033054",
+              "Domain": "Swear, Put Under Oath, Vow",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000503300028",
+            "04001400700006",
+            "04001400900014",
+            "04002607200010",
+            "04100602600016",
+            "04200107300002",
+            "04400203000014",
+            "05800601600030",
+            "05800601700036",
+            "05900501200034"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "jurer",
+                "faire un serment",
+                "serment"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est nécessaire d'être très précis pour parler de la promesse d'un serment, comme par exemple \"dire quelque chose en demandant à Dieu d'écouter\" ou \"déclarer que quelque chose est vrai et demander à Dieu de punir si ce n'est pas vrai\" ou \"rendre Dieu responsable de ce que l'on a dit\".",
+              "LastEdited": "2021-11-11 10:47:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "confirmer la véracité d'une déclaration en invoquant une divinité à prendre des mesures à l'encontre d'une personne si ladite déclaration n'est pas vraie (dans le cas d'une divinité prêtant serment, on considère que sa nature divine valide la déclaration)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅθεν μεθ᾽ ὅρκου ὡμολόγησεν αὐτῇ δοῦναι ὃ ἐὰν αἰτήσηται",
+              "ILLLemma": "ὅρκος",
+              "ILLEntryCode": "33.463",
+              "ILLReferences": [
+                "04001400700006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘accordingly he promised by swearing that he would give her everything she asked for’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003633001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.463",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003633001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ὁρκίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ὅρκος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

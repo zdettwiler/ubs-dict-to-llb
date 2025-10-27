@@ -1,0 +1,273 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4735"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004636000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "στέφανος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006018",
+              "Domain": "Adornments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002702900006",
+            "04101501700020",
+            "04301900200010",
+            "04301900500018",
+            "04600902500024",
+            "05200201900016",
+            "05900101200022",
+            "06000500400020",
+            "06600400400050",
+            "06600401000048",
+            "06600600200034",
+            "06600900700034",
+            "06601200100048",
+            "06601401400040"
+          ],
+          "LEXLinks": [
+            "realia:1.10.2",
+            "realia:6.8"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "couronne",
+                "lauriers"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certains contextes, il peut être important d'indiquer clairement la signification de la couronne portée sur la tête, comme par exemple \"une couronne pour montrer la victoire\". Décrire \"une couronne\" comme \"un cercle de feuilles\" ne suffirait pas à indiquer sa signification culturelle. Afin de refléter l'importance culturelle d'une telle couronne, il peut être important d'ajouter une note complémentaire (voir {L:διάδημα<SDBG:διάδημα:000000>} 'diadème couronne', {D:6.196}).",
+              "LastEdited": "2022-01-25 11:57:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "couronne composée soit de feuillage soit de métaux précieux façonnés pour ressembler à du feuillage, porté en signe d'honneur, de victoire ou comme insigne de haute fonction"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα φθαρτὸν στέφανον λάβωσιν",
+              "ILLLemma": "στέφανος",
+              "ILLEntryCode": "6.192",
+              "ILLReferences": [
+                "04600902500024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order to be crowned with a wreath that will not last’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004636001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.192",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05200201900016",
+            "05500400800014",
+            "05900101200022",
+            "06600201000060",
+            "06600301100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "prix",
+                "récompense"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:06600201000060}, la relation entre τὸν στέφανον et τῆς ζωῆς est une relation d'apposition, car le prix consiste en la vie. Essentiellement, la même relation existe dans la construction ἀπόκειταί μοι ὁ τῆς δικαιοσύνης στέφανος 'le prix de la justice m'attend' {S:05500400800014}. Dans ce cas, le prix est 'être déclaré juste' ou 'être mis en règle avec Dieu'.",
+              "LastEdited": "2022-01-25 11:58:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "prix ou récompense donné en raison d'excellents résultats"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δώσω σοι τὸν στέφανον τῆς ζωῆς",
+              "ILLLemma": "στέφανος",
+              "ILLEntryCode": "57.121",
+              "ILLReferences": [
+                "06600201000060"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I will give to you the prize of life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004636001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.121",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "042002",
+              "Domain": "Do, Perform",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05000400100018",
+            "05200201900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "couronne",
+                "symbole de succès",
+                "signe de réussite"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-01-14 11:47:39",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:στέφανος<SDBG:στέφανος:000000>}[a] \"couronne, lauriers\", {D:6.192}) symbole d'une activité à succès"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀδελφοί μου ἀγαπητοὶ καὶ ἐπιπόθητοι, χαρὰ καὶ στέφανός μου",
+              "ILLLemma": "στέφανος",
+              "ILLEntryCode": "42.19",
+              "ILLReferences": [
+                "05000400100018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my fellow believers, beloved and desired, my joy and crown’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004636001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "042",
+              "Domain": "Perform, Do",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "42.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004636001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "στέφανος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

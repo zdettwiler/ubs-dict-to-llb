@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4882"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004787000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "συναπέστειλα"
+          ],
+          "Form": "aor.",
+          "Lemma": "συναποστέλλω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015004",
+              "Domain": "Quitter, Partir, Fuir, Échapper, Envoyer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04701201800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "envoyer avec, envoyer ensemble"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être difficile d'exprimer de manière succincte le sens de \" envoyer avec \". Par exemple, en {S:04700802200002}, il peut être nécessaire de traduire \" ils partent et nous faisons donc en sorte que notre frère chrétien parte avec eux \", et en {S:04701201800008}, on peut traduire \" j'ai supplié Titus de partir, et j'ai fait en sorte que l'autre frère chrétien parte avec lui \".",
+              "LastEdited": "2022-01-27 13:50:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "envoyer quelqu'un avec quelqu'un d'autre \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρεκάλεσα Τίτον καὶ συναπέστειλα τὸν ἀδελφόν",
+              "ILLLemma": "συναποστέλλω",
+              "ILLEntryCode": "15.69",
+              "ILLReferences": [
+                "04701201800008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I begged Titus to go and sent the other Christian brother with him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004787001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.69",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004787001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "στέλλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συναποστέλλω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,247 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1614"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001628000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκτενῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἐκτείνω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐξέτεινα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐκτείνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04000800300004",
+            "04001201300010",
+            "04001201300020",
+            "04001204900004",
+            "04001403100010",
+            "04002605100014",
+            "04100104100006",
+            "04100300500032",
+            "04100300500040",
+            "04200501300004",
+            "04200601000014",
+            "04302101800034",
+            "04400403000012",
+            "04402600100030",
+            "04402703000044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "étendre",
+                "alonger",
+                "atteindre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-06-17 14:34:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire qu'une chose prenne plus de place (par exemple en la redressant, l'étalant ou la déroulant){N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐξέτεινεν καὶ ἀπεκατεστάθη ἡ χεὶρ αὐτοῦ",
+              "ILLLemma": "ἐκτείνω",
+              "ILLEntryCode": "16.19",
+              "ILLReferences": [
+                "04100300500040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he stretched his hand out and it became well again’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὡς ἐκ πρῴρης ἀγκύρας μελλόντων ἐκτείνειν",
+              "ILLLemma": "ἐκτείνω",
+              "ILLEntryCode": "16.19",
+              "ILLReferences": [
+                "04402703000044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘as if they were extending the anchors from the front of the ship’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001628001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "016",
+              "Domain": "Mouvement non linéaire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "16.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐκτείνω τὰς χεῖρας ἐπί"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037006",
+              "Domain": "Seize, Take into Custody",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04202205300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "saisir",
+                "arrêter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-02 12:15:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : tendre les mains sur) emmener une personne en prison sur présomption d'activité illégale"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐκ ἐξετείνατε τὰς χεῖρας ἐπ᾽ ἐμέ",
+              "ILLLemma": "ἐκτείνω",
+              "ILLEntryCode": "37.110",
+              "ILLReferences": [
+                "04202205300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you did not arrest me’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001628001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.110",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001628001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "stretch, reach"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "伸長，達到"
+            }
+          ],
+          "Word": "τείνω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκτένεια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκτενέστερον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκτενής"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐκτενῶς"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκτείνω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

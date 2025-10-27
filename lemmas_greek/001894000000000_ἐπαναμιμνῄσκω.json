@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1878"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001894000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "029002",
+              "Domain": "Recalling from Memory",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501501500016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rappeler",
+                "faire se souvenir",
+                "amener à reconsidérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En 2 Tim 1.5, ὑπόμνησιν λαμβάνω peut être interprété comme une phrase causative passive (vérifier λαμβάνω en 90.63 et 90. 85) et, dans ce cas, ὑπόμνησιν λαβὼν τῆς ἐν σοὶ ἀνυποκρίτου πίστεως serait traduit \"Je me suis souvenu de votre foi sincère\". Cependant, cet usage peut également être considéré comme un cas de souvenir actif et la traduction sera donc \"Je me souviens de la foi sincère que tu as\".",
+              "LastEdited": "2021-08-02 12:30:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire se souvenir et amener à reconsidérer{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τολμηρότερον δὲ ἔγραψα ὑμῖν ἀπὸ μέρους ὡς ἐπαναμιμνῄσκων ὑμᾶς",
+              "ILLLemma": "ἐπαναμιμνῄσκω",
+              "ILLEntryCode": "29.10",
+              "ILLReferences": [
+                "04501501500016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but in this letter I have been quite bold about certain subjects of which I have reminded you again’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001894001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "029",
+              "Domain": "Memory and Recall",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "29.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001894001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μιμνῄσκομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπαναμιμνῄσκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

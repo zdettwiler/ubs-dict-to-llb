@@ -1,0 +1,203 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2368"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002375000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "θυμίαμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006021",
+              "Domain": "Perfumes and Incense",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "06600500800050",
+            "06600800300032",
+            "06600800400012",
+            "06601801300012"
+          ],
+          "LEXLinks": [
+            "realia:4.4.7.1"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "encens"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Étant donné que les encens sont presque universels, il n'y a normalement aucune difficulté à trouver un terme pour désigner l'\"encens\". Cependant, il est toujours possible d'employer une expression descriptive, comme par exemple \"une substance qui dégage une fumée à l'odeur douce\" ou \"... une fumée qui sent bon\".",
+              "LastEdited": "2021-08-12 14:22:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "n'importe quelle matière (habituellement de la résine) brûlée pour son odeur agréable"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φιάλας χρυσᾶς γεμούσας θυμιαμάτων",
+              "ILLLemma": "θυμίαμα",
+              "ILLEntryCode": "6.211",
+              "ILLReferences": [
+                "06600500800050"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘golden bowls full of incense’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002375001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.211",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053002",
+              "Domain": "Offering, Sacrifice",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200101000026",
+            "04200101100024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "offrir de l'encens",
+                "brûler l'encens",
+                "offrande d'encens"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-07-30 12:55:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "brûler des matières odorifiques en offrande à Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πᾶν τὸ πλῆθος ἦν τοῦ λαοῦ προσευχόμενον ἔξω τῇ ὥρᾳ τοῦ θυμιάματος",
+              "ILLLemma": "θυμίαμα",
+              "ILLEntryCode": "53.25",
+              "ILLReferences": [
+                "04200101000026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘all the people were praying outside during the hour of the incense offering’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002375001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.25",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002375001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "smell good]"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "好聞"
+            }
+          ],
+          "Word": "θύω [θυίω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θυμίαμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

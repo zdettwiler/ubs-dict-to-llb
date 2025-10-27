@@ -1,0 +1,116 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4702"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004604000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "σπόριμος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "04001200100024",
+            "04100202300020",
+            "04200600100016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "blé, céréales, champs de grains"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il existe des termes distincts pour les différents stades de croissance du grain, et compte tenu du contexte du récit dans {S:04100202300020} et des passages parallèles, il est important d'indiquer que le grain était pour l'essentiel mûr.",
+              "LastEdited": "2022-01-24 13:52:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "(derivé de {L:σπείρω<SDBG:σπείρω:000000>} \"semer\", {D:43.6}) du grain qui grandit dans un champs"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παραπορεύεσθαι διὰ τῶν σπορίμων",
+              "ILLLemma": "σπόριμος",
+              "ILLEntryCode": "43.7",
+              "ILLReferences": [
+                "04100202300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘to go through the grain fields’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004604001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "043",
+              "Domain": "Agriculture",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "43.7",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004604001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σπείρω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "σπόριμος",
+  "Notes": [],
+  "AlternateLemmas": [
+    "σπόριμα"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

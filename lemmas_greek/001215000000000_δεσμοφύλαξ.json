@@ -1,0 +1,132 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1200"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001215000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ακος"
+          ],
+          "Form": "",
+          "Lemma": "δεσμοφύλαξ",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037009",
+              "Domain": "Guard, Watch Over",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401602300022",
+            "04401602700010",
+            "04401603600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "geôlier",
+                "gardien (de prison)"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-06 09:53:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "personne responsable de la garde d'une prison ou d'un emprisonnement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παραγγείλαντες τῷ δεσμοφύλακι ἀσφαλῶς τηρεῖν αὐτούς",
+              "ILLLemma": "δεσμοφύλαξ",
+              "ILLEntryCode": "37.124",
+              "ILLReferences": [
+                "04401602300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they ordered the jailer to guard them securely’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001215001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.124",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "δέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φυλάσσω"
+            }
+          ],
+          "Lemma": "δεσμοφύλαξ"
+        }
+      ],
+      "BaseFormID": "001215001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δεσμοφύλαξ",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

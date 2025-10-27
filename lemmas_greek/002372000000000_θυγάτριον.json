@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2365"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002372000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "θυγάτριον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "010002",
+              "Domain": "Kinship Relations Involving Successive Generations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100502300016",
+            "04100702500020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "petite fille",
+                "chère fille",
+                "fillette"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04100502300016} le texte indique spécifiquement que la fille avait douze ans, et il se peut très bien que dans {S:04100702500020} (le seul autre passage dans lequel θυγάτριον apparaît dans le NT) la fille pouvait avoir approximativement le même âge. Dans les langues où une indication de l'âge relatif est obligatoire, on pourrait employer un terme identifiant une fille à peu près à l'âge de la puberté.",
+              "LastEdited": "2021-08-12 14:17:21",
+              "DefinitionLong": "",
+              "DefinitionShort": "(un diminutif dérivé de {L:θυγάτηρ<SDBG:θυγάτηρ:000000>}[a] \"fille\", {D:10.46}, avec une insistance possible sur le jeune âge et une nuance probable d'affection)\n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τὸ θυγάτριόν μου ἐσχάτως ἔχει",
+              "ILLLemma": "θυγάτριον",
+              "ILLEntryCode": "10.47",
+              "ILLReferences": [
+                "04100502300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘my dear daughter is at the point of death’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002372001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "010",
+              "Domain": "Kinship Terms",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "10.47",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002372001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θυγάτηρ"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θυγάτριον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

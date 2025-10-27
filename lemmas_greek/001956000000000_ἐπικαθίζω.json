@@ -1,0 +1,111 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1940"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001956000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017002",
+              "Domain": "Sit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002100700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'asseoir sur",
+                "monter sur",
+                "siéger sur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04002100700028}, la forme pronominale αὐτῶν est ambiguë dans sa référence, car elle peut désigner soit les vêtements, soit l'âne et l'ânon. La référence nominale la plus proche est τὰ ἱμάτια 'les vêtements', mais au vu de la citation de Matthieu et de l'interprétation évidente de la référence à {S:03800900900000}, l'âne et l'ânon peuvent tous deux être les référents substantifs, bien que le fait d'être assis sur deux animaux en même temps pose de réels problèmes de compréhension.",
+              "LastEdited": "2021-05-28 08:02:08",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'asseoir sur quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ ἐπεκάθισεν ἐπάνω αὐτῶν",
+              "ILLLemma": "ἐπικαθίζω",
+              "ILLEntryCode": "17.15",
+              "ILLReferences": [
+                "04002100700028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and he sat down on them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001956001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001956001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καθίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἐπικαθίζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

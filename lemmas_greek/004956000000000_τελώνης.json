@@ -1,0 +1,150 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5057"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004956000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "τελώνης",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057014",
+              "Domain": "Tax, Tribute",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000504600026",
+            "04000901000022",
+            "04000901100026",
+            "04001000300016",
+            "04001101900032",
+            "04001801700042",
+            "04002103100044",
+            "04002103200030",
+            "04100201500022",
+            "04100201600026",
+            "04100201600042",
+            "04200301200008",
+            "04200502700014",
+            "04200502900030",
+            "04200503000036",
+            "04200702900016",
+            "04200703400034",
+            "04201500100014",
+            "04201801000028",
+            "04201801100056",
+            "04201801300006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "collecteur d'impôts",
+                "agent des recettes"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Étant donné que les Juifs qui collectaient les impôts pour les Romains (c'est-à-dire qui payaient les autorités romaines pour avoir le privilège de collecter les impôts) étaient considérés comme des traîtres à leur propre peuple, le terme τελώνης a des connotations fortement négatives dans le NT. Dans toute traduction des Évangiles, il peut être particulièrement important d'avoir une note complémentaire adéquate destinée à expliquer le fondement de l'hostilité que beaucoup de gens avaient envers les collecteurs d'impôts.",
+              "LastEdited": "2022-02-02 16:22:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:τελέω<SDBG:τελέω:000004>}[e] \"payer des impôts\", {D:57.178}) celui qui collecte les taxes pour le gouvernement"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Διὰ τί μετὰ τῶν τελωνῶν καὶ ἁμαρτωλῶν ἐσθίετε καὶ πίνετε;",
+              "ILLLemma": "τελώνης",
+              "ILLEntryCode": "57.184",
+              "ILLReferences": [
+                "04200503000036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘why do you eat and drink with tax collectors and outcasts?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004956001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.184",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "τελέω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "ὠνέομαι"
+            }
+          ],
+          "Lemma": "τελώνης"
+        }
+      ],
+      "BaseFormID": "004956001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "τελώνης",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

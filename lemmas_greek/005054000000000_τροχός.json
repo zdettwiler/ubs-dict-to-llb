@@ -1,0 +1,179 @@
+{
+  "AlphaPos": "τ",
+  "StrongCodes": [
+    "G5164"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005054000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οῦ"
+          ],
+          "Form": "",
+          "Lemma": "τροχός",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": null,
+          "LEXReferences": [
+            "05900300600048{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "course, modèle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de τροχός dans {S:05900300600048}, voir {D:67.83}.",
+              "LastEdited": "2022-02-03 16:16:37",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens figuré au élargi de τροχός \"roue\", sans occurrence dans le NT) une serie d'événements ordonnés, impliquant modèles répétés"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τὸν τροχὸν τῆς γενέσεως",
+              "ILLLemma": "τροχός",
+              "ILLEntryCode": "61.5",
+              "ILLReferences": [
+                "05900300600048{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the course of existence’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005054001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "061",
+              "Domain": "Séquence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "61.5",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "067005",
+              "Domain": "Duration of Time without Reference to Points or Units of Time: Time, Spend Time, Always, Eternal, Old, Immediately, Young",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900300600048"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "course, cycle"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, τὸν τροχὸν τῆς γενέσεως peut être mieux traduit par \" la manière même dont nous vivons \" ou \" notre mode de vie \". Pour une autre interprétation de {L:τροχός<SDBG:τροχός:000000>} dans {S:05900300600048}, voir {D:61.5}.",
+              "LastEdited": "2022-02-03 16:17:36",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de τροχός \"roue\", sans occurrence dans le NT) une période de temps de longueur indéfinie, charactérisé par des événements ou modèles répétitifs."
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φλογίζουσα τὸν τροχὸν τῆς γενέσεως",
+              "ILLLemma": "τροχός",
+              "ILLEntryCode": "67.83",
+              "ILLReferences": [
+                "05900300600048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘it sets on fire the cycle of our existence’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005054001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "067",
+              "Domain": "Temps",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "67.83",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005054001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "τρέχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "τροχός",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

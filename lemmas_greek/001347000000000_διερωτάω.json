@@ -1,0 +1,119 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1331"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001347000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027001",
+              "Domain": "Learn",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401001700046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se renseigner",
+                "découvrir en demandant"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Puisque πυνθάνομαι[b] et διερωτάω impliquent des composantes sémantiques bien distinctes, à savoir \"acquérir des informations\" et \"par le processus de questionnement\", il peut être approprié dans de nombreuses langues d'utiliser deux verbes signifiant \"demander\" et \"découvrir\". En conséquence, cette expression dans {S:04401001700046} peut être formulée comme suit : \"Pendant ce temps, des hommes envoyés par Corneille ont demandé et appris où était la maison de Simon.\"",
+              "LastEdited": "2021-04-23 09:17:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "obtenir des informations en posant des questions{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἰδοὺ οἱ ἄνδρες οἱ ἀπεσταλμένοι ὑπὸ τοῦ Κορνηλίου διερωτήσαντες τὴν οἰκίαν τοῦ Σίμωνος ἐπέστησαν ἐπὶ τὸν πυλῶνα",
+              "ILLLemma": "διερωτάω",
+              "ILLEntryCode": "27.11",
+              "ILLReferences": [
+                "04401001700046"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘meanwhile, the men sent by Cornelius had learned where Simons house was and were now standing at the gate’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001347001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.11",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001347001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἐρωτάω"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διερωτάω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il est également possible d'interpréter διερωτάω comme signifiant \"poser des questions\" ou \"se renseigner sur\", auquel cas le sens de διερωτάω peut être traité dans le cadre du domaine 33 Communication."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

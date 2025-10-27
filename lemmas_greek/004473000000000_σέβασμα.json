@@ -1,0 +1,187 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4574"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004473000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "σέβασμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053007",
+              "Domain": "Worship, Reverence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702300012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "sanctuaire"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de σέβασμα dans {S:04401702300012}, voir {D:53.55}.",
+              "LastEdited": "2022-01-18 18:35:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:σεβάζομαι<SDBG:σεβάζομαι:000000>} \"adorer\", {D:53.53}) lieu de culte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναθεωρῶν τὰ σεβάσματα ὑμῶν",
+              "ILLLemma": "σέβασμα",
+              "ILLEntryCode": "53.54",
+              "ILLReferences": [
+                "04401702300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘looking at your sanctuaries’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004473001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.54",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053007",
+              "Domain": "Worship, Reverence",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401702300012",
+            "05300200400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "objet de culte"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:σέβασμα<SDBG:σέβασμα:000000>} dans {S:04401702300012}, voir {D:53.54}.",
+              "LastEdited": "2022-01-18 18:36:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:σεβάζομαι<SDBG:σεβάζομαι:000000>} \"adorer\", {D:53.53}) une chose qui fait l'objet d'un culte"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀναθεωρῶν τὰ σεβάσματα ὑμῶν",
+              "ILLLemma": "σέβασμα",
+              "ILLEntryCode": "53.55",
+              "ILLReferences": [
+                "04401702300012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘looking at your objects of worship’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004473001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.55",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004473001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "σέβομαι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σέβασμα",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

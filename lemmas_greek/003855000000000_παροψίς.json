@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3953"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003855000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ίδος"
+          ],
+          "Form": "",
+          "Lemma": "παροψίς",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "006016",
+              "Domain": "Containers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002302500030"
+          ],
+          "LEXLinks": [
+            "realia:5.20.2"
+          ],
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "plat",
+                "assiette"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le seul contexte du NT dans lequel παροψίς apparaît, il semble se référer à n'importe quel type d'assiette ou de plat, bien que dans des contextes en dehors du NT, παροψίς soit souvent employé pour se référer à un plat utilisé pour servir certains aliments de choix et délices.",
+              "LastEdited": "2021-12-01 17:00:00",
+              "DefinitionLong": "",
+              "DefinitionShort": "vaisselle assez plate, sans doute plus petite que {L:πίναξ<SDBG:πίναξ:000000>} ({D:6.134}) ; en terre cuite ou en métal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καθαρίζετε τὸ ἔξωθεν τοῦ ποτηρίου καὶ τῆς παροψίδος",
+              "ILLLemma": "παροψίς",
+              "ILLEntryCode": "6.135",
+              "ILLReferences": [
+                "04002302500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you cleanse the outside of the cup and dish’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003855001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "006",
+              "Domain": "Artéfacts - Objets historiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "6.135",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003855001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "meat; anything eaten with bread"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "肉；與麵包同吃的食物"
+            }
+          ],
+          "Word": "ὄψον"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὀψάριον"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παροψίς",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

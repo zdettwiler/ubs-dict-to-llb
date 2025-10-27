@@ -1,0 +1,195 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4824"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004728000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ου"
+          ],
+          "Form": "",
+          "Lemma": "συμβούλιον",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030004",
+              "Domain": "To Intend, To Purpose, To Plan",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001201400010",
+            "04002201500010",
+            "04002700100008",
+            "04002700700002",
+            "04002801200012",
+            "04100300600018",
+            "04101500100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "se concerter",
+                "se consulter",
+                "comploter",
+                "élaborer des plans contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-21 12:43:05",
+              "DefinitionLong": "",
+              "DefinitionShort": "participer à une planification concertée afin de mettre au point une action commune, qui a souvent pour but de nuire ou faire du mal"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "συμβούλιον ἐδίδουν κατ᾽ αὐτοῦ ὅπως αὐτὸν ἀπολέσωσιν",
+              "ILLLemma": "συμβούλιον",
+              "ILLEntryCode": "30.74",
+              "ILLReferences": [
+                "04100300600018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they made plans against him to kill him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004728001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.74",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "011003",
+              "Domain": "Socio-Political",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402501200014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "conseil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04402501200014}, il est possible de rendre le mot \"conseil\" par \"les personnes qui lui donnaient leur avis\" ou \"ceux qui étaient ses conseillers\" ou même \"ceux qui disaient ce qu'il fallait faire\" ou \"... ce qui était le mieux à faire\".",
+              "LastEdited": "2022-01-26 13:50:47",
+              "DefinitionLong": "",
+              "DefinitionShort": "comité consultatif"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τότε ὁ Φῆστος συλλαλήσας μετὰ τοῦ συμβουλίου ἀπεκρίθη",
+              "ILLLemma": "συμβούλιον",
+              "ILLEntryCode": "11.86",
+              "ILLReferences": [
+                "04402501200014"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘then Festus answered after conferring with his council’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004728001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "011",
+              "Domain": "Groups and Classes of Persons and Members of Such Groups and Classes",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "11.86",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004728001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βουλεύω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "συμβούλιον",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

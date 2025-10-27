@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "θ",
+  "StrongCodes": [
+    "G2308"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002314000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "θέλησις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025001",
+              "Domain": "Desire, Want, Wish",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800200400036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "désir",
+                "volonté",
+                "vœu",
+                "souhait"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Comme on peut le noter, en traduisant {L:θέλησις<SDBG:θέλησις:000000>}[a] ({D:25.2}), {L:βούλημα<SDBG:βούλημα:000000>}[a] ({D:25.4}), et {L:εὐδοκία<SDBG:εὐδοκία:000001>}[b] ({D:25.8}), on constate une tendance à employer des verbes plutôt que des noms. Cela est vrai surtout dans les langues qui ne font pas partie de la famille des langues indo-européennes. Vouloir, désirer et souhaiter sont des événements ou des états essentiellement psychologiques et, par conséquent, sont le plus souvent exprimés dans les langues par des verbes.",
+              "LastEdited": "2021-08-12 09:08:50",
+              "DefinitionLong": "",
+              "DefinitionShort": "désir d'avoir ou de ressentir quelque chose"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πνεύματος ἁγίου μερισμοῖς κατὰ τὴν αὐτοῦ θέλησιν",
+              "ILLLemma": "θέλησις",
+              "ILLEntryCode": "25.1",
+              "ILLReferences": [
+                "05800200400036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘distributed by the Holy Spirit just as he wanted them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002314001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002314001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "θέλω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "θέλησις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

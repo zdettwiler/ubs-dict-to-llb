@@ -1,0 +1,297 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0570"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000566000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "ἀπιστία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04500300300016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manque de fiabilité",
+                "infidélité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'occurrence à la fois de ἀπιστία et de {L:πίστις<SDBG:πίστις:000000>}. ({D:31.88}) dans cette expression utilisée dans {S:04500300300016} peut poser certaines difficultés pour restituer correctement le sens dans d'autres langues. Il peut donc être nécessaire d'expliquer en détail les implications détaillées de ἀπιστία et {L:πίστις<SDBG:πίστις:000000>}. De plus, la question implique une réponse négative, mais la question (puisqu'elle est rhétorique) peut facilement être rendue par une déclaration négative forte, telle que : \" le fait qu'il s'agissait de personnes auxquelles on ne pouvait pas faire confiance ne signifie pas qu'on ne peut pas faire confiance à Dieu.\"",
+              "LastEdited": "2021-06-28 09:30:53",
+              "DefinitionLong": "",
+              "DefinitionShort": "fait d'être quelqu'un à qui on ne peut pas faire confiance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μὴ ἡ ἀπιστία αὐτῶν τὴν πίστιν τοῦ θεοῦ καταργήσει",
+              "ILLLemma": "ἀπιστία",
+              "ILLEntryCode": "31.89",
+              "ILLReferences": [
+                "04500300300016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that doesn't mean that their lack of faithfulness annuls the faithfulness of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000566001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.89",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031009",
+              "Domain": "Trust, Rely",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100600600010",
+            "04100902400024",
+            "04500402000020",
+            "04501102000006",
+            "04501102300014",
+            "05800301900016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas croire (en)",
+                "refuser de croire",
+                "ne pas faire confiance à",
+                "incrédulité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'un des problèmes sérieux que pose la traduction de \"croire\" ou \"refuser de croire\" est que, très souvent, le texte du NT n'indique pas précisément le but ou l'objet d'une telle croyance.| Dans un certain nombre de langues, cependant, les exigences syntaxiques sont telles qu'un but clair doit se trouver dans le contexte immédiat. Par exemple, dans {S:04101601600016}, il peut être possible de traduire \"quiconque refuse de croire à la bonne nouvelle sera condamné\".",
+              "LastEdited": "2021-06-28 09:31:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "refuser de faire confiance ou de dépendre de quelque chose ou quelqu'un{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τῇ ἀπιστίᾳ ἐξεκλάσθησαν",
+              "ILLLemma": "ἀπιστία",
+              "ILLEntryCode": "31.97",
+              "ILLReferences": [
+                "04501102000006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they were broken off because they refused to believe’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000566001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.97",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031010",
+              "Domain": "Etre croyant, la foi chrétienne",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001305800018",
+            "04101601400022",
+            "04501102300014",
+            "05400101300030",
+            "05800301200020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas être croyant",
+                "être un non-chrétien",
+                "être infidèle",
+                "ne pas croire",
+                "être païen"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-24 12:11:09",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas croire à la bonne nouvelle à propos de Jésus-Christ et donc ne pas devenir disciple{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι ἀγνοῶν ἐποίησα ἐν ἀπιστίᾳ",
+              "ILLLemma": "ἀπιστία",
+              "ILLEntryCode": "31.105",
+              "ILLReferences": [
+                "05400101300030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because as an unbeliever, I did not know what I was doing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000566001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.105",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πιστεύω"
+            }
+          ],
+          "Lemma": "ἀπιστία"
+        }
+      ],
+      "BaseFormID": "000566001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπιστία",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Contrairement à ἀπιστέω[a] ({D:31.39}) qui signifie ne pas croire que quelque chose est vrai, ἀπιστέω[b] (et ἀπιστία[b] ) implique un refus d'accorder sa confiance, sa fiabilité ou sa croyance à quelque chose ou à quelqu'un. ἀπιστέω[b] comporte donc un certain nombre de composantes de sens significatives supplémentaires."
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "Les mêmes facteurs s'appliquent à la classification de ἀπιστέω[c] et ἀπιστία[c] que ceux qui s'appliquent à la classification de πιστεύω[c] et πίστις[d] ({D:31.102}), étant donné qu'un ensemble de croyances ou de relations spécifiques est clairement impliqué."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

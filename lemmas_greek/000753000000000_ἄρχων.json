@@ -1,0 +1,372 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0758"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000753000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-οντος"
+          ],
+          "Form": "",
+          "Lemma": "ἄρχων",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000901800012",
+            "04000902300018",
+            "04000903400014",
+            "04001202400032",
+            "04002002500020",
+            "04100302200032",
+            "04200804100020",
+            "04201101500018",
+            "04201400100022",
+            "04201801800010",
+            "04202301300016",
+            "04202303500020",
+            "04202402000018",
+            "04300702600026",
+            "04300704800010",
+            "04301203100018",
+            "04301204200012",
+            "04301403000022",
+            "04301601100012",
+            "04400301700024",
+            "04400400500018",
+            "04400400800018",
+            "04400402600016",
+            "04400702700024",
+            "04400703500020",
+            "04400703500034",
+            "04401302700016",
+            "04401400500024",
+            "04402300500028",
+            "04501300300006",
+            "04600200600030",
+            "04600200800008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "dirigeant",
+                "gouverneur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-29 10:11:12",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de {L:ἄρχω<SDBG:ἄρχω:000000>} \"diriger\", {D:37.54}) celui qui dirige ou gouverne"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ταῦτα αὐτοῦ λαλοῦντος αὐτοῖς, ἰδοὺ ἄρχων εἷς ἐλθὼν προσεκύνει αὐτῷ",
+              "ILLLemma": "ἄρχων",
+              "ILLEntryCode": "37.56",
+              "ILLReferences": [
+                "04000901800012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘while he was saying these things to them, a certain ruler came and knelt down before him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000753001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.56",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056005",
+              "Domain": "Judge, Condemn, Acquit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04201205800018",
+            "04401601900050"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "magistrat",
+                "autorité"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Bien que dans {S:04201205800018} ἄρχων ait essentiellement la même référence que {L:κριτής<SDBG:κριτής:000000>} et {L:δικαστής<SDBG:δικαστής:000000>} ({D:56.28}), le sens diffère en ce que ἄρχων représente l'autorité gouvernementale fonctionnant en juge sur les affaires. ",
+              "LastEdited": "2021-03-26 09:59:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "fonctionnaire d'une administration subalterne qui a fonction de juge"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὡς γὰρ ὑπάγεις μετὰ τοῦ ἀντιδίκου σου ἐπ᾽ ἄρχοντα",
+              "ILLLemma": "ἄρχων",
+              "ILLEntryCode": "56.29",
+              "ILLReferences": [
+                "04201205800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘if someone brings a lawsuit against you and takes you to the judge’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000753001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἄρχων τῆς ἐξουσίας τοῦ ἀέρος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "012002",
+              "Domain": "Supernatural Powers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900200200026",
+            "06600100500030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "puissance",
+                "autorité",
+                "seigneurie",
+                "chef",
+                "force mauvaise"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Certains chercheurs ont cru qu'il était possible de reconstituer, au moins en partie, la hiérarchie représentée par ces diverses forces et puissances surnaturelles, en se fondant sur le système néoplatonicien de neuf puissances de ce genre, disposées en trois ordres de trois chacune. La terminologie et l'usage du NT ne se prêtent cependant pas à une telle classification, et il est difficile, voire impossible, de déterminer quelles sont les différences significatives entre ces forces et pouvoirs surnaturels.|Dans le cas de {S:04900102100006}, certains spécialistes appliquent les termes en question à la fois à la sphère surnaturelle et à la sphère humaine, soulignant ainsi la totalité de la domination du Christ. Cette approche est tout à fait justifiée si l'on se réfère aux conceptions des hommes de l'Antiquité, puisque les différentes puissances terrestres étaient censées refléter les puissances surnaturelles correspondantes.|Dans la plupart des cas, les traducteurs se sont efforcés de rendre les différents termes de manières quelque peu différentes, par exemple, ἐξουσία comme 'autorité' ; δύναμις comme 'pouvoir' ; κυριότης comme 'chef' ; et des expressions telles que τὰ πνευματικὰ τῆς πονηρίας ἐν τοῖς ἐπουρανίοις comme 'forces spirituelles méchantes dans le monde céleste'. Dans un certain nombre de langues, cependant, il n'y a tout simplement pas assez de termes pour désigner les divers types de pouvoirs, d'autorités et de forces qui pourraient être employés pour parler de ces puissances impersonnelles surnaturelles. En conséquence, certains traducteurs ont simplement utilisé une expression telle que \"toutes sortes de pouvoirs surnaturels\". Lorsqu'il est possible de faire certaines distinctions lexicales entre les termes et les expressions, il faut bien sûr le faire, mais dans un certain nombre de contextes, cela peut être impossible, et par conséquent, une explication dans une note annexe peut être nécessaire pour que le lecteur comprenne de façon satisfaisante l'intention des passages en question.",
+              "LastEdited": "2021-03-26 10:01:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "(ἄρχων τῆς ἐξουσίας τοῦ ἀέρος - désignation pour des forces et des puissances surnaturelles) une puissance surnaturelle qui joue un rôle particulier dans la conduite de la destinée et les activités des êtres humains"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐν αἷς ποτε περιεπατήσατε κατὰ τὸν αἰῶνα τοῦ κόσμου τούτου, κατὰ τὸν ἄρχοντα τῆς ἐξουσίας τοῦ ἀέρος, τοῦ πνεύματος τοῦ νῦν ἐνεργοῦντος ἐν τοῖς υἱοῖς τῆς ἀπειθείας",
+              "ILLLemma": "ἄρχων",
+              "ILLEntryCode": "12.44",
+              "ILLReferences": [
+                "04900200200026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at that time you lived according to the supernatural forces of this world, according to the ruler of the supernatural powers in space, the spiritual power who now controls the people disobeying God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000753001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "012",
+              "Domain": "Êtres et pouvoirs surnaturels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "12.44",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἄρχων τῶν Ἰουδαίων"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "037004",
+              "Domain": "Rule, Govern",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300300100020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "un membre du conseil"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-05 07:34:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "(titre, littéralement : chef des Juifs) un membre de l'organe juridique, judicaire et législatif le plus élevé parmi les Juifs{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Νικόδημος ὄνομα αὐτῷ, ἄρχων τῶν Ἰουδαίων",
+              "ILLLemma": "ἄρχων",
+              "ILLEntryCode": "37.95",
+              "ILLReferences": [
+                "04300300100020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘a man named Nicodemus, a member of the Council’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000753001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "037",
+              "Domain": "Control, Rule",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "37.95",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, m."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000753001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἄρχω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἄρχων",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "On peut classer le ἄρχων τῶν Ἰουδαίων dans le domaine 11 Groupes et classes de personnes, mais l'expression ἄρχων τῶν Ἰουδαίων semble se concentrer principalement sur l'autorité et le statut que possède une telle personne, plutôt que sur le simple fait qu'elle soit membre d'un organe délibérant, comme dans le cas de termes tels que συνέδριον [un] conseil municipal ({D:11.79}), γερουσία et πρεσβυτέριον Sanhedrin ({D:11.83})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

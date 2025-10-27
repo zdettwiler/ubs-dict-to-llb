@@ -1,0 +1,135 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0426"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000429000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "056004",
+              "Domain": "Judicial Hearing, Inquiry",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402202400022",
+            "04402202900018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "interroger",
+                "questionner"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans le système juridique romain, il était habituel d'utiliser diverses formes de torture physique afin d'obtenir des aveux de personnes qui n'étaient pas romaines et qui avaient été accusées de crimes graves, en particulier de crimes contre l'État.",
+              "LastEdited": "2021-06-23 09:13:38",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire l'interrogatoire d'un inculpé lors d'une audience judiciaire, souvent à l'aide de la torture ou du fouet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἴπας μάστιξιν ἀνετάζεσθαι αὐτὸν ἵνα ἐπιγνῷ δι᾽ ἣν αἰτίαν οὕτως ἐπεφώνουν αὐτῷ",
+              "ILLLemma": "ἀνετάζω",
+              "ILLEntryCode": "56.16",
+              "ILLReferences": [
+                "04402202400022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he told them to examine him by flogging to learn why they (the Jews) were screaming like this against him’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εὐθέως οὖν ἀπέστησαν ἀπ᾽ αὐτοῦ οἱ μέλλοντες αὐτὸν ἀνετάζειν",
+              "ILLLemma": "ἀνετάζω",
+              "ILLEntryCode": "56.16",
+              "ILLReferences": [
+                "04402202900018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘at once the men who were about to interrogate him drew back from him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000429001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "056",
+              "Domain": "Tribunaux et procédures juridiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "56.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000429001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "examine, test"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "調查，試驗"
+            }
+          ],
+          "Word": "ἐτάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνετάζω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

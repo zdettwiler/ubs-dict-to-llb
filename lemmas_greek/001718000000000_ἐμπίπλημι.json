@@ -1,0 +1,307 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1705"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001718000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνέπλησα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἐμπίπλημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐμπέπλησμαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "ἐμπίπλημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐνεπλήσθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "ἐμπίπλημι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": [
+            "or ἐμπιπλάομαι",
+            "ἐμπί(μ)πλαμαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200602500008",
+            "04300601200006"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être rassasié",
+                "être repu"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Voir aussi les commentaires de {D:23.17}.",
+              "LastEdited": "2021-05-10 15:56:02",
+              "DefinitionLong": "",
+              "DefinitionShort": "(deux formes différentes de la même base, comparer {D:23.17}) être satisfait en nourriture du fait d'avoir assez mangé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐαὶ ὑμῖν, οἱ ἐμπεπλησμένοι νῦν, ὅτι πεινάσετε",
+              "ILLLemma": "ἐμπίπλημι",
+              "ILLEntryCode": "23.18",
+              "ILLReferences": [
+                "04200602500008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘woe to you who are now well satisfied (with food) because you will be hungry’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὡς δὲ ἐνεπλήσθησαν",
+              "ILLLemma": "ἐμπίπλημι",
+              "ILLEntryCode": "23.18",
+              "ILLReferences": [
+                "04300601200006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and when they were satisfied (with food)’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001718001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐμπί(μ)πλαμαι",
+            "ἐμπιπλάομαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025010",
+              "Domain": "Enjoy, Take Pleasure In, Be Fond of Doing",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501502400044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "savourer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-06-27 12:55:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "savourer quelque chose pleinement et complètement, avec l'effet de satisfaire ses désirs"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐὰν ὑμῶν πρῶτον ἀπὸ μέρους ἐμπλησθῶ",
+              "ILLLemma": "ἐμπίπλημι",
+              "ILLEntryCode": "25.114",
+              "ILLReferences": [
+                "04501502400044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘after I have enjoyed your (company) for a while’ or ‘... enjoyed (visiting) you for a while’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001718001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.114",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἐμπί(μ)πλημι",
+            "ἐμπιπλάω"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200105300004",
+            "04401401700028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rassasier",
+                "combler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible que dans {S:04200105300004} la référence soit faite à la providence de Dieu en général plutôt que de simplement nourrir les affamés.| Une traduction strictement littérale de ἐμπίμπλημι ou ἐμπιπλάω dans le sens de \" remplir de nourriture \" pourrait entraîner une mauvaise implication, à savoir \" bourrer de nourriture \" au point de rendre quelqu'un extrêmement mal à l'aise. Il peut donc être important de diviser quelque peu les composantes sémantiques complexes du sens et de traduire \"pour faire en sorte que l'on mange beaucoup et que l'on devienne heureux\" ou \"faire en sorte que les gens mangent suffisamment et qu'ils soient satisfaits\".",
+              "LastEdited": "2021-05-10 15:55:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "(deux formes différentes de la même base, comparer {D:23.18}) faire que quelqu'un soit rassasié, grâce à de la nourriture qui a été fournie en quantité suffisante"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πεινῶντας ἐνέπλησεν ἀγαθῶν",
+              "ILLLemma": "ἐμπίπλημι",
+              "ILLEntryCode": "23.17",
+              "ILLReferences": [
+                "04200105300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he filled the hungry with good things’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001718001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001718001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πίπλημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐμπίπλημι",
+  "Notes": [],
+  "AlternateLemmas": [
+    "ἐμπίμπλαμαι",
+    "ἐμπίμπλαμαι",
+    "ἐμπιμπλάομαι",
+    "ἐμπίμπλημι",
+    "ἐμπίπλαμαι",
+    "ἐμπίπλαμαι",
+    "ἐμπιπλάω"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

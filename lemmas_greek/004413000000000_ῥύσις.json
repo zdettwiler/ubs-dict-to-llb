@@ -1,0 +1,195 @@
+{
+  "AlphaPos": "ρ",
+  "StrongCodes": [
+    "G4511"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004413000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-εως"
+          ],
+          "Form": "",
+          "Lemma": "ῥύσις",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "014005",
+              "Domain": "Manifestations impliquant des liquides et des masses sèches",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100502500010",
+            "04200804300010",
+            "04200804400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "couler, jaillir, s'écouler",
+                "flux"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, un terme faisant référence à l'écoulement d'un liquide peut également s'appliquer au mouvement d'un objet quelconque, de sorte que l'on pourrait dire littéralement \"le liquide a bougé\". Toutefois, les termes \"écoulement\" ou \"versement\" diffèrent souvent de manière substantielle en fonction de la direction de l'écoulement. Par exemple, si l'écoulement est relativement horizontal, et donc lent, un terme peut être employé, tandis que s'il est assez rapide, une autre expression peut être utilisée, et si l'écoulement est presque perpendiculaire (comme dans le cas du versement), un autre terme encore est employé.",
+              "LastEdited": "2022-01-18 17:23:48",
+              "DefinitionLong": "",
+              "DefinitionShort": "mouvement d'un liquide dans une certain direction{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "γυνὴ οὖσα ἐν ῥύσει αἵματος δώδεκα ἔτη",
+              "ILLLemma": "ῥύσις",
+              "ILLEntryCode": "14.17",
+              "ILLReferences": [
+                "04100502500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the woman had had a hemorrhage for twelve years’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004413001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "014",
+              "Domain": "Manifestations physiques et états",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "14.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ῥύσις αἵματος"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023009",
+              "Domain": "Sickness, Disease, Weakness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100502500010",
+            "04200804300010",
+            "04200804400026"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "perte de sang",
+                "écoulement menstruel",
+                "saignement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-17 09:16:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "(expression, littéralement : écoulement de sang) la perte de sang par saignement menstruel{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ γυνὴ οὖσα ἐν ῥύσει αἵματος δώδεκα ἔτη",
+              "ILLLemma": "ῥύσις",
+              "ILLEntryCode": "23.182",
+              "ILLReferences": [
+                "04100502500010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and the woman suffered from menstrual bleeding for twelve years’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004413001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.182",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "004413001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ῥέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ῥύσις",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

@@ -1,0 +1,331 @@
+{
+  "AlphaPos": "η",
+  "StrongCodes": [
+    "G2240"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002251000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἥκασιν"
+          ],
+          "Form": "pres.3pl.",
+          "Lemma": "ἥκω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "015006",
+              "Domain": "Come, Come To, Arrive",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000801100020",
+            "04201302900004",
+            "04300200400024",
+            "04300404700010",
+            "04300603700018",
+            "04300804200042{N:002}",
+            "04501102600016",
+            "05801000700008",
+            "05801000900008",
+            "05801003700016",
+            "06600202500016",
+            "06600300300030",
+            "06600300300048",
+            "06600300900044",
+            "06601500400036"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "venir à, atteindre, parvenir à"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-16 16:33:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "bouger vers une direction et arriver à un point{N:001} \n"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ἰησοῦς ἥκει ἐκ τῆς Ἰουδαίας εἰς τὴν Γαλιλαίαν",
+              "ILLLemma": "ἥκω",
+              "ILLEntryCode": "15.84",
+              "ILLReferences": [
+                "04300404700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘Jesus came from Judea to Galilee’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐγὼ γὰρ ἐκ τοῦ θεοῦ ἐξῆλθον καὶ ἥκω",
+              "ILLLemma": "ἥκω",
+              "ILLEntryCode": "15.84",
+              "ILLReferences": [
+                "04300804200042{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I came from God and arrived here’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002251001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "015",
+              "Domain": "Linear Movement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "15.84",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "085001",
+              "Domain": "Be in a Place",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002405000002",
+            "04100800300036",
+            "04201204600002",
+            "04201502700018",
+            "04300804200042",
+            "05801000700008",
+            "05801000900008",
+            "05801003700016",
+            "06200502000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être ici",
+                "être là"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:ἥκω<SDBG:ἥκω:000000>} dans {S:04300804200042}, voir {D:15.84}.",
+              "LastEdited": "2021-08-06 08:15:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "être en un lieu, du fait d'être arrivé"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ γὰρ ἐκ τοῦ θεοῦ ἐξῆλθον καὶ ἥκω",
+              "ILLLemma": "ἥκω",
+              "ILLEntryCode": "85.10",
+              "ILLReferences": [
+                "04300804200042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I have come from God and am here’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002251001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "085",
+              "Domain": "Existence dans l'espace",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "85.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013004",
+              "Domain": "Happen",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002303600008",
+            "04002401400038",
+            "04201303500030",
+            "04201904300004",
+            "06100301000002",
+            "06601800800012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "arriver",
+                "être arrivé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-07-25 14:32:30",
+              "DefinitionLong": "",
+              "DefinitionShort": "être venu ou être présent, par rapport à un point de référence temporel"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καὶ τότε ἥξει τὸ τέλος",
+              "ILLLemma": "ἥκω",
+              "ILLEntryCode": "13.112",
+              "ILLReferences": [
+                "04002401400038"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘and then the end will come’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οὐ μὴ ἴδητέ με ἕως [ἥξει",
+              "ILLLemma": "ἥκω",
+              "ILLEntryCode": "13.112",
+              "ILLReferences": [
+                "04201303500030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you will not see me until it happens’ or ‘... until it will have happened’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Ἥξει δὲ ἡμέρα κυρίου ὡς κλέπτης",
+              "ILLLemma": "ἥκω",
+              "ILLEntryCode": "13.112",
+              "ILLReferences": [
+                "06100301000002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the day of the Lord will come as a thief’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002251001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.112",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002251001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀνήκει"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθήκει"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἥκω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

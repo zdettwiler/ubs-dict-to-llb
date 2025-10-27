@@ -1,0 +1,840 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0622"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000617000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπολέσω",
+            "ἀπολῶ"
+          ],
+          "Form": "fut.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπώλεσα"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπολέσῃ"
+          ],
+          "Form": "subj.3sg.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπολέσαι"
+          ],
+          "Form": "inf.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπολωλώς"
+          ],
+          "Form": "pf.ptc.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπολοῦμαι"
+          ],
+          "Form": "fut.midd.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀπωλόμην"
+          ],
+          "Form": "aor.midd.",
+          "Lemma": "ἀπόλλυμι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "020003",
+              "Domain": "Détruire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201300078",
+            "04000901700044",
+            "04001002800048",
+            "04001201400022",
+            "04002104100010",
+            "04002200700020",
+            "04002702000034",
+            "04100102400018",
+            "04100202200040",
+            "04100300600030",
+            "04100902200024",
+            "04101101800024",
+            "04101200900020",
+            "04200403400018",
+            "04200503700052",
+            "04200600900038",
+            "04201105100016",
+            "04201300300020",
+            "04201303300030",
+            "04201702700036",
+            "04201702900030",
+            "04201904700036",
+            "04202001600006",
+            "04300602700012",
+            "04301001000024",
+            "04301105000036",
+            "04301701200042",
+            "04400503700036",
+            "04501401500036",
+            "04600101900006",
+            "04600801100002",
+            "04700400300022",
+            "04700400900016",
+            "05300201000014",
+            "05800101100004",
+            "05900101100046",
+            "05900401200022",
+            "06500100500042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ruiner",
+                "détruire",
+                "destruction"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il est difficile de trouver un terme général pour désigner la \"destruction\". Ce qui s'est souvent produit, c'est l'extension de la signification d'un type de référence plus spécifique, par exemple, \" écraser \", à une signification plus générique de \" détruire \", et le fait de comprendre la signification spécifique ou plus générique dépend largement du contexte. Par conséquent, dans {S:04400800300006}, on peut trouver un usage figuré d'un terme signifiant \"écraser\" (bien que compris dans un sens plus générique), par exemple, \"Saul a alors travaillé pour écraser l'église\".",
+              "LastEdited": "2021-03-12 11:24:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "détruire ou provoquer l'élimination de personnes, de choses ou d'institutions"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "φοβεῖσθε δὲ μᾶλλον τὸν δυνάμενον καὶ ψυχὴν καὶ σῶμα ἀπολέσαι ἐν γεέννῃ",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "20.31",
+              "ILLReferences": [
+                "04001002800048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but fear rather the one who is able to destroy soul and body in hell’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "οἱ ἀσκοὶ ἀπολοῦνται",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "20.31",
+              "ILLReferences": [
+                "04200503700052"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the wineskins will be ruined’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ὁ κλέπτης οὐκ ἔρχεται εἰ μὴ ἵνα κλέψῃ καὶ θύσῃ καὶ ἀπολέσῃ",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "20.31",
+              "ILLReferences": [
+                "04301001000024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘the thief comes only in order to steal, kill, and destroy’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "020",
+              "Domain": "Violence, Dommage, Détruire, Tuer",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "20.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057007",
+              "Domain": "Prendre, Obtenir, Gagner, Perdre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001004200040",
+            "04100904100038",
+            "04300601200030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "ne pas obtenir",
+                "ne pas parvenir à avoir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-14 08:18:56",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne pas réussir à obtenir une chose appréciée"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐ μὴ ἀπολέσῃ τὸν μισθὸν αὐτοῦ",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "57.67",
+              "ILLReferences": [
+                "04001004200040"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he certainly wont fail to get his reward’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.67",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057007",
+              "Domain": "Prendre, Obtenir, Gagner, Perdre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000502900040",
+            "04000503000038",
+            "04001003900012",
+            "04001602500018",
+            "04100803500018",
+            "04200902500022",
+            "04201500400018",
+            "04201500800016",
+            "04201500900032",
+            "04201502400022",
+            "04201503200032",
+            "04201703300016",
+            "04201703300026",
+            "04300603900030",
+            "04301202500012",
+            "04301800900024",
+            "04402703400040",
+            "06300100800010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "perdre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "L'ἀπόλλυμι dans le sens de la perte de ce que l'on possède déjà peut être analysé fondamentalement comme \" ne pas avoir ce que l'on avait précédemment\". Il n'y a, cependant, aucune suggestion dans ἀπόλλυμι[c] quant au type particulier de circonstances impliquées dans la perte, qu'il s'agisse, par exemple, d'une négligence, d'un accident ou du résultat d'une force extérieure.|Il est également possible d'interpréter ἀπόλλυμι dans {S:04201500800016} comme 'ne pas savoir où se trouve quelque chose' (voir {D:27.29}).",
+              "LastEdited": "2021-03-12 11:25:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "perdre quelque chose qu'on possédait auparavant"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "τίς γυνὴ δραχμὰς ἔχουσα δέκα ἐὰν ἀπολέσῃ δραχμὴν μίαν",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "57.68",
+              "ILLReferences": [
+                "04201500800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘suppose a woman who has ten silver coins loses one of them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.68",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "027002",
+              "Domain": "Learn the Location of Something",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001000600016",
+            "04001502400026",
+            "04200902400018",
+            "04201500400050",
+            "04201500600044",
+            "04201500800016",
+            "04202101800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "perdre",
+                "ne plus savoir où se trouve une chose"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter ἀπόλλυμι dans {S:04201500400050} comme signifiant une perte de possession (voir {D:57.68}).",
+              "LastEdited": "2021-03-12 11:26:41",
+              "DefinitionLong": "",
+              "DefinitionShort": "ne plus avoir conscience de l 'endroit où est quelque chose{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Τίς ἄνθρωπος ἐξ ὑμῶν ἔχων ἑκατὸν πρόβατα καὶ ἀπολέσας ἐξ αὐτῶν ἓν",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "27.29",
+              "ILLReferences": [
+                "04201500400018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘suppose one of you has a hundred sheep and loses one of them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "027",
+              "Domain": "Apprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "27.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "ἀπόλλυμι τὴν ψυχήν"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001003900020",
+            "04001602500028",
+            "04100803500028",
+            "04200902400028"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "subir la perte de vie",
+                "mourir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04001003900020}, certains chercheurs voient dans l'utilisation de ψυχή une référence non pas à la vie physique mais à une qualité de vie particulière. Ceci est difficile à justifier, sauf en termes de contexte global, et il se peut que dans {S:04001003900020} il y ait un degré d'ambiguïté intentionnelle en ce qui concerne la signification de ψυχή.",
+              "LastEdited": "2021-03-12 11:28:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "locution, littéralement : subir l'anéantissement de sa propre vie, ou voir sa vie détruite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἀπολέσας τὴν ψυχὴν αὐτοῦ ἕνεκεν ἐμοῦ εὑρήσει αὐτήν",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "23.114",
+              "ILLReferences": [
+                "04001003900012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he who dies for my sake will gain his life’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001005000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.114",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023007",
+              "Domain": "Live, Die",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000802500016",
+            "04002605200042",
+            "04100403800044",
+            "04200802400016",
+            "04201501700034",
+            "04601000900026",
+            "04601001000016"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "mourir",
+                "périr"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible de comprendre ἀπόλλυμαι dans {S:04201501700034} comme impliquant une mesure d'exagération.",
+              "LastEdited": "2021-03-12 11:33:54",
+              "DefinitionLong": "",
+              "DefinitionShort": "mourir, impliquant perte et destruction"
+            }
+          ],
+          "LEXForms": [
+            "ἀπόλλυμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "πάντες γὰρ οἱ λαβόντες μάχαιραν ἐν μαχαίρῃ ἀπολοῦνται",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "23.106",
+              "ILLReferences": [
+                "04002605200042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for all those who take the sword will die by the sword’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἐγὼ δὲ λιμῷ ὧδε ἀπόλλυμαι",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "23.106",
+              "ILLReferences": [
+                "04201501700034"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but I am dying here of hunger’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001006000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.106",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "013003",
+              "Domain": "Exist",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05800101100004",
+            "06000100700020{N:002}",
+            "06100300600016",
+            "06601801400038"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "cesser de vivre",
+                "ne plus exister",
+                "arriver au terme",
+                "disparaître"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-14 09:03:35",
+              "DefinitionLong": "",
+              "DefinitionShort": "cesser de vivre, pouvant impliquer l'usage de la violence"
+            }
+          ],
+          "LEXForms": [
+            "ἀπόλλυμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτοὶ ἀπολοῦνται, σὺ δὲ διαμένεις",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "13.96",
+              "ILLReferences": [
+                "05800101100004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘these will cease to exist, but you will remain’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "ἵνα τὸ δοκίμιον ὑμῶν τῆς πίστεως πολυτιμότερον χρυσίου τοῦ ἀπολλυμένου",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "13.96",
+              "ILLReferences": [
+                "06000100700020{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘in order that the genuineness of your faith may be more valuable than gold which may cease to exist’ or ‘... which can disappear’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001007000",
+          "LEXDomains": [
+            {
+              "DomainCode": "013",
+              "Domain": "Être, devenir, exister, advenir",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "13.96",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "021006",
+              "Domain": "Save in a Religious Sense",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001801400026",
+            "04201300500020",
+            "04201901000022",
+            "04300301600042",
+            "04301002800018",
+            "04500201200014",
+            "04600101800018",
+            "04600801100002",
+            "04601501800014",
+            "04700201500026",
+            "06100300900034",
+            "06500101100042"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être perdu",
+                "périr"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-03-14 09:04:15",
+              "DefinitionLong": "",
+              "DefinitionShort": "être perdu, dans un sens religieux ou spirituel"
+            }
+          ],
+          "LEXForms": [
+            "ἀπόλλυμαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ λόγος γὰρ ὁ τοῦ σταυροῦ τοῖς μὲν ἀπολλυμένοις μωρία ἐστίν",
+              "ILLLemma": "ἀπόλλυμι",
+              "ILLEntryCode": "21.32",
+              "ILLReferences": [
+                "04600101800018"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the message about the cross is foolishness to those who are perishing’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000617001008000",
+          "LEXDomains": [
+            {
+              "DomainCode": "021",
+              "Domain": "Danger, Risk, Safe, Save",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "21.32",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000617001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "destroy"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "毀壞"
+            }
+          ],
+          "Word": "ὄλλυμι"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὄλεθρος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπόλλυμι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "ἀπόλλυμι[d] peut être considéré comme un type de réversif sémantique de εὑρίσκω[a] trouver ({D:27.27}). En d'autres termes, εὑρίσκω[a] signifie apprendre la localisation de quelque chose et ἀπόλλυμι[d] signifierait en venir à ne plus connaître la localisation de quelque chose. "
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [
+        "06000100700020"
+      ],
+      "Content": "Il est possible que ἀπόλλυμαι dans {S:06000100700020} doive être compris comme être détruit (voir ἀπόλλυμι[a] détruire, {D:20.31}), mais dans ce contexte, il semble avoir un sens plus générique."
+    }
+  ],
+  "AlternateLemmas": [
+    "ἀπόλλυμαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

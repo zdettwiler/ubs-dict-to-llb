@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2544"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002550000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089011",
+              "Domain": "Concession",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04300400200002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "et pourtant",
+                "bien que",
+                "même si"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:37:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de concession, avec l'idée probable d'une composante supplémentaire de contraste"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "καίτοιγε Ἰησοῦς αὐτὸς οὐκ ἐβάπτιζεν",
+              "ILLLemma": "καίτοιγε",
+              "ILLEntryCode": "89.72",
+              "ILLReferences": [
+                "04300400200002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘although Jesus himself did not actually baptize anyone’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002550001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "καί"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "therefore"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "因此"
+                }
+              ],
+              "Word": "-τοι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "γέ"
+            }
+          ],
+          "Lemma": "καίτοιγε"
+        }
+      ],
+      "BaseFormID": "002550001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καίτοιγε",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

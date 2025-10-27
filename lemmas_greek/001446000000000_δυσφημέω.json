@@ -1,0 +1,139 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G0987a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001446000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033042",
+              "Domain": "Insult, Slander",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600401300002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "diffamer",
+                "calomnier",
+                "diffamation"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-06-28 14:20:46",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire une piètre ou mauvaise réputation à{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "δυσφημούμενοι παρακαλοῦμεν",
+              "ILLLemma": "δυσφημέω",
+              "ILLEntryCode": "33.398",
+              "ILLReferences": [
+                "04600401300002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘when we are defamed, we speak words of encouragement’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001446001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.398",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "hard, difficult"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "艱難的，困難的"
+                }
+              ],
+              "Word": "δῦσ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φημί"
+            }
+          ],
+          "Lemma": "δυσφημέω"
+        }
+      ],
+      "BaseFormID": "001446001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "δυσφημέω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "δυσφημέω et δυσφημία ne sont évidemment pas aussi péjoratifs que λοιδορέω et λοιδορία ({D:33.393})."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,201 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0019"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000019000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ης"
+          ],
+          "Form": "",
+          "Lemma": "ἀγαθωσύνη",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088001",
+              "Domain": "Goodness",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04501501400030",
+            "04800502200024",
+            "04900500900016",
+            "05300101100040"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bien",
+                "bonté",
+                "bonne action"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, il n'existe pas de terme abstrait tel que \"bonté\". Comme la bonté implique un certain type d'activité impliquant d'autres personnes, il faut fréquemment utiliser une expression verbale, comme par exemple \"être bon pour\" ou \"bénéficier\". La qualification \"full of\" dans {S:04501501400000} doit également être reformulée dans un certain nombre de langues afin d'indiquer le fait que l'on s'engage toujours à faire le bien, comme par exemple, \"vous faites toujours du bien aux gens\".",
+              "LastEdited": "2020-10-09 13:22:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "qualités morales positives de nature très générale"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πέπεισμαι ... ὅτι καὶ αὐτοὶ μεστοί ἐστε ἀγαθωσύνης",
+              "ILLLemma": "ἀγαθωσύνη",
+              "ILLEntryCode": "88.1",
+              "ILLReferences": [
+                "04501501400030"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I am sure ... that you are full of goodness’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000019001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "057008",
+              "Domain": "Donner",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04800502200024{N:001}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être généreux",
+                "généreusement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-24 08:21:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "l'acte de donner généreusement, impliquant un rapport à la bonté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ δὲ καρπὸς τοῦ πνεύματός ἐστιν ἀγάπη χαρὰ ... ἀγαθωσύνη",
+              "ILLLemma": "ἀγαθωσύνη",
+              "ILLEntryCode": "57.109",
+              "ILLReferences": [
+                "04800502200024{N:001}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but the Spirit produces love, joy ... and generosity’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000019001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "057",
+              "Domain": "Posséder, transférer, échanger",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "57.109",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000019001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀγαθός"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "HasAramaic": false,
+  "Lemma": "ἀγαθωσύνη",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": "",
+  "Contributors": []
+}

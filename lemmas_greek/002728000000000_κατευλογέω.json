@@ -1,0 +1,120 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2127a"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002728000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033055",
+              "Domain": "Bless, Curse",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101001600008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "bénir",
+                "bénédiction"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "Dans un certain nombre de langues l'équivalent le plus proche de \"bénir\" est \"prier Dieu de la part de\" ou \"demander à Dieu de faire quelque chose bonne pour\". ",
+              "LastEdited": "2019-07-23 12:57:59",
+              "DefinitionLong": "",
+              "DefinitionShort": "demander à Dieu d'accorder une faveur divine, impliquant que l'action verbale constitue en elle-même un avantage certain{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατευλόγει τιθεὶς τὰς χεῖρας ἐπ᾽ αὐτά",
+              "ILLLemma": "κατευλογέω",
+              "ILLEntryCode": "33.470",
+              "ILLReferences": [
+                "04101001600008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he placed his hands on them and blessed them’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002728001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.470",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "εὐ"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "κατευλογέω"
+        }
+      ],
+      "BaseFormID": "002728001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατευλογέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

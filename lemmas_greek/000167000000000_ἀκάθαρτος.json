@@ -1,0 +1,161 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0169"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000167000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀκάθαρτος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053004",
+              "Domain": "Defile, Unclean, Common",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001000100022",
+            "04001204300008",
+            "04100102300022",
+            "04100102600014",
+            "04100102700040",
+            "04100301100010",
+            "04100303000008",
+            "04100500200032",
+            "04100500800016",
+            "04100501300018",
+            "04100600700036",
+            "04100702500026",
+            "04100902500024",
+            "04200403300020",
+            "04200403600044",
+            "04200601800032",
+            "04200802900012",
+            "04200904200036",
+            "04201102400006",
+            "04400501600032",
+            "04400800700012",
+            "04401001400026",
+            "04401002800046",
+            "04401100800016",
+            "04600701400048",
+            "04700601700022",
+            "04900500500018",
+            "06601601300044",
+            "06601700400056",
+            "06601800200040",
+            "06601800200050",
+            "06601800200060"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "souillé",
+                "rituellement impur"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est possible qu'il y ait une certaine distinction subtile de sens, en particulier au niveau connotatif, entre κοινός[b] et ἀκάθαρτος dans {S:04401001400026}, mais il est difficile de déterminer les différences précises de sens sur la base des contextes existants. Les deux termes sont probablement utilisés dans {S:04401001400026} principalement pour mettre l'emphase. ",
+              "LastEdited": "2022-03-12 17:41:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif à ce qui est rituellement irrecevable, soit suite à une souillure soit à cause de la nature même de l'objet en question (par exemple, animaux rituellement irrecevables)"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδέποτε ἔφαγον πᾶν κοινὸν καὶ ἀκάθαρτον",
+              "ILLLemma": "ἀκάθαρτος",
+              "ILLEntryCode": "53.39",
+              "ILLReferences": [
+                "04401001400026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have never eaten anything defiled and ritually unclean’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000167001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.39",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "καθαρίζω"
+            }
+          ],
+          "Lemma": "ἀκάθαρτος"
+        }
+      ],
+      "BaseFormID": "000167001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀκάθαρτος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

@@ -1,0 +1,439 @@
+{
+  "AlphaPos": "β",
+  "StrongCodes": [
+    "G0907"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000906000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053003",
+              "Domain": "Purify, Cleanse",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100700400012",
+            "04201103800018"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "laver",
+                "purifier",
+                "lavage",
+                "purification"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre βαπτίσωνται dans {S:04100700400012} comme une forme intermédiaire signifiant \" se laver \".|On peut douter de la façon précise dont βαπτίζω[a], {L:καταβαπτίζω<SDBG:καταβαπτίζω>}, et {L:000000>}[a] dans {S:04100700400012} impliquent une purification rituelle, mais le contexte semblerait l'impliquer, notamment en raison de la relation de ce lavage avec les règles suivies par les Juifs en général et les Pharisiens en particulier.",
+              "LastEdited": "2021-04-01 16:08:16",
+              "DefinitionLong": "",
+              "DefinitionShort": "laver (dans certains cas, éventuellement en trempant dans l'eau), en vue de rendre les choses rituellement recevables"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἀπ᾽ ἀγορᾶς ἐὰν μὴ βαπτίσωνται οὐκ ἐσθίουσιν",
+              "ILLLemma": "βαπτίζω",
+              "ILLEntryCode": "53.31",
+              "ILLReferences": [
+                "04100700400012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘nor do they eat anything that comes from the market unless they wash it’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000906001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.31",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053005",
+              "Domain": "Baptize",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000300600004",
+            "04000301100008",
+            "04000301300030",
+            "04000301400024",
+            "04000301600002",
+            "04002801900014",
+            "04100100400008",
+            "04100100500028",
+            "04100100800004",
+            "04100100900028",
+            "04100601400034",
+            "04100602400032",
+            "04101601600008",
+            "04200300700012",
+            "04200301200010",
+            "04200301600018",
+            "04200302100010",
+            "04200302100022",
+            "04200702900024",
+            "04200703000030",
+            "04300102500018",
+            "04300102600014",
+            "04300102800024",
+            "04300103100032",
+            "04300103300018",
+            "04300103300058",
+            "04300302200040",
+            "04300302300012",
+            "04300302300040",
+            "04300302600044",
+            "04300400100032",
+            "04300400200010",
+            "04301004000030",
+            "04400100500008",
+            "04400100500020",
+            "04400203800016",
+            "04400204100016",
+            "04400801200034",
+            "04400801300016",
+            "04400801600020",
+            "04400803600040",
+            "04400803800038",
+            "04400901800028",
+            "04401004700018",
+            "04401004800018",
+            "04401101600022",
+            "04401601500006",
+            "04401603300030",
+            "04401800800040",
+            "04401900300012",
+            "04401900400010",
+            "04401900500006",
+            "04402201600012",
+            "04500600300010",
+            "04500600300026",
+            "04600101300028",
+            "04600101400014",
+            "04600101500020",
+            "04600101600002",
+            "04600101600026",
+            "04600101700012",
+            "04601000200012",
+            "04601201300022",
+            "04601502900010",
+            "04601502900032",
+            "04800302700010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "baptiser",
+                "baptême"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Selon la Didaché (début du deuxième siècle), différentes formes de baptême étaient pratiquées dans l'Église primitive, mais avec une préférence évidente pour l'immersion. |Le baptême pratiqué par Jean le Baptiste semble refléter bien plus le modèle juif de lavage rituel que le type de baptême employé par les chrétiens, qui constituait un symbole d'initiation à la communauté chrétienne sur la base de la croyance et de la loyauté envers Jésus-Christ comme Seigneur et Sauveur. Il ne semble cependant pas y avoir de raison d'employer une expression différente pour le baptême dans le cas de Jean et dans le cas des premiers chrétiens. La plupart des traducteurs emploient en fait une forme translittérée du terme grec βαπτίζω, mais dans certaines langues, cela est à la fois maladroit et inapproprié, surtout si un autre terme ou une autre expression a déjà été employé et est largement accepté par les groupes pratiquant divers types ou formes de baptême. Dans certaines langues, par exemple, on peut employer une expression telle que \"entrer dans l'eau\" ou \"subir le rituel de l'eau\". Ces expressions n'impliquent pas nécessairement la quantité d'eau ni le moyen particulier par lequel l'eau est appliquée.",
+              "LastEdited": "2021-04-01 16:17:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire usage d'eau lors d'une cérémonie religieuse destinée à symboliser la purification et l'initiation en se fondant sur la repentance{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐγὼ ἐβάπτισα ὑμᾶς ὕδατι",
+              "ILLLemma": "βαπτίζω",
+              "ILLEntryCode": "53.41",
+              "ILLReferences": [
+                "04100100800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I baptized you with water’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "βαπτισθήτω ἕκαστος ὑμῶν ἐπὶ τῷ ὀνόματι Ἰησοῦ Χριστοῦ",
+              "ILLLemma": "βαπτίζω",
+              "ILLEntryCode": "53.41",
+              "ILLReferences": [
+                "04400203800016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘each one of you should be baptized into the name of Jesus Christ’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000906001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.41",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "053006",
+              "Domain": "Dedicate, Consecrate",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000301100052{N:002}",
+            "04100100800014",
+            "04200301600056",
+            "04401101600030"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "baptiser"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-04-19 10:29:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:βαπτίζω<SDBG:βαπτίζω:000001>}[b] \"baptiser\", {D:53.41}) faire que quelqu'un ait une expérience religieuse très importante impliquant des manifestations spéciales de la puissance et de la présence de Dieu"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "αὐτὸς ὑμᾶς βαπτίσει ἐν πνεύματι ἁγίῳ καὶ πυρί",
+              "ILLLemma": "βαπτίζω",
+              "ILLEntryCode": "53.49",
+              "ILLReferences": [
+                "04000301100052{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but he will baptize you with the Holy Spirit and fire’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "αὐτὸς δὲ βαπτίσει ὑμᾶς ἐν πνεύματι ἁγίῳ",
+              "ILLLemma": "βαπτίζω",
+              "ILLEntryCode": "53.49",
+              "ILLReferences": [
+                "04100100800004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘but he will baptize you with the Holy Spirit’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000906001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "053",
+              "Domain": "Activités religieuses",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "53.49",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": [
+            "βάπτισμα βαπτίζομαι"
+          ],
+          "LEXSubDomains": [
+            {
+              "DomainCode": "024006",
+              "Domain": "Douleur, Souffrance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04101003800044",
+            "04101003800046",
+            "04101003900044",
+            "04101003900046",
+            "04201205000008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "souffrir",
+                "subir"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il n'est généralement pas possible d'utiliser le terme générique de \"baptême\" pour désigner une épreuve difficile ou un calvaire. D'autre part, l'utilisation d'un terme technique pour désigner une \" épreuve \" peut poser un sérieux problème, car une telle expression peut impliquer une simple \" preuve d'innocence \". Dans un certain nombre de langues, on peut donc traduire cette expression par \"souffrir beaucoup\". ",
+              "LastEdited": "2021-04-01 16:14:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "(locution, littéralement : être baptisé d'un baptême) être submergé par une expérience difficile ou un supplice"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "βάπτισμα δὲ ἔχω βαπτισθῆναι, καὶ πῶς συνέχομαι ἕως ὅτου τελεσθῇ",
+              "ILLLemma": "βαπτίζω",
+              "ILLEntryCode": "24.82",
+              "ILLReferences": [
+                "04201205000008"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I have a baptism to undergo, and how constrained I am until it is over’ or ‘I must undergo an ordeal, and how constrained I am until the ordeal is over’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000906001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "024",
+              "Domain": "Manifestations et états sensoriels",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "24.82",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000906001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "βάπτω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "βαπτίζω",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il ne faut pas confondre le sens de βαπτίζω[b] et βαπτισμός[b] avec celui de βαπτίζω[a] et βαπτισμός[a] laver, purifier ({D:53.31}). Les deux séries de sens impliquent la purification, mais seuls βαπτίζω[b] et βαπτισμός[b] impliquent l'initiation à une communauté religieuse. "
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [
+        "04000301100062"
+      ],
+      "Content": "Dans {S:04000301100062}, le \" feu \" est généralement considéré comme une référence à l'expérience de la Pentecôte, mais il est possible de comprendre le \" feu \" dans ce contexte comme faisant référence au jugement."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

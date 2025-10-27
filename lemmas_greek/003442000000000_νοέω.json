@@ -1,0 +1,354 @@
+{
+  "AlphaPos": "ν",
+  "StrongCodes": [
+    "G3539"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003442000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032001",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001501700004",
+            "04001600900004",
+            "04001601100006",
+            "04100701800020",
+            "04100801700024",
+            "04101301400028",
+            "04301204000032",
+            "04500102000020",
+            "04900300400010",
+            "05400100700010",
+            "05801100300004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "percevoir",
+                "pour mieux comprendre",
+                "comprendre",
+                "comprendre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-14 13:48:01",
+              "DefinitionLong": "",
+              "DefinitionShort": "pour comprendre quelque chose sur la base d'une réflexion et d'une réflexion soigneuses"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "θέλοντες εἶναι νομοδιδάσκαλοι, μὴ νοοῦντες μήτε ἃ λέγουσιν",
+              "ILLLemma": "νοέω",
+              "ILLEntryCode": "32.2",
+              "ILLReferences": [
+                "05400100700010"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they want to be teachers of the law, but they do not understand what they are talking about’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "Πίστει νοοῦμεν κατηρτίσθαι τοὺς αἰῶνας ῥήματι θεοῦ",
+              "ILLLemma": "νοέω",
+              "ILLEntryCode": "32.2",
+              "ILLReferences": [
+                "05801100300004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘by faith we understand that the universe was formed by the word of God’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003442001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.2",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04002401500040",
+            "04101301400028",
+            "05500200700002"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "réfléchir attentivement",
+                "bien considérer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2019-08-14 13:44:27",
+              "DefinitionLong": "",
+              "DefinitionShort": "penser sur un sujet avec soin "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ ἀναγινώσκων νοείτω",
+              "ILLLemma": "νοέω",
+              "ILLEntryCode": "30.3",
+              "ILLReferences": [
+                "04101301400028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘let the reader think carefully’ or ‘note to the reader: carefully think about what this means’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "νόει ὃ λέγω",
+              "ILLLemma": "νοέω",
+              "ILLEntryCode": "30.3",
+              "ILLReferences": [
+                "05500200700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘think carefully about what I am saying’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003442001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.3",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "031001",
+              "Domain": "Have an Opinion, Hold a View",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04900302000022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être capable de se faire une idée",
+                "imaginer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible de comprendre νοέω dans {S:04900302000022} comme signifiant simplement \" avoir un point de vue particulier \" (comparer {D:31.1}), et on peut donc traduire \" bien au-delà de ce que nous pensons être le cas \".",
+              "LastEdited": "2021-09-16 14:29:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "pouvoir se faire une idée sur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὑπερεκπερισσοῦ ὧν ... νοοῦμεν",
+              "ILLLemma": "νοέω",
+              "ILLEntryCode": "31.6",
+              "ILLReferences": [
+                "04900302000022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘far beyond what ... we imagine’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003442001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "031",
+              "Domain": "Hold a View, Believe, Trust",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "31.6",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003442001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἀμετανόητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἀνόητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἄνοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "διανόημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "δυσνόητος"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἔννοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ἐπίνοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὐνοέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "εὔνοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "κατανοέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετανοέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "μετάνοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "νόημα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "προνοέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "πρόνοια"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπονοέω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "ὑπόνοια"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "νοέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

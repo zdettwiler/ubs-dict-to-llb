@@ -1,0 +1,130 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0551"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000549000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ον"
+          ],
+          "Form": "",
+          "Lemma": "ἀπείραστος",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088038",
+              "Domain": "Péché, actes répréhensibles, culpabilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05900101300022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "incapable d'être tenté",
+                "celui qui ne peut être tenté"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il peut y avoir quelques difficultés à rendre l'expression passive dans {S:05900101300022}, mais il est souvent possible de la reformuler comme une expression active avec une personne indéfinie comme sujet, par exemple, 'personne ne peut inciter Dieu à faire ce qui est mauvais'. Il est également possible de déplacer légèrement le sens en termes de désir ou de volonté et de dire ainsi \"Dieu ne voudrait jamais faire ce qui est mauvais\".",
+              "LastEdited": "2021-06-23 14:00:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "relatif au fait de ne pas pouvoir être tenté"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὁ γὰρ θεὸς ἀπείραστός ἐστιν κακῶν",
+              "ILLLemma": "ἀπείραστος",
+              "ILLEntryCode": "88.309",
+              "ILLReferences": [
+                "05900101300022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘God cannot be tempted by evil’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000549001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.309",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "adjc."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "ἀ-"
+            },
+            {
+              "WordSenses": [],
+              "Word": "πειράζω"
+            }
+          ],
+          "Lemma": "ἀπείραστος"
+        }
+      ],
+      "BaseFormID": "000549001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀπείραστος",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

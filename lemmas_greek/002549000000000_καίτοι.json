@@ -1,0 +1,147 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2543"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002549000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "089011",
+              "Domain": "Concession",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401401700002",
+            "05800400300044"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "et pourtant",
+                "bien que",
+                "même si"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "nicolas",
+              "Comments": "",
+              "LastEdited": "2019-09-13 08:36:17",
+              "DefinitionLong": "",
+              "DefinitionShort": "marqueur de concession, avec l'idée probable d'une composante supplémentaire de contraste"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὃς ἐν ταῖς παρῳχημέναις γενεαῖς εἴασεν πάντα τὰ ἔθνη πορεύεσθαι ταῖς ὁδοῖς αὐτῶν· καίτοι οὐκ ἀμάρτυρον αὐτὸν ἀφῆκεν ἀγαθουργῶν",
+              "ILLLemma": "καίτοι",
+              "ILLEntryCode": "89.72",
+              "ILLReferences": [
+                "04401401600000",
+                "04401401700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘who in times past allowed all peoples to go their own way, and yet he has not left himself without witnesses (to his nature) by the good things he does’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "εἴρηκεν ... καίτοι τῶν ἔργων ἀπὸ καταβολῆς κόσμου γενηθέντων",
+              "ILLLemma": "καίτοι",
+              "ILLEntryCode": "89.72",
+              "ILLReferences": [
+                "05800400300044"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he said this ... even though his work was finished from the time he created the world’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002549001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "089",
+              "Domain": "Relations",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "89.72",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "conj."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "καί"
+            },
+            {
+              "WordSenses": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "therefore"
+                },
+                {
+                  "LanguageCode": "zhT",
+                  "Meaning": "因此"
+                }
+              ],
+              "Word": "-τοι"
+            }
+          ],
+          "Lemma": "καίτοι"
+        }
+      ],
+      "BaseFormID": "002549001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "καίτοι",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

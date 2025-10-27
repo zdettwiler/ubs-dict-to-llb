@@ -1,0 +1,219 @@
+{
+  "AlphaPos": "δ",
+  "StrongCodes": [
+    "G1260"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001275000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "030001",
+              "Domain": "To Think, Thought",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100200600018",
+            "04100200800022",
+            "04100200800036",
+            "04100801700012",
+            "04200102900016",
+            "04200301500012",
+            "04200502100006",
+            "04200502200026",
+            "04201201700004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "penser avec sérieux",
+                "raisonner attentivement",
+                "considérer avec attention",
+                "se demander, raisonnement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-05 11:37:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "penser ou raisonner de façon rigueuse et exhaustive{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διελογίζετο ποταπὸς εἴη ὁ ἀσπασμὸς οὗτος",
+              "ILLLemma": "διαλογίζομαι",
+              "ILLEntryCode": "30.10",
+              "ILLReferences": [
+                "04200102900016"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘she carefully considered what the greeting meant’"
+                }
+              ],
+              "ILLSource": ""
+            },
+            {
+              "ILLSourceText": "διελογίζετο ἐν ἑαυτῷ",
+              "ILLLemma": "διαλογίζομαι",
+              "ILLEntryCode": "30.10",
+              "ILLReferences": [
+                "04201201700004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he began to reason about this in himself’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001275001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "030",
+              "Domain": "Think",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "30.10",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033011",
+              "Domain": "Converser, Discuter",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001600700006",
+            "04001600800014",
+            "04002102500028",
+            "04100801600004",
+            "04100903300032",
+            "04101103100004",
+            "04200502100006",
+            "04202001400012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "converser",
+                "discuter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-05-10 09:43:18",
+              "DefinitionLong": "",
+              "DefinitionShort": "participer à une discussion plutôt approfondie sur un sujet"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διελογίζοντο πρὸς ἀλλήλους",
+              "ILLLemma": "διαλογίζομαι",
+              "ILLEntryCode": "33.158",
+              "ILLReferences": [
+                "04100801600004"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘they discussed the matter among themselves’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001275001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.158",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001275001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "λέγω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "διαλογίζομαι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "διαλογίζομαι[a] et διαλογισμός[a] semblent différer de λογίζομαι[a] et λογισμός[a] ({D:30.9}) en reflétant un plus grand degré de minutie ou de complétude, mais ce contraste n'est pas évident dans tous les contextes. Il est possible que ἀναλογίζομαι diffère quelque peu de διαλογίζομαι[a], mais cela n'est pas évident dans les contextes existants."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

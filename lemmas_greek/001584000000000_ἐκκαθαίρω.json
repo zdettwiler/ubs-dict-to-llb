@@ -1,0 +1,134 @@
+{
+  "AlphaPos": "ε",
+  "StrongCodes": [
+    "G1571"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "001584000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἐκκαθάρατε"
+          ],
+          "Form": "aor.impv.",
+          "Lemma": "ἐκκαθαίρω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "079010",
+              "Domain": "Clean, Dirty",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600500700002",
+            "05500202100008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "purifier",
+                "nettoyer"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04600500700002}, ἐκκαθαίρω est utilisé dans une expression figurative complexe et peut souvent être mieux rendu par \"se débarrasser de\" ou \"enlever\".",
+              "LastEdited": "2021-04-30 16:35:44",
+              "DefinitionLong": "",
+              "DefinitionShort": "rendre pur en éliminant ce qui était impur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐκκαθάρατε τὴν παλαιὰν ζύμην",
+              "ILLLemma": "ἐκκαθαίρω",
+              "ILLEntryCode": "79.50",
+              "ILLReferences": [
+                "04600500700002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘clean out the old yeast’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "001584001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "079",
+              "Domain": "Caractéristiques des objets",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "79.50",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "001584001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [
+            {
+              "LanguageCode": "en",
+              "Meaning": "clean, cleanse"
+            },
+            {
+              "LanguageCode": "zhT",
+              "Meaning": "清除，潔淨"
+            }
+          ],
+          "Word": "καθαίρω"
+        },
+        {
+          "WordSenses": [],
+          "Word": "καθαρίζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἐκκαθαίρω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

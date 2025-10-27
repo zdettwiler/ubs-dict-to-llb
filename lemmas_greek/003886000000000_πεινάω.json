@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3983"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003886000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000400200018",
+            "04001200100034",
+            "04001200300022",
+            "04002101800014",
+            "04002503500002",
+            "04002503700022",
+            "04002504200002",
+            "04002504400020",
+            "04100202500026",
+            "04101101200016",
+            "04200105300002",
+            "04200400200036",
+            "04200600300030",
+            "04200602100006",
+            "04200602500014",
+            "04300603500034",
+            "04501202000006",
+            "04600401100012",
+            "04601102100026",
+            "04601103400006",
+            "05000401200032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "avoir faim",
+                "être affamé"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On parle souvent de la faim de manière idiomatique, en disant par exemple \"mon estomac pleure\", \"ma gorge a été coupée\" (ce qui implique que l'on n'a pas pu avaler de nourriture depuis longtemps) ou \"mon estomac est un trou profond\"/\"avoir le ventre creux\".  ",
+              "LastEdited": "2021-12-01 18:38:28",
+              "DefinitionLong": "",
+              "DefinitionShort": "être dans un état affamé, sans insinuation de quelques circonstances particulières qui y auraient contribuées"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐπείνασα γὰρ καὶ ἐδώκατέ μοι φαγεῖν",
+              "ILLLemma": "πεινάω",
+              "ILLEntryCode": "23.29",
+              "ILLReferences": [
+                "04002503500002"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for I was hungry and you gave me something to eat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003886001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.29",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025002",
+              "Domain": "Désirer fortement",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500600006",
+            "06600701600004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "désirer vivement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans {S:04000500600006}, les deux termes διψάω et πεινάω renforcent mutuellement le sens de grand désir.",
+              "LastEdited": "2021-12-01 18:38:52",
+              "DefinitionLong": "",
+              "DefinitionShort": "(sens élargi au figuré de {L:πεινάω<SDBG:πεινάω:000000>} \"avoir faim\", {D:23.29}) avoir une forte envie d'atteindre un certain but, impliquant un réel manque"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "μακάριοι οἱ πεινῶντες καὶ διψῶντες τὴν δικαιοσύνην",
+              "ILLLemma": "πεινάω",
+              "ILLEntryCode": "25.17",
+              "ILLReferences": [
+                "04000500600006"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘happy are those who desire intensely to do what God requires’ or ‘... to see right prevail’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003886001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.17",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003886001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "πρόσπεινος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "πεινάω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

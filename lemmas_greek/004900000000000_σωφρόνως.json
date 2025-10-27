@@ -1,0 +1,122 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4996"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004900000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "088012",
+              "Domain": "Comportement sensé, comportement insensé",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05600201200022"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "raisonnable",
+                "raisonnablement",
+                "modéré",
+                "modérément"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, des termes tels que {L:σωφρονισμός<SDBG:σωφρονισμός:000001>}[b] ({D:88.93}), {L:σωφροσύνη<SDBG:σωφροσύνη:000001>}[b] ({D:88.93}), {L:σώφρων<SDBG:σώφρων:000000>}, et σωφρόνως peuvent être rendus par \" avoir des pensées justes sur ce que l'on doit faire \" ou \" laisser son esprit guider son corps \".",
+              "LastEdited": "2022-02-02 08:18:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "(dérivé de la racine σωφρο- 'se conduire de façon raisonnable', {D:88.93}) relatif au fait d'être raisonnable et modéré dans sa conduite"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα ... σωφρόνως καὶ δικαίως καὶ εὐσεβῶς ζήσωμεν",
+              "ILLLemma": "σωφρόνως",
+              "ILLEntryCode": "88.94",
+              "ILLReferences": [
+                "05600201200022"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that ... we may live sensibly, uprightly, and godly’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004900001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "088",
+              "Domain": "Qualités morales et éthiques et comportement connexe",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "88.94",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "advb."
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "σῴζω"
+            },
+            {
+              "WordSenses": [],
+              "Word": "φρονέω"
+            }
+          ],
+          "Lemma": "σωφρόνως"
+        }
+      ],
+      "BaseFormID": "004900001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "σωφρόνως",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

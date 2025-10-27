@@ -1,0 +1,219 @@
+{
+  "AlphaPos": "α",
+  "StrongCodes": [
+    "G0436"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "000439000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀντέστην"
+          ],
+          "Form": "aor.",
+          "Lemma": "ἀνθίστημι",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "ἀνθέστηκα"
+          ],
+          "Form": "pf.",
+          "Lemma": "ἀνθίστημι",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039001",
+              "Domain": "Opposition, hostilité",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04401300800002",
+            "04800201100020",
+            "05500300800014",
+            "05500300800024",
+            "05500401500014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'opposer",
+                "être hostile envers",
+                "faire preuve d'hostilité",
+                "être contre"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant cette phrase en {S:04800201100020}, il peut être approprié dans certaines langues de dire \"J'ai parlé contre lui en présence d'autres personnes\".",
+              "LastEdited": "2021-06-23 09:28:42",
+              "DefinitionLong": "",
+              "DefinitionShort": "s'opposer à quelqu'un, ne constituant pas uniquement une disposition psychologique mais aussi le comportement qui va avec{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "κατὰ πρόσωπον αὐτῷ ἀντέστην",
+              "ILLLemma": "ἀνθίστημι",
+              "ILLEntryCode": "39.1",
+              "ILLReferences": [
+                "04800201100020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘I opposed him to the face’ or ‘... openly’ or ‘... in person’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000439001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "039003",
+              "Domain": "Resistance",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000503900012",
+            "04202101500022",
+            "04400601000008",
+            "04500901900026",
+            "04501300200020",
+            "04501300200026",
+            "04900601300020",
+            "05900400700010",
+            "06000500900004"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "résister"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans un certain nombre de langues, on peut traduire, dans un certain nombre de contextes, \"résister\", de manière appropriée, par \"se défendre contre\" ou \"s'opposer en retour\". Dans certains contextes, cependant, comme dans {S:04400705100028}, le sens peut être mieux exprimé par une négation, par exemple, \"vous n'avez jamais été disposé à céder au Saint-Esprit\".",
+              "LastEdited": "2021-06-23 09:31:04",
+              "DefinitionLong": "",
+              "DefinitionShort": "résister en opposant de façon active une pression ou une force"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα δυνηθῆτε ἀντιστῆναι ἐν τῇ ἡμέρᾳ τῇ πονηρᾷ",
+              "ILLLemma": "ἀνθίστημι",
+              "ILLEntryCode": "39.18",
+              "ILLReferences": [
+                "04900601300020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘so that you will be able to resist when the evil day comes’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "000439001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "039",
+              "Domain": "Hostilité, conflit",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "39.18",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "000439001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "ἵστημι"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "ἀνθίστημι",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "Il existe probablement certaines distinctions importantes de signification dans les différents verbes énumérés au point {D:39.1}, mais sur la base de l'usage du NT, il n'est pas possible de déterminer précisément quelles peuvent être ces distinctions."
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

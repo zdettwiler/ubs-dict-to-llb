@@ -1,0 +1,136 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5527"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005411000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-τος"
+          ],
+          "Form": "",
+          "Lemma": "χόρτασμα",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "005001",
+              "Domain": "Food",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04400701100032{N:002}"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "nourriture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Presque toutes les langues ont au moins quelques termes généraux pour désigner les aliments, bien que ceux-ci puissent être dérivés d'expressions verbales signifiant essentiellement \"ce qui est mangé\". Dans certains cas, une distinction peut être faite entre \"ce qui est mâché\" et \"ce qui est bu\", et il peut donc être important dans certains contextes de parler de la nourriture en général par une expression signifiant \"ce qui est soit mâché, soit bu\". Si l'on omet d'inclure les deux types de nourriture, le lecteur pourrait interpréter un passage tel que {S:04000601100004} comme ne demandant que des aliments solides.| Au lieu d'un terme ou d'une expression générale comme \" ce qui est mangé \" ou \" ce qui est consommé \", certaines langues généralisent le sens d'un terme particulier. Par exemple, dans certaines parties de l'Orient, le terme signifiant spécifiquement \"riz\" fait également référence à \"nourriture\" en général. En fait, certaines personnes déclarent : \"Je n'ai pas mangé !\" si elles n'ont pas mangé de riz au cours d'un repas. Un type de signification similaire s'est développé en français en ce qui concerne le \"pain\". Par exemple, en rendant {S:04200400400022} (οὐκ ἐπ' ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος 'l'homme ne vivra pas de pain seulement'), il serait erroné d'employer un rendu strictement littéral, car cela pourrait signifier simplement que les gens ne doivent pas vivre d'un régime composé uniquement de pain. Le sens de {S:04200400400022} est, bien sûr, \"vivre signifie plus que simplement manger\".",
+              "LastEdited": "2022-02-11 10:52:45",
+              "DefinitionLong": "",
+              "DefinitionShort": "toute sorte d'aliments ou de nourriture{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "λιμὸς ... καὶ οὐχ ηὕρισκον χορτάσματα",
+              "ILLLemma": "χόρτασμα",
+              "ILLEntryCode": "5.1",
+              "ILLReferences": [
+                "04400701100032{N:002}"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘there was a famine ... and they did not find food’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005411001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "005",
+              "Domain": "Aliments et Condiments",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "5.1",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, n."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005411001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "χορτάζω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χόρτασμα",
+  "Notes": [
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 1,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    },
+    {
+      "LanguageCode": "fr",
+      "LastEdited": "",
+      "LastEditedBy": "",
+      "Caller": 2,
+      "References": [],
+      "Content": "NEW NOTE fr"
+    }
+  ],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

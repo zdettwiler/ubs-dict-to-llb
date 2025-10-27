@@ -1,0 +1,198 @@
+{
+  "AlphaPos": "κ",
+  "StrongCodes": [
+    "G2625"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "002636000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "κατεκλίθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "κατακλίνω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017006",
+              "Domain": "Incliner [à manger]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200901400024",
+            "04200901500010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire allonger pour manger",
+                "inviter à s'asseoir pour manger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-05-29 13:47:20",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire que quelqu'un adopte la position allongée (ou probablement assise) comme faisant partie des modalités du repas"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Κατακλίνατε αὐτοὺς κλισίας [ὡσεὶ] ἀνὰ πεντήκοντα",
+              "ILLLemma": "κατακλίνω",
+              "ILLEntryCode": "17.24",
+              "ILLReferences": [
+                "04200901400024"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘have them sit down to eat in groups of about fifty’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002636001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.24",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "017006",
+              "Domain": "Incliner [à manger]",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200703600036",
+            "04201400800016",
+            "04202403000010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "s'allonger",
+                "manger",
+                "être à table",
+                "dîner",
+                "s'asseoir pour manger"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2019-02-08 08:26:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "être en position allongée pour manger (en mettant l'accent soit sur la position soit sur le fait de manger)"
+            }
+          ],
+          "LEXForms": [
+            "κατακλίνομαι"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "εἰσελθὼν ... κατεκλίθη",
+              "ILLLemma": "κατακλίνω",
+              "ILLEntryCode": "17.23",
+              "ILLReferences": [
+                "04200703600036"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he came in ... and sat down to eat’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "002636001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "017",
+              "Domain": "Positions et évènements liés aux positions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "17.23",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "002636001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "κλίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "κατακλίνω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "κατακλίνομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

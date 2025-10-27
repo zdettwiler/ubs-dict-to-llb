@@ -1,0 +1,461 @@
+{
+  "AlphaPos": "π",
+  "StrongCodes": [
+    "G3870"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003771000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρακέκλημαι"
+          ],
+          "Form": "pf.pass.",
+          "Lemma": "παρακαλέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρεκλήθην"
+          ],
+          "Form": "aor.pass.",
+          "Lemma": "παρακαλέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρακληθῶ"
+          ],
+          "Form": "subj.",
+          "Lemma": "παρακαλέω",
+          "Comments": []
+        },
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "παρακληθήσομαι"
+          ],
+          "Form": "fut.pass.",
+          "Lemma": "παρακαλέω",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033012",
+              "Domain": "Ask For, Request",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000800500018",
+            "04000803100008",
+            "04000803400028",
+            "04001403600004",
+            "04001802900012",
+            "04001803200036",
+            "04002605300012",
+            "04100104000012",
+            "04100501000004",
+            "04100501200004",
+            "04100501700006",
+            "04100501800014",
+            "04100502300004",
+            "04100605600040",
+            "04100703200016",
+            "04100802200020",
+            "04200700400014",
+            "04200803100004",
+            "04200803200024",
+            "04400204000014",
+            "04400903800040",
+            "04401304200008",
+            "04401600900030",
+            "04401603900006",
+            "04401903100024",
+            "04402101200010",
+            "04402400400016",
+            "04402500200030",
+            "04402703300014",
+            "04402703400004",
+            "04402802000012",
+            "04501200100002",
+            "04501503000002",
+            "04501601700002",
+            "04600101000002",
+            "04600401300004",
+            "04600401600002",
+            "04601601200014",
+            "04601601500002",
+            "04700200800004",
+            "04700502000016",
+            "04700600100008",
+            "04700800600006",
+            "04700900500008",
+            "04701000100010",
+            "04701200800012",
+            "04701201800002",
+            "04900400100002",
+            "05000400200004",
+            "05000400200010",
+            "05200400100014",
+            "05200401000028",
+            "05200501400002",
+            "05300301200012",
+            "05400100300004",
+            "05400200100002",
+            "05400500100010",
+            "05400600200052",
+            "05700100900010",
+            "05700101000002",
+            "05801301900006",
+            "05801302200002",
+            "06000201100004",
+            "06000500100010"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "demander (sincèrement)",
+                "supplier",
+                "intercéder",
+                "faire appel à",
+                "requête sérieuse",
+                "appel"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter παρακαλέω dans {S:04402802000012} comme signifiant \"rassembler\"  (voir {D:33.310}).<br>",
+              "LastEdited": "2021-11-15 15:17:10",
+              "DefinitionLong": "",
+              "DefinitionShort": "demander sincèrement quelque chose avec convenance"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ ταύτην οὖν τὴν αἰτίαν παρεκάλεσα ὑμᾶς ἰδεῖν καὶ προσλαλῆσαι",
+              "ILLLemma": "παρακαλέω",
+              "ILLEntryCode": "33.168",
+              "ILLReferences": [
+                "04402802000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that is why I have earnestly asked to see you and to talk to you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003771001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.168",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033030",
+              "Domain": "Invite",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04200804100042",
+            "04201502800024",
+            "04400803100026",
+            "04401601500016",
+            "04402801400008"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "inviter"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-08-03 12:31:31",
+              "DefinitionLong": "",
+              "DefinitionShort": "demander à une personne d'accepter l'hospitalité proposée{N:001}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "παρεκάλει αὐτὸν εἰσελθεῖν εἰς τὸν οἶκον αὐτοῦ",
+              "ILLLemma": "παρακαλέω",
+              "ILLEntryCode": "33.315",
+              "ILLReferences": [
+                "04200804100042"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘he invited him to come to his home’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003771001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.315",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "033029",
+              "Domain": "Call",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04402802000012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "rassembler"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Il est également possible d'interpréter {L:παρακαλέω<SDBG:παρακαλέω:000000>} dans {S:04402802000012} comme signifiant 'demander' (voir {D:33.168}).",
+              "LastEdited": "2021-11-15 15:17:43",
+              "DefinitionLong": "",
+              "DefinitionShort": "demander à venir là où se trouve l'interlocuteur"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "διὰ ταύτην οὖν τὴν αἰτίαν παρεκάλεσα ὑμᾶς ἰδεῖν καὶ προσλαλῆσαι",
+              "ILLLemma": "παρακαλέω",
+              "ILLEntryCode": "33.310",
+              "ILLReferences": [
+                "04402802000012"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that is why I called you together to see you and talk with you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003771001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "033",
+              "Domain": "Communication",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "33.310",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025013",
+              "Domain": "Encouragement, Consolation",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000201800034",
+            "04000500400012",
+            "04200301800012",
+            "04201602500046",
+            "04401102300024",
+            "04401402200012",
+            "04401503200024",
+            "04401604000024",
+            "04402000100026",
+            "04402000200014",
+            "04402001200014",
+            "04501200800006",
+            "04601403100024",
+            "04700100400004",
+            "04700100400026",
+            "04700100400044",
+            "04700100600022",
+            "04700200700014",
+            "04700700600006",
+            "04700700600012",
+            "04700700700028",
+            "04700701300006",
+            "04701301100010",
+            "04900602200028",
+            "05100200200004",
+            "05100400800028",
+            "05200201200002",
+            "05200300200042",
+            "05200300700006",
+            "05200401800004",
+            "05200501100004",
+            "05300201700002",
+            "05300301200012",
+            "05500400200018",
+            "05600100900024",
+            "05600200600008",
+            "05600201500008",
+            "05800301300004",
+            "05801002500020",
+            "06000501200024",
+            "06500100300032"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "encourager",
+                "consoler",
+                "encouragement"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "philippe",
+              "Comments": "",
+              "LastEdited": "2018-09-04 07:53:06",
+              "DefinitionLong": "",
+              "DefinitionShort": "amener quelqu'un à être encouragé ou consolé, par des moyens aussi bien oraux que non-verbaux{N:002}"
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "M",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἵνα γνῶτε τὰ περὶ ἡμῶν καὶ παρακαλέσῃ τὰς καρδίας ὑμῶν",
+              "ILLLemma": "παρακαλέω",
+              "ILLEntryCode": "25.150",
+              "ILLReferences": [
+                "04900602200028"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘that you may know how we are and that he may encourage you’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003771001004000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.150",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003771001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "καλέω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "παρακαλέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

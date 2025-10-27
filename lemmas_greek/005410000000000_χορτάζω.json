@@ -1,0 +1,266 @@
+{
+  "AlphaPos": "χ",
+  "StrongCodes": [
+    "G5526"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "005410000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04001402000010",
+            "04001503300026",
+            "04001503700010",
+            "04100800400026",
+            "04200901700008",
+            "05000401200028",
+            "05900201600024"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "faire manger à sa faim, satisfaire avec de la nourriture"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, on peut traduire χορτάζω dans {S:04001503300026} par 'faire en sorte qu'ils aient autant qu'ils veulent' ou 'leur donner de la nourriture pour qu'ils n'en veuillent plus.'|Dans {S:04000500600020} (ὅτι αὐτοὶ χορτασθήσονται 'parce qu'ils seront satisfaits') l'occurrence de χορτάζω doit être interprétée comme figurative, car elle ne fait pas référence spécifiquement au fait d'être satisfait de la nourriture (voir {D:25.82}).",
+              "LastEdited": "2022-02-11 10:50:19",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire manger quelqu'un au point que celui-ci devienne satisfait "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Πόθεν ἡμῖν ἐν ἐρημίᾳ ἄρτοι τοσοῦτοι ὥστε χορτάσαι ὄχλον τοσοῦτον;",
+              "ILLLemma": "χορτάζω",
+              "ILLEntryCode": "23.16",
+              "ILLReferences": [
+                "04001503300026"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘where will we find enough food in this lonely place to satisfy such a large crowd?’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005410001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.16",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "023001",
+              "Domain": "Manger, Boire",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04100604200010",
+            "04100702700012",
+            "04100800800008",
+            "04201501600006",
+            "04201602100006",
+            "04300602600048",
+            "06601902100046"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "manger à sa faim"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "On peut traduire \" étaient satisfaits \" par \" ont eu tout ce qu'ils voulaient manger \" ou \" n'avaient plus envie de manger \".",
+              "LastEdited": "2022-02-11 10:51:13",
+              "DefinitionLong": "",
+              "DefinitionShort": "manger, culminant dans un état de satisfaction "
+            }
+          ],
+          "LEXForms": [
+            "χορτάζομαι[a]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ἐφάγετε ἐκ τῶν ἄρτων καὶ ἐχορτάσθητε",
+              "ILLLemma": "χορτάζω",
+              "ILLEntryCode": "23.15",
+              "ILLReferences": [
+                "04300602600048"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘you ate the bread and were satisfied’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005410001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "023",
+              "Domain": "Processus et états physiologiques",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "23.15",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "025007",
+              "Domain": "Content, Satisfied",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04000500600020",
+            "04200602100012"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être satisfait, être content avec quelque chose"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "williane",
+              "Comments": "",
+              "LastEdited": "2020-03-31 13:09:26",
+              "DefinitionLong": "",
+              "DefinitionShort": "sens élargi au figuré de χορτάζομαι[a] \"manger à sa faim\",  {D:23.15}) être satisfait ou content avec un certain objet ou état"
+            }
+          ],
+          "LEXForms": [
+            "χορτάζομαι[b]"
+          ],
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "ὅτι αὐτοὶ χορτασθήσονται",
+              "ILLLemma": "χορτάζω",
+              "ILLEntryCode": "25.82",
+              "ILLReferences": [
+                "04000500600020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘because they will be satisfied’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "005410001003000",
+          "LEXDomains": [
+            {
+              "DomainCode": "025",
+              "Domain": "Attitudes et émotions",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "25.82",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "005410001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "χόρτασμα"
+        },
+        {
+          "WordSenses": [],
+          "Word": "χόρτος"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "χορτάζω",
+  "Notes": [],
+  "AlternateLemmas": [
+    "χορτάζομαι"
+  ],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

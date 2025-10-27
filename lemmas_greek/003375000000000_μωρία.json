@@ -1,0 +1,123 @@
+{
+  "AlphaPos": "μ",
+  "StrongCodes": [
+    "G3472"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "003375000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": [
+        {
+          "BaseFormIndex": 1,
+          "Realizations": [
+            "-ας"
+          ],
+          "Form": "",
+          "Lemma": "μωρία",
+          "Comments": []
+        }
+      ],
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "032005",
+              "Domain": "Lack of Capacity for Understanding",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "04600101800020",
+            "04600102100044",
+            "04600102300022",
+            "04600201400022",
+            "04600301900014"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "la bêtise, la folie, absurdité, ce qui est considéré comme stupide"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "En traduisant {S:04600101800020}, il est important de reconnaître que la 'folie' doit être définie en fonction de la relation qu'elle a avec ceux qui 'sont en voie de destruction'. Par conséquent, il peut être important de traduire {S:04600101800020} par \"ceux qui sont sur le point d'être détruits pensent que le message concernant la croix est une absurdité\" ou \"... n'a aucun sens\" ou \"... ne peut tout simplement pas être compris\".",
+              "LastEdited": "2021-09-15 13:00:32",
+              "DefinitionLong": "",
+              "DefinitionShort": "le contenu de la pensée insensée "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "Ὁ λόγος γὰρ ὁ τοῦ σταυροῦ τοῖς μὲν ἀπολλυμένοις μωρία ἐστίν",
+              "ILLLemma": "μωρία",
+              "ILLEntryCode": "32.57",
+              "ILLReferences": [
+                "04600101800020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘for the message of the cross is foolishness to those who are being destroyed’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "003375001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "032",
+              "Domain": "Comprendre",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "32.57",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "noun, f."
+      ],
+      "RelatedNames": null,
+      "Constructs": null,
+      "BaseFormID": "003375001000000",
+      "RelatedLemmas": [
+        {
+          "WordSenses": [],
+          "Word": "μωραίνω"
+        }
+      ]
+    }
+  ],
+  "InLXX": true,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "μωρία",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}

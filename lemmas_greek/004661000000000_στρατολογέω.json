@@ -1,0 +1,186 @@
+{
+  "AlphaPos": "σ",
+  "StrongCodes": [
+    "G4758"
+  ],
+  "Dates": null,
+  "Localizations": null,
+  "MainId": "004661000000000",
+  "BaseForms": [
+    {
+      "Etymologies": null,
+      "CrossReferences": null,
+      "MeaningsOfName": null,
+      "Inflections": null,
+      "BaseFormLinks": [],
+      "LEXMeanings": [
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055004",
+              "Domain": "Soldiers, Officers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500200400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "recruter des soldats"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Dans certaines langues, il peut être nécessaire de spécifier un peu plus clairement la relation impliquée par 'enrôler des soldats'. Par exemple, la dernière partie de {S:05500200400020} peut être rendue par 'parce qu'il doit plaire à celui qui l'a fait devenir un soldat' ou '... qui l'a poussé à devenir un soldat' ou '... qui l'a incité à devenir un soldat pour lui.' Pour une autre interprétation de {L:στρατολογέω<SDBG:στρατολογέω:000000>} dans {S:05500200400020}, voir {D:55.20}.",
+              "LastEdited": "2022-01-25 12:29:07",
+              "DefinitionLong": "",
+              "DefinitionShort": "faire de quelqu'un un soldat "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς στρατευόμενος ἐμπλέκεται ταῖς τοῦ βίου πραγματείαις, ἵνα τῷ στρατολογήσαντι ἀρέσῃ",
+              "ILLLemma": "στρατολογέω",
+              "ILLEntryCode": "55.19",
+              "ILLReferences": [
+                "05500200400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no soldier gets himself mixed up in civilian life, because he must please the man who enlisted him’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004661001001000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.19",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        },
+        {
+          "LEXCollocations": null,
+          "LEXSubDomains": [
+            {
+              "DomainCode": "055004",
+              "Domain": "Soldiers, Officers",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXReferences": [
+            "05500200400020"
+          ],
+          "LEXLinks": null,
+          "LEXAntonyms": null,
+          "LEXVideos": [],
+          "LEXCoordinates": null,
+          "LEXCoreDomains": null,
+          "CONMeanings": [],
+          "LEXCrossReferences": null,
+          "LEXSenses": [
+            {
+              "Glosses": [
+                "être un commandant de l'armée, être un officier de l'armée"
+              ],
+              "LanguageCode": "fr",
+              "LastEditedBy": "ana",
+              "Comments": "Pour une autre interprétation de {L:στρατολογέω<SDBG:στρατολογέω:000000>} dans {S:05500200400020}, voir {D:55.19}.",
+              "LastEdited": "2022-01-25 12:30:03",
+              "DefinitionLong": "",
+              "DefinitionShort": "être l'officier commandant d'un groupe de soldats "
+            }
+          ],
+          "LEXForms": null,
+          "LEXImages": null,
+          "LEXIsBiblicalTerm": "Y",
+          "LEXIllustrations": [
+            {
+              "ILLSourceText": "οὐδεὶς στρατευόμενος ἐμπλέκεται ταῖς τοῦ βίου πραγματείαις, ἵνα τῷ στρατολογήσαντι ἀρέσῃ",
+              "ILLLemma": "στρατολογέω",
+              "ILLEntryCode": "55.20",
+              "ILLReferences": [
+                "05500200400020"
+              ],
+              "ILLTranslations": [
+                {
+                  "LanguageCode": "en",
+                  "Meaning": "‘no soldier gets himself mixed up in civilian life, because he must please his army officer’"
+                }
+              ],
+              "ILLSource": ""
+            }
+          ],
+          "LEXID": "004661001002000",
+          "LEXDomains": [
+            {
+              "DomainCode": "055",
+              "Domain": "Military Activities",
+              "DomainSource": null,
+              "DomainSourceCode": null
+            }
+          ],
+          "LEXEntryCode": "55.20",
+          "LEXSynonyms": null,
+          "LEXValencies": null,
+          "LEXIndent": 0
+        }
+      ],
+      "PartsOfSpeech": [
+        "verb"
+      ],
+      "RelatedNames": null,
+      "Constructs": [
+        {
+          "BaseFormIndex": 1,
+          "WordMeaningSets": [
+            {
+              "WordSenses": [],
+              "Word": "στρατεύομαι"
+            },
+            {
+              "WordSenses": [],
+              "Word": "λέγω"
+            }
+          ],
+          "Lemma": "στρατολογέω"
+        }
+      ],
+      "BaseFormID": "004661001000000",
+      "RelatedLemmas": null
+    }
+  ],
+  "InLXX": false,
+  "MainLinks": [],
+  "Contributors": [],
+  "HasAramaic": false,
+  "Lemma": "στρατολογέω",
+  "Notes": [],
+  "AlternateLemmas": [],
+  "Authors": [],
+  "Version": "0",
+  "ContributorNote": ""
+}
